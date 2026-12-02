@@ -1,0 +1,155 @@
+#!/usr/bin/env python
+"""The equal-weight ensemble of ridge and the GRU, compared with each of them alone.
+
+Nothing is trained: the script averages the held-out predictions that run_baselines.py and
+run_gru.py saved (each made by models that never saw the held-out movie) and scores the
+average with the same metrics and the same rule as gru_vs_baselines.md. Takes seconds.
+
+Usage (after run_baselines.py and run_gru.py):
+    python -I scripts/run_ensemble.py \
+        --baseline-predictions data/processed/run_59_movies/baselines_lomo_predictions.npz \
+        --gru-predictions data/processed/run_59_movies/gru_lomo_predictions.npz \
+        --out-dir reports/run_59_movies
+
+Writes  <out-dir>/ridge_gru_ensemble.md, ridge_gru_ensemble.csv (per movie and emotion)
+"""
+import argparse
+import csv
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))   # project root, for `reelmo`
+
+import numpy as np
+
+from reelmo.baselines import bootstrap_mean_ci, pearson_columns, rmse_columns
+from reelmo.ensemble import average_predictions
+from reelmo.loader import LABELS, LABELS_EN
+from reelmo.sequence import compare_per_movie
+
+P_LEVEL = 0.05
+MODELS = (("ridge", "Ridge, all features"), ("gru", "GRU (memory of earlier windows)"),
+          ("ensemble", "Ensemble: average of ridge and GRU"))
+
+
+def verdict_line(name_a, name_b, c):
+    return (f"- **{name_a} vs {name_b}: {c['verdict']}.** Higher in {c['wins']} of {c['n']} movies "
+            f"(needs {c['needed']}); mean difference {c['mean_diff']:+.3f} "
+            f"(95% interval {c['low']:+.3f} to {c['high']:+.3f}).")
+
+
+def error_line(name_a, name_b, c):
+    return (f"- On error, {name_a} vs {name_b}: **{c['verdict']}**; {name_a} lower in {c['wins']} of {c['n']} "
+            f"movies, mean difference in the ratio {-c['mean_diff']:+.3f} "
+            f"(95% interval {-c['high']:+.3f} to {-c['low']:+.3f}).")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--baseline-predictions", required=True, type=Path)
+    ap.add_argument("--gru-predictions", required=True, type=Path)
+    ap.add_argument("--out-dir", required=True, type=Path)
+    args = ap.parse_args()
+
+    with np.load(args.baseline_predictions, allow_pickle=False) as z:
+        base = {k: z[k] for k in ("movie", "run", "start", "y", "labels", "pred_mean", "pred_ridge")}
+    with np.load(args.gru_predictions, allow_pickle=False) as z:
+        gru = {k: z[k] for k in ("movie", "run", "start", "y", "labels", "pred_gru")}
+    same = (len(base["movie"]) == len(gru["movie"])
+            and all(np.array_equal(base[k], gru[k]) for k in ("movie", "run", "start", "labels"))
+            and np.allclose(base["y"], gru["y"]) and tuple(base["labels"]) == tuple(LABELS))
+    if not same:
+        sys.exit("the two prediction files do not match row by row: they are not from the same run")
+
+    Y, movie = base["y"], base["movie"]
+    pred = {"mean": base["pred_mean"], "ridge": base["pred_ridge"], "gru": gru["pred_gru"]}
+    pred["ensemble"] = average_predictions(pred["ridge"], pred["gru"])
+    movies = sorted(set(movie.tolist()))
+    K, M = len(LABELS), len(movies)
+    r = {k: np.full((M, K), np.nan) for k in pred if k != "mean"}
+    rmse = {k: np.full((M, K), np.nan) for k in pred}
+    n_win = np.zeros(M, int)
+    for i, m in enumerate(movies):
+        te = movie == m
+        n_win[i] = te.sum()
+        for k in pred:
+            rmse[k][i] = rmse_columns(Y[te], pred[k][te])
+            if k != "mean":                                   # a constant prediction has no correlation
+                r[k][i] = pearson_columns(Y[te], pred[k][te])
+    r_movie = {k: np.nanmean(v, axis=1) for k, v in r.items()}        # per movie, mean over emotions
+    r_emotion = {k: np.nanmean(v, axis=0) for k, v in r.items()}      # per emotion, mean over movies
+    ratio = {k: (rmse[k] ** 2).sum(axis=1) / (rmse["mean"] ** 2).sum(axis=1) for k in r}
+    cmp_r = {k: compare_per_movie(r_movie["ensemble"], r_movie[k], P_LEVEL) for k in ("gru", "ridge")}
+    cmp_e = {k: compare_per_movie(-ratio["ensemble"], -ratio[k], P_LEVEL) for k in ("gru", "ridge")}  # lower = better
+    best_single = np.maximum(r_emotion["ridge"], r_emotion["gru"])
+    order = np.argsort(-r_emotion["ensemble"])
+
+    args.out_dir.mkdir(parents=True, exist_ok=True)
+    with open(args.out_dir / "ridge_gru_ensemble.csv", "w", newline="") as f:
+        wr = csv.writer(f)
+        wr.writerow(["held_out_movie", "label", "label_en", "n_windows"] + [f"r_{k}" for k in r]
+                    + [f"rmse_{k}" for k in rmse])
+        for i, m in enumerate(movies):
+            for j in range(K):
+                wr.writerow([m, LABELS[j], LABELS_EN[j], n_win[i]] + [f"{r[k][i, j]:.6f}" for k in r]
+                            + [f"{rmse[k][i, j]:.6f}" for k in rmse])
+
+    L = []
+    L.append("# Ensemble of ridge and the GRU, leave-one-movie-out\n")
+    L.append(f"Generated by `scripts/run_ensemble.py` from the saved predictions of `run_baselines.py` and "
+             f"`run_gru.py`; nothing is trained here. {M} movies, {len(Y)} windows of 30 s. Same windows, folds "
+             f"and metrics as `gru_vs_baselines.md`.\n")
+    L.append("## The models\n")
+    L.append("- **Ridge, all features** and **GRU**: as in `gru_vs_baselines.md`.")
+    L.append("- **Ensemble**: for every window and emotion, the plain average of the ridge prediction and the GRU "
+             "prediction. The two weights are equal and were not fitted, so each movie is still predicted "
+             f"by models trained on the other {M - 1} movies only.\n")
+    L.append("## Verdict\n")
+    L.append("Same rule as before: A is better than B only if it has the higher mean correlation in clearly more "
+             "than half of the held-out movies (one-sided sign test, p < 0.05) **and** the bootstrap interval of "
+             "the mean difference across movies excludes zero.\n")
+    L.append(verdict_line("Ensemble", "GRU (the best single model)", cmp_r["gru"]))
+    L.append(verdict_line("Ensemble", "ridge on all features", cmp_r["ridge"]))
+    L.append(error_line("ensemble", "GRU", cmp_e["gru"]))
+    L.append(error_line("ensemble", "ridge", cmp_e["ridge"]))
+    L.append("\nError = total squared error relative to predict-the-mean; lower is better.\n")
+    L.append("## Summary\n")
+    L.append("| model | mean r | 95% interval across movies | movies with lower squared error than predict-the-mean "
+             "| median error ratio | RMSE |")
+    L.append("|---|---|---|---|---|---|")
+    L.append(f"| Predict-the-mean | n/a | | | 1.00 | {rmse['mean'].mean():.4f} |")
+    for k, name in MODELS:
+        mean_r, lo, hi = bootstrap_mean_ci(r_movie[k])
+        L.append(f"| {name} | {mean_r:+.3f} | {lo:+.3f} to {hi:+.3f} | {int((ratio[k] < 1).sum())} of {M} | "
+                 f"{np.median(ratio[k]):.2f} | {rmse[k].mean():.4f} |")
+    L.append("\nMean r: correlation per emotion and movie, averaged over the 20 emotions, then over movies. "
+             "Error ratio: total squared error divided by that of predict-the-mean (below 1 = better than the mean). "
+             "RMSE: average over emotions and movies.\n")
+    L.append(f"- The ensemble is above both single models in {int((r_emotion['ensemble'] > best_single).sum())} "
+             f"of {K} emotions.")
+    L.append("- The weights are equal on purpose. Choosing them by looking at these held-out scores would be "
+             "tuning on the test movies.\n")
+    L.append("## Per-emotion correlation (mean over held-out movies)\n")
+    L.append("| emotion | label | ridge | GRU | ensemble | ensemble - best single | movies where the ensemble beats GRU |")
+    L.append("|---|---|---|---|---|---|---|")
+    for j in order:
+        ok = ~np.isnan(r["ensemble"][:, j]) & ~np.isnan(r["gru"][:, j])
+        L.append(f"| {LABELS_EN[j]} | {LABELS[j]} | " + " | ".join(f"{r_emotion[k][j]:+.2f}" for k, _ in MODELS)
+                 + f" | {r_emotion['ensemble'][j] - best_single[j]:+.3f} | "
+                 f"{int((r['ensemble'][ok, j] > r['gru'][ok, j]).sum())} of {int(ok.sum())} |")
+    L.append("| **all 20 (mean)** | | " + " | ".join(f"**{r_emotion[k].mean():+.2f}**" for k, _ in MODELS) + " | | |")
+    L.append("\n## Per held-out movie\n")
+    L.append("| movie | windows | r ridge | r GRU | r ensemble | ensemble - GRU | error ratio ridge | "
+             "error ratio GRU | error ratio ensemble |")
+    L.append("|---|---|---|---|---|---|---|---|---|")
+    for i, m in enumerate(movies):
+        L.append(f"| {m} | {n_win[i]} | " + " | ".join(f"{r_movie[k][i]:+.3f}" for k, _ in MODELS)
+                 + f" | {r_movie['ensemble'][i] - r_movie['gru'][i]:+.3f} | "
+                 + " | ".join(f"{ratio[k][i]:.2f}" for k, _ in MODELS) + " |")
+    text = "\n".join(L) + "\n"
+    (args.out_dir / "ridge_gru_ensemble.md").write_text(text, encoding="utf-8")
+    print(text)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
