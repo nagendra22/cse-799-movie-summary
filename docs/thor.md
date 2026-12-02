@@ -242,7 +242,7 @@ Steps of section 6:
 | 1. PyTorch 32-bit on the CPU | Done. All three conditions pass on 14 and 30 movies |
 | 2. GPU | Done for ridge. 32-bit passes all three conditions on 30 movies. 64-bit on the GPU agrees to about 1e-11 but is slower than the CPU: do not use it |
 | 3. Compression used by the GRU | Done, with the user's agreement: `_pca` takes a `solver` (same full decomposition, `solvers.pca_top`), `run_gru.py` has the same options as `run_baselines.py` |
-| 4. Full 59-movie pass | Not run yet |
+| 4. Full 59-movie pass | Done on GPU 32-bit. Same penalty in 59 of 59 movies as the Mac's run, ridge +0.222, GRU +0.237, every verdict the same (GRU against ridge: 37 of 59, needs 37) |
 
 Time for a pass, in seconds (baselines + GRU part):
 
@@ -250,6 +250,7 @@ Time for a pass, in seconds (baselines + GRU part):
 |---|---|---|---|
 | 14 movies | 22 + 94 | 52 + 817 | 20 + 251 |
 | 30 movies | 254 + 491 | 1,059 + 3,292 | 517 + 2,662 |
+| 59 movies | 3,627 + 1,215 | not run | 7,766 + 2,798 |
 
 Other measurements:
 
