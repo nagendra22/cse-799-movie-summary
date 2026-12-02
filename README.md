@@ -10,7 +10,7 @@ to the films in the REELMO emotion dataset.
 
 ## Status
 
-Setup only. No experiments have been run yet.
+Data loading, scoring and position baselines are in place. Model experiments are in progress.
 
 ## Data
 
@@ -33,9 +33,22 @@ bash scripts/download_data.sh
 
 Then follow the printed instructions for the feature archive.
 
+## Usage
+
+Run from the repo root. Requires Python 3 with NumPy, and Matplotlib for the figure.
+
+```bash
+PYTHONPATH=src python3 -m unittest discover tests   # scorer tests
+PYTHONPATH=src python3 -m tp.baselines              # position baselines
+PYTHONPATH=src python3 -m tp.report                 # tables and figure
+```
+
 ## Layout
 
 ```
+src/tp/      loader (data.py), scorer (metrics.py), baselines, report builder
+tests/       scorer tests
+results/     scores, tables and figures
 scripts/     data download
 docs/        reference material
 external/    third-party repos (git-ignored)
@@ -51,5 +64,27 @@ and year against each source's index; the scripts themselves have not been check
 
 ## Evaluation
 
-Following the GraphTP paper: Total Agreement, Partial Agreement and mean distance,
-computed against the gold scene labels of the 38 test movies.
+Following the GraphTP paper, each method predicts three consecutive scenes per turning
+point, scored against the gold scene labels of the 38 test movies:
+
+- **Total Agreement (TA):** share of gold scenes that were predicted.
+- **Partial Agreement (PA):** share of turning points with at least one gold scene predicted.
+- **Distance (D):** closest gap between predicted and gold scenes, as a share of the
+  movie's scene count, averaged over turning points. Lower is better.
+
+## Baselines
+
+Position-only baselines, which never read the screenplay, against the paper's numbers:
+
+| Method | TA | PA | D |
+|---|---|---|---|
+| Random scenes | 2.08 | 2.96 | 35.39 |
+| Theory position | 6.47 | 8.42 | 9.95 |
+| Mean gold position (leave-one-out) | 10.59 | 16.32 | 7.16 |
+| GraphTP (paper) | 6.76 | 10.00 | 9.62 |
+| GraphTP + audiovisual (paper) | 9.12 | 12.63 | 9.77 |
+
+The leave-one-out row takes its positions from the other test movies' gold labels, so it
+is an optimistic reference, not a fair competitor. The full table is in
+`results/tables/`, and `results/figures/gold_positions.png` shows where the gold turning
+points fall.
