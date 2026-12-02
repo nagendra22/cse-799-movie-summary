@@ -1,0 +1,368 @@
+REELMO inspection report for movie '10-cloverfield-lane'
+movie dir: data/extracted/10-cloverfield-lane/REELMO/10-cloverfield-lane
+
+==============================================================================
+1. FILE INVENTORY (every file, size, format)
+==============================================================================
+
+(dataset root)/
+        2,370 B  plain text        README
+       16,954 B  TSV text          dataset-description.tsv
+        8,555 B  TSV text          movies.tsv
+       26,681 B  TSV text          participant-movie-watchlist.tsv
+
+10-cloverfield-lane/
+          563 B  TSV text          participants.tsv
+
+10-cloverfield-lane/acoustic-features/
+    2,543,188 B  HDF5              10-cloverfield-lane_run-01_power-spectrum.h5
+   23,168,464 B  HDF5              10-cloverfield-lane_run-01_vggish-fc1.h5
+    2,266,604 B  HDF5              10-cloverfield-lane_run-02_power-spectrum.h5
+   20,645,328 B  HDF5              10-cloverfield-lane_run-02_vggish-fc1.h5
+    2,561,148 B  HDF5              10-cloverfield-lane_run-03_power-spectrum.h5
+   23,332,304 B  HDF5              10-cloverfield-lane_run-03_vggish-fc1.h5
+    3,107,132 B  HDF5              10-cloverfield-lane_run-04_power-spectrum.h5
+   28,313,040 B  HDF5              10-cloverfield-lane_run-04_vggish-fc1.h5
+
+10-cloverfield-lane/emotion-features/8g435us33x9p2t0gbph5r71fbg6bab4o/
+      128,288 B  HDF5              8g435us33x9p2t0gbph5r71fbg6bab4o_10-cloverfield-lane_run-01_emotion-features.h5
+      115,968 B  HDF5              8g435us33x9p2t0gbph5r71fbg6bab4o_10-cloverfield-lane_run-02_emotion-features.h5
+      129,088 B  HDF5              8g435us33x9p2t0gbph5r71fbg6bab4o_10-cloverfield-lane_run-03_emotion-features.h5
+      153,408 B  HDF5              8g435us33x9p2t0gbph5r71fbg6bab4o_10-cloverfield-lane_run-04_emotion-features.h5
+
+10-cloverfield-lane/emotion-features/av5043sjrt3y9x33eth9pcpr96n2hgnn/
+      128,288 B  HDF5              av5043sjrt3y9x33eth9pcpr96n2hgnn_10-cloverfield-lane_run-01_emotion-features.h5
+      115,968 B  HDF5              av5043sjrt3y9x33eth9pcpr96n2hgnn_10-cloverfield-lane_run-02_emotion-features.h5
+      129,088 B  HDF5              av5043sjrt3y9x33eth9pcpr96n2hgnn_10-cloverfield-lane_run-03_emotion-features.h5
+      153,408 B  HDF5              av5043sjrt3y9x33eth9pcpr96n2hgnn_10-cloverfield-lane_run-04_emotion-features.h5
+
+10-cloverfield-lane/emotion-features/cbbhtps3ipfg57oaloa1uy79ws7u2jgv/
+      128,288 B  HDF5              cbbhtps3ipfg57oaloa1uy79ws7u2jgv_10-cloverfield-lane_run-01_emotion-features.h5
+      115,968 B  HDF5              cbbhtps3ipfg57oaloa1uy79ws7u2jgv_10-cloverfield-lane_run-02_emotion-features.h5
+      129,088 B  HDF5              cbbhtps3ipfg57oaloa1uy79ws7u2jgv_10-cloverfield-lane_run-03_emotion-features.h5
+      153,408 B  HDF5              cbbhtps3ipfg57oaloa1uy79ws7u2jgv_10-cloverfield-lane_run-04_emotion-features.h5
+
+10-cloverfield-lane/emotion-features/cvde53szix98hw9nwc3cuug83xyocxq0/
+      128,288 B  HDF5              cvde53szix98hw9nwc3cuug83xyocxq0_10-cloverfield-lane_run-01_emotion-features.h5
+      115,968 B  HDF5              cvde53szix98hw9nwc3cuug83xyocxq0_10-cloverfield-lane_run-02_emotion-features.h5
+      129,088 B  HDF5              cvde53szix98hw9nwc3cuug83xyocxq0_10-cloverfield-lane_run-03_emotion-features.h5
+      153,408 B  HDF5              cvde53szix98hw9nwc3cuug83xyocxq0_10-cloverfield-lane_run-04_emotion-features.h5
+
+10-cloverfield-lane/emotion-features/f3535gs3g6jrdogm1g1ue1hdqmca2ssh/
+      128,288 B  HDF5              f3535gs3g6jrdogm1g1ue1hdqmca2ssh_10-cloverfield-lane_run-01_emotion-features.h5
+      115,968 B  HDF5              f3535gs3g6jrdogm1g1ue1hdqmca2ssh_10-cloverfield-lane_run-02_emotion-features.h5
+      129,088 B  HDF5              f3535gs3g6jrdogm1g1ue1hdqmca2ssh_10-cloverfield-lane_run-03_emotion-features.h5
+      153,408 B  HDF5              f3535gs3g6jrdogm1g1ue1hdqmca2ssh_10-cloverfield-lane_run-04_emotion-features.h5
+
+10-cloverfield-lane/emotion-features/qvfg6gsrzay3x5u9qxpfvemt7dy61b3z/
+      128,288 B  HDF5              qvfg6gsrzay3x5u9qxpfvemt7dy61b3z_10-cloverfield-lane_run-01_emotion-features.h5
+      115,968 B  HDF5              qvfg6gsrzay3x5u9qxpfvemt7dy61b3z_10-cloverfield-lane_run-02_emotion-features.h5
+      129,088 B  HDF5              qvfg6gsrzay3x5u9qxpfvemt7dy61b3z_10-cloverfield-lane_run-03_emotion-features.h5
+      153,408 B  HDF5              qvfg6gsrzay3x5u9qxpfvemt7dy61b3z_10-cloverfield-lane_run-04_emotion-features.h5
+
+10-cloverfield-lane/emotion-features/subject-avg/
+      128,288 B  HDF5              subject-avg_10-cloverfield-lane_run-01_emotion-features.h5
+      115,968 B  HDF5              subject-avg_10-cloverfield-lane_run-02_emotion-features.h5
+      129,088 B  HDF5              subject-avg_10-cloverfield-lane_run-03_emotion-features.h5
+      153,408 B  HDF5              subject-avg_10-cloverfield-lane_run-04_emotion-features.h5
+
+10-cloverfield-lane/emotion-features/u4de43szqpv8s8qk8l41mtvn67oodfxg/
+      128,288 B  HDF5              u4de43szqpv8s8qk8l41mtvn67oodfxg_10-cloverfield-lane_run-01_emotion-features.h5
+      115,968 B  HDF5              u4de43szqpv8s8qk8l41mtvn67oodfxg_10-cloverfield-lane_run-02_emotion-features.h5
+      129,088 B  HDF5              u4de43szqpv8s8qk8l41mtvn67oodfxg_10-cloverfield-lane_run-03_emotion-features.h5
+      153,408 B  HDF5              u4de43szqpv8s8qk8l41mtvn67oodfxg_10-cloverfield-lane_run-04_emotion-features.h5
+
+10-cloverfield-lane/emotion-features/uzu143sxzaymy2dc59m2yl8eprgqqw3a/
+      128,288 B  HDF5              uzu143sxzaymy2dc59m2yl8eprgqqw3a_10-cloverfield-lane_run-01_emotion-features.h5
+      115,968 B  HDF5              uzu143sxzaymy2dc59m2yl8eprgqqw3a_10-cloverfield-lane_run-02_emotion-features.h5
+      129,088 B  HDF5              uzu143sxzaymy2dc59m2yl8eprgqqw3a_10-cloverfield-lane_run-03_emotion-features.h5
+      153,408 B  HDF5              uzu143sxzaymy2dc59m2yl8eprgqqw3a_10-cloverfield-lane_run-04_emotion-features.h5
+
+10-cloverfield-lane/emotion-features/ygcg4vsj1plv5n26d9kacqwgh18lxxeq/
+      128,288 B  HDF5              ygcg4vsj1plv5n26d9kacqwgh18lxxeq_10-cloverfield-lane_run-01_emotion-features.h5
+      115,968 B  HDF5              ygcg4vsj1plv5n26d9kacqwgh18lxxeq_10-cloverfield-lane_run-02_emotion-features.h5
+      129,088 B  HDF5              ygcg4vsj1plv5n26d9kacqwgh18lxxeq_10-cloverfield-lane_run-03_emotion-features.h5
+      153,408 B  HDF5              ygcg4vsj1plv5n26d9kacqwgh18lxxeq_10-cloverfield-lane_run-04_emotion-features.h5
+
+10-cloverfield-lane/emotion-features/zbp04usxxag0kw3pp6a0mzljz7veubmh/
+      128,288 B  HDF5              zbp04usxxag0kw3pp6a0mzljz7veubmh_10-cloverfield-lane_run-01_emotion-features.h5
+      115,968 B  HDF5              zbp04usxxag0kw3pp6a0mzljz7veubmh_10-cloverfield-lane_run-02_emotion-features.h5
+      129,088 B  HDF5              zbp04usxxag0kw3pp6a0mzljz7veubmh_10-cloverfield-lane_run-03_emotion-features.h5
+      153,408 B  HDF5              zbp04usxxag0kw3pp6a0mzljz7veubmh_10-cloverfield-lane_run-04_emotion-features.h5
+
+10-cloverfield-lane/plot/8g435us33x9p2t0gbph5r71fbg6bab4o/
+        4,273 B  plain text        8g435us33x9p2t0gbph5r71fbg6bab4o_10-cloverfield-lane_plot-eng.txt
+        5,961 B  plain text        8g435us33x9p2t0gbph5r71fbg6bab4o_10-cloverfield-lane_plot-ita.txt
+
+10-cloverfield-lane/plot/av5043sjrt3y9x33eth9pcpr96n2hgnn/
+        4,079 B  plain text        av5043sjrt3y9x33eth9pcpr96n2hgnn_10-cloverfield-lane_plot-eng.txt
+        4,515 B  plain text        av5043sjrt3y9x33eth9pcpr96n2hgnn_10-cloverfield-lane_plot-ita.txt
+
+10-cloverfield-lane/plot/cbbhtps3ipfg57oaloa1uy79ws7u2jgv/
+        5,202 B  plain text        cbbhtps3ipfg57oaloa1uy79ws7u2jgv_10-cloverfield-lane_plot-eng.txt
+        7,613 B  plain text        cbbhtps3ipfg57oaloa1uy79ws7u2jgv_10-cloverfield-lane_plot-ita.txt
+
+10-cloverfield-lane/plot/cvde53szix98hw9nwc3cuug83xyocxq0/
+        2,301 B  plain text        cvde53szix98hw9nwc3cuug83xyocxq0_10-cloverfield-lane_plot-eng.txt
+        2,487 B  plain text        cvde53szix98hw9nwc3cuug83xyocxq0_10-cloverfield-lane_plot-ita.txt
+
+10-cloverfield-lane/plot/f3535gs3g6jrdogm1g1ue1hdqmca2ssh/
+        2,290 B  plain text        f3535gs3g6jrdogm1g1ue1hdqmca2ssh_10-cloverfield-lane_plot-eng.txt
+        2,435 B  plain text        f3535gs3g6jrdogm1g1ue1hdqmca2ssh_10-cloverfield-lane_plot-ita.txt
+
+10-cloverfield-lane/plot/qvfg6gsrzay3x5u9qxpfvemt7dy61b3z/
+        8,402 B  plain text        qvfg6gsrzay3x5u9qxpfvemt7dy61b3z_10-cloverfield-lane_plot-eng.txt
+        9,822 B  plain text        qvfg6gsrzay3x5u9qxpfvemt7dy61b3z_10-cloverfield-lane_plot-ita.txt
+
+10-cloverfield-lane/plot/u4de43szqpv8s8qk8l41mtvn67oodfxg/
+        2,394 B  plain text        u4de43szqpv8s8qk8l41mtvn67oodfxg_10-cloverfield-lane_plot-eng.txt
+        2,487 B  plain text        u4de43szqpv8s8qk8l41mtvn67oodfxg_10-cloverfield-lane_plot-ita.txt
+
+10-cloverfield-lane/plot/uzu143sxzaymy2dc59m2yl8eprgqqw3a/
+        2,589 B  plain text        uzu143sxzaymy2dc59m2yl8eprgqqw3a_10-cloverfield-lane_plot-eng.txt
+        2,885 B  plain text        uzu143sxzaymy2dc59m2yl8eprgqqw3a_10-cloverfield-lane_plot-ita.txt
+
+10-cloverfield-lane/plot/ygcg4vsj1plv5n26d9kacqwgh18lxxeq/
+        1,277 B  plain text        ygcg4vsj1plv5n26d9kacqwgh18lxxeq_10-cloverfield-lane_plot-eng.txt
+        1,480 B  plain text        ygcg4vsj1plv5n26d9kacqwgh18lxxeq_10-cloverfield-lane_plot-ita.txt
+
+10-cloverfield-lane/plot/zbp04usxxag0kw3pp6a0mzljz7veubmh/
+        3,187 B  plain text        zbp04usxxag0kw3pp6a0mzljz7veubmh_10-cloverfield-lane_plot-eng.txt
+        3,625 B  plain text        zbp04usxxag0kw3pp6a0mzljz7veubmh_10-cloverfield-lane_plot-ita.txt
+
+10-cloverfield-lane/semantic-features/
+   23,256,952 B  HDF5              10-cloverfield-lane_run-01_gpt3.h5
+   20,731,352 B  HDF5              10-cloverfield-lane_run-02_gpt3.h5
+   23,420,952 B  HDF5              10-cloverfield-lane_run-03_gpt3.h5
+   28,406,552 B  HDF5              10-cloverfield-lane_run-04_gpt3.h5
+
+10-cloverfield-lane/subtitles/
+       10,471 B  SubRip subtitles  10-cloverfield-lane_run-01_subtitles-eng.srt
+       10,442 B  SubRip subtitles  10-cloverfield-lane_run-01_subtitles-ita.srt
+       18,093 B  SubRip subtitles  10-cloverfield-lane_run-02_subtitles-eng.srt
+       18,143 B  SubRip subtitles  10-cloverfield-lane_run-02_subtitles-ita.srt
+       16,629 B  SubRip subtitles  10-cloverfield-lane_run-03_subtitles-eng.srt
+       16,926 B  SubRip subtitles  10-cloverfield-lane_run-03_subtitles-ita.srt
+        9,403 B  SubRip subtitles  10-cloverfield-lane_run-04_subtitles-eng.srt
+        9,630 B  SubRip subtitles  10-cloverfield-lane_run-04_subtitles-ita.srt
+
+10-cloverfield-lane/visual-features/
+       25,120 B  HDF5              10-cloverfield-lane_run-01_global-visual.h5
+   23,168,464 B  HDF5              10-cloverfield-lane_run-01_vgg19-fc6.h5
+       22,656 B  HDF5              10-cloverfield-lane_run-02_global-visual.h5
+   20,645,328 B  HDF5              10-cloverfield-lane_run-02_vgg19-fc6.h5
+       25,280 B  HDF5              10-cloverfield-lane_run-03_global-visual.h5
+   23,332,304 B  HDF5              10-cloverfield-lane_run-03_vgg19-fc6.h5
+       30,144 B  HDF5              10-cloverfield-lane_run-04_global-visual.h5
+   28,313,040 B  HDF5              10-cloverfield-lane_run-04_vgg19-fc6.h5
+
+Total files: 97   by format: {'plain text': 21, 'TSV text': 4, 'HDF5': 64, 'SubRip subtitles': 8}
+
+==============================================================================
+2. HDF5 STRUCTURE (one example file per kind; meanings are inferred)
+==============================================================================
+
+[emotion (group average)] emotion-features/subject-avg/subject-avg_10-cloverfield-lane_run-01_emotion-features.h5
+  Movie                      shape=(1, 1)        dtype=object   e.g. '10-cloverfield-lane'
+                             -> movie id
+  Ratings                    shape=(1414, 20)    dtype=float32  min=0 max=0.8 mean=0.0828 NaN=0
+                             -> emotion ratings, rows = time samples, columns = emotion labels
+  RatingsSamplingFrequency   shape=(1, 1)        dtype=float64  value=1
+                             -> sampling rate of Ratings in Hz
+  Subject                    shape=(1, 1)        dtype=object   e.g. 'subject-avg'
+                             -> rater id (or 'subject-avg')
+  TaggingCategories          shape=(20, 1)       dtype=object   20 strings
+                             -> emotion label for each Ratings column (Italian)
+
+[emotion (per rater)] emotion-features/8g435us33x9p2t0gbph5r71fbg6bab4o/8g435us33x9p2t0gbph5r71fbg6bab4o_10-cloverfield-lane_run-01_emotion-features.h5
+  Movie                      shape=(1, 1)        dtype=object   e.g. '10-cloverfield-lane'
+                             -> movie id
+  Ratings                    shape=(1414, 20)    dtype=float32  min=0 max=100 mean=13.27 NaN=0
+                             -> emotion ratings, rows = time samples, columns = emotion labels
+  RatingsSamplingFrequency   shape=(1, 1)        dtype=float64  value=1
+                             -> sampling rate of Ratings in Hz
+  Subject                    shape=(1, 1)        dtype=object   e.g. '8g435us33x9p2t0gbph5r71fbg6bab4o'
+                             -> rater id (or 'subject-avg')
+  TaggingCategories          shape=(20, 1)       dtype=object   20 strings
+                             -> emotion label for each Ratings column (Italian)
+
+[visual vgg19-fc6] visual-features/10-cloverfield-lane_run-01_vgg19-fc6.h5
+  SamplingFrequency          shape=(1, 1)        dtype=float64  value=1
+                             -> sampling rate of the feature rows in Hz
+  fc6                        shape=(1414, 4096)  dtype=float32  min=-60.84 max=40.28 mean=-2.565 NaN=0
+                             -> VGG-19 fc6 activations of movie frames, rows = time, 4096 units
+
+[visual global] visual-features/10-cloverfield-lane_run-01_global-visual.h5
+  SamplingFrequency          shape=(1, 1)        dtype=float64  value=1
+                             -> sampling rate of the feature rows in Hz
+  chroma                     shape=(1414, 1)     dtype=float32  min=1.005e-07 max=0.004448 mean=0.001337 NaN=0
+                             -> global frame chroma per time sample
+  contrast                   shape=(1414, 1)     dtype=float32  min=5.611e-07 max=0.00721 mean=0.001799 NaN=0
+                             -> global frame contrast per time sample
+  hue                        shape=(1414, 1)     dtype=float32  min=-3.139 max=3.129 mean=0.4227 NaN=0
+                             -> global frame hue per time sample (range looks like radians, -pi..pi)
+  lightness                  shape=(1414, 1)     dtype=float32  min=4.757e-08 max=0.01248 mean=0.001907 NaN=0
+                             -> global frame lightness per time sample
+
+[acoustic vggish-fc1] acoustic-features/10-cloverfield-lane_run-01_vggish-fc1.h5
+  SamplingFrequency          shape=(1, 1)        dtype=float64  value=1
+                             -> sampling rate of the feature rows in Hz
+  fc1                        shape=(1414, 4096)  dtype=float32  min=-7.145 max=3.427 mean=-0.9929 NaN=0
+                             -> VGG-ish first fully connected layer on the audio, rows = time, 4096 units
+
+[acoustic power-spectrum] acoustic-features/10-cloverfield-lane_run-01_power-spectrum.h5
+  SamplingFrequency          shape=(1, 1)        dtype=float64  value=1
+                             -> sampling rate of the feature rows in Hz
+  frequency_bands            shape=(449, 1)      dtype=float32  min=17 max=1.502e+04 mean=7521 NaN=0
+                             -> centre frequency in Hz of each power column
+  power                      shape=(1414, 449)   dtype=float32  min=-182.7 max=-24.97 mean=-90.69 NaN=0
+                             -> audio power spectrum, rows = time, columns = frequency bands (looks like dB)
+
+[semantic gpt3] semantic-features/10-cloverfield-lane_run-01_gpt3.h5
+  SamplingFrequency          shape=(1, 1)        dtype=float64  value=1
+                             -> sampling rate of the feature rows in Hz
+  gpt3                       shape=(1414, 4096)  dtype=float32  min=-0.2429 max=0.1743 mean=7.208e-05 NaN=0
+                             -> GPT-3 embedding of the English dialogue, rows = time, 4096 dims
+  subtitles                  shape=(1414, 1)     dtype=object   1414 strings
+                             -> English subtitle text active at each time sample ('' when none)
+
+==============================================================================
+3. RUNS: samples per run in every modality
+==============================================================================
+Runs found in file names: [1, 2, 3, 4]
+
+modality                     run-01   run-02   run-03   run-04    total   Hz
+----------------------------------------------------------------------------
+emotion (per rater)            1414     1260     1424     1728     5826   [1.0]
+visual vgg19-fc6               1414     1260     1424     1728     5826   [1.0]
+visual global                  1414     1260     1424     1728     5826   [1.0]
+acoustic vggish-fc1            1414     1260     1424     1728     5826   [1.0]
+acoustic power-spectrum        1414     1260     1424     1728     5826   [1.0]
+semantic gpt3                  1414     1260     1424     1728     5826   [1.0]
+movies.tsv duration (s)        1413     1259     1424     1727     5823
+movies.tsv duration        00:23:33 00:20:59 00:23:44 00:28:47 01:37:03
+  run-01: all modalities agree; samples - movies.tsv seconds = +1
+  run-02: all modalities agree; samples - movies.tsv seconds = +1
+  run-03: all modalities agree; samples - movies.tsv seconds = +0
+  run-04: all modalities agree; samples - movies.tsv seconds = +1
+
+movies.tsv row: title='10 Cloverfield Lane' year=2016 length=105 min fps=23.97 tot-runs=4 exp-duration=01:37:04 notes=''
+
+Subtitles (.srt), timestamps as written in the files:
+  10-cloverfield-lane_run-01_subtitles-eng.srt         cues=144  first start=   220.3s  last end=  1405.8s  (run has 1414 samples)
+  10-cloverfield-lane_run-01_subtitles-ita.srt         cues=144  first start=   220.3s  last end=  1405.8s  (run has 1414 samples)
+  10-cloverfield-lane_run-02_subtitles-eng.srt         cues=252  first start=     2.0s  last end=  1254.1s  (run has 1260 samples)
+  10-cloverfield-lane_run-02_subtitles-ita.srt         cues=252  first start=     2.0s  last end=  1254.1s  (run has 1260 samples)
+  10-cloverfield-lane_run-03_subtitles-eng.srt         cues=228  first start=     2.0s  last end=  1414.0s  (run has 1424 samples)
+  10-cloverfield-lane_run-03_subtitles-ita.srt         cues=228  first start=     2.0s  last end=  1414.0s  (run has 1424 samples)
+  10-cloverfield-lane_run-04_subtitles-eng.srt         cues=144  first start=     8.8s  last end=  1699.5s  (run has 1728 samples)
+  10-cloverfield-lane_run-04_subtitles-ita.srt         cues=144  first start=     8.8s  last end=  1699.5s  (run has 1728 samples)
+
+==============================================================================
+4. TIME RESOLUTION
+==============================================================================
+Sampling-frequency fields across all HDF5 files: [1.0] Hz
+  emotion (per rater)        samples / movies.tsv seconds = 1.0007, 1.0008, 1.0000, 1.0006
+  visual vgg19-fc6           samples / movies.tsv seconds = 1.0007, 1.0008, 1.0000, 1.0006
+  visual global              samples / movies.tsv seconds = 1.0007, 1.0008, 1.0000, 1.0006
+  acoustic vggish-fc1        samples / movies.tsv seconds = 1.0007, 1.0008, 1.0000, 1.0006
+  acoustic power-spectrum    samples / movies.tsv seconds = 1.0007, 1.0008, 1.0000, 1.0006
+  semantic gpt3              samples / movies.tsv seconds = 1.0007, 1.0008, 1.0000, 1.0006
+
+==============================================================================
+5. EMOTION LABELS
+==============================================================================
+Label count: 20; distinct column orders across 44 emotion files: 1
+
+col  label (as stored) English gloss (ours)  avg mean  avg max  % time >0
+  0  AMMIRAZIONE     admiration              0.0446    0.400      36.0%
+  1  DIVERTIMENTO    amusement               0.0434    0.600      28.4%
+  2  ECCITAZIONE     excitement              0.0119    0.200      10.6%
+  3  GIOIA           joy                     0.0171    0.400      12.2%
+  4  MERAVIGLIA      wonder                  0.0050    0.300       4.1%
+  5  SODDISFAZIONE   satisfaction            0.0104    0.200       8.9%
+  6  SOLLIEVO        relief                  0.0396    0.500      25.6%
+  7  TENEREZZA       tenderness              0.0165    0.400      11.7%
+  8  COMPASSIONE     compassion              0.0515    0.600      34.8%
+  9  PERPLESSITA     perplexity              0.2609    0.800      84.9%
+ 10  SORPRESA        surprise                0.0880    0.500      49.9%
+ 11  AGITAZIONE      agitation               0.4444    1.000      89.8%
+ 12  ANGOSCIA        anguish                 0.3039    0.800      87.1%
+ 13  DELUSIONE       disappointment          0.0090    0.200       8.9%
+ 14  DISAGIO         discomfort              0.2087    0.800      92.2%
+ 15  DISGUSTO        disgust                 0.0332    0.700      18.0%
+ 16  DISPREZZO       contempt                0.0483    0.300      36.2%
+ 17  PAURA           fear                    0.2059    0.800      68.2%
+ 18  RABBIA          anger                   0.0127    0.300       9.1%
+ 19  TRISTEZZA       sadness                 0.0288    0.700      12.0%
+
+==============================================================================
+6. RATING SEMANTICS
+==============================================================================
+Raters with emotion files: 10; group-average folder present: True
+
+rater                               min   max  #uniq  % cells>0  labels on/s  % s none
+8g435us33x9p2t0gbph5r71fbg6bab4o      0   100      3     16.74%         3.35      7.3%
+av5043sjrt3y9x33eth9pcpr96n2hgnn      0   100      3      4.30%         0.86     62.7%
+cbbhtps3ipfg57oaloa1uy79ws7u2jgv      0   100      3      9.56%         1.91     15.6%
+cvde53szix98hw9nwc3cuug83xyocxq0      0   100      3     15.27%         3.05      2.9%
+f3535gs3g6jrdogm1g1ue1hdqmca2ssh      0   100      3      5.38%         1.08      8.0%
+qvfg6gsrzay3x5u9qxpfvemt7dy61b3z      0   100      3      5.43%         1.09     33.3%
+u4de43szqpv8s8qk8l41mtvn67oodfxg      0   100      3      5.25%         1.05     37.2%
+uzu143sxzaymy2dc59m2yl8eprgqqw3a      0   100      3     12.03%         2.41     15.1%
+ygcg4vsj1plv5n26d9kacqwgh18lxxeq      0   100      3     16.22%         3.24      2.3%
+zbp04usxxag0kw3pp6a0mzljz7veubmh      0   100      3      3.99%         0.80     60.3%
+
+Unique rating values pooled over raters (3): [  0.  50. 100.]
+All rater values integer-valued: True
+
+Group average: min=0 max=1; unique values 11
+How is 'subject-avg' derived from the 10 rater files? max |difference| per hypothesis:
+  mean of raw ratings                      99.000000
+  mean of raw ratings / 100                0.350000
+  fraction of raters with rating > 0       0.000000
+  mean of ratings / each rater's max       0.350000
+
+Share of non-zero rater cells at each level: 50: 52.5%, 100: 47.5%
+Start-of-run effect (mean number of labels a rater has switched on, group average):
+  run-01: first 30 s = 0.00, rest of run = 1.69, last 30 s = 1.65
+  run-02: first 30 s = 0.06, rest of run = 1.74, last 30 s = 1.59
+  run-03: first 30 s = 0.07, rest of run = 1.59, last 30 s = 1.72
+  run-04: first 30 s = 0.29, rest of run = 2.51, last 30 s = 2.25
+
+Power-spectrum bands: 449 from 15025 to 17 Hz, spacing min/max = -34/-33 Hz
+
+==============================================================================
+7. PARTICIPANTS FOR THIS MOVIE (participants.tsv)
+==============================================================================
+columns: id, mood, panas_pos, panas_neg, rating, plot_recorded, excluded, notes
+  id=8g435us33x9p2t0gbph5r71fbg6bab4o  mood=3  panas_pos=16  panas_neg=46  rating=30  plot_recorded=y  excluded=n
+  id=cbbhtps3ipfg57oaloa1uy79ws7u2jgv  mood=6  panas_pos=18  panas_neg=13  rating=60  plot_recorded=y  excluded=n
+  id=cvde53szix98hw9nwc3cuug83xyocxq0  mood=8  panas_pos=24  panas_neg=10  rating=70  plot_recorded=y  excluded=n
+  id=ygcg4vsj1plv5n26d9kacqwgh18lxxeq  mood=7  panas_pos=25  panas_neg=20  rating=80  plot_recorded=y  excluded=n
+  id=av5043sjrt3y9x33eth9pcpr96n2hgnn  mood=7  panas_pos=37  panas_neg=20  rating=90  plot_recorded=y  excluded=n
+  id=zbp04usxxag0kw3pp6a0mzljz7veubmh  mood=4  panas_pos=29  panas_neg=18  rating=80  plot_recorded=y  excluded=n
+  id=qvfg6gsrzay3x5u9qxpfvemt7dy61b3z  mood=8  panas_pos=34  panas_neg=15  rating=55  plot_recorded=y  excluded=n
+  id=u4de43szqpv8s8qk8l41mtvn67oodfxg  mood=7  panas_pos=20  panas_neg=10  rating=60  plot_recorded=y  excluded=n
+  id=f3535gs3g6jrdogm1g1ue1hdqmca2ssh  mood=7  panas_pos=23  panas_neg=12  rating=60  plot_recorded=y  excluded=n
+  id=uzu143sxzaymy2dc59m2yl8eprgqqw3a  mood=8  panas_pos=32  panas_neg=10  rating=65  plot_recorded=y  excluded=n
+ids in participants.tsv: 10; with emotion files: 10; emotion files without a participants row: []
+excluded != 'n': []
+raters with an English plot summary: 10
+
+==============================================================================
+8. SEMANTIC FEATURES vs SUBTITLES (alignment check)
+==============================================================================
+  run-01: 26.2% of samples have subtitle text; first/last text at samples 220/1405 (eng .srt first start 220.3s, last end 1405.8s)
+          embedding L2 norm: with text mean=0.998, without text mean=0.000, all-zero rows without text=1043/1043
+  run-02: 50.3% of samples have subtitle text; first/last text at samples 2/1253 (eng .srt first start 2.0s, last end 1254.1s)
+          embedding L2 norm: with text mean=0.998, without text mean=0.000, all-zero rows without text=626/626
+  run-03: 42.6% of samples have subtitle text; first/last text at samples 2/1413 (eng .srt first start 2.0s, last end 1414.0s)
+          embedding L2 norm: with text mean=0.997, without text mean=0.000, all-zero rows without text=817/817
+  run-04: 19.5% of samples have subtitle text; first/last text at samples 8/1698 (eng .srt first start 8.8s, last end 1699.5s)
+          embedding L2 norm: with text mean=0.997, without text mean=0.000, all-zero rows without text=1391/1391
+
+==============================================================================
+9. FIGURE
+==============================================================================
+Saved reports/figures/10-cloverfield-lane_group-avg-emotions.png  (5826 samples = 97.1 min; run boundaries at samples [1414, 2674, 4098])

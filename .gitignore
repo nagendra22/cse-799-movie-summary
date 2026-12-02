@@ -1,0 +1,11 @@
+# Data is too large for git and is copied between machines by hand (see docs/thor.md)
+data/
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
