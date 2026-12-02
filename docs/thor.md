@@ -295,5 +295,15 @@ Open points:
   exits with an error code although all 59 movies extract.
 - `scripts/run_pass.sh` is still Mac-only (`caffeinate`, no thread limits, writes to the
   Mac's folders).
-- The Mac has not run with the new 32-bit default. PyTorch 32-bit on its CPU was checked
-  for ridge (section 5) but not for the compression.
+- The Mac ran one 14-movie pass with the new 32-bit default on 2026-12-02 (PyTorch on the
+  CPU, 6 workers, results not kept): 9 s + 59 s against 20 s + 251 s in numpy 64-bit. Ridge
+  chose the same penalties and no movie's mean correlation moved by more than 0.00001. The
+  GRU went from +0.179 to +0.174, one movie moved by 0.085 and no verdict changed
+  category: the same picture as on the Thor. The Mac's saved results in `reports/`
+  (14, 30 and 59 movies) are still the numpy 64-bit ones, and `run_pass.sh` would now
+  overwrite a `run_<N>_movies/` folder with 32-bit results.
+- New on the Mac on 2026-12-02, in `notebooks/` (they read only small result files in
+  `reports/run_59_movies/`): rater agreement (`scripts/rater_agreement.py`,
+  `reelmo/agreement.py`) and ridge on picture, sound or words alone
+  (`scripts/run_ridge_by_input.py`, which takes the same `--backend`, `--precision` and
+  `--device` options as `run_baselines.py`).
