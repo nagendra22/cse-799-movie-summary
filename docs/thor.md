@@ -125,14 +125,23 @@ What exists in the code now:
   `--device` (for example `cuda`), and writes the setting into its report.
 - `tests/test_solvers.py` compares every setting with the numpy 64-bit result. Its
   two GPU tests skip themselves without an NVIDIA GPU; on the Thor they should run.
-- Checked on the Mac, 14 movies, PyTorch 32-bit on the CPU against the saved run: all
-  three conditions pass (same penalty for 14 of 14 movies, largest move in a movie's
-  correlation 0.0000004, no verdict changed); 9 s against 20 s and 2.3 GB against
-  4.7 GB per worker, with 6 workers.
+- `scripts/check_solver.py` runs ridge with a given setting on the movies of a saved
+  run and prints the time, the memory and the three conditions of section 6. It
+  writes nothing. Its docstring shows the usage.
+- Checked on the Mac with that script, PyTorch 32-bit on the CPU against the saved
+  runs, 6 workers. All three conditions pass on both sets:
+
+  | | 14 movies | 30 movies |
+  |---|---|---|
+  | Same penalty | 14 of 14 | 30 of 30 |
+  | Largest move in a movie's correlation | 0.0000004 | 0.0000006 |
+  | Verdicts changed | none | none |
+  | Time, 32-bit against 64-bit | 9 s against 20 s | 179 s against 517 s |
+  | Largest worker, 32-bit | 2.3 GB (64-bit: 4.7 GB) | 3.9 GB (64-bit: not recorded) |
 
 Not done anywhere yet:
 
-- The 30-movie check of 32-bit, and its time and memory on 59 movies.
+- Time and memory of 32-bit on all 59 movies.
 - The GPU route. `--device cuda` exists but has never run.
 - The compression used by the GRU (`sequence._pca`) is untouched; `run_gru.py` has no
   solver option. Its ridge control has more rows than features and always uses the
@@ -161,7 +170,8 @@ setting and compare with the Mac references. Save these Thor results: they are t
 reference for every exact comparison that follows on the Thor. Report timings.
 
 **Step 1. PyTorch 32-bit on the Thor's CPU.**
-`--backend torch --precision 32`, on 14 movies, then 30. Judge by the three conditions.
+`--backend torch --precision 32`, on 14 movies, then 30, with `scripts/check_solver.py`
+against the Thor's own step 0 results. Judge by the three conditions.
 
 **Step 2. The GPU.**
 `--backend torch --device cuda`. Start with 64-bit and compare with the numpy 64-bit
