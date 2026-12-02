@@ -3,8 +3,9 @@
 Read this first if you are working on the NVIDIA Jetson Thor. The project rules are in
 `CLAUDE.md` and apply on every machine; this file adds what is specific to the Thor.
 
-Last updated 2026-12-01 from the user's MacBook (M4 Pro, 48 GB), where the project was
-built. "Measured" means the number came from a real run on the Mac. "Expected" or
+Written 2026-12-01 on the user's MacBook (M4 Pro, 48 GB), where the project was built.
+Section 9 was added on the Thor on 2026-12-02 and says what has been done there; where
+it disagrees with an earlier section, section 9 wins. "Measured" means the number came from a real run on the Mac. "Expected" or
 "verify" means nobody has checked it on a Thor: check before you rely on it.
 
 ## 1. Your task
@@ -40,8 +41,9 @@ for the following, more than once:
 
 Also, beyond `CLAUDE.md`:
 
-- numpy in 64-bit on the CPU is the reference and stays the default. Anything faster
-  is an option that is switched on.
+- numpy in 64-bit on the CPU is the reference that faster settings are checked against.
+  Since 2026-12-02 the scripts run in 32-bit by default (the user's decision, see
+  section 9); the reference is one option away (`--backend numpy`) and stays in the code.
 - Raw tars and extracted archives are untrusted downloads. Run Python with `-I`, keep
   scripts outside the data folders, pass paths as arguments.
 
@@ -219,3 +221,79 @@ decide; do not invent a threshold after looking.
 - Tuning anything on held-out results.
 - The turning-point half of the project.
 - Removing the numpy or 64-bit path, or making the GPU a requirement.
+
+## 9. Status on the Thor (2026-12-02)
+
+Machine: JetPack 7.2.2, CUDA 13.2, Python 3.12, 14 cores, 122 GB shared by CPU and GPU.
+Environment: `.venv`, built from `requirements-thor.txt` (PyTorch 2.15.0 `cu132` build;
+same versions as the Mac otherwise). All tests pass, including the GPU ones.
+
+Decision by the user on 2026-12-02: 32-bit is good enough and is now the default.
+`run_baselines.py` and `run_gru.py` with no options use PyTorch, 32-bit, on the GPU if
+there is one and otherwise on the CPU (`reelmo.solvers.choose`). `--backend numpy` gives
+the 64-bit reference. The user cares more about speed and better results than about
+agreement to many decimal places.
+
+Steps of section 6:
+
+| Step | State |
+|---|---|
+| 0. Reproduce on the CPU | Done, 14 and 30 movies. Same penalties, same verdicts; ridge agrees with the Mac to about 1e-15, GRU predictions to about 4e-7 |
+| 1. PyTorch 32-bit on the CPU | Done. All three conditions pass on 14 and 30 movies |
+| 2. GPU | Done for ridge. 32-bit passes all three conditions on 30 movies. 64-bit on the GPU agrees to about 1e-11 but is slower than the CPU: do not use it |
+| 3. Compression used by the GRU | Done, with the user's agreement: `_pca` takes a `solver` (same full decomposition, `solvers.pca_top`), `run_gru.py` has the same options as `run_baselines.py` |
+| 4. Full 59-movie pass | Not run yet |
+
+Time for a pass, in seconds (baselines + GRU part):
+
+| | Thor, GPU 32-bit | Thor, numpy 64-bit | Mac, numpy 64-bit |
+|---|---|---|---|
+| 14 movies | 22 + 94 | 52 + 817 | 20 + 251 |
+| 30 movies | 254 + 491 | 1,059 + 3,292 | 517 + 2,662 |
+
+Other measurements:
+
+- One ridge fit at full size (11,243 rows): GPU 32-bit 16 s (2.8 GB of GPU memory), GPU
+  64-bit 101 s, numpy 64-bit with all 14 threads 66 to 76 s. At the 30-movie size:
+  2.2 s, 20 s and 13 s.
+- Ridge on the GPU is one fit at a time: 1, 2 and 4 workers took 252, 228 and 231 s on
+  30 movies. Use 2 workers.
+- One GRU fold at the 30-movie size was 582 s on one thread, 84% of it in `_pca`. One
+  `_pca` call: 28 s in numpy on one thread, 0.8 s on the GPU in 32-bit.
+- Threads must be limited on this machine. numpy uses OpenBLAS (`OPENBLAS_NUM_THREADS`),
+  PyTorch uses NVPL through OpenMP (`OMP_NUM_THREADS`). With no limit, 6 workers did not
+  finish a fit in 6 minutes that takes 13 s alone. On the CPU, 14 workers with 1 thread
+  each gave the most fits per minute.
+
+What the GPU 32-bit compression does to the GRU: the compression is the same (ridge on
+the compressed inputs is unchanged to four decimals), but the networks train differently.
+Mean correlation went from +0.179 to +0.175 on 14 movies and from +0.221 to +0.226 on
+30; one movie moved by up to 0.06; chosen epochs differ in 29 of 30 movies; no verdict
+changed category. This is the size of the difference between random seeds, so a change
+of about 0.005 in the GRU's mean correlation is not evidence of anything. The likely
+cause is components with a flipped sign; that has not been checked. Two runs with the
+same setting on the Thor give identical files.
+
+How the passes were run (from the project root; `$MOVIES` is the list of movie names):
+
+    OMP_NUM_THREADS=7 OPENBLAS_NUM_THREADS=7 .venv/bin/python -I scripts/run_baselines.py \
+        --windows data/processed/windows_w30.npz --out-dir $OUT --processed-dir $PROC \
+        --workers 2 --movies $MOVIES
+    OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -I scripts/run_gru.py \
+        --windows data/processed/windows_w30.npz \
+        --baseline-predictions $PROC/baselines_lomo_predictions.npz \
+        --out-dir $OUT --processed-dir $PROC --workers 14 --movies $MOVIES
+
+Where the Thor's results are: `reports/thor/run_<N>_movies/` (numpy 64-bit, the Thor's
+own reference) and `reports/thor/gpu32/run_<N>_movies/` (GPU 32-bit), with the
+predictions under the same names in `data/processed/thor/`.
+
+Open points:
+
+- `data/raw/` and `data/processed/` hold macOS side-files named `._<name>` from the copy.
+  They are harmless, but `prepare_movies.py` reports each `._*.tar` as a skipped tar and
+  exits with an error code although all 59 movies extract.
+- `scripts/run_pass.sh` is still Mac-only (`caffeinate`, no thread limits, writes to the
+  Mac's folders).
+- The Mac has not run with the new 32-bit default. PyTorch 32-bit on its CPU was checked
+  for ridge (section 5) but not for the compression.

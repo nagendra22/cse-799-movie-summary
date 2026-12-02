@@ -27,6 +27,7 @@ from torch import nn
 
 from .baselines import ALPHAS, bootstrap_mean_ci, group_folds, ridge_path
 from .parallel import map_folds
+from .solvers import REFERENCE, pca_top
 
 RAW_BLOCKS = ("global",)      # few columns: standardised, not compressed
 
@@ -50,8 +51,14 @@ class Reducer:
         return np.concatenate(out, axis=1).astype(np.float32)
 
 
-def _pca(A, k):
-    """Top-k principal directions of the centred matrix A (n, p) and the sd along each."""
+def _pca(A, k, solver=REFERENCE):
+    """Top-k principal directions of the centred matrix A (n, p) and the sd along each.
+
+    `solver` (see reelmo.solvers) chooses where and in which precision the decomposition
+    is computed. The default is numpy in 64-bit, the code below.
+    """
+    if not solver.is_reference:
+        return pca_top(A, k, solver)
     n, p = A.shape
     if p <= n:
         lam, V = np.linalg.eigh(A.T @ A)
@@ -63,12 +70,13 @@ def _pca(A, k):
     return W, np.sqrt(np.clip(lam, 0.0, None) / n)
 
 
-def fit_reducer(X, feature_slices, n_components=16, raw_blocks=RAW_BLOCKS):
+def fit_reducer(X, feature_slices, n_components=16, raw_blocks=RAW_BLOCKS, solver=REFERENCE):
     """Fit the compression on the rows of X (pass training movies only).
 
     Each block is z-scored; blocks in `raw_blocks` are kept as they are, the others are
     replaced by their first `n_components` principal components, each scaled to unit
-    variance. Columns that are constant in X are left at zero.
+    variance. Columns that are constant in X are left at zero. `solver` chooses how the
+    principal components are computed (see `_pca`); means and sds are always 64-bit.
     """
     parts = []
     for name, cols in feature_slices.items():
@@ -78,7 +86,7 @@ def fit_reducer(X, feature_slices, n_components=16, raw_blocks=RAW_BLOCKS):
         if name in raw_blocks:
             parts.append((cols, mu, sd, None, np.ones(A.shape[1])))
             continue
-        W, scale = _pca((A - mu) / sd, min(n_components, A.shape[1], len(A) - 1))
+        W, scale = _pca((A - mu) / sd, min(n_components, A.shape[1], len(A) - 1), solver)
         scale[scale < 1e-12] = 1.0
         parts.append((cols, mu, sd, W, scale))
     return Reducer(parts)
@@ -235,7 +243,7 @@ class SeqCVResult:
 
 def _sequence_fold(arrays, task):
     """One held-out movie: choose epochs and penalty on the training movies, then predict it."""
-    m, feature_slices, cfg, seeds, alphas, max_inner_folds, torch_threads = task
+    m, feature_slices, cfg, seeds, alphas, max_inner_folds, torch_threads, solver = task
     X, Y, movie, run, start = (arrays[k] for k in ("X", "Y", "movie", "run", "start"))
     if torch_threads:
         torch.set_num_threads(torch_threads)
@@ -250,7 +258,7 @@ def _sequence_fold(arrays, task):
     curves, ridge_mse = {"gru": [], "nomem": []}, []
     for f, (itr, iva) in enumerate(group_folds(movie[tr_rows], max_inner_folds)):
         a_rows, v_rows = tr_rows[itr], tr_rows[iva]
-        red = fit_reducer(X[a_rows], feature_slices, cfg.n_components)
+        red = fit_reducer(X[a_rows], feature_slices, cfg.n_components, solver=solver)
         Za, Zv = red.transform(X[a_rows]), red.transform(X[v_rows])
         ridge_mse.append(((ridge_path(Za, Y[a_rows], Zv, alphas) - Y[v_rows]) ** 2).mean(axis=(1, 2)))
         sa, sv = variants(a_rows), variants(v_rows)
@@ -261,7 +269,7 @@ def _sequence_fold(arrays, task):
     epochs = {k: int(np.argmin(np.mean(c, axis=0))) + 1 for k, c in curves.items()}
     alpha = alphas[int(np.argmin(np.mean(ridge_mse, axis=0)))]
     # --- refit on all training movies, predict the held-out movie
-    red = fit_reducer(X[tr_rows], feature_slices, cfg.n_components)
+    red = fit_reducer(X[tr_rows], feature_slices, cfg.n_components, solver=solver)
     Ztr, Zte = red.transform(X[tr_rows]), red.transform(X[te_rows])
     small = ridge_path(Ztr, Y[tr_rows], Zte, [alpha])[0]
     s_tr, s_te = variants(tr_rows), variants(te_rows)
@@ -274,12 +282,14 @@ def _sequence_fold(arrays, task):
 
 
 def lomo_cv_sequence(X, Y, movie, run, start, feature_slices, cfg=GRUConfig(),
-                     seeds=(0, 1, 2, 3, 4), alphas=ALPHAS, max_inner_folds=5, progress=None, n_jobs=1):
+                     seeds=(0, 1, 2, 3, 4), alphas=ALPHAS, max_inner_folds=5, progress=None, n_jobs=1,
+                     solver=REFERENCE):
     """Leave-one-movie-out predictions of the GRU and its two controls. Rows keep the order of X.
 
     `n_jobs` held-out movies are computed at the same time (see reelmo.parallel); each
     worker then runs PyTorch on one thread. `progress(movie, epochs, penalty)` is called
-    as each movie finishes.
+    as each movie finishes. `solver` chooses how the compression is computed (see
+    reelmo.solvers; default numpy, 64-bit); the networks always train on the CPU.
     """
     movie, run, start = np.asarray(movie), np.asarray(run), np.asarray(start)
     Y = np.asarray(Y, np.float64)
@@ -291,7 +301,7 @@ def lomo_cv_sequence(X, Y, movie, run, start, feature_slices, cfg=GRUConfig(),
     pred_nomem, pred_small = np.full((N, K), np.nan), np.full((N, K), np.nan)
     epochs, alpha, n_inputs = {}, {}, 0
     tasks = [(m, dict(feature_slices), cfg, tuple(seeds), tuple(alphas), max_inner_folds,
-              1 if n_jobs > 1 else None) for m in names]
+              1 if n_jobs > 1 else None, solver) for m in names]
     folds = map_folds(_sequence_fold, tasks, {"X": X, "Y": Y, "movie": movie, "run": run, "start": start},
                       n_jobs, (lambda i, r: progress(r["movie"], r["epochs"], r["alpha"])) if progress else None)
     for r in folds:

@@ -5,7 +5,8 @@ import numpy as np
 import pytest
 
 from reelmo.baselines import lomo_cv, ridge_path
-from reelmo.solvers import REFERENCE, Solver
+from reelmo.sequence import _pca, fit_reducer, lomo_cv_sequence, GRUConfig
+from reelmo.solvers import REFERENCE, Solver, choose
 
 torch = pytest.importorskip("torch")
 
@@ -89,3 +90,69 @@ def test_lomo_cv_with_32_bit_picks_the_same_penalties_and_is_the_same_in_paralle
     assert np.array_equal(serial.pred_mean, ref.pred_mean)
     assert np.abs(serial.pred_ridge - ref.pred_ridge).max() < 1e-4
     assert np.array_equal(serial.pred_ridge, parallel.pred_ridge)
+
+
+# ------------------------------------------------- the compression used by the GRU
+
+def same_up_to_sign(W, want, tol):
+    """Each column of W equals the matching column of `want` or its negative."""
+    sign = np.sign((W * want).sum(axis=0))
+    return np.abs(W * sign - want).max() < tol
+
+
+def spiked(n, p, k=4, seed=0):
+    """Centred data with k clearly separated strong directions (so the top components are well defined)."""
+    rng = np.random.default_rng(seed)
+    A = rng.normal(size=(n, k)) * [9.0, 6.0, 4.0, 2.5][:k] @ rng.normal(size=(k, p)) + 0.1 * rng.normal(size=(n, p))
+    return A - A.mean(axis=0)
+
+
+@pytest.mark.parametrize("device", DEVICES)
+@pytest.mark.parametrize("shape", [(60, 20), (20, 60)])        # more rows than features, and fewer
+def test_pca_with_torch_matches_the_reference_up_to_sign(device, shape):
+    A = spiked(*shape)
+    W, sd = _pca(A, 4)
+    W64, sd64 = _pca(A, 4, Solver("torch", "float64", device))
+    assert W64.dtype == sd64.dtype == np.float64 and W64.shape == W.shape == (shape[1], 4)
+    assert same_up_to_sign(W64, W, 1e-8) and np.allclose(sd64, sd, rtol=1e-9)
+    W32, sd32 = _pca(A, 4, Solver("torch", "float32", device))
+    assert W32.dtype == np.float64 and same_up_to_sign(W32, W, 1e-3) and np.allclose(sd32, sd, rtol=1e-4)
+    assert not np.array_equal(sd32, sd)                     # it really did take the other route
+
+
+def test_fit_reducer_with_32_bit_gives_the_same_inputs_up_to_sign():
+    rng = np.random.default_rng(1)
+    X = np.concatenate([spiked(50, 30, seed=2) * 100 + 7, rng.normal(size=(50, 3))], axis=1).astype(np.float32)
+    slices = {"a": slice(0, 30), "global": slice(30, 33)}
+    want = fit_reducer(X, slices, 3).transform(X)
+    got = fit_reducer(X, slices, 3, solver=Solver("torch", "float32")).transform(X)
+    assert got.shape == want.shape == (50, 6)
+    assert same_up_to_sign(got[:, :3], want[:, :3], 1e-3)
+    assert np.array_equal(got[:, 3:], want[:, 3:])          # the uncompressed block does not use the solver
+
+
+def test_lomo_cv_sequence_takes_a_solver_and_is_the_same_in_parallel():
+    rng = np.random.default_rng(3)
+    movie = np.repeat(np.array(["a", "b", "c", "d"]), 12)
+    run, start = np.zeros(48, np.int16), np.tile(np.arange(12) * 30, 4)
+    X = np.concatenate([spiked(48, 20, seed=4), rng.normal(size=(48, 2))], axis=1).astype(np.float32)
+    Y = X[:, :2] @ rng.normal(size=(2, 3)) + 0.1 * rng.normal(size=(48, 3))
+    slices = {"a": slice(0, 20), "global": slice(20, 22)}
+    kw = dict(cfg=GRUConfig(hidden=4, max_epochs=5, n_components=3), seeds=(0,), alphas=(1.0, 100.0),
+              solver=Solver("torch", "float32"))
+    serial = lomo_cv_sequence(X, Y, movie, run, start, slices, **kw)
+    parallel = lomo_cv_sequence(X, Y, movie, run, start, slices, n_jobs=2, **kw)
+    assert np.isfinite(serial.pred_gru).all() and serial.pred_gru.shape == Y.shape
+    assert np.allclose(serial.pred_gru, parallel.pred_gru, atol=1e-5)
+    assert np.allclose(serial.pred_ridge_small, parallel.pred_ridge_small, atol=1e-5)
+
+
+def test_the_scripts_run_in_32_bit_unless_told_otherwise():
+    fast = choose()
+    assert (fast.backend, fast.precision) == ("torch", "float32")
+    assert fast.device == ("cuda" if torch.cuda.is_available() else "cpu")
+    assert choose("numpy") == REFERENCE                      # the reference is one option away
+    assert choose("torch", "64", "cpu") == Solver("torch", "float64", "cpu")
+    assert choose(device="cpu") == Solver("torch", "float32", "cpu")
+    with pytest.raises(ValueError, match="64-bit on the CPU only"):
+        choose("numpy", "32")

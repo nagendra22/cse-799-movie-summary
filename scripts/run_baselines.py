@@ -26,7 +26,7 @@ import numpy as np
 from reelmo.baselines import (ALPHAS, bootstrap_mean_ci, circular_shift_p, lomo_cv,
                               pearson_columns, rmse_columns)
 from reelmo.loader import LABELS, LABELS_EN, load_windows
-from reelmo.solvers import Solver
+from reelmo.solvers import choose
 
 P_LEVEL = 0.05
 BLUE, SURFACE, INK, INK2, MUTED, GRID, AXIS = (
@@ -80,14 +80,13 @@ def main():
     ap.add_argument("--movies", nargs="*", help="use only these movies (default: all)")
     ap.add_argument("--workers", type=int, default=1,
                     help="held-out movies computed at the same time (same results; each needs several GB)")
-    ap.add_argument("--backend", choices=("numpy", "torch"), default="numpy",
-                    help="what computes the ridge decomposition (default numpy, the reference)")
-    ap.add_argument("--precision", choices=("64", "32"), default="64",
-                    help="bits used for the ridge decomposition; 32 needs --backend torch")
-    ap.add_argument("--device", default="cpu", help="with --backend torch: cpu, or cuda on a machine with an NVIDIA GPU")
+    ap.add_argument("--backend", choices=("numpy", "torch"),
+                    help="default torch; numpy is the 64-bit reference")
+    ap.add_argument("--precision", choices=("64", "32"), help="default 32 with torch, 64 with numpy")
+    ap.add_argument("--device", help="with torch: cpu or cuda (default: cuda if this machine has an NVIDIA GPU)")
     args = ap.parse_args()
     try:
-        solver = Solver(args.backend, f"float{args.precision}", args.device)
+        solver = choose(args.backend, args.precision, args.device)
     except ValueError as e:
         ap.error(str(e))
     print(f"ridge computed with: {solver.describe()}", flush=True)
@@ -149,7 +148,7 @@ def main():
              "within a movie, so its correlation is undefined (n/a); RMSE is the fair comparison.")
     L.append("- Ridge: all features z-scored on the training movies; penalty chosen by an inner loop "
              "that holds out whole training movies (at most 5 groups).")
-    L.append(f"- Ridge was computed with: {solver.describe()} (numpy, 64-bit, cpu is the reference setting).")
+    L.append(f"- Ridge was computed with: {solver.describe()} (numpy, 64-bit, cpu is the reference setting; 32-bit is the default).")
     L.append(f"- Above chance = p < {P_LEVEL} in that movie by a circular-shift test (needed because "
              f"neighbouring windows are similar). With {n_tests} tests, about {n_tests * P_LEVEL:.0f} "
              f"would pass by chance alone.\n")

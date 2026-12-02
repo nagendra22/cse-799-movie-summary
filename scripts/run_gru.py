@@ -27,6 +27,7 @@ import torch
 from reelmo.baselines import bootstrap_mean_ci, circular_shift_p, pearson_columns, rmse_columns
 from reelmo.loader import LABELS, LABELS_EN, load_windows
 from reelmo.sequence import GRUConfig, compare_per_movie, lomo_cv_sequence
+from reelmo.solvers import choose
 
 P_LEVEL = 0.05
 BLUE, SURFACE, INK, INK2, MUTED, GRID, AXIS = (
@@ -84,7 +85,16 @@ def main():
     ap.add_argument("--movies", nargs="*", help="use only these movies (default: all)")
     ap.add_argument("--workers", type=int, default=1,
                     help="held-out movies computed at the same time (each needs a few GB)")
+    ap.add_argument("--backend", choices=("numpy", "torch"),
+                    help="default torch; numpy is the 64-bit reference")
+    ap.add_argument("--precision", choices=("64", "32"), help="default 32 with torch, 64 with numpy")
+    ap.add_argument("--device", help="with torch: cpu or cuda (default: cuda if this machine has an NVIDIA GPU)")
     args = ap.parse_args()
+    try:
+        solver = choose(args.backend, args.precision, args.device)
+    except ValueError as e:
+        ap.error(str(e))
+    print(f"compression computed with: {solver.describe()}", flush=True)
     torch.set_num_threads(4)
 
     win = load_windows(args.windows)
@@ -100,7 +110,7 @@ def main():
 
     cfg, seeds = GRUConfig(), tuple(range(args.seeds))
     t0 = time.time()
-    res = lomo_cv_sequence(X, Y, movie, run, start, win.feature_slices, cfg, seeds, n_jobs=args.workers,
+    res = lomo_cv_sequence(X, Y, movie, run, start, win.feature_slices, cfg, seeds, n_jobs=args.workers, solver=solver,
                            progress=lambda m, e, a: print(
                                f"  {m}: epochs gru {e['gru']}, no-memory {e['nomem']}, "
                                f"ridge penalty {a:g}  [{time.time() - t0:.0f} s]", flush=True))
@@ -168,7 +178,9 @@ def main():
     L.append(f"- **GRU**: one forward-only GRU layer ({cfg.hidden} units) reading the windows of a run in order, "
              f"dropout {cfg.dropout}, then a linear layer to the 20 emotions. The number of training epochs "
              f"(at most {cfg.max_epochs}) is chosen by holding out whole training movies; "
-             f"{len(seeds)} networks with different random seeds are averaged.\n")
+             f"{len(seeds)} networks with different random seeds are averaged.")
+    L.append(f"- The compression was computed with: {solver.describe()} (numpy, 64-bit, cpu is the reference "
+             f"setting; 32-bit is the default). The networks train on the CPU in every setting.\n")
     L.append("## Verdict\n")
     L.append("Rule fixed before running: A is better than B only if it has the higher mean correlation in "
              "clearly more than half of the held-out movies (one-sided sign test, p < 0.05) **and** the "
