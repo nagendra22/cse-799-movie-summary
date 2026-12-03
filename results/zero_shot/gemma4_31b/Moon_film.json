@@ -1,0 +1,24 @@
+{
+  "movie": "Moon (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 145,
+  "num_ctx": 131072,
+  "prompt_tokens": 22317,
+  "output_tokens": 5633,
+  "wall_seconds": 380.8,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Sam experiences his first hallucination of a mysterious girl, disrupting his routine and introducing the central mystery.\", \"scene\": 25}, \"change_of_plans\": {\"reason\": \"The announcement of the rescue unit Eliza creates a deadline and shifts the goal to surviving or escaping before the company arrives.\", \"scene\": 83}, \"point_of_no_return\": {\"reason\": \"The two Sams commit to a desperate plan to kill a new clone to provide a body for the rescue team while one of them escapes.\", \"scene\": 120}, \"major_setback\": {\"reason\": \"Sam 1's health collapses, making it impossible for him to escape and forcing a heartbreaking sacrifice.\", \"scene\": 126}, \"climax\": {\"reason\": \"Sam 2 successfully launches himself in a cargo container, escaping the moon and returning to Earth.\", \"scene\": 137}}",
+  "scenes": [
+    25,
+    83,
+    120,
+    126,
+    137
+  ],
+  "reasons": [
+    "Sam experiences his first hallucination of a mysterious girl, disrupting his routine and introducing the central mystery.",
+    "The announcement of the rescue unit Eliza creates a deadline and shifts the goal to surviving or escaping before the company arrives.",
+    "The two Sams commit to a desperate plan to kill a new clone to provide a body for the rescue team while one of them escapes.",
+    "Sam 1's health collapses, making it impossible for him to escape and forcing a heartbreaking sacrifice.",
+    "Sam 2 successfully launches himself in a cargo container, escaping the moon and returning to Earth."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "Arbitrage (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 110,
+  "num_ctx": 131072,
+  "prompt_tokens": 19081,
+  "output_tokens": 1473,
+  "wall_seconds": 71.9,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Robert receives an urgent phone call from Gavin/Chris that forces him to leave the birthday celebration and chase a critical business matter, pulling him out of his comfortable status quo.\",\n    \"scene\": 11\n  },\n  \"change_of_plans\": {\n    \"reason\": \"In the heated confrontation with Jeffrey, Robert learns that $412\u202fmillion is tied up and that he must obtain Mayfield\u2019s signature, crystallizing the new, high\u2011stakes goal of closing the deal to rescue his empire.\",\n    \"scene\": 16\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"After the crash, Robert deliberately destroys the incriminating clothing and video discs in the incinerator, fully committing to a cover\u2011up and abandoning any chance of walking away clean.\",\n    \"scene\": 48\n  },\n  \"major_setback\": {\n    \"reason\": \"The car accident leaves Julie dead and the wreckage exposed, shattering Robert\u2019s personal life and exposing the fraud he has been trying to hide.\",\n    \"scene\": 38\n  },\n  \"climax\": {\n    \"reason\": \"In the courtroom the judge dismisses the indictment and declares the case closed, delivering the final resolution of the legal battle and confirming Robert\u2019s survival of the crisis.\",\n    \"scene\": 92\n  }\n}",
+  "scenes": [
+    11,
+    16,
+    48,
+    38,
+    92
+  ],
+  "reasons": [
+    "Robert receives an urgent phone call from Gavin/Chris that forces him to leave the birthday celebration and chase a critical business matter, pulling him out of his comfortable status quo.",
+    "In the heated confrontation with Jeffrey, Robert learns that $412\u202fmillion is tied up and that he must obtain Mayfield\u2019s signature, crystallizing the new, high\u2011stakes goal of closing the deal to rescue his empire.",
+    "After the crash, Robert deliberately destroys the incriminating clothing and video discs in the incinerator, fully committing to a cover\u2011up and abandoning any chance of walking away clean.",
+    "The car accident leaves Julie dead and the wreckage exposed, shattering Robert\u2019s personal life and exposing the fraud he has been trying to hide.",
+    "In the courtroom the judge dismisses the indictment and declares the case closed, delivering the final resolution of the legal battle and confirming Robert\u2019s survival of the crisis."
+  ]
+}

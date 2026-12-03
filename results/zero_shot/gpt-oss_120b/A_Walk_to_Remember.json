@@ -1,0 +1,24 @@
+{
+  "movie": "A Walk to Remember",
+  "model": "gpt-oss:120b",
+  "n_scenes": 223,
+  "num_ctx": 131072,
+  "prompt_tokens": 21761,
+  "output_tokens": 1436,
+  "wall_seconds": 73.0,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Landon pulls into his hometown and stops in front of the old parsonage, marking his return and the inciting incident that launches the story.\",\n    \"scene\": 6\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Mr. Kelly tells Landon exactly what he must do \u2013 tutor students, work the janitorial staff and join the drama club \u2013 thereby defining Landon\u2019s new goal of re\u2011entering school and rebuilding his life.\",\n    \"scene\": 52\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jamie confesses she has terminal leukemia; Landon chooses to stay by her side despite the pain, fully committing to the relationship and to caring for her.\",\n    \"scene\": 152\n  },\n  \"major_setback\": {\n    \"reason\": \"Jamie\u2019s health collapses and she is placed on life\u2011support, leaving Landon helpless and the future of their love in jeopardy.\",\n    \"scene\": 193\n  },\n  \"climax\": {\n    \"reason\": \"Landon and Jamie are married in a heartfelt ceremony, delivering the story\u2019s final resolution and the biggest spoiler.\",\n    \"scene\": 222\n  }\n}",
+  "scenes": [
+    6,
+    52,
+    152,
+    193,
+    222
+  ],
+  "reasons": [
+    "Landon pulls into his hometown and stops in front of the old parsonage, marking his return and the inciting incident that launches the story.",
+    "Mr. Kelly tells Landon exactly what he must do \u2013 tutor students, work the janitorial staff and join the drama club \u2013 thereby defining Landon\u2019s new goal of re\u2011entering school and rebuilding his life.",
+    "Jamie confesses she has terminal leukemia; Landon chooses to stay by her side despite the pain, fully committing to the relationship and to caring for her.",
+    "Jamie\u2019s health collapses and she is placed on life\u2011support, leaving Landon helpless and the future of their love in jeopardy.",
+    "Landon and Jamie are married in a heartfelt ceremony, delivering the story\u2019s final resolution and the biggest spoiler."
+  ]
+}

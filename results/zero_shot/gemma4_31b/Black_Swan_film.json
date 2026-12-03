@@ -1,0 +1,24 @@
+{
+  "movie": "Black Swan (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 112,
+  "num_ctx": 131072,
+  "prompt_tokens": 19561,
+  "output_tokens": 1468,
+  "wall_seconds": 151.2,
+  "raw_content": "{\"opportunity\": {\"reason\": \"The director announces a new production of Swan Lake and the search for a new Swan Queen who can embody both the white and black swans.\", \"scene\": 7}, \"change_of_plans\": {\"reason\": \"Nina discovers she has been cast as the Swan Queen, shifting her goal toward mastering the dual nature of the role.\", \"scene\": 20}, \"point_of_no_return\": {\"reason\": \"After escaping her mother's confinement, Nina returns to the theater and fully commits to the performance, accepting the need to lose herself in the role.\", \"scene\": 99}, \"major_setback\": {\"reason\": \"Nina suffers a complete psychological break and believes she has murdered Lily in a violent struggle.\", \"scene\": 105}, \"climax\": {\"reason\": \"Nina realizes that her murder of Lily was a hallucination and that she has actually stabbed herself in the stomach.\", \"scene\": 111}}",
+  "scenes": [
+    7,
+    20,
+    99,
+    105,
+    111
+  ],
+  "reasons": [
+    "The director announces a new production of Swan Lake and the search for a new Swan Queen who can embody both the white and black swans.",
+    "Nina discovers she has been cast as the Swan Queen, shifting her goal toward mastering the dual nature of the role.",
+    "After escaping her mother's confinement, Nina returns to the theater and fully commits to the performance, accepting the need to lose herself in the role.",
+    "Nina suffers a complete psychological break and believes she has murdered Lily in a violent struggle.",
+    "Nina realizes that her murder of Lily was a hallucination and that she has actually stabbed herself in the stomach."
+  ]
+}

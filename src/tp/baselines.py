@@ -35,17 +35,24 @@ def mean_gold_positions(gold, n_scenes, exclude=None):
     return positions
 
 
+def position_predictions(gold, n_scenes):
+    """Predictions of the two fixed-position baselines, keyed by baseline name."""
+    return {
+        "theory positions": {
+            m: predict_from_positions(THEORY_POSITIONS, n_scenes[m]) for m in gold
+        },
+        # Leave-one-out: each movie is predicted from the other movies' gold positions.
+        "mean gold position (leave-one-out)": {
+            m: predict_from_positions(mean_gold_positions(gold, n_scenes, exclude=m), n_scenes[m])
+            for m in gold
+        },
+    }
+
+
 def main():
     gold = load_gold()
     n_scenes = {movie: len(load_movie(movie)["scenes"]) for movie in gold}
-
-    theory = {m: predict_from_positions(THEORY_POSITIONS, n_scenes[m]) for m in gold}
-
-    # Leave-one-out: each movie is predicted from the other 37 movies' gold positions.
-    leave_one_out = {
-        m: predict_from_positions(mean_gold_positions(gold, n_scenes, exclude=m), n_scenes[m])
-        for m in gold
-    }
+    fixed = position_predictions(gold, n_scenes)
 
     rng = random.Random(0)
     random_runs = [
@@ -63,8 +70,7 @@ def main():
 
     results = {
         "random (mean of 1000 runs)": random_mean,
-        "theory positions": evaluate(theory, gold, n_scenes),
-        "mean gold position (leave-one-out)": evaluate(leave_one_out, gold, n_scenes),
+        **{name: evaluate(preds, gold, n_scenes) for name, preds in fixed.items()},
     }
 
     print(f"{'baseline':38s} {'TA':>6s} {'PA':>6s} {'D':>6s}")

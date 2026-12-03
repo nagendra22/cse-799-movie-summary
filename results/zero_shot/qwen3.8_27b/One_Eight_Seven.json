@@ -1,0 +1,24 @@
+{
+  "movie": "One Eight Seven",
+  "model": "qwen3.8:27b",
+  "n_scenes": 149,
+  "num_ctx": 131072,
+  "prompt_tokens": 30491,
+  "output_tokens": 3165,
+  "wall_seconds": 225.6,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The sub unit calls Trevor with a four-day science teaching assignment at John Quincy Adams in the San Fernando Valley, launching the new story after his background and the stabbing have been established.\",\n    \"scene\": 15\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Trevor confronts Benny directly, declares 'I am a real teacher,' and establishes the classroom as a shared sanctuary, defining his goal to stand up to the students and the action begins to escalate.\",\n    \"scene\": 34\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Trevor publicly confronts Cesar with the stolen pocket watch while the video camera is mounted on the wall, fully committing to his adversarial stance against the students in an irreversible escalation.\",\n    \"scene\": 64\n  },\n  \"major_setback\": {\n    \"reason\": \"Ellen confronts Trevor at his home with Benny's rosary beads and accuses him of killing Cesar, destroying his last human connection and leaving him fully isolated and suspected of murder.\",\n    \"scene\": 114\n  },\n  \"climax\": {\n    \"reason\": \"Cesar, Stevie, and Paco invade Trevor's house with guns, and in the final confrontation Trevor and Cesar both die by gunshot, resolving the central conflict in mutual destruction.\",\n    \"scene\": 142\n  }\n}",
+  "scenes": [
+    15,
+    34,
+    64,
+    114,
+    142
+  ],
+  "reasons": [
+    "The sub unit calls Trevor with a four-day science teaching assignment at John Quincy Adams in the San Fernando Valley, launching the new story after his background and the stabbing have been established.",
+    "Trevor confronts Benny directly, declares 'I am a real teacher,' and establishes the classroom as a shared sanctuary, defining his goal to stand up to the students and the action begins to escalate.",
+    "Trevor publicly confronts Cesar with the stolen pocket watch while the video camera is mounted on the wall, fully committing to his adversarial stance against the students in an irreversible escalation.",
+    "Ellen confronts Trevor at his home with Benny's rosary beads and accuses him of killing Cesar, destroying his last human connection and leaving him fully isolated and suspected of murder.",
+    "Cesar, Stevie, and Paco invade Trevor's house with guns, and in the final confrontation Trevor and Cesar both die by gunshot, resolving the central conflict in mutual destruction."
+  ]
+}

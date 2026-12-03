@@ -15,8 +15,10 @@ import statistics
 from tp import TP_NAMES
 from tp.baselines import THEORY_POSITIONS
 from tp.data import ROOT, load_gold, load_movie
+from tp.zero_shot import saved_summaries
 
 RESULTS = ROOT / "results"
+METRICS = ("TA", "PA", "D")
 
 # Published numbers: GraphTP paper (Papalampidi et al., AAAI 2021), Table 2,
 # five-fold cross-validation over the same 38 test movies.
@@ -37,11 +39,19 @@ OURS_LABELS = {
 
 
 def results_rows():
+    """Rows of (method, source, TA, PA, D, intervals); intervals is None or
+    {"TA": (low, high), ...} for methods scored here with a bootstrap."""
     rows = []
     baselines = json.loads((RESULTS / "baselines" / "position_baselines.json").read_text())
     for key, r in baselines.items():
-        rows.append((OURS_LABELS.get(key, key), "ours", r["TA"], r["PA"], r["D"]))
-    return rows + PUBLISHED
+        rows.append((OURS_LABELS.get(key, key), "baseline", r["TA"], r["PA"], r["D"], None))
+    for s in saved_summaries():
+        if s["missing"]:
+            print(f"skipping {s['model']}: {len(s['missing'])} movies not scored yet")
+            continue
+        intervals = {m: tuple(s[f"{m}_ci95"]) for m in METRICS}
+        rows.append((f"{s['model']}, zero-shot", "zero-shot", s["TA"], s["PA"], s["D"], intervals))
+    return rows + [row + (None,) for row in PUBLISHED]
 
 
 def write_tables(rows):
@@ -50,28 +60,43 @@ def write_tables(rows):
 
     with open(out / "results.csv", "w", newline="") as f:
         writer = csv.writer(f)
-        writer.writerow(["method", "source", "TA", "PA", "D"])
-        for name, source, ta, pa, d in rows:
-            writer.writerow([name, source, f"{ta:.2f}", f"{pa:.2f}", f"{d:.2f}"])
+        writer.writerow(["method", "source"] + [f"{m}{suffix}" for m in METRICS
+                                                 for suffix in ("", "_low", "_high")])
+        for name, source, ta, pa, d, intervals in rows:
+            cells = []
+            for metric, value in zip(METRICS, (ta, pa, d)):
+                low, high = intervals[metric] if intervals else ("", "")
+                cells += [f"{value:.2f}"] + [f"{x:.2f}" if intervals else "" for x in (low, high)]
+            writer.writerow([name, source] + cells)
+
+    def cell(value, intervals, metric, open_="[", close="]"):
+        if not intervals:
+            return f"{value:.2f}"
+        low, high = intervals[metric]
+        return f"{value:.2f} {open_}{low:.2f}, {high:.2f}{close}"
 
     lines = ["| Method | Source | TA | PA | D |", "|---|---|---|---|---|"]
-    lines += [f"| {n} | {s} | {ta:.2f} | {pa:.2f} | {d:.2f} |" for n, s, ta, pa, d in rows]
+    for name, source, ta, pa, d, iv in rows:
+        lines.append(f"| {name} | {source} | {cell(ta, iv, 'TA')} | {cell(pa, iv, 'PA')} "
+                     f"| {cell(d, iv, 'D')} |")
+    lines += ["", "Brackets are 95% bootstrap intervals over the 38 test movies."]
     (out / "results.md").write_text("\n".join(lines) + "\n")
 
     tex = [
-        "% Requires \\usepackage{booktabs}",
-        "\\begin{tabular}{lrrr}",
+        "% Requires \\usepackage{booktabs}. Brackets: 95% bootstrap intervals over movies.",
+        "\\begin{tabular}{llll}",
         "\\toprule",
         "Method & TA $\\uparrow$ & PA $\\uparrow$ & D $\\downarrow$ \\\\",
         "\\midrule",
     ]
     previous = None
-    for name, source, ta, pa, d in rows:
+    for name, source, ta, pa, d, iv in rows:
         if previous and source != previous:
             tex.append("\\midrule")
         previous = source
         name = name.replace(" (paper)", "").replace("&", "\\&")
-        tex.append(f"{name} & {ta:.2f} & {pa:.2f} & {d:.2f} \\\\")
+        cells = [cell(v, iv, m, "{\\scriptsize [", "]}") for m, v in zip(METRICS, (ta, pa, d))]
+        tex.append(f"{name} & {' & '.join(cells)} \\\\")
     tex += ["\\bottomrule", "\\end{tabular}"]
     (out / "results.tex").write_text("\n".join(tex) + "\n")
     return out

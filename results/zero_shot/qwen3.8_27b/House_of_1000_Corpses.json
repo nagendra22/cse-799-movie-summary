@@ -1,0 +1,24 @@
+{
+  "movie": "House of 1000 Corpses",
+  "model": "qwen3.8:27b",
+  "n_scenes": 128,
+  "num_ctx": 131072,
+  "prompt_tokens": 23236,
+  "output_tokens": 4955,
+  "wall_seconds": 251.4,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The group spots the sign for Captain Spaulding's museum and decides to stop, setting the entire story in motion after their road trip has been established.\",\n    \"scene\": 13\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The car gets stuck in a mud bog with no spare tire and no tow truck available, forcing the group to accept Baby's help and head to her farmhouse, shifting their goal from continuing their trip to surviving the night.\",\n    \"scene\": 45\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The scarecrows attack the group, beating Bill and smashing the car, making escape impossible and committing everyone to a desperate fight for survival.\",\n    \"scene\": 65\n  },\n  \"major_setback\": {\n    \"reason\": \"Mother shoots Officer Wydell and Otis executes both Willis and Naish, eliminating all hope of external rescue and leaving the remaining captives completely at the mercy of the Firefly family.\",\n    \"scene\": 99\n  },\n  \"climax\": {\n    \"reason\": \"Denise, believing she has finally escaped, is pulled back into the truck by Ravelli/Spaulding, revealing the ultimate twist that no one truly survives.\",\n    \"scene\": 127\n  }\n}",
+  "scenes": [
+    13,
+    45,
+    65,
+    99,
+    127
+  ],
+  "reasons": [
+    "The group spots the sign for Captain Spaulding's museum and decides to stop, setting the entire story in motion after their road trip has been established.",
+    "The car gets stuck in a mud bog with no spare tire and no tow truck available, forcing the group to accept Baby's help and head to her farmhouse, shifting their goal from continuing their trip to surviving the night.",
+    "The scarecrows attack the group, beating Bill and smashing the car, making escape impossible and committing everyone to a desperate fight for survival.",
+    "Mother shoots Officer Wydell and Otis executes both Willis and Naish, eliminating all hope of external rescue and leaving the remaining captives completely at the mercy of the Firefly family.",
+    "Denise, believing she has finally escaped, is pulled back into the truck by Ravelli/Spaulding, revealing the ultimate twist that no one truly survives."
+  ]
+}

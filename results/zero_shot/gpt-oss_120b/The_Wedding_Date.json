@@ -1,0 +1,24 @@
+{
+  "movie": "The Wedding Date",
+  "model": "gpt-oss:120b",
+  "n_scenes": 134,
+  "num_ctx": 131072,
+  "prompt_tokens": 22539,
+  "output_tokens": 1109,
+  "wall_seconds": 64.0,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Kat is devastated on the floor when the doorbell rings and a bike messenger arrives with a mysterious envelope, presenting the chance that will launch the whole story.\",\n    \"scene\": 0\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Kat decides to hand the envelope to the messenger, seals it with a plane ticket and a name, thereby defining her new goal: travel to London for her sister\u2019s wedding.\",\n    \"scene\": 3\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"On the transatlantic flight Nick Mercer kisses Kat warmly and takes her hand, cementing her emotional and physical commitment to the journey and to him.\",\n    \"scene\": 17\n  },\n  \"major_setback\": {\n    \"reason\": \"Kat awakens on the boat at dawn, naked and horrified, realizing the night\u2019s intimacy has left her stranded and the plan has collapsed.\",\n    \"scene\": 69\n  },\n  \"climax\": {\n    \"reason\": \"Nick leads Kat down the wedding aisle, they exchange lingering glances and a kiss, delivering the final resolution of their relationship at the ceremony.\",\n    \"scene\": 129\n  }\n}",
+  "scenes": [
+    0,
+    3,
+    17,
+    69,
+    129
+  ],
+  "reasons": [
+    "Kat is devastated on the floor when the doorbell rings and a bike messenger arrives with a mysterious envelope, presenting the chance that will launch the whole story.",
+    "Kat decides to hand the envelope to the messenger, seals it with a plane ticket and a name, thereby defining her new goal: travel to London for her sister\u2019s wedding.",
+    "On the transatlantic flight Nick Mercer kisses Kat warmly and takes her hand, cementing her emotional and physical commitment to the journey and to him.",
+    "Kat awakens on the boat at dawn, naked and horrified, realizing the night\u2019s intimacy has left her stranded and the plan has collapsed.",
+    "Nick leads Kat down the wedding aisle, they exchange lingering glances and a kiss, delivering the final resolution of their relationship at the ceremony."
+  ]
+}

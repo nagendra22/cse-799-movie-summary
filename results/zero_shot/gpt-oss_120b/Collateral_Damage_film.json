@@ -1,0 +1,24 @@
+{
+  "movie": "Collateral Damage (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 191,
+  "num_ctx": 131072,
+  "prompt_tokens": 33198,
+  "output_tokens": 1618,
+  "wall_seconds": 96.5,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The fire alarm sounds after Gordy finishes cranking the ice\u2011cream maker, thrusting the firehouse crew into their first emergency and launching the story\u2019s action.\",\n    \"scene\": 2\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The massive bombing that kills Gordy\u2019s wife Anne and son Matt gives him a new, personal mission \u2013 to find and punish the terrorist known as \u201cthe Wolf.\u201d\",\n    \"scene\": 21\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Gordy steps off the plane, crosses the border and enters the Colombian jungle, physically committing himself to the hunt and making a return to his old life impossible.\",\n    \"scene\": 45\n  },\n  \"major_setback\": {\n    \"reason\": \"Federales ambush and subdue Gordy, beating him and stripping him of his equipment, temporarily halting his progress and leaving him at the mercy of his enemies.\",\n    \"scene\": 60\n  },\n  \"climax\": {\n    \"reason\": \"In the final showdown, Gordy confronts the Wolf (revealed as Selena) and the gunfire kills her, delivering the story\u2019s ultimate resolution and the biggest spoiler.\",\n    \"scene\": 115\n  }\n}",
+  "scenes": [
+    2,
+    21,
+    45,
+    60,
+    115
+  ],
+  "reasons": [
+    "The fire alarm sounds after Gordy finishes cranking the ice\u2011cream maker, thrusting the firehouse crew into their first emergency and launching the story\u2019s action.",
+    "The massive bombing that kills Gordy\u2019s wife Anne and son Matt gives him a new, personal mission \u2013 to find and punish the terrorist known as \u201cthe Wolf.\u201d",
+    "Gordy steps off the plane, crosses the border and enters the Colombian jungle, physically committing himself to the hunt and making a return to his old life impossible.",
+    "Federales ambush and subdue Gordy, beating him and stripping him of his equipment, temporarily halting his progress and leaving him at the mercy of his enemies.",
+    "In the final showdown, Gordy confronts the Wolf (revealed as Selena) and the gunfire kills her, delivering the story\u2019s ultimate resolution and the biggest spoiler."
+  ]
+}

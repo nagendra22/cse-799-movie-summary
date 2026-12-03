@@ -1,0 +1,24 @@
+{
+  "movie": "The Talented Mr",
+  "model": "qwen3.8:27b",
+  "n_scenes": 128,
+  "num_ctx": 131072,
+  "prompt_tokens": 23222,
+  "output_tokens": 4075,
+  "wall_seconds": 214.0,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Herbert Greenleaf offers Ripley $1,000 to travel to Italy and persuade his son Dickie to come home, setting the entire story in motion.\",\n    \"scene\": 8\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Ripley kills Dickie in a violent struggle on the motorboat, shifting his goal from bringing Dickie home to assuming his identity and surviving as him.\",\n    \"scene\": 56\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Ripley signs for Dickie's allowance at the American Express office, financially locking himself into the stolen identity and making it impossible to return to being Tom Ripley.\",\n    \"scene\": 74\n  },\n  \"major_setback\": {\n    \"reason\": \"Inspector Roverini confronts Ripley with the converging evidence\u2014the boat in San Remo, the hotel records, and the timeline\u2014tightening the noose and forcing him to flee the Dickie identity entirely.\",\n    \"scene\": 98\n  },\n  \"climax\": {\n    \"reason\": \"Ripley, now fully living as Dickie Greenleaf, kisses Meredith on the ferry deck, embracing his stolen identity and revealing the biggest spoiler: he is alive and has successfully become someone else.\",\n    \"scene\": 125\n  }\n}",
+  "scenes": [
+    8,
+    56,
+    74,
+    98,
+    125
+  ],
+  "reasons": [
+    "Herbert Greenleaf offers Ripley $1,000 to travel to Italy and persuade his son Dickie to come home, setting the entire story in motion.",
+    "Ripley kills Dickie in a violent struggle on the motorboat, shifting his goal from bringing Dickie home to assuming his identity and surviving as him.",
+    "Ripley signs for Dickie's allowance at the American Express office, financially locking himself into the stolen identity and making it impossible to return to being Tom Ripley.",
+    "Inspector Roverini confronts Ripley with the converging evidence\u2014the boat in San Remo, the hotel records, and the timeline\u2014tightening the noose and forcing him to flee the Dickie identity entirely.",
+    "Ripley, now fully living as Dickie Greenleaf, kisses Meredith on the ferry deck, embracing his stolen identity and revealing the biggest spoiler: he is alive and has successfully become someone else."
+  ]
+}

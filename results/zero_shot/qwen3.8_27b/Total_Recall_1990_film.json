@@ -1,0 +1,24 @@
+{
+  "movie": "Total Recall (1990 film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 163,
+  "num_ctx": 131072,
+  "prompt_tokens": 26511,
+  "output_tokens": 2549,
+  "wall_seconds": 174.1,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Quaid sees the Rekall commercial on the subway offering a Mars memory, presenting the inciting opportunity that sets the entire story in motion after his dissatisfied life has been established.\",\n    \"scene\": 8\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Quaid breaks out of the implant chair in a violent psychotic episode, forcing the Rekall staff to dump him in a cab, and the story's goal shifts from obtaining a memory to surviving and uncovering the truth about his identity.\",\n    \"scene\": 16\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Quaid surgically removes the tracking device from his own skull, a physical and irreversible act that fully commits him to Hauser's plan and his new identity as a fugitive.\",\n    \"scene\": 51\n  },\n  \"major_setback\": {\n    \"reason\": \"Cohaagen reveals that Quaid is actually Hauser, that he was created as a mole, and that Kuato is dead, shattering his identity, his allies, and his entire mission in one devastating blow.\",\n    \"scene\": 113\n  },\n  \"climax\": {\n    \"reason\": \"Quaid places his hand on the alien emblem and activates the ancient reactor, generating the atmosphere that saves Mars and resolves the central conflict of the story.\",\n    \"scene\": 137\n  }\n}",
+  "scenes": [
+    8,
+    16,
+    51,
+    113,
+    137
+  ],
+  "reasons": [
+    "Quaid sees the Rekall commercial on the subway offering a Mars memory, presenting the inciting opportunity that sets the entire story in motion after his dissatisfied life has been established.",
+    "Quaid breaks out of the implant chair in a violent psychotic episode, forcing the Rekall staff to dump him in a cab, and the story's goal shifts from obtaining a memory to surviving and uncovering the truth about his identity.",
+    "Quaid surgically removes the tracking device from his own skull, a physical and irreversible act that fully commits him to Hauser's plan and his new identity as a fugitive.",
+    "Cohaagen reveals that Quaid is actually Hauser, that he was created as a mole, and that Kuato is dead, shattering his identity, his allies, and his entire mission in one devastating blow.",
+    "Quaid places his hand on the alien emblem and activates the ancient reactor, generating the atmosphere that saves Mars and resolves the central conflict of the story."
+  ]
+}

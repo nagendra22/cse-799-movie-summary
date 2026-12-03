@@ -1,0 +1,24 @@
+{
+  "movie": "American Beauty (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 162,
+  "num_ctx": 131072,
+  "prompt_tokens": 22322,
+  "output_tokens": 1373,
+  "wall_seconds": 160.9,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Lester sees Angela dancing at the high school game, which awakens him from his emotional numbness and sparks a desire for change.\", \"scene\": 28}, \"change_of_plans\": {\"reason\": \"Lester begins working out in his garage, marking the transition from passive misery to an active pursuit of self-transformation.\", \"scene\": 62}, \"point_of_no_return\": {\"reason\": \"Lester blackmails his boss and quits his job, effectively burning his bridge to his old, sedated life.\", \"scene\": 75}, \"major_setback\": {\"reason\": \"Lester realizes that Angela is a vulnerable child rather than the sexual fantasy he imagined, shattering his illusion.\", \"scene\": 142}, \"climax\": {\"reason\": \"Lester is shot in the head, bringing his journey of awakening to a sudden and permanent end.\", \"scene\": 145}}",
+  "scenes": [
+    28,
+    62,
+    75,
+    142,
+    145
+  ],
+  "reasons": [
+    "Lester sees Angela dancing at the high school game, which awakens him from his emotional numbness and sparks a desire for change.",
+    "Lester begins working out in his garage, marking the transition from passive misery to an active pursuit of self-transformation.",
+    "Lester blackmails his boss and quits his job, effectively burning his bridge to his old, sedated life.",
+    "Lester realizes that Angela is a vulnerable child rather than the sexual fantasy he imagined, shattering his illusion.",
+    "Lester is shot in the head, bringing his journey of awakening to a sudden and permanent end."
+  ]
+}

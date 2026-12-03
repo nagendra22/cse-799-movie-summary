@@ -1,0 +1,24 @@
+{
+  "movie": "Jane Eyre (2011 film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 138,
+  "num_ctx": 131072,
+  "prompt_tokens": 29662,
+  "output_tokens": 1207,
+  "wall_seconds": 76.0,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Jane escapes the oppressive mansion, flags a passing coach and begins her desperate flight, launching the story.\",\n    \"scene\": 0\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jane is taken to Lowood School, where she is placed under the care of the Rivers family and her future as a governess is set in motion.\",\n    \"scene\": 27\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jane starts teaching at Thornfield, fully committing to her role as governess and to the life she will build there.\",\n    \"scene\": 40\n  },\n  \"major_setback\": {\n    \"reason\": \"During the wedding ceremony an impediment is revealed \u2013 Rochester is already married \u2013 shattering Jane\u2019s hopes for a happy union.\",\n    \"scene\": 90\n  },\n  \"climax\": {\n    \"reason\": \"Bertha sets fire to Thornfield, the conflagration consumes the house and seals Rochester\u2019s fate, delivering the story\u2019s decisive, most shocking moment.\",\n    \"scene\": 131\n  }\n}",
+  "scenes": [
+    0,
+    27,
+    40,
+    90,
+    131
+  ],
+  "reasons": [
+    "Jane escapes the oppressive mansion, flags a passing coach and begins her desperate flight, launching the story.",
+    "Jane is taken to Lowood School, where she is placed under the care of the Rivers family and her future as a governess is set in motion.",
+    "Jane starts teaching at Thornfield, fully committing to her role as governess and to the life she will build there.",
+    "During the wedding ceremony an impediment is revealed \u2013 Rochester is already married \u2013 shattering Jane\u2019s hopes for a happy union.",
+    "Bertha sets fire to Thornfield, the conflagration consumes the house and seals Rochester\u2019s fate, delivering the story\u2019s decisive, most shocking moment."
+  ]
+}

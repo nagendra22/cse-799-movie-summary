@@ -1,0 +1,24 @@
+{
+  "movie": "Marley & Me (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 218,
+  "num_ctx": 131072,
+  "prompt_tokens": 27664,
+  "output_tokens": 4593,
+  "wall_seconds": 255.6,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Sebastian advises John to get a puppy to 'stop the clock' on Jenny's biological clock, introducing the possibility of Marley into their lives after their relationship and move to Florida have been established.\",\n    \"scene\": 15\n  },\n  \"change_of_plans\": {\n    \"reason\": \"John and Jenny visit the breeder and choose the clearance puppy Marley, defining the main goal of raising the dog and building their family life around him.\",\n    \"scene\": 17\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jenny tells John they cannot give away Marley, fully committing the family to keeping him as an irreplaceable part of their lives despite all the chaos he causes.\",\n    \"scene\": 154\n  },\n  \"major_setback\": {\n    \"reason\": \"The vet informs John that Marley's stomach has twisted and he may not survive the night, threatening to permanently take away the family's beloved dog.\",\n    \"scene\": 189\n  },\n  \"climax\": {\n    \"reason\": \"The doctor confirms Marley has passed away as John holds his paw, delivering the final resolution and the story's biggest spoiler.\",\n    \"scene\": 216\n  }\n}",
+  "scenes": [
+    15,
+    17,
+    154,
+    189,
+    216
+  ],
+  "reasons": [
+    "Sebastian advises John to get a puppy to 'stop the clock' on Jenny's biological clock, introducing the possibility of Marley into their lives after their relationship and move to Florida have been established.",
+    "John and Jenny visit the breeder and choose the clearance puppy Marley, defining the main goal of raising the dog and building their family life around him.",
+    "Jenny tells John they cannot give away Marley, fully committing the family to keeping him as an irreplaceable part of their lives despite all the chaos he causes.",
+    "The vet informs John that Marley's stomach has twisted and he may not survive the night, threatening to permanently take away the family's beloved dog.",
+    "The doctor confirms Marley has passed away as John holds his paw, delivering the final resolution and the story's biggest spoiler."
+  ]
+}

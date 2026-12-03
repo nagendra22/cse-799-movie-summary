@@ -1,0 +1,24 @@
+{
+  "movie": "Easy A",
+  "model": "gpt-oss:120b",
+  "n_scenes": 106,
+  "num_ctx": 131072,
+  "prompt_tokens": 22505,
+  "output_tokens": 1744,
+  "wall_seconds": 84.8,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Olive decides to broadcast a confessional vlog, launching the story and giving her a chance to shape the narrative.\",\n    \"scene\": 0\n  },\n  \"change_of_plans\": {\n    \"reason\": \"She explicitly devises the lie about a boyfriend (George) to avoid ridicule, establishing the goal of fabricating a scandalous reputation.\",\n    \"scene\": 8\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Olive performs a raunchy, public reading of *The Scarlet Letter* with explicit sex noises at the party, fully committing to the \u201cwhore\u201d persona.\",\n    \"scene\": 43\n  },\n  \"major_setback\": {\n    \"reason\": \"The school\u2019s anti\u2011whore protest erupts outside, with signs demanding her expulsion, shattering her newfound notoriety.\",\n    \"scene\": 65\n  },\n  \"climax\": {\n    \"reason\": \"Olive publicly kisses Todd in the front yard (and later on stage), delivering the final, triumphant reveal that resolves her arc.\",\n    \"scene\": 104\n  }\n}",
+  "scenes": [
+    0,
+    8,
+    43,
+    65,
+    104
+  ],
+  "reasons": [
+    "Olive decides to broadcast a confessional vlog, launching the story and giving her a chance to shape the narrative.",
+    "She explicitly devises the lie about a boyfriend (George) to avoid ridicule, establishing the goal of fabricating a scandalous reputation.",
+    "Olive performs a raunchy, public reading of *The Scarlet Letter* with explicit sex noises at the party, fully committing to the \u201cwhore\u201d persona.",
+    "The school\u2019s anti\u2011whore protest erupts outside, with signs demanding her expulsion, shattering her newfound notoriety.",
+    "Olive publicly kisses Todd in the front yard (and later on stage), delivering the final, triumphant reveal that resolves her arc."
+  ]
+}

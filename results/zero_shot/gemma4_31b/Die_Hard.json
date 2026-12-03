@@ -1,0 +1,24 @@
+{
+  "movie": "Die Hard",
+  "model": "gemma4:31b",
+  "n_scenes": 118,
+  "num_ctx": 131072,
+  "prompt_tokens": 30379,
+  "output_tokens": 1467,
+  "wall_seconds": 198.9,
+  "raw_content": "{\"opportunity\": {\"reason\": \"John arrives at the Nakatomi party to surprise and reconcile with his wife, Holly.\", \"scene\": 6}, \"change_of_plans\": {\"reason\": \"The terrorists seize the building, shifting the story's goal from a family reconciliation to a fight for survival and rescue.\", \"scene\": 12}, \"point_of_no_return\": {\"reason\": \"John kills the terrorist Tony, fully committing himself to a guerrilla war against the captors.\", \"scene\": 34}, \"major_setback\": {\"reason\": \"The FBI cuts the power to the building, which inadvertently allows the terrorists to bypass the final lock on the vault.\", \"scene\": 110}, \"climax\": {\"reason\": \"John kills Hans and rescues Holly in the final confrontation in the vault room.\", \"scene\": 115}}",
+  "scenes": [
+    6,
+    12,
+    34,
+    110,
+    115
+  ],
+  "reasons": [
+    "John arrives at the Nakatomi party to surprise and reconcile with his wife, Holly.",
+    "The terrorists seize the building, shifting the story's goal from a family reconciliation to a fight for survival and rescue.",
+    "John kills the terrorist Tony, fully committing himself to a guerrilla war against the captors.",
+    "The FBI cuts the power to the building, which inadvertently allows the terrorists to bypass the final lock on the vault.",
+    "John kills Hans and rescues Holly in the final confrontation in the vault room."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "American Gangster (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 299,
+  "num_ctx": 131072,
+  "prompt_tokens": 31876,
+  "output_tokens": 1338,
+  "wall_seconds": 83.9,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"At Bumpy Johnson\u2019s funeral Frank is handed an ashtray and sees the power vacuum, giving him the chance to step into the Harlem drug\u2011trade.\",\n    \"scene\": 5\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Frank declares that the chaos in the streets must be ordered and decides to take control of the heroin market himself, defining his new goal of becoming the king\u2011pin.\",\n    \"scene\": 16\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Frank murders the feared enforcer Tango in broad daylight, crossing the line from businessman to ruthless gunman and fully committing to his criminal empire.\",\n    \"scene\": 72\n  },\n  \"major_setback\": {\n    \"reason\": \"A police raid uncovers the hidden kennel and reveals Frank\u2019s cash stash, exposing his operation and triggering his downfall.\",\n    \"scene\": 250\n  },\n  \"climax\": {\n    \"reason\": \"Frank walks out of the prison doors into sunlight, empty\u2011handed but free, while Richie raises his hand in a silent acknowledgement \u2013 the final resolution of the story.\",\n    \"scene\": 298\n  }\n}",
+  "scenes": [
+    5,
+    16,
+    72,
+    250,
+    298
+  ],
+  "reasons": [
+    "At Bumpy Johnson\u2019s funeral Frank is handed an ashtray and sees the power vacuum, giving him the chance to step into the Harlem drug\u2011trade.",
+    "Frank declares that the chaos in the streets must be ordered and decides to take control of the heroin market himself, defining his new goal of becoming the king\u2011pin.",
+    "Frank murders the feared enforcer Tango in broad daylight, crossing the line from businessman to ruthless gunman and fully committing to his criminal empire.",
+    "A police raid uncovers the hidden kennel and reveals Frank\u2019s cash stash, exposing his operation and triggering his downfall.",
+    "Frank walks out of the prison doors into sunlight, empty\u2011handed but free, while Richie raises his hand in a silent acknowledgement \u2013 the final resolution of the story."
+  ]
+}

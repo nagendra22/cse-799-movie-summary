@@ -1,0 +1,24 @@
+{
+  "movie": "Oblivion (2013 film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 166,
+  "num_ctx": 131072,
+  "prompt_tokens": 25857,
+  "output_tokens": 4020,
+  "wall_seconds": 234.8,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Jack discovers the downed drone 166 in the ruins of Giants Stadium, encounters a giant bear, and finds a starving dog, marking the first major event that disrupts his routine and introduces the central mystery of the story.\",\n    \"scene\": 10\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jack discovers human survivors in the crashed Odyssey shuttle and watches the Tet's drones systematically kill them, compelling him to save Julia and shifting his goal from drone repair to uncovering the truth.\",\n    \"scene\": 54\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jack encounters his clone Jack 2 in the radiation zone, learning the full truth about his manufactured identity and the Tet's manipulation of all of humanity, making it impossible for him to return to his former life.\",\n    \"scene\": 120\n  },\n  \"major_setback\": {\n    \"reason\": \"Victoria, shattered by the revelation that Jack was Julia's husband and that the Tet created them both, jumps from the sky tower to her death, destroying Jack's emotional anchor and everything he had.\",\n    \"scene\": 108\n  },\n  \"climax\": {\n    \"reason\": \"The Tet explodes in a massive deuterium fission explosion as Jack triggers the bomb hidden in the pod, destroying the artificial moon and ending the alien threat for good.\",\n    \"scene\": 161\n  }\n}",
+  "scenes": [
+    10,
+    54,
+    120,
+    108,
+    161
+  ],
+  "reasons": [
+    "Jack discovers the downed drone 166 in the ruins of Giants Stadium, encounters a giant bear, and finds a starving dog, marking the first major event that disrupts his routine and introduces the central mystery of the story.",
+    "Jack discovers human survivors in the crashed Odyssey shuttle and watches the Tet's drones systematically kill them, compelling him to save Julia and shifting his goal from drone repair to uncovering the truth.",
+    "Jack encounters his clone Jack 2 in the radiation zone, learning the full truth about his manufactured identity and the Tet's manipulation of all of humanity, making it impossible for him to return to his former life.",
+    "Victoria, shattered by the revelation that Jack was Julia's husband and that the Tet created them both, jumps from the sky tower to her death, destroying Jack's emotional anchor and everything he had.",
+    "The Tet explodes in a massive deuterium fission explosion as Jack triggers the bomb hidden in the pod, destroying the artificial moon and ending the alien threat for good."
+  ]
+}

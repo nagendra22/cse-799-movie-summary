@@ -1,0 +1,24 @@
+{
+  "movie": "No Strings Attached (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 118,
+  "num_ctx": 131072,
+  "prompt_tokens": 21664,
+  "output_tokens": 904,
+  "wall_seconds": 53.9,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Adam and Emma first meet at the 1994 summer\u2011camp dance, establishing the inciting connection that launches the story.\",\n    \"scene\": 0\n  },\n  \"change_of_plans\": {\n    \"reason\": \"At the adult party Adam and Emma explicitly talk about their feelings and the possibility of a relationship, turning their flirtation into a concrete goal.\",\n    \"scene\": 4\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Adam and Emma finally have sex, crossing the line from tentative romance to full\u2011blown commitment to each other.\",\n    \"scene\": 22\n  },\n  \"major_setback\": {\n    \"reason\": \"Emma\u2019s father dies and the funeral forces both characters to confront grief and the fragility of their budding relationship.\",\n    \"scene\": 10\n  },\n  \"climax\": {\n    \"reason\": \"The film ends with Adam and Emma waking up together, wrapped in each other\u2019s arms \u2013 the ultimate resolution of their love story.\",\n    \"scene\": 117\n  }\n}",
+  "scenes": [
+    0,
+    4,
+    22,
+    10,
+    117
+  ],
+  "reasons": [
+    "Adam and Emma first meet at the 1994 summer\u2011camp dance, establishing the inciting connection that launches the story.",
+    "At the adult party Adam and Emma explicitly talk about their feelings and the possibility of a relationship, turning their flirtation into a concrete goal.",
+    "Adam and Emma finally have sex, crossing the line from tentative romance to full\u2011blown commitment to each other.",
+    "Emma\u2019s father dies and the funeral forces both characters to confront grief and the fragility of their budding relationship.",
+    "The film ends with Adam and Emma waking up together, wrapped in each other\u2019s arms \u2013 the ultimate resolution of their love story."
+  ]
+}

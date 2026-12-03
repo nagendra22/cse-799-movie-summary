@@ -1,0 +1,24 @@
+{
+  "movie": "Soldier (1998 American film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 229,
+  "num_ctx": 131072,
+  "prompt_tokens": 36462,
+  "output_tokens": 4493,
+  "wall_seconds": 275.7,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Todd, battered and half-dead, is discovered by four children in a trench, connecting him to the pioneer community and launching the main story of his integration into their lives.\",\n    \"scene\": 51\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The military confirms they have killed two civilians and are heading to the settlement to 'clean them out,' defining the central goal of protecting the community and escalating the action.\",\n    \"scene\": 119\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Todd declares 'I am going to kill them all, sir' while assembling his arsenal of salvaged weapons, fully committing to fighting seventeen super-soldiers alone for a community that had rejected him.\",\n    \"scene\": 141\n  },\n  \"major_setback\": {\n    \"reason\": \"Caine 607 appears and brutally beats Todd unconscious while the terrified children watch, making it seem as though the community is doomed and Todd has lost.\",\n    \"scene\": 210\n  },\n  \"climax\": {\n    \"reason\": \"The nuclear bomb detonates in a blinding flash, eliminating the military threat and providing the final, irreversible resolution to the story.\",\n    \"scene\": 226\n  }\n}",
+  "scenes": [
+    51,
+    119,
+    141,
+    210,
+    226
+  ],
+  "reasons": [
+    "Todd, battered and half-dead, is discovered by four children in a trench, connecting him to the pioneer community and launching the main story of his integration into their lives.",
+    "The military confirms they have killed two civilians and are heading to the settlement to 'clean them out,' defining the central goal of protecting the community and escalating the action.",
+    "Todd declares 'I am going to kill them all, sir' while assembling his arsenal of salvaged weapons, fully committing to fighting seventeen super-soldiers alone for a community that had rejected him.",
+    "Caine 607 appears and brutally beats Todd unconscious while the terrified children watch, making it seem as though the community is doomed and Todd has lost.",
+    "The nuclear bomb detonates in a blinding flash, eliminating the military threat and providing the final, irreversible resolution to the story."
+  ]
+}

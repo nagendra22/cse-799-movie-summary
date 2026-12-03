@@ -1,0 +1,24 @@
+{
+  "movie": "The Crying Game",
+  "model": "gpt-oss:120b",
+  "n_scenes": 103,
+  "num_ctx": 131072,
+  "prompt_tokens": 16333,
+  "output_tokens": 940,
+  "wall_seconds": 48.4,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Jody is ambushed, a gun is pressed to his head and he barely escapes, thrusting the story into violent conflict.\",\n    \"scene\": 0\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The IRA hostage\u2011situation is explained and a three\u2011day deadline is set, defining the characters\u2019 urgent goal to survive or be rescued.\",\n    \"scene\": 2\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jody breaks free, sprints away and Fergus gives chase, committing both to a desperate flight that cannot be undone.\",\n    \"scene\": 27\n  },\n  \"major_setback\": {\n    \"reason\": \"A Saracen tank crashes into Jody, killing him and plunging the survivors into chaos and loss of any chance of a clean escape.\",\n    \"scene\": 32\n  },\n  \"climax\": {\n    \"reason\": \"Dil guns down Jody, then turns the weapon on Fergus; Fergus disarms her and the story resolves with the final, shocking deaths and his lone, haunted exit.\",\n    \"scene\": 99\n  }\n}",
+  "scenes": [
+    0,
+    2,
+    27,
+    32,
+    99
+  ],
+  "reasons": [
+    "Jody is ambushed, a gun is pressed to his head and he barely escapes, thrusting the story into violent conflict.",
+    "The IRA hostage\u2011situation is explained and a three\u2011day deadline is set, defining the characters\u2019 urgent goal to survive or be rescued.",
+    "Jody breaks free, sprints away and Fergus gives chase, committing both to a desperate flight that cannot be undone.",
+    "A Saracen tank crashes into Jody, killing him and plunging the survivors into chaos and loss of any chance of a clean escape.",
+    "Dil guns down Jody, then turns the weapon on Fergus; Fergus disarms her and the story resolves with the final, shocking deaths and his lone, haunted exit."
+  ]
+}

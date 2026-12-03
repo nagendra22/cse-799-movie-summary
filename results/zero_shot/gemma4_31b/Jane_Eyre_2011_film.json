@@ -1,0 +1,24 @@
+{
+  "movie": "Jane Eyre (2011 film)",
+  "model": "gemma4:31b",
+  "n_scenes": 138,
+  "num_ctx": 131072,
+  "prompt_tokens": 29531,
+  "output_tokens": 1671,
+  "wall_seconds": 206.6,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Jane is rescued from the moors by St. John Rivers, providing her with the first opportunity for safety and a new beginning.\", \"scene\": 11}, \"change_of_plans\": {\"reason\": \"Jane meets Mr. Rochester after his horse slips on the ice, initiating the central romantic relationship and shifting the story's direction.\", \"scene\": 56}, \"point_of_no_return\": {\"reason\": \"Jane and Rochester confess their love for one another and commit to marry, fully committing to their shared goal of being together.\", \"scene\": 93}, \"major_setback\": {\"reason\": \"The wedding is interrupted by Richard Mason, who reveals that Rochester is already married to Bertha, causing Jane's world to fall apart.\", \"scene\": 106}, \"climax\": {\"reason\": \"Jane finds and reunites with the blind and maimed Rochester at Ferndean, providing the final resolution to their journey.\", \"scene\": 136}}",
+  "scenes": [
+    11,
+    56,
+    93,
+    106,
+    136
+  ],
+  "reasons": [
+    "Jane is rescued from the moors by St. John Rivers, providing her with the first opportunity for safety and a new beginning.",
+    "Jane meets Mr. Rochester after his horse slips on the ice, initiating the central romantic relationship and shifting the story's direction.",
+    "Jane and Rochester confess their love for one another and commit to marry, fully committing to their shared goal of being together.",
+    "The wedding is interrupted by Richard Mason, who reveals that Rochester is already married to Bertha, causing Jane's world to fall apart.",
+    "Jane finds and reunites with the blind and maimed Rochester at Ferndean, providing the final resolution to their journey."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "The Shining (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 230,
+  "num_ctx": 131072,
+  "prompt_tokens": 25541,
+  "output_tokens": 2784,
+  "wall_seconds": 182.7,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Jack Torrance is offered and accepts the position of winter caretaker at the Overlook Hotel, with Ullman explaining the job's isolation and the tragic history of the Gradys, setting the entire story in motion.\",\n    \"scene\": 6\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The weather forecast reveals a massive snowstorm is imminent, which will cut off all phone lines and roads, transforming the family's temporary winter stay into a situation of indefinite isolation and trapping them with Jack's growing instability.\",\n    \"scene\": 50\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jack physically attacks Wendy with a baseball bat during their confrontation, chasing her up the stairs and fully committing to violence against his family rather than resolving their conflict through words.\",\n    \"scene\": 144\n  },\n  \"major_setback\": {\n    \"reason\": \"Jack kills Dick Halloran with his axe in the lobby, eliminating the family's only outside ally and last hope for rescue, leaving Wendy and Danny completely alone against him.\",\n    \"scene\": 204\n  },\n  \"climax\": {\n    \"reason\": \"Jack is found frozen to death in the hedge maze after the endless chase, providing the final resolution and the film's iconic closing image.\",\n    \"scene\": 229\n  }\n}",
+  "scenes": [
+    6,
+    50,
+    144,
+    204,
+    229
+  ],
+  "reasons": [
+    "Jack Torrance is offered and accepts the position of winter caretaker at the Overlook Hotel, with Ullman explaining the job's isolation and the tragic history of the Gradys, setting the entire story in motion.",
+    "The weather forecast reveals a massive snowstorm is imminent, which will cut off all phone lines and roads, transforming the family's temporary winter stay into a situation of indefinite isolation and trapping them with Jack's growing instability.",
+    "Jack physically attacks Wendy with a baseball bat during their confrontation, chasing her up the stairs and fully committing to violence against his family rather than resolving their conflict through words.",
+    "Jack kills Dick Halloran with his axe in the lobby, eliminating the family's only outside ally and last hope for rescue, leaving Wendy and Danny completely alone against him.",
+    "Jack is found frozen to death in the hedge maze after the endless chase, providing the final resolution and the film's iconic closing image."
+  ]
+}

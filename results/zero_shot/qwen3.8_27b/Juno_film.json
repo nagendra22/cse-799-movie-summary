@@ -1,0 +1,24 @@
+{
+  "movie": "Juno (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 115,
+  "num_ctx": 131072,
+  "prompt_tokens": 19999,
+  "output_tokens": 2989,
+  "wall_seconds": 175.2,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Juno confirms the positive pregnancy test at the drugstore, the inciting event that sets the entire story in motion after her character and suburban world have been established.\",\n    \"scene\": 6\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Juno tells Leah she is staying pregnant and wants to give the baby to someone, defining the main goal of finding adoptive parents and shifting the story from crisis to active pursuit.\",\n    \"scene\": 32\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Juno sits her parents down, reveals the pregnancy and the adoption plan with the Lorings, and the family collectively commits to seeing it through, making the decision irreversible.\",\n    \"scene\": 36\n  },\n  \"major_setback\": {\n    \"reason\": \"Vanessa confronts Mark and Juno, revealing that Mark has cold feet about the adoption and the Lorings' marriage is collapsing, threatening to unravel the entire plan.\",\n    \"scene\": 87\n  },\n  \"climax\": {\n    \"reason\": \"After giving birth, Juno finally breaks down in tears and Bleeker climbs onto the hospital bed to hold her, resolving her emotional journey and confirming she is not alone.\",\n    \"scene\": 109\n  }\n}",
+  "scenes": [
+    6,
+    32,
+    36,
+    87,
+    109
+  ],
+  "reasons": [
+    "Juno confirms the positive pregnancy test at the drugstore, the inciting event that sets the entire story in motion after her character and suburban world have been established.",
+    "Juno tells Leah she is staying pregnant and wants to give the baby to someone, defining the main goal of finding adoptive parents and shifting the story from crisis to active pursuit.",
+    "Juno sits her parents down, reveals the pregnancy and the adoption plan with the Lorings, and the family collectively commits to seeing it through, making the decision irreversible.",
+    "Vanessa confronts Mark and Juno, revealing that Mark has cold feet about the adoption and the Lorings' marriage is collapsing, threatening to unravel the entire plan.",
+    "After giving birth, Juno finally breaks down in tears and Bleeker climbs onto the hospital bed to hold her, resolving her emotional journey and confirming she is not alone."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "Juno (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 115,
+  "num_ctx": 131072,
+  "prompt_tokens": 19613,
+  "output_tokens": 1443,
+  "wall_seconds": 186.9,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Juno confirms she is pregnant after taking multiple pregnancy tests.\", \"scene\": 6}, \"change_of_plans\": {\"reason\": \"Juno decides she cannot go through with the abortion and chooses to give the baby up for adoption instead.\", \"scene\": 32}, \"point_of_no_return\": {\"reason\": \"Juno meets with Mark and Vanessa Loring and agrees to the terms of a closed adoption.\", \"scene\": 41}, \"major_setback\": {\"reason\": \"Mark reveals to Juno that he is unhappy in his marriage and intends to leave Vanessa, threatening the stability of the adoption.\", \"scene\": 86}, \"climax\": {\"reason\": \"Vanessa receives the newborn baby, fulfilling the adoption agreement and resolving the main conflict.\", \"scene\": 108}}",
+  "scenes": [
+    6,
+    32,
+    41,
+    86,
+    108
+  ],
+  "reasons": [
+    "Juno confirms she is pregnant after taking multiple pregnancy tests.",
+    "Juno decides she cannot go through with the abortion and chooses to give the baby up for adoption instead.",
+    "Juno meets with Mark and Vanessa Loring and agrees to the terms of a closed adoption.",
+    "Mark reveals to Juno that he is unhappy in his marriage and intends to leave Vanessa, threatening the stability of the adoption.",
+    "Vanessa receives the newborn baby, fulfilling the adoption agreement and resolving the main conflict."
+  ]
+}

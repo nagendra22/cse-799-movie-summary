@@ -10,7 +10,8 @@ to the films in the REELMO emotion dataset.
 
 ## Status
 
-Data loading, scoring and position baselines are in place. Model experiments are in progress.
+Data loading, scoring, position baselines and a zero-shot LLM baseline (three local models)
+are in place. Trained models and the REELMO application are still to come.
 
 ## Data
 
@@ -35,18 +36,24 @@ Then follow the printed instructions for the feature archive.
 
 ## Usage
 
-Run from the repo root. Requires Python 3 with NumPy, and Matplotlib for the figure.
+Run from the repo root. Requires Python 3 with NumPy, and Matplotlib for the figures. The
+zero-shot run also needs [Ollama](https://ollama.com) serving the model locally, with a
+context window of at least 131072 tokens.
 
 ```bash
 PYTHONPATH=src python3 -m unittest discover tests   # scorer tests
 PYTHONPATH=src python3 -m tp.baselines              # position baselines
-PYTHONPATH=src python3 -m tp.report                 # tables and figure
+PYTHONPATH=src python3 -m tp.zero_shot --model gemma4:31b                # all 38 test movies
+PYTHONPATH=src python3 -m tp.zero_shot --model gemma4:31b --score-only   # rescore saved results
+PYTHONPATH=src python3 -m tp.report                 # results tables and gold position figure
+PYTHONPATH=src python3 -m tp.analysis               # breakdowns of the zero-shot results
 ```
 
 ## Layout
 
 ```
-src/tp/      loader (data.py), scorer (metrics.py), baselines, report builder
+src/tp/      loader (data.py), scorer (metrics.py), baselines, zero-shot runner,
+             report builder, analysis
 tests/       scorer tests
 results/     scores, tables and figures
 scripts/     data download
@@ -72,19 +79,42 @@ point, scored against the gold scene labels of the 38 test movies:
 - **Distance (D):** closest gap between predicted and gold scenes, as a share of the
   movie's scene count, averaged over turning points. Lower is better.
 
-## Baselines
+## Results
 
-Position-only baselines, which never read the screenplay, against the paper's numbers:
+38 test movies. Brackets are 95% bootstrap intervals from resampling movies.
 
 | Method | TA | PA | D |
 |---|---|---|---|
 | Random scenes | 2.08 | 2.96 | 35.39 |
 | Theory position | 6.47 | 8.42 | 9.95 |
 | Mean gold position (leave-one-out) | 10.59 | 16.32 | 7.16 |
+| gemma4:31b, zero-shot | 25.29 [18.58, 32.08] | 34.74 [27.37, 42.11] | 9.00 [7.33, 10.87] |
+| qwen3.8:27b, zero-shot | 21.47 [16.43, 26.97] | 30.53 [24.74, 35.79] | 8.72 [7.31, 10.21] |
+| gpt-oss:120b, zero-shot | 11.18 [7.57, 14.75] | 15.26 [11.05, 19.47] | 22.29 [19.79, 24.89] |
 | GraphTP (paper) | 6.76 | 10.00 | 9.62 |
 | GraphTP + audiovisual (paper) | 9.12 | 12.63 | 9.77 |
 
-The leave-one-out row takes its positions from the other test movies' gold labels, so it
-is an optimistic reference, not a fair competitor. The full table is in
-`results/tables/`, and `results/figures/gold_positions.png` shows where the gold turning
-points fall.
+**Position baselines** never read the screenplay. The leave-one-out row takes its positions
+from the other test movies' gold labels, so it is an optimistic reference, not a fair
+competitor.
+
+**Zero-shot** gives a local LLM the whole screenplay as numbered scenes, without the title,
+and asks for one scene per turning point; that scene and its two neighbours are scored.
+Nothing is trained and the prompt was not tuned. The screenplay text is the preprocessed
+version from the feature archive (lowercased, no punctuation or scene headings).
+
+What the breakdowns in `results/tables/analysis.md` show:
+
+- Gemma and Qwen find more gold scenes than position guessing on the same movies
+  (TA +14.71 [+8.77, +20.95] and +10.88 [+5.46, +16.76]); the two do not differ reliably
+  from each other. gpt-oss does not beat position guessing.
+- On distance, no model beats position guessing. All three pick too early in the film,
+  most of all for Point of No Return (`results/figures/position_error.png`).
+- Climax is hit most often (about two thirds of movies for Gemma and Qwen) and Point of No
+  Return least (13% and 5%).
+
+Not yet checked: how much the models rely on having seen these films or their plot
+summaries in training.
+
+The full table, with the paper's other rows, is in `results/tables/`.
+`results/figures/gold_positions.png` shows where the gold turning points fall.

@@ -1,0 +1,24 @@
+{
+  "movie": "Total Recall (1990 film)",
+  "model": "gemma4:31b",
+  "n_scenes": 163,
+  "num_ctx": 131072,
+  "prompt_tokens": 25901,
+  "output_tokens": 1999,
+  "wall_seconds": 212.2,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Quaid discovers Rekall, a company that offers implanted memories as a way to escape his mundane life.\", \"scene\": 8}, \"change_of_plans\": {\"reason\": \"The memory implant procedure fails, triggering Quaid's real memories and turning him into a target for the agency.\", \"scene\": 16}, \"point_of_no_return\": {\"reason\": \"After watching the messages from his alter ego Hauser, Quaid commits to traveling to Mars to confront Cohaagen.\", \"scene\": 53}, \"major_setback\": {\"reason\": \"Cohaagen reveals that Quaid was actually a plant and that his entire journey was a manipulation to lead him to Kuato.\", \"scene\": 113}, \"climax\": {\"reason\": \"Quaid activates the alien reactor, creating a breathable atmosphere on Mars and defeating Cohaagen.\", \"scene\": 137}}",
+  "scenes": [
+    8,
+    16,
+    53,
+    113,
+    137
+  ],
+  "reasons": [
+    "Quaid discovers Rekall, a company that offers implanted memories as a way to escape his mundane life.",
+    "The memory implant procedure fails, triggering Quaid's real memories and turning him into a target for the agency.",
+    "After watching the messages from his alter ego Hauser, Quaid commits to traveling to Mars to confront Cohaagen.",
+    "Cohaagen reveals that Quaid was actually a plant and that his entire journey was a manipulation to lead him to Kuato.",
+    "Quaid activates the alien reactor, creating a breathable atmosphere on Mars and defeating Cohaagen."
+  ]
+}

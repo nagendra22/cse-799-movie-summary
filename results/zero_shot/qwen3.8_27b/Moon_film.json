@@ -1,0 +1,24 @@
+{
+  "movie": "Moon (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 145,
+  "num_ctx": 131072,
+  "prompt_tokens": 22687,
+  "output_tokens": 4449,
+  "wall_seconds": 241.7,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Sam sees a mysterious girl standing in the doorway of the base, the first disruption of his isolated routine that introduces the possibility that something is deeply wrong on the moon.\",\n    \"scene\": 25\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Sam discovers an unconscious man in the crashed rover who is himself, forcing the story's goal to shift from simply completing his contract to uncovering the truth and surviving.\",\n    \"scene\": 69\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The two Sams descend into the hidden chamber and discover rows of identical clones in cryo-pods, fully committing them to the goal of escaping before the rescue unit arrives and kills them.\",\n    \"scene\": 104\n  },\n  \"major_setback\": {\n    \"reason\": \"Sam 1 contacts Earth and learns that Tess is dead and the girl on the screen is his daughter Eve, now fifteen, shattering the emotional foundation of everything he believed about his life.\",\n    \"scene\": 106\n  },\n  \"climax\": {\n    \"reason\": \"Sam 1, having chosen to stay behind as the 'body' in the crashed rover, dies as the sun rises on the far side of the moon, the final and most devastating resolution of the story.\",\n    \"scene\": 130\n  }\n}",
+  "scenes": [
+    25,
+    69,
+    104,
+    106,
+    130
+  ],
+  "reasons": [
+    "Sam sees a mysterious girl standing in the doorway of the base, the first disruption of his isolated routine that introduces the possibility that something is deeply wrong on the moon.",
+    "Sam discovers an unconscious man in the crashed rover who is himself, forcing the story's goal to shift from simply completing his contract to uncovering the truth and surviving.",
+    "The two Sams descend into the hidden chamber and discover rows of identical clones in cryo-pods, fully committing them to the goal of escaping before the rescue unit arrives and kills them.",
+    "Sam 1 contacts Earth and learns that Tess is dead and the girl on the screen is his daughter Eve, now fifteen, shattering the emotional foundation of everything he believed about his life.",
+    "Sam 1, having chosen to stay behind as the 'body' in the crashed rover, dies as the sun rises on the far side of the moon, the final and most devastating resolution of the story."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "Marley & Me (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 218,
+  "num_ctx": 131072,
+  "prompt_tokens": 26517,
+  "output_tokens": 1104,
+  "wall_seconds": 67.4,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"John\u2019s embarrassing first encounter with Jenny on the quad (the \u201cdumbass\u201d forehead moment) introduces the two protagonists and sparks the central love story.\",\n    \"scene\": 1\n  },\n  \"change_of_plans\": {\n    \"reason\": \"John\u2019s interview and acceptance of the job at the post solidifies his professional goal, shifting the narrative from casual romance to a concrete career pursuit.\",\n    \"scene\": 11\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The couple decides to bring home the puppy (Marley) and officially adopts him, committing them to a new family responsibility that drives the rest of the plot.\",\n    \"scene\": 17\n  },\n  \"major_setback\": {\n    \"reason\": \"The doctor tells Jenny there is no heartbeat \u2013 a miscarriage that shatters their hopes of expanding the family and plunges the characters into deep emotional crisis.\",\n    \"scene\": 75\n  },\n  \"climax\": {\n    \"reason\": \"Marley\u2019s final moments and death (the closing scene where his eyes close and the family says goodbye) serve as the story\u2019s ultimate emotional resolution and the biggest spoiler.\",\n    \"scene\": 216\n  }\n}",
+  "scenes": [
+    1,
+    11,
+    17,
+    75,
+    216
+  ],
+  "reasons": [
+    "John\u2019s embarrassing first encounter with Jenny on the quad (the \u201cdumbass\u201d forehead moment) introduces the two protagonists and sparks the central love story.",
+    "John\u2019s interview and acceptance of the job at the post solidifies his professional goal, shifting the narrative from casual romance to a concrete career pursuit.",
+    "The couple decides to bring home the puppy (Marley) and officially adopts him, committing them to a new family responsibility that drives the rest of the plot.",
+    "The doctor tells Jenny there is no heartbeat \u2013 a miscarriage that shatters their hopes of expanding the family and plunges the characters into deep emotional crisis.",
+    "Marley\u2019s final moments and death (the closing scene where his eyes close and the family says goodbye) serve as the story\u2019s ultimate emotional resolution and the biggest spoiler."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "The Tourist (2010 film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 134,
+  "num_ctx": 131072,
+  "prompt_tokens": 21714,
+  "output_tokens": 3777,
+  "wall_seconds": 206.2,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Cara selects Frank on the train platform as her fake husband, the event that sets the central deception and the story's main dynamic in motion after her mission from Alexander has been established.\",\n    \"scene\": 3\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Russian hitmen break into Frank's hotel room to kill him, shattering his tourist honeymoon and forcing him into a life of danger that dramatically escalates the action.\",\n    \"scene\": 39\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Frank physically transforms into Alexander Pearce\u2014putting on the tailored suit, doing push-ups to fit it\u2014fully committing to the deception with no way back to his ordinary life.\",\n    \"scene\": 87\n  },\n  \"major_setback\": {\n    \"reason\": \"Demidov appears in the villa instead of Alexander and brutally beats Cara, the entire plan collapses, and both characters are on the verge of being killed.\",\n    \"scene\": 123\n  },\n  \"climax\": {\n    \"reason\": \"Frank shoots Demidov through the shattered window to protect Cara in the final explosive gunfight, resolving the central conflict and revealing his true capability.\",\n    \"scene\": 129\n  }\n}",
+  "scenes": [
+    3,
+    39,
+    87,
+    123,
+    129
+  ],
+  "reasons": [
+    "Cara selects Frank on the train platform as her fake husband, the event that sets the central deception and the story's main dynamic in motion after her mission from Alexander has been established.",
+    "Russian hitmen break into Frank's hotel room to kill him, shattering his tourist honeymoon and forcing him into a life of danger that dramatically escalates the action.",
+    "Frank physically transforms into Alexander Pearce\u2014putting on the tailored suit, doing push-ups to fit it\u2014fully committing to the deception with no way back to his ordinary life.",
+    "Demidov appears in the villa instead of Alexander and brutally beats Cara, the entire plan collapses, and both characters are on the verge of being killed.",
+    "Frank shoots Demidov through the shattered window to protect Cara in the final explosive gunfight, resolving the central conflict and revealing his true capability."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "Die Hard",
+  "model": "gpt-oss:120b",
+  "n_scenes": 118,
+  "num_ctx": 131072,
+  "prompt_tokens": 29640,
+  "output_tokens": 3851,
+  "wall_seconds": 173.9,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The guard in the lobby is suddenly shot dead by a silenced pistol, marking the first violent act that launches the terrorist takeover and thrusts McClane into the central conflict.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"McClane spots the armed terrorists, grabs his shoulder\u2011harness and weapon, and decides he must stop them and rescue the hostages \u2013 defining his new goal.\",\n    \"scene\": 24\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Cornered in the service shaft, McClane lowers himself into the narrow air\u2011duct and commits to a perilous crawl, a move from which there is no retreat.\",\n    \"scene\": 117\n  },\n  \"major_setback\": {\n    \"reason\": \"The building\u2019s power is deliberately cut, plunging the floors into darkness, disabling elevators and communications, and giving the terrorists a decisive tactical advantage.\",\n    \"scene\": 95\n  },\n  \"climax\": {\n    \"reason\": \"On the roof, McClane battles Hans Gruber, releases the watch\u2011band, kills Hans and saves Holly, delivering the story\u2019s final, decisive showdown.\",\n    \"scene\": 116\n  }\n}",
+  "scenes": [
+    12,
+    24,
+    117,
+    95,
+    116
+  ],
+  "reasons": [
+    "The guard in the lobby is suddenly shot dead by a silenced pistol, marking the first violent act that launches the terrorist takeover and thrusts McClane into the central conflict.",
+    "McClane spots the armed terrorists, grabs his shoulder\u2011harness and weapon, and decides he must stop them and rescue the hostages \u2013 defining his new goal.",
+    "Cornered in the service shaft, McClane lowers himself into the narrow air\u2011duct and commits to a perilous crawl, a move from which there is no retreat.",
+    "The building\u2019s power is deliberately cut, plunging the floors into darkness, disabling elevators and communications, and giving the terrorists a decisive tactical advantage.",
+    "On the roof, McClane battles Hans Gruber, releases the watch\u2011band, kills Hans and saves Holly, delivering the story\u2019s final, decisive showdown."
+  ]
+}

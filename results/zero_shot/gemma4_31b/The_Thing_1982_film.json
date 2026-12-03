@@ -1,0 +1,24 @@
+{
+  "movie": "The Thing (1982 film)",
+  "model": "gemma4:31b",
+  "n_scenes": 177,
+  "num_ctx": 131072,
+  "prompt_tokens": 25249,
+  "output_tokens": 2005,
+  "wall_seconds": 207.6,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Dr. Copper suggests visiting the Norwegian camp to investigate the cause of the intruder's madness.\", \"scene\": 13}, \"change_of_plans\": {\"reason\": \"Blair explains that the organism can perfectly imitate and absorb any life form, shifting the goal to survival and identification.\", \"scene\": 81}, \"point_of_no_return\": {\"reason\": \"The discovery that the blood plasma has been sabotaged confirms the creature is among them and actively fighting back.\", \"scene\": 103}, \"major_setback\": {\"reason\": \"The creature destroys the final defensive position and kills Garry, leaving the remaining survivors fragmented and desperate.\", \"scene\": 168}, \"climax\": {\"reason\": \"Macready uses a massive explosion of hydrogen tanks and dynamite to destroy the creature.\", \"scene\": 173}}",
+  "scenes": [
+    13,
+    81,
+    103,
+    168,
+    173
+  ],
+  "reasons": [
+    "Dr. Copper suggests visiting the Norwegian camp to investigate the cause of the intruder's madness.",
+    "Blair explains that the organism can perfectly imitate and absorb any life form, shifting the goal to survival and identification.",
+    "The discovery that the blood plasma has been sabotaged confirms the creature is among them and actively fighting back.",
+    "The creature destroys the final defensive position and kills Garry, leaving the remaining survivors fragmented and desperate.",
+    "Macready uses a massive explosion of hydrogen tanks and dynamite to destroy the creature."
+  ]
+}

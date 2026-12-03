@@ -1,0 +1,24 @@
+{
+  "movie": "2012 (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 254,
+  "num_ctx": 131072,
+  "prompt_tokens": 29197,
+  "output_tokens": 3799,
+  "wall_seconds": 140.6,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Jackson Curtis is introduced in his shabby apartment where his novel 'Farewell Atlantis' is revealed on the book covers and a tremor rocks the building, connecting him to the apocalyptic threat already established in the world.\",\n    \"scene\": 14\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jackson sees a crack shoot across the airport tarmac, realizes Charlie Frost was right about the apocalypse, and frantically seeks a plane, shifting his goal from chauffeuring to saving his family and reaching the ships.\",\n    \"scene\": 45\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The Cessna barely lifts off as the ground beneath them gives way and all of Los Angeles crumbles behind them, making it impossible to return and fully committing the family to the journey to China.\",\n    \"scene\": 53\n  },\n  \"major_setback\": {\n    \"reason\": \"The tidal wave rips the American ship from its anchorage as the launch towers collapse like dominoes, sending the vessel drifting rudderless and capsize into the raging waters, destroying their only safe haven.\",\n    \"scene\": 213\n  },\n  \"climax\": {\n    \"reason\": \"The giant ship scrapes past the north face of Mount Everest with an inch to spare and everyone on the bridge erupts in cheers, marking the survival of the most dangerous moment and the resolution of the central conflict.\",\n    \"scene\": 242\n  }\n}",
+  "scenes": [
+    14,
+    45,
+    53,
+    213,
+    242
+  ],
+  "reasons": [
+    "Jackson Curtis is introduced in his shabby apartment where his novel 'Farewell Atlantis' is revealed on the book covers and a tremor rocks the building, connecting him to the apocalyptic threat already established in the world.",
+    "Jackson sees a crack shoot across the airport tarmac, realizes Charlie Frost was right about the apocalypse, and frantically seeks a plane, shifting his goal from chauffeuring to saving his family and reaching the ships.",
+    "The Cessna barely lifts off as the ground beneath them gives way and all of Los Angeles crumbles behind them, making it impossible to return and fully committing the family to the journey to China.",
+    "The tidal wave rips the American ship from its anchorage as the launch towers collapse like dominoes, sending the vessel drifting rudderless and capsize into the raging waters, destroying their only safe haven.",
+    "The giant ship scrapes past the north face of Mount Everest with an inch to spare and everyone on the bridge erupts in cheers, marking the survival of the most dangerous moment and the resolution of the central conflict."
+  ]
+}

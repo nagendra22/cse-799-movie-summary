@@ -1,0 +1,24 @@
+{
+  "movie": "The Tourist (2010 film)",
+  "model": "gemma4:31b",
+  "n_scenes": 134,
+  "num_ctx": 131072,
+  "prompt_tokens": 21260,
+  "output_tokens": 1892,
+  "wall_seconds": 188.3,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Cara receives a letter from Alexander with instructions to take the Orient Express and select a companion, initiating the plot.\", \"scene\": 2}, \"change_of_plans\": {\"reason\": \"The story shifts from a mysterious romance to a life-or-death struggle when Russian hitmen attack Frank in his hotel room.\", \"scene\": 39}, \"point_of_no_return\": {\"reason\": \"Frank fully commits to the dangerous game by shaving and dressing as Alexander Pearce to confront his enemies.\", \"scene\": 87}, \"major_setback\": {\"reason\": \"The situation reaches a crisis point when Demidov captures and tortures Cara at the villa while the authorities are unable to intervene.\", \"scene\": 123}, \"climax\": {\"reason\": \"The final twist is revealed as Frank is exposed to be Alexander Pearce himself, having orchestrated the entire plot to reunite with Cara.\", \"scene\": 133}}",
+  "scenes": [
+    2,
+    39,
+    87,
+    123,
+    133
+  ],
+  "reasons": [
+    "Cara receives a letter from Alexander with instructions to take the Orient Express and select a companion, initiating the plot.",
+    "The story shifts from a mysterious romance to a life-or-death struggle when Russian hitmen attack Frank in his hotel room.",
+    "Frank fully commits to the dangerous game by shaving and dressing as Alexander Pearce to confront his enemies.",
+    "The situation reaches a crisis point when Demidov captures and tortures Cara at the villa while the authorities are unable to intervene.",
+    "The final twist is revealed as Frank is exposed to be Alexander Pearce himself, having orchestrated the entire plot to reunite with Cara."
+  ]
+}

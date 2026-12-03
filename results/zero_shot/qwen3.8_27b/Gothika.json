@@ -1,0 +1,24 @@
+{
+  "movie": "Gothika",
+  "model": "qwen3.8:27b",
+  "n_scenes": 158,
+  "num_ctx": 131072,
+  "prompt_tokens": 28627,
+  "output_tokens": 7508,
+  "wall_seconds": 357.8,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Miranda encounters a naked, beaten teenage girl on the road, a supernatural event that triggers her seizure and sets the entire story in motion.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Pete tells Miranda that her husband Douglas is dead and that she killed him, defining the central goal of uncovering the truth and proving her innocence.\",\n    \"scene\": 26\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Miranda fully commits to her theory that she is not insane, that her husband was a serial killer, and that Rachel's ghost is guiding her, demanding Pete believe her and join her cause.\",\n    \"scene\": 112\n  },\n  \"major_setback\": {\n    \"reason\": \"The storm causes a power outage and mass breakout, and Miranda is caught, cuffed, and about to be taken to court, seemingly dooming her to conviction.\",\n    \"scene\": 137\n  },\n  \"climax\": {\n    \"reason\": \"Miranda shoots and kills Sheriff Ryan in the station, exposing him as the true serial killer and resolving the central conflict of the story.\",\n    \"scene\": 148\n  }\n}",
+  "scenes": [
+    12,
+    26,
+    112,
+    137,
+    148
+  ],
+  "reasons": [
+    "Miranda encounters a naked, beaten teenage girl on the road, a supernatural event that triggers her seizure and sets the entire story in motion.",
+    "Pete tells Miranda that her husband Douglas is dead and that she killed him, defining the central goal of uncovering the truth and proving her innocence.",
+    "Miranda fully commits to her theory that she is not insane, that her husband was a serial killer, and that Rachel's ghost is guiding her, demanding Pete believe her and join her cause.",
+    "The storm causes a power outage and mass breakout, and Miranda is caught, cuffed, and about to be taken to court, seemingly dooming her to conviction.",
+    "Miranda shoots and kills Sheriff Ryan in the station, exposing him as the true serial killer and resolving the central conflict of the story."
+  ]
+}

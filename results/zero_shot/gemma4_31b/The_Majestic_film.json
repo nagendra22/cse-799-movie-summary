@@ -1,0 +1,24 @@
+{
+  "movie": "The Majestic (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 127,
+  "num_ctx": 131072,
+  "prompt_tokens": 30510,
+  "output_tokens": 1907,
+  "wall_seconds": 229.0,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Pete is informed by his agent that he has been blacklisted, which destroys his career and triggers his downward spiral.\", \"scene\": 5}, \"change_of_plans\": {\"reason\": \"Harry describes the magic of the Bijou and expresses the desire to reopen it, establishing the new goal for Pete in his assumed identity as Luke.\", \"scene\": 39}, \"point_of_no_return\": {\"reason\": \"Pete fully commits to his new life and the town by publicly asking the city council and the citizens of Lawson to help him restore the theater.\", \"scene\": 66}, \"major_setback\": {\"reason\": \"The townspeople discover that Pete is an impostor and not the real Luke Trumbo, leading them to reject him in a wave of disillusionment.\", \"scene\": 98}, \"climax\": {\"reason\": \"Pete defies the HUAC committee by invoking the First Amendment and ripping up the prepared statement of names, reclaiming his integrity.\", \"scene\": 120}}",
+  "scenes": [
+    5,
+    39,
+    66,
+    98,
+    120
+  ],
+  "reasons": [
+    "Pete is informed by his agent that he has been blacklisted, which destroys his career and triggers his downward spiral.",
+    "Harry describes the magic of the Bijou and expresses the desire to reopen it, establishing the new goal for Pete in his assumed identity as Luke.",
+    "Pete fully commits to his new life and the town by publicly asking the city council and the citizens of Lawson to help him restore the theater.",
+    "The townspeople discover that Pete is an impostor and not the real Luke Trumbo, leading them to reject him in a wave of disillusionment.",
+    "Pete defies the HUAC committee by invoking the First Amendment and ripping up the prepared statement of names, reclaiming his integrity."
+  ]
+}

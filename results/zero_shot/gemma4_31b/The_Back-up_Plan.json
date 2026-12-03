@@ -1,0 +1,24 @@
+{
+  "movie": "The Back-up Plan",
+  "model": "gemma4:31b",
+  "n_scenes": 132,
+  "num_ctx": 131072,
+  "prompt_tokens": 22029,
+  "output_tokens": 2259,
+  "wall_seconds": 203.1,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Zoe meets Stan in a taxi, introducing a romantic complication to her plan for single motherhood.\", \"scene\": 9}, \"change_of_plans\": {\"reason\": \"Zoe discovers she is actually pregnant, shifting the plot from trying to conceive to managing an unexpected pregnancy.\", \"scene\": 30}, \"point_of_no_return\": {\"reason\": \"Zoe confesses her pregnancy to Stan, making it impossible to maintain their relationship as it was.\", \"scene\": 67}, \"major_setback\": {\"reason\": \"A misunderstanding at the farmer's market leads Zoe and Stan to break up.\", \"scene\": 107}, \"climax\": {\"reason\": \"Zoe finds Stan in the market and they reconcile their love just before she gives birth.\", \"scene\": 127}}",
+  "scenes": [
+    9,
+    30,
+    67,
+    107,
+    127
+  ],
+  "reasons": [
+    "Zoe meets Stan in a taxi, introducing a romantic complication to her plan for single motherhood.",
+    "Zoe discovers she is actually pregnant, shifting the plot from trying to conceive to managing an unexpected pregnancy.",
+    "Zoe confesses her pregnancy to Stan, making it impossible to maintain their relationship as it was.",
+    "A misunderstanding at the farmer's market leads Zoe and Stan to break up.",
+    "Zoe finds Stan in the market and they reconcile their love just before she gives birth."
+  ]
+}

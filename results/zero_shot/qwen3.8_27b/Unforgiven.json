@@ -1,0 +1,24 @@
+{
+  "movie": "Unforgiven",
+  "model": "qwen3.8:27b",
+  "n_scenes": 106,
+  "num_ctx": 131072,
+  "prompt_tokens": 29966,
+  "output_tokens": 2707,
+  "wall_seconds": 193.3,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The Schofield Kid arrives at Munny's farm and offers him a partnership to kill two cowboys in Nebraska for a $1,000 reward, presenting the central opportunity that sets the story in motion.\",\n    \"scene\": 7\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Munny accepts Ned Logan's company and commits to a two-week timeline to travel to Nebraska and kill the two cowboys, formally defining the story's main goal and setting the action in motion.\",\n    \"scene\": 20\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Munny fires his last shot from the Spencer rifle at Davey Bunting, killing him and making it impossible for the group to walk away from the act of murder.\",\n    \"scene\": 75\n  },\n  \"major_setback\": {\n    \"reason\": \"The Kid reveals that Ned is dead (beaten to death by Little Bill) and breaks down in hysterics over the trauma of his killings, leaving Munny alone and the team permanently destroyed.\",\n    \"scene\": 96\n  },\n  \"climax\": {\n    \"reason\": \"Munny storms into the bar and in a devastating shootout kills Skinny, Little Bill, Clyde, Andy, and Fatty, resolving the central conflict and the threat posed by the town's lawmen.\",\n    \"scene\": 99\n  }\n}",
+  "scenes": [
+    7,
+    20,
+    75,
+    96,
+    99
+  ],
+  "reasons": [
+    "The Schofield Kid arrives at Munny's farm and offers him a partnership to kill two cowboys in Nebraska for a $1,000 reward, presenting the central opportunity that sets the story in motion.",
+    "Munny accepts Ned Logan's company and commits to a two-week timeline to travel to Nebraska and kill the two cowboys, formally defining the story's main goal and setting the action in motion.",
+    "Munny fires his last shot from the Spencer rifle at Davey Bunting, killing him and making it impossible for the group to walk away from the act of murder.",
+    "The Kid reveals that Ned is dead (beaten to death by Little Bill) and breaks down in hysterics over the trauma of his killings, leaving Munny alone and the team permanently destroyed.",
+    "Munny storms into the bar and in a devastating shootout kills Skinny, Little Bill, Clyde, Andy, and Fatty, resolving the central conflict and the threat posed by the town's lawmen."
+  ]
+}

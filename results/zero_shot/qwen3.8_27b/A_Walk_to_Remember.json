@@ -1,0 +1,24 @@
+{
+  "movie": "A Walk to Remember",
+  "model": "qwen3.8:27b",
+  "n_scenes": 223,
+  "num_ctx": 131072,
+  "prompt_tokens": 22473,
+  "output_tokens": 5506,
+  "wall_seconds": 275.1,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Landon's reckless driving causes a car accident that injures an old man, leading to his expulsion and the chain of events that forces him into sustained contact with Jamie Sullivan.\",\n    \"scene\": 31\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Landon is assigned the role of Starbuck in the Rainmaker play opposite Jamie as Lizzie, defining their shared goal and setting the action of their relationship in motion.\",\n    \"scene\": 58\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Landon formally asks Reverend Sullivan for permission to take Jamie to dinner on New Year's Eve, publicly and irrevocably committing himself to the relationship.\",\n    \"scene\": 119\n  },\n  \"major_setback\": {\n    \"reason\": \"Jamie reveals to Landon that she has been diagnosed with terminal leukemia and is no longer responding to treatment, shattering their future together.\",\n    \"scene\": 152\n  },\n  \"climax\": {\n    \"reason\": \"Landon proposes to Jamie as they witness Haley's Comet through her telescope, and she says yes, resolving their love story in its most poignant and final moment.\",\n    \"scene\": 220\n  }\n}",
+  "scenes": [
+    31,
+    58,
+    119,
+    152,
+    220
+  ],
+  "reasons": [
+    "Landon's reckless driving causes a car accident that injures an old man, leading to his expulsion and the chain of events that forces him into sustained contact with Jamie Sullivan.",
+    "Landon is assigned the role of Starbuck in the Rainmaker play opposite Jamie as Lizzie, defining their shared goal and setting the action of their relationship in motion.",
+    "Landon formally asks Reverend Sullivan for permission to take Jamie to dinner on New Year's Eve, publicly and irrevocably committing himself to the relationship.",
+    "Jamie reveals to Landon that she has been diagnosed with terminal leukemia and is no longer responding to treatment, shattering their future together.",
+    "Landon proposes to Jamie as they witness Haley's Comet through her telescope, and she says yes, resolving their love story in its most poignant and final moment."
+  ]
+}

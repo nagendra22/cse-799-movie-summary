@@ -1,0 +1,24 @@
+{
+  "movie": "The Talented Mr",
+  "model": "gpt-oss:120b",
+  "n_scenes": 128,
+  "num_ctx": 131072,
+  "prompt_tokens": 22916,
+  "output_tokens": 1903,
+  "wall_seconds": 91.7,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Herbert Greenleaf approaches Ripley at the cocktail party and mentions his son Dickie, presenting Ripley with the first chance to become involved.\",\n    \"scene\": 1\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Greenleaf explicitly offers Ripley $1,000 to travel to Italy and persuade Dickie to return home, thereby defining the protagonist\u2019s concrete goal.\",\n    \"scene\": 8\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Ripley boards the Greenleaf limousine and departs for Italy, physically leaving his old life behind and fully committing to the mission.\",\n    \"scene\": 13\n  },\n  \"major_setback\": {\n    \"reason\": \"Ripley discovers that Freddie has been found dead and the police are now investigating, threatening his cover and jeopardizing his plan to bring Dickie back.\",\n    \"scene\": 85\n  },\n  \"climax\": {\n    \"reason\": \"During a violent struggle on the boat, Ripley kills Dickie, delivering the story\u2019s final, decisive resolution and the biggest spoiler.\",\n    \"scene\": 56\n  }\n}",
+  "scenes": [
+    1,
+    8,
+    13,
+    85,
+    56
+  ],
+  "reasons": [
+    "Herbert Greenleaf approaches Ripley at the cocktail party and mentions his son Dickie, presenting Ripley with the first chance to become involved.",
+    "Greenleaf explicitly offers Ripley $1,000 to travel to Italy and persuade Dickie to return home, thereby defining the protagonist\u2019s concrete goal.",
+    "Ripley boards the Greenleaf limousine and departs for Italy, physically leaving his old life behind and fully committing to the mission.",
+    "Ripley discovers that Freddie has been found dead and the police are now investigating, threatening his cover and jeopardizing his plan to bring Dickie back.",
+    "During a violent struggle on the boat, Ripley kills Dickie, delivering the story\u2019s final, decisive resolution and the biggest spoiler."
+  ]
+}

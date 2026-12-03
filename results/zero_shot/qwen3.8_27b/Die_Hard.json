@@ -1,0 +1,24 @@
+{
+  "movie": "Die Hard",
+  "model": "qwen3.8:27b",
+  "n_scenes": 118,
+  "num_ctx": 131072,
+  "prompt_tokens": 31111,
+  "output_tokens": 3361,
+  "wall_seconds": 234.4,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"McClane enters the Nakatomi building and signs in at the security desk, physically placing himself in the location where the story's central conflict will unfold.\",\n    \"scene\": 5\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Hans Gruber formally addresses the gathered hostages, introduces himself, and declares the takeover, defining the new goal of survival and escalating the action for all characters.\",\n    \"scene\": 26\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"McClane kills the terrorist Tony in a brutal hand-to-hand fight, irreversibly committing himself to actively fighting the terrorists rather than merely hiding and seeking help.\",\n    \"scene\": 34\n  },\n  \"major_setback\": {\n    \"reason\": \"The vault's final lock disengages and the door opens, allowing the terrorists to access the bearer bonds and seemingly achieve their primary objective while helicopters approach for their escape.\",\n    \"scene\": 111\n  },\n  \"climax\": {\n    \"reason\": \"In the final confrontation in the vault room, McClane shoots Hans Gruber through the chest, and Hans falls out the window, resolving the central conflict of the story.\",\n    \"scene\": 115\n  }\n}",
+  "scenes": [
+    5,
+    26,
+    34,
+    111,
+    115
+  ],
+  "reasons": [
+    "McClane enters the Nakatomi building and signs in at the security desk, physically placing himself in the location where the story's central conflict will unfold.",
+    "Hans Gruber formally addresses the gathered hostages, introduces himself, and declares the takeover, defining the new goal of survival and escalating the action for all characters.",
+    "McClane kills the terrorist Tony in a brutal hand-to-hand fight, irreversibly committing himself to actively fighting the terrorists rather than merely hiding and seeking help.",
+    "The vault's final lock disengages and the door opens, allowing the terrorists to access the bearer bonds and seemingly achieve their primary objective while helicopters approach for their escape.",
+    "In the final confrontation in the vault room, McClane shoots Hans Gruber through the chest, and Hans falls out the window, resolving the central conflict of the story."
+  ]
+}

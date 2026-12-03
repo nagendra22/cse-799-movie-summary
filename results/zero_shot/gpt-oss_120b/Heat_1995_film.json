@@ -1,0 +1,24 @@
+{
+  "movie": "Heat (1995 film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 245,
+  "num_ctx": 131072,
+  "prompt_tokens": 32280,
+  "output_tokens": 1336,
+  "wall_seconds": 84.8,
+  "raw_content": "{ \"opportunity\": { \"reason\": \"Neil and his crew spot the lumbering armored truck and realize they have a chance to hit a high\u2011value target.\", \"scene\": 15 }, \"change_of_plans\": { \"reason\": \"The team decides to rob the armored truck, dons masks and gear, and sets a concrete plan for the heist.\", \"scene\": 13 }, \"point_of_no_return\": { \"reason\": \"They breach the armored truck, drill into its plating and start shooting the guards, fully committing to the robbery.\", \"scene\": 21 }, \"major_setback\": { \"reason\": \"The police chase erupts; their getaway vehicle is smashed and the escape route collapses, jeopardizing the score.\", \"scene\": 28 }, \"climax\": { \"reason\": \"Neil confronts and kills Waingro in the hotel showdown, ending the central conflict and securing his escape.\", \"scene\": 236 } }",
+  "scenes": [
+    15,
+    13,
+    21,
+    28,
+    236
+  ],
+  "reasons": [
+    "Neil and his crew spot the lumbering armored truck and realize they have a chance to hit a high\u2011value target.",
+    "The team decides to rob the armored truck, dons masks and gear, and sets a concrete plan for the heist.",
+    "They breach the armored truck, drill into its plating and start shooting the guards, fully committing to the robbery.",
+    "The police chase erupts; their getaway vehicle is smashed and the escape route collapses, jeopardizing the score.",
+    "Neil confronts and kills Waingro in the hotel showdown, ending the central conflict and securing his escape."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "The Crying Game",
+  "model": "gemma4:31b",
+  "n_scenes": 103,
+  "num_ctx": 131072,
+  "prompt_tokens": 16343,
+  "output_tokens": 1953,
+  "wall_seconds": 163.9,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Jody asks Fergus to find Dil and deliver a message, creating the catalyst for the rest of the film.\", \"scene\": 22}, \"change_of_plans\": {\"reason\": \"Fergus decides to leave Ireland and travel to London to find Dil, shifting the story's location and objective.\", \"scene\": 33}, \"point_of_no_return\": {\"reason\": \"Jude reappears in London and coerces Fergus into a dangerous mission, trapping him between his past and his new life.\", \"scene\": 64}, \"major_setback\": {\"reason\": \"Dil betrays Fergus's trust by tying him to the bed and holding him hostage.\", \"scene\": 88}, \"climax\": {\"reason\": \"Dil kills Jude in a violent confrontation and Fergus prevents Dil from committing suicide.\", \"scene\": 102}}",
+  "scenes": [
+    22,
+    33,
+    64,
+    88,
+    102
+  ],
+  "reasons": [
+    "Jody asks Fergus to find Dil and deliver a message, creating the catalyst for the rest of the film.",
+    "Fergus decides to leave Ireland and travel to London to find Dil, shifting the story's location and objective.",
+    "Jude reappears in London and coerces Fergus into a dangerous mission, trapping him between his past and his new life.",
+    "Dil betrays Fergus's trust by tying him to the bed and holding him hostage.",
+    "Dil kills Jude in a violent confrontation and Fergus prevents Dil from committing suicide."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "From Russia with Love (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 98,
+  "num_ctx": 131072,
+  "prompt_tokens": 30072,
+  "output_tokens": 3019,
+  "wall_seconds": 221.3,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"M briefs Bond on the Russian cipher clerk Tania Romanova and the Lektor decoding machine, sending him to Istanbul to retrieve it, which sets the entire mission in motion.\",\n    \"scene\": 17\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Bond and Kerim compare Tania's hand-drawn map with the architect's plans of the Russian consulate and finalize the concrete plan to steal the Lektor, marking the point where the action truly escalates.\",\n    \"scene\": 57\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Bond grabs the Lektor from the desk amid the explosion and tear gas, and he and Tania flee the Russian consulate, fully committing to the theft with no possibility of retreat.\",\n    \"scene\": 64\n  },\n  \"major_setback\": {\n    \"reason\": \"Bond discovers Kerim and the Russian agent Benz dead in the train compartment, losing his key ally and plunging the mission into crisis as he suspects Tania of betrayal.\",\n    \"scene\": 75\n  },\n  \"climax\": {\n    \"reason\": \"Kleb appears in Bond's hotel room revealing she works for Spectre, and Tania shoots her, resolving the true conspiracy behind the entire operation.\",\n    \"scene\": 97\n  }\n}",
+  "scenes": [
+    17,
+    57,
+    64,
+    75,
+    97
+  ],
+  "reasons": [
+    "M briefs Bond on the Russian cipher clerk Tania Romanova and the Lektor decoding machine, sending him to Istanbul to retrieve it, which sets the entire mission in motion.",
+    "Bond and Kerim compare Tania's hand-drawn map with the architect's plans of the Russian consulate and finalize the concrete plan to steal the Lektor, marking the point where the action truly escalates.",
+    "Bond grabs the Lektor from the desk amid the explosion and tear gas, and he and Tania flee the Russian consulate, fully committing to the theft with no possibility of retreat.",
+    "Bond discovers Kerim and the Russian agent Benz dead in the train compartment, losing his key ally and plunging the mission into crisis as he suspects Tania of betrayal.",
+    "Kleb appears in Bond's hotel room revealing she works for Spectre, and Tania shoots her, resolving the true conspiracy behind the entire operation."
+  ]
+}

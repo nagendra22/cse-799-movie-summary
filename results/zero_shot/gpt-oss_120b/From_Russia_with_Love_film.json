@@ -1,0 +1,24 @@
+{
+  "movie": "From Russia with Love (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 98,
+  "num_ctx": 131072,
+  "prompt_tokens": 29902,
+  "output_tokens": 1339,
+  "wall_seconds": 80.8,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"M summons Bond and, after a brief exchange with Miss\u202fMoneypenny, assigns him the new mission that launches the plot.\",\n    \"scene\": 16\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Blofeld, Kleb and Kronsteen lay out the scheme to steal the Soviet Lektor decoding machine using a Russian operative, defining the story\u2019s central objective.\",\n    \"scene\": 5\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Bond meets Tania at the Saint\u202fSofia mosque, learns the exact location of the Lektor and commits himself to the dangerous infiltration of the Russian consulate.\",\n    \"scene\": 30\n  },\n  \"major_setback\": {\n    \"reason\": \"Grant betrays Bond on the train, ambushes him and a brutal fight ensues, leaving Bond wounded and the mission in jeopardy.\",\n    \"scene\": 88\n  },\n  \"climax\": {\n    \"reason\": \"The high\u2011speed boat chase culminates with Bond confronting Morzeny\u2019s vessels, the enemy boats exploding and Bond escaping with the Lektor and Tania.\",\n    \"scene\": 95\n  }\n}",
+  "scenes": [
+    16,
+    5,
+    30,
+    88,
+    95
+  ],
+  "reasons": [
+    "M summons Bond and, after a brief exchange with Miss\u202fMoneypenny, assigns him the new mission that launches the plot.",
+    "Blofeld, Kleb and Kronsteen lay out the scheme to steal the Soviet Lektor decoding machine using a Russian operative, defining the story\u2019s central objective.",
+    "Bond meets Tania at the Saint\u202fSofia mosque, learns the exact location of the Lektor and commits himself to the dangerous infiltration of the Russian consulate.",
+    "Grant betrays Bond on the train, ambushes him and a brutal fight ensues, leaving Bond wounded and the mission in jeopardy.",
+    "The high\u2011speed boat chase culminates with Bond confronting Morzeny\u2019s vessels, the enemy boats exploding and Bond escaping with the Lektor and Tania."
+  ]
+}

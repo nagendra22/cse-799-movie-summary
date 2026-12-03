@@ -1,0 +1,24 @@
+{
+  "movie": "The Last Temptation of Christ (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 78,
+  "num_ctx": 131072,
+  "prompt_tokens": 23523,
+  "output_tokens": 3876,
+  "wall_seconds": 305.0,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Jesus decides to leave his home in Nazareth to seek God in the desert to stop his suffering.\", \"scene\": 6}, \"change_of_plans\": {\"reason\": \"Jesus begins preaching the message of love to the crowds and gathering his first disciples, shifting from a personal quest to a public mission.\", \"scene\": 24}, \"point_of_no_return\": {\"reason\": \"Jesus fully commits to his destiny by accepting that he must willingly die on the cross to fulfill prophecy.\", \"scene\": 49}, \"major_setback\": {\"reason\": \"Jesus reaches the absolute nadir of his journey as he is nailed to the cross and suffers the agony of crucifixion.\", \"scene\": 63}, \"climax\": {\"reason\": \"As an old man, Jesus realizes the tragedy of his lived human life and begs God to let him be the Messiah and suffer the sacrifice.\", \"scene\": 77}}",
+  "scenes": [
+    6,
+    24,
+    49,
+    63,
+    77
+  ],
+  "reasons": [
+    "Jesus decides to leave his home in Nazareth to seek God in the desert to stop his suffering.",
+    "Jesus begins preaching the message of love to the crowds and gathering his first disciples, shifting from a personal quest to a public mission.",
+    "Jesus fully commits to his destiny by accepting that he must willingly die on the cross to fulfill prophecy.",
+    "Jesus reaches the absolute nadir of his journey as he is nailed to the cross and suffers the agony of crucifixion.",
+    "As an old man, Jesus realizes the tragedy of his lived human life and begs God to let him be the Messiah and suffer the sacrifice."
+  ]
+}

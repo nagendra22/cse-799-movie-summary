@@ -1,0 +1,24 @@
+{
+  "movie": "No Strings Attached (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 118,
+  "num_ctx": 131072,
+  "prompt_tokens": 22097,
+  "output_tokens": 3959,
+  "wall_seconds": 219.8,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Adam and Emma see each other again at a college party in 2001, creating the chance to reconnect after their awkward camp encounter and setting the story in motion.\",\n    \"scene\": 3\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Adam shows up drunk and vomiting at Emma's apartment, and they hook up, shifting their dynamic from a casual reunion to a sexual relationship and defining the central arrangement the story will revolve around.\",\n    \"scene\": 19\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"At the museum, Adam explicitly asks Emma to be his girlfriend and they have a passionate, escalating argument about what a real relationship means, fully committing both of them to the idea of being together.\",\n    \"scene\": 79\n  },\n  \"major_setback\": {\n    \"reason\": \"Emma tells Adam she can't keep doing this and they say goodbye, breaking up and ending their relationship after the museum confrontation.\",\n    \"scene\": 80\n  },\n  \"climax\": {\n    \"reason\": \"Adam shows up at Emma's door after she has been crying while watching Bambi, and they reconcile in the doorway, holding each other and resolving their central conflict.\",\n    \"scene\": 114\n  }\n}",
+  "scenes": [
+    3,
+    19,
+    79,
+    80,
+    114
+  ],
+  "reasons": [
+    "Adam and Emma see each other again at a college party in 2001, creating the chance to reconnect after their awkward camp encounter and setting the story in motion.",
+    "Adam shows up drunk and vomiting at Emma's apartment, and they hook up, shifting their dynamic from a casual reunion to a sexual relationship and defining the central arrangement the story will revolve around.",
+    "At the museum, Adam explicitly asks Emma to be his girlfriend and they have a passionate, escalating argument about what a real relationship means, fully committing both of them to the idea of being together.",
+    "Emma tells Adam she can't keep doing this and they say goodbye, breaking up and ending their relationship after the museum confrontation.",
+    "Adam shows up at Emma's door after she has been crying while watching Bambi, and they reconcile in the doorway, holding each other and resolving their central conflict."
+  ]
+}

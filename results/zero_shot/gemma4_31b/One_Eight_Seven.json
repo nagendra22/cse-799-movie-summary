@@ -1,0 +1,24 @@
+{
+  "movie": "One Eight Seven",
+  "model": "gemma4:31b",
+  "n_scenes": 149,
+  "num_ctx": 131072,
+  "prompt_tokens": 29654,
+  "output_tokens": 2081,
+  "wall_seconds": 234.8,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Trevor's first direct confrontation with Benny Chacon establishes the primary conflict between the teacher and the gang students.\", \"scene\": 34}, \"change_of_plans\": {\"reason\": \"Trevor decides to help Rita with her education, shifting his goal from mere survival to actively trying to save a student from the gang lifestyle.\", \"scene\": 63}, \"point_of_no_return\": {\"reason\": \"The discovery of Ellen's strangled dog pushes Trevor to abandon his professional restraint and commit to a violent vendetta against Cesar.\", \"scene\": 87}, \"major_setback\": {\"reason\": \"Ellen discovers the evidence of Trevor's vigilante violence and leaves him in terror, leaving him emotionally isolated.\", \"scene\": 114}, \"climax\": {\"reason\": \"Trevor and Cesar engage in a fatal game of Russian Roulette, leading to the death of both men.\", \"scene\": 142}}",
+  "scenes": [
+    34,
+    63,
+    87,
+    114,
+    142
+  ],
+  "reasons": [
+    "Trevor's first direct confrontation with Benny Chacon establishes the primary conflict between the teacher and the gang students.",
+    "Trevor decides to help Rita with her education, shifting his goal from mere survival to actively trying to save a student from the gang lifestyle.",
+    "The discovery of Ellen's strangled dog pushes Trevor to abandon his professional restraint and commit to a violent vendetta against Cesar.",
+    "Ellen discovers the evidence of Trevor's vigilante violence and leaves him in terror, leaving him emotionally isolated.",
+    "Trevor and Cesar engage in a fatal game of Russian Roulette, leading to the death of both men."
+  ]
+}

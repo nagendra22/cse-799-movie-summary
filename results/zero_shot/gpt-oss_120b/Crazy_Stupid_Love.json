@@ -1,0 +1,24 @@
+{
+  "movie": "Crazy, Stupid, Love",
+  "model": "gpt-oss:120b",
+  "n_scenes": 86,
+  "num_ctx": 131072,
+  "prompt_tokens": 20708,
+  "output_tokens": 1715,
+  "wall_seconds": 81.9,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Cal finally breaks his silence, admits to an affair and drives off in a rage, crashing the car and thrusting the marriage into open conflict.\",\n    \"scene\": 7\n  },\n  \"change_of_plans\": {\n    \"reason\": \"At work Cal\u2019s boss bluntly tells him that his wife has filed for divorce, turning Cal\u2019s vague marital tension into a concrete goal \u2013 to end the marriage and rebuild his life.\",\n    \"scene\": 14\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Cal loads a U\u2011Haul with his belongings and drives away from the family home, irrevocably committing himself to a new, separate future.\",\n    \"scene\": 19\n  },\n  \"major_setback\": {\n    \"reason\": \"Cal is violently beaten and left soaked in the rain, a physical and emotional low point that shows his attempts at recovery have collapsed.\",\n    \"scene\": 51\n  },\n  \"climax\": {\n    \"reason\": \"During Robbie\u2019s eighth\u2011grade graduation ceremony Cal confronts his son, his ex\u2011wife and the rest of the family, delivering the final emotional resolution of the story.\",\n    \"scene\": 85\n  }\n}",
+  "scenes": [
+    7,
+    14,
+    19,
+    51,
+    85
+  ],
+  "reasons": [
+    "Cal finally breaks his silence, admits to an affair and drives off in a rage, crashing the car and thrusting the marriage into open conflict.",
+    "At work Cal\u2019s boss bluntly tells him that his wife has filed for divorce, turning Cal\u2019s vague marital tension into a concrete goal \u2013 to end the marriage and rebuild his life.",
+    "Cal loads a U\u2011Haul with his belongings and drives away from the family home, irrevocably committing himself to a new, separate future.",
+    "Cal is violently beaten and left soaked in the rain, a physical and emotional low point that shows his attempts at recovery have collapsed.",
+    "During Robbie\u2019s eighth\u2011grade graduation ceremony Cal confronts his son, his ex\u2011wife and the rest of the family, delivering the final emotional resolution of the story."
+  ]
+}

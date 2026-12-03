@@ -1,0 +1,951 @@
+method,movie,turning_point,n_scenes,predicted_scene,gold_scenes,predicted_position,gold_position,signed_gap_scenes,signed_gap_percent,hit
+gemma4:31b,2012 (film),Opportunity,254,32,32,0.1265,0.1265,0,0.0,1
+gemma4:31b,2012 (film),Change of Plans,254,45,48 49 50 51 52 53,0.1779,0.1996,-3,-1.18,0
+gemma4:31b,2012 (film),Point of No Return,254,53,146,0.2095,0.5771,-93,-36.61,0
+gemma4:31b,2012 (film),Major Setback,254,206,203 204 206,0.8142,0.8076,0,0.0,1
+gemma4:31b,2012 (film),Climax,254,237,223 231 241,0.9368,0.9157,-4,-1.57,0
+gemma4:31b,500 Days of Summer,Opportunity,143,22,22,0.1549,0.1549,0,0.0,1
+gemma4:31b,500 Days of Summer,Change of Plans,143,41,46 47 49,0.2887,0.3333,-5,-3.5,0
+gemma4:31b,500 Days of Summer,Point of No Return,143,46,67,0.3239,0.4718,-21,-14.69,0
+gemma4:31b,500 Days of Summer,Major Setback,143,120,126 128,0.8451,0.8944,-6,-4.2,0
+gemma4:31b,500 Days of Summer,Climax,143,142,142,1.0,1.0,0,0.0,1
+gemma4:31b,A Walk to Remember,Opportunity,223,52,53 57,0.2342,0.2477,-1,-0.45,1
+gemma4:31b,A Walk to Remember,Change of Plans,223,88,62 63,0.3964,0.2815,25,11.21,0
+gemma4:31b,A Walk to Remember,Point of No Return,223,131,88 96,0.5901,0.4144,35,15.7,0
+gemma4:31b,A Walk to Remember,Major Setback,223,152,152,0.6847,0.6847,0,0.0,1
+gemma4:31b,A Walk to Remember,Climax,223,222,222,1.0,1.0,0,0.0,1
+gemma4:31b,American Beauty (film),Opportunity,162,28,70 72 73 74,0.1739,0.4488,-42,-25.93,0
+gemma4:31b,American Beauty (film),Change of Plans,162,62,75 83 84,0.3851,0.501,-13,-8.02,0
+gemma4:31b,American Beauty (film),Point of No Return,162,75,107 108,0.4658,0.6677,-32,-19.75,0
+gemma4:31b,American Beauty (film),Major Setback,162,142,134,0.882,0.8323,8,4.94,0
+gemma4:31b,American Beauty (film),Climax,162,145,147,0.9006,0.913,-2,-1.23,0
+gemma4:31b,American Gangster (film),Opportunity,299,37,3 5,0.1242,0.0134,32,10.7,0
+gemma4:31b,American Gangster (film),Change of Plans,299,49,66 67 68,0.1644,0.2248,-17,-5.69,0
+gemma4:31b,American Gangster (film),Point of No Return,299,72,223 225,0.2416,0.7517,-151,-50.5,0
+gemma4:31b,American Gangster (film),Major Setback,299,211,250 254 263 274,0.7081,0.8733,-39,-13.04,0
+gemma4:31b,American Gangster (film),Climax,299,291,293,0.9765,0.9832,-2,-0.67,0
+gemma4:31b,Arbitrage (film),Opportunity,110,16,35 36 37,0.1468,0.3303,-19,-17.27,0
+gemma4:31b,Arbitrage (film),Change of Plans,110,37,57 62,0.3394,0.5459,-20,-18.18,0
+gemma4:31b,Arbitrage (film),Point of No Return,110,38,67 87 88,0.3486,0.7401,-29,-26.36,0
+gemma4:31b,Arbitrage (film),Major Setback,110,82,105,0.7523,0.9633,-23,-20.91,0
+gemma4:31b,Arbitrage (film),Climax,110,107,109,0.9817,1.0,-2,-1.82,0
+gemma4:31b,Black Swan (film),Opportunity,112,7,10,0.0631,0.0901,-3,-2.68,0
+gemma4:31b,Black Swan (film),Change of Plans,112,20,28,0.1802,0.2523,-8,-7.14,0
+gemma4:31b,Black Swan (film),Point of No Return,112,99,73,0.8919,0.6577,26,23.21,0
+gemma4:31b,Black Swan (film),Major Setback,112,105,105,0.9459,0.9459,0,0.0,1
+gemma4:31b,Black Swan (film),Climax,112,111,111,1.0,1.0,0,0.0,1
+gemma4:31b,Collateral Damage (film),Opportunity,191,21,21 23,0.1105,0.1158,0,0.0,1
+gemma4:31b,Collateral Damage (film),Change of Plans,191,36,60 63,0.1895,0.3237,-24,-12.57,0
+gemma4:31b,Collateral Damage (film),Point of No Return,191,45,113,0.2368,0.5947,-68,-35.6,0
+gemma4:31b,Collateral Damage (film),Major Setback,191,166,166,0.8737,0.8737,0,0.0,1
+gemma4:31b,Collateral Damage (film),Climax,191,189,189,0.9947,0.9947,0,0.0,1
+gemma4:31b,"Crazy, Stupid, Love",Opportunity,86,18,0 7,0.2118,0.0412,11,12.79,0
+gemma4:31b,"Crazy, Stupid, Love",Change of Plans,86,24,18,0.2824,0.2118,6,6.98,0
+gemma4:31b,"Crazy, Stupid, Love",Point of No Return,86,41,65,0.4824,0.7647,-24,-27.91,0
+gemma4:31b,"Crazy, Stupid, Love",Major Setback,86,44,80 81,0.5176,0.9471,-36,-41.86,0
+gemma4:31b,"Crazy, Stupid, Love",Climax,86,80,85,0.9412,1.0,-5,-5.81,0
+gemma4:31b,Die Hard,Opportunity,118,6,11 12,0.0513,0.0983,-5,-4.24,0
+gemma4:31b,Die Hard,Change of Plans,118,12,26 28 30,0.1026,0.2393,-14,-11.86,0
+gemma4:31b,Die Hard,Point of No Return,118,34,99 100,0.2906,0.8504,-65,-55.08,0
+gemma4:31b,Die Hard,Major Setback,118,110,114 115,0.9402,0.9786,-4,-3.39,0
+gemma4:31b,Die Hard,Climax,118,115,116 117,0.9829,0.9957,-1,-0.85,1
+gemma4:31b,Easy A,Opportunity,106,9,14 15,0.0857,0.1381,-5,-4.72,0
+gemma4:31b,Easy A,Change of Plans,106,38,38 40 41 42 43 44 43,0.3619,0.3959,0,0.0,1
+gemma4:31b,Easy A,Point of No Return,106,43,90,0.4095,0.8571,-47,-44.34,0
+gemma4:31b,Easy A,Major Setback,106,96,95,0.9143,0.9048,1,0.94,1
+gemma4:31b,Easy A,Climax,106,102,102 103,0.9714,0.9762,0,0.0,1
+gemma4:31b,From Russia with Love (film),Opportunity,98,17,17,0.1753,0.1753,0,0.0,1
+gemma4:31b,From Russia with Love (film),Change of Plans,98,58,53,0.5979,0.5464,5,5.1,0
+gemma4:31b,From Russia with Love (film),Point of No Return,98,64,88,0.6598,0.9072,-24,-24.49,0
+gemma4:31b,From Russia with Love (film),Major Setback,98,88,97,0.9072,1.0,-9,-9.18,0
+gemma4:31b,From Russia with Love (film),Climax,98,97,97,1.0,1.0,0,0.0,1
+gemma4:31b,Gothika,Opportunity,158,13,13,0.0828,0.0828,0,0.0,1
+gemma4:31b,Gothika,Change of Plans,158,26,26,0.1656,0.1656,0,0.0,1
+gemma4:31b,Gothika,Point of No Return,158,86,104 114 121,0.5478,0.7197,-18,-11.39,0
+gemma4:31b,Gothika,Major Setback,158,110,137,0.7006,0.8726,-27,-17.09,0
+gemma4:31b,Gothika,Climax,158,148,150,0.9427,0.9554,-2,-1.27,0
+gemma4:31b,Heat (1995 film),Opportunity,245,17,23,0.0697,0.0943,-6,-2.45,0
+gemma4:31b,Heat (1995 film),Change of Plans,245,49,76 77 78 79 80 81 82 83 84 85,0.2008,0.3299,-27,-11.02,0
+gemma4:31b,Heat (1995 film),Point of No Return,245,143,180 181 182 183,0.5861,0.7439,-37,-15.1,0
+gemma4:31b,Heat (1995 film),Major Setback,245,163,201,0.668,0.8238,-38,-15.51,0
+gemma4:31b,Heat (1995 film),Climax,245,244,243,1.0,0.9959,1,0.41,1
+gemma4:31b,House of 1000 Corpses,Opportunity,128,19,18 19,0.1496,0.1457,0,0.0,1
+gemma4:31b,House of 1000 Corpses,Change of Plans,128,31,63 64 65 66,0.2441,0.5079,-32,-25.0,0
+gemma4:31b,House of 1000 Corpses,Point of No Return,128,45,104 105 111,0.3543,0.8399,-59,-46.09,0
+gemma4:31b,House of 1000 Corpses,Major Setback,128,65,117 121,0.5118,0.937,-52,-40.62,0
+gemma4:31b,House of 1000 Corpses,Climax,128,127,126 127,1.0,0.9961,0,0.0,1
+gemma4:31b,Jane Eyre (2011 film),Opportunity,138,11,56,0.0803,0.4088,-45,-32.61,0
+gemma4:31b,Jane Eyre (2011 film),Change of Plans,138,56,59 60 61,0.4088,0.438,-3,-2.17,0
+gemma4:31b,Jane Eyre (2011 film),Point of No Return,138,93,106,0.6788,0.7737,-13,-9.42,0
+gemma4:31b,Jane Eyre (2011 film),Major Setback,138,106,125,0.7737,0.9124,-19,-13.77,0
+gemma4:31b,Jane Eyre (2011 film),Climax,138,136,136,0.9927,0.9927,0,0.0,1
+gemma4:31b,Juno (film),Opportunity,115,6,3,0.0526,0.0263,3,2.61,0
+gemma4:31b,Juno (film),Change of Plans,115,32,31 32,0.2807,0.2763,0,0.0,1
+gemma4:31b,Juno (film),Point of No Return,115,41,39 40 41,0.3596,0.3509,0,0.0,1
+gemma4:31b,Juno (film),Major Setback,115,86,86 87 89,0.7544,0.7661,0,0.0,1
+gemma4:31b,Juno (film),Climax,115,108,107,0.9474,0.9386,1,0.87,1
+gemma4:31b,Marley & Me (film),Opportunity,218,12,17,0.0553,0.0783,-5,-2.29,0
+gemma4:31b,Marley & Me (film),Change of Plans,218,17,50 58 59,0.0783,0.2565,-33,-15.14,0
+gemma4:31b,Marley & Me (film),Point of No Return,218,69,146,0.318,0.6728,-77,-35.32,0
+gemma4:31b,Marley & Me (film),Major Setback,218,146,203,0.6728,0.9355,-57,-26.15,0
+gemma4:31b,Marley & Me (film),Climax,218,216,205 209 211 216,0.9954,0.9689,0,0.0,1
+gemma4:31b,Moon (film),Opportunity,145,25,44 45,0.1736,0.309,-19,-13.1,0
+gemma4:31b,Moon (film),Change of Plans,145,83,68 69,0.5764,0.4757,14,9.66,0
+gemma4:31b,Moon (film),Point of No Return,145,120,83 84,0.8333,0.5799,36,24.83,0
+gemma4:31b,Moon (film),Major Setback,145,126,94,0.875,0.6528,32,22.07,0
+gemma4:31b,Moon (film),Climax,145,137,143 144,0.9514,0.9965,-6,-4.14,0
+gemma4:31b,No Strings Attached (film),Opportunity,118,19,17,0.1624,0.1453,2,1.69,0
+gemma4:31b,No Strings Attached (film),Change of Plans,118,24,23 24,0.2051,0.2009,0,0.0,1
+gemma4:31b,No Strings Attached (film),Point of No Return,118,100,79 80 81 82,0.8547,0.688,18,15.25,0
+gemma4:31b,No Strings Attached (film),Major Setback,118,80,107,0.6838,0.9145,-27,-22.88,0
+gemma4:31b,No Strings Attached (film),Climax,118,114,114 115,0.9744,0.9786,0,0.0,1
+gemma4:31b,Oblivion (2013 film),Opportunity,166,10,54 56,0.0606,0.3333,-44,-26.51,0
+gemma4:31b,Oblivion (2013 film),Change of Plans,166,50,89 92,0.303,0.5485,-39,-23.49,0
+gemma4:31b,Oblivion (2013 film),Point of No Return,166,92,141,0.5576,0.8545,-49,-29.52,0
+gemma4:31b,Oblivion (2013 film),Major Setback,166,108,143,0.6545,0.8667,-35,-21.08,0
+gemma4:31b,Oblivion (2013 film),Climax,166,161,160 161,0.9758,0.9727,0,0.0,1
+gemma4:31b,One Eight Seven,Opportunity,149,34,30 31,0.2297,0.2061,3,2.01,0
+gemma4:31b,One Eight Seven,Change of Plans,149,63,39,0.4257,0.2635,24,16.11,0
+gemma4:31b,One Eight Seven,Point of No Return,149,87,86 87 88 89,0.5878,0.5912,0,0.0,1
+gemma4:31b,One Eight Seven,Major Setback,149,114,142,0.7703,0.9595,-28,-18.79,0
+gemma4:31b,One Eight Seven,Climax,149,142,142,0.9595,0.9595,0,0.0,1
+gemma4:31b,Panic Room,Opportunity,167,8,17 18 20,0.0482,0.1104,-9,-5.39,0
+gemma4:31b,Panic Room,Change of Plans,167,26,56 58,0.1566,0.3434,-30,-17.96,0
+gemma4:31b,Panic Room,Point of No Return,167,58,135,0.3494,0.8133,-77,-46.11,0
+gemma4:31b,Panic Room,Major Setback,167,139,148,0.8373,0.8916,-9,-5.39,0
+gemma4:31b,Panic Room,Climax,167,165,159 160,0.994,0.9608,5,2.99,0
+gemma4:31b,Sleepy Hollow (film),Opportunity,202,4,17,0.0199,0.0846,-13,-6.44,0
+gemma4:31b,Sleepy Hollow (film),Change of Plans,202,52,65,0.2587,0.3234,-13,-6.44,0
+gemma4:31b,Sleepy Hollow (film),Point of No Return,202,152,105,0.7562,0.5224,47,23.27,0
+gemma4:31b,Sleepy Hollow (film),Major Setback,202,143,164 165 166,0.7114,0.8209,-21,-10.4,0
+gemma4:31b,Sleepy Hollow (film),Climax,202,198,198,0.9851,0.9851,0,0.0,1
+gemma4:31b,Slumdog Millionaire,Opportunity,196,47,32,0.241,0.1641,15,7.65,0
+gemma4:31b,Slumdog Millionaire,Change of Plans,196,87,108,0.4462,0.5538,-21,-10.71,0
+gemma4:31b,Slumdog Millionaire,Point of No Return,196,120,139,0.6154,0.7128,-19,-9.69,0
+gemma4:31b,Slumdog Millionaire,Major Setback,196,149,150 157,0.7641,0.7872,-1,-0.51,1
+gemma4:31b,Slumdog Millionaire,Climax,196,190,188 191,0.9744,0.9718,-1,-0.51,1
+gemma4:31b,Soldier (1998 American film),Opportunity,229,43,35,0.1886,0.1535,8,3.49,0
+gemma4:31b,Soldier (1998 American film),Change of Plans,229,113,51,0.4956,0.2237,62,27.07,0
+gemma4:31b,Soldier (1998 American film),Point of No Return,229,129,109,0.5658,0.4781,20,8.73,0
+gemma4:31b,Soldier (1998 American film),Major Setback,229,210,210,0.9211,0.9211,0,0.0,1
+gemma4:31b,Soldier (1998 American film),Climax,229,211,223,0.9254,0.9781,-12,-5.24,0
+gemma4:31b,The Back-up Plan,Opportunity,132,9,9 10,0.0687,0.0725,0,0.0,1
+gemma4:31b,The Back-up Plan,Change of Plans,132,30,40 41,0.229,0.3092,-10,-7.58,0
+gemma4:31b,The Back-up Plan,Point of No Return,132,67,82,0.5115,0.626,-15,-11.36,0
+gemma4:31b,The Back-up Plan,Major Setback,132,107,106 107 111,0.8168,0.8244,0,0.0,1
+gemma4:31b,The Back-up Plan,Climax,132,127,131,0.9695,1.0,-4,-3.03,0
+gemma4:31b,The Breakfast Club,Opportunity,42,5,5,0.122,0.122,0,0.0,1
+gemma4:31b,The Breakfast Club,Change of Plans,42,20,20,0.4878,0.4878,0,0.0,1
+gemma4:31b,The Breakfast Club,Point of No Return,42,27,31,0.6585,0.7561,-4,-9.52,0
+gemma4:31b,The Breakfast Club,Major Setback,42,31,31,0.7561,0.7561,0,0.0,1
+gemma4:31b,The Breakfast Club,Climax,42,41,34 39,1.0,0.8902,2,4.76,1
+gemma4:31b,The Crying Game,Opportunity,103,22,22 23,0.2157,0.2206,0,0.0,1
+gemma4:31b,The Crying Game,Change of Plans,103,33,34 35 36,0.3235,0.3431,-1,-0.97,1
+gemma4:31b,The Crying Game,Point of No Return,103,64,65 66,0.6275,0.6422,-1,-0.97,1
+gemma4:31b,The Crying Game,Major Setback,103,88,102,0.8627,1.0,-14,-13.59,0
+gemma4:31b,The Crying Game,Climax,103,102,102,1.0,1.0,0,0.0,1
+gemma4:31b,The Last Temptation of Christ (film),Opportunity,78,6,21,0.0779,0.2727,-15,-19.23,0
+gemma4:31b,The Last Temptation of Christ (film),Change of Plans,78,24,49 50,0.3117,0.6429,-25,-32.05,0
+gemma4:31b,The Last Temptation of Christ (film),Point of No Return,78,49,64 65,0.6364,0.8377,-15,-19.23,0
+gemma4:31b,The Last Temptation of Christ (film),Major Setback,78,63,74,0.8182,0.961,-11,-14.1,0
+gemma4:31b,The Last Temptation of Christ (film),Climax,78,77,76 77,1.0,0.9935,0,0.0,1
+gemma4:31b,The Majestic (film),Opportunity,127,5,5,0.0397,0.0397,0,0.0,1
+gemma4:31b,The Majestic (film),Change of Plans,127,39,20,0.3095,0.1587,19,14.96,0
+gemma4:31b,The Majestic (film),Point of No Return,127,66,85 86,0.5238,0.6786,-19,-14.96,0
+gemma4:31b,The Majestic (film),Major Setback,127,98,96 97 98,0.7778,0.7698,0,0.0,1
+gemma4:31b,The Majestic (film),Climax,127,120,122,0.9524,0.9683,-2,-1.57,0
+gemma4:31b,The Shining (film),Opportunity,230,6,6,0.0262,0.0262,0,0.0,1
+gemma4:31b,The Shining (film),Change of Plans,230,67,38,0.2926,0.1659,29,12.61,0
+gemma4:31b,The Shining (film),Point of No Return,230,108,76,0.4716,0.3319,32,13.91,0
+gemma4:31b,The Shining (film),Major Setback,230,159,177 178,0.6943,0.7751,-18,-7.83,0
+gemma4:31b,The Shining (film),Climax,230,229,223 225 227 228 229,1.0,0.9886,0,0.0,1
+gemma4:31b,The Talented Mr,Opportunity,128,8,8,0.063,0.063,0,0.0,1
+gemma4:31b,The Talented Mr,Change of Plans,128,29,56,0.2283,0.4409,-27,-21.09,0
+gemma4:31b,The Talented Mr,Point of No Return,128,56,59,0.4409,0.4646,-3,-2.34,0
+gemma4:31b,The Talented Mr,Major Setback,128,116,125,0.9134,0.9843,-9,-7.03,0
+gemma4:31b,The Talented Mr,Climax,128,121,126,0.9528,0.9921,-5,-3.91,0
+gemma4:31b,The Thing (1982 film),Opportunity,177,13,42,0.0739,0.2386,-29,-16.38,0
+gemma4:31b,The Thing (1982 film),Change of Plans,177,81,81,0.4602,0.4602,0,0.0,1
+gemma4:31b,The Thing (1982 film),Point of No Return,177,103,102 103,0.5852,0.5824,0,0.0,1
+gemma4:31b,The Thing (1982 film),Major Setback,177,168,152,0.9545,0.8636,16,9.04,0
+gemma4:31b,The Thing (1982 film),Climax,177,173,173,0.983,0.983,0,0.0,1
+gemma4:31b,The Tourist (2010 film),Opportunity,134,2,3 5,0.015,0.0301,-1,-0.75,1
+gemma4:31b,The Tourist (2010 film),Change of Plans,134,39,39,0.2932,0.2932,0,0.0,1
+gemma4:31b,The Tourist (2010 film),Point of No Return,134,87,82 83,0.6541,0.6203,4,2.99,0
+gemma4:31b,The Tourist (2010 film),Major Setback,134,123,126,0.9248,0.9474,-3,-2.24,0
+gemma4:31b,The Tourist (2010 film),Climax,134,133,131,1.0,0.985,2,1.49,1
+gemma4:31b,The Wedding Date,Opportunity,134,17,15,0.1278,0.1128,2,1.49,0
+gemma4:31b,The Wedding Date,Change of Plans,134,64,17 41 43,0.4812,0.2531,21,15.67,0
+gemma4:31b,The Wedding Date,Point of No Return,134,80,64 80 82,0.6015,0.5664,0,0.0,1
+gemma4:31b,The Wedding Date,Major Setback,134,100,102 104,0.7519,0.7744,-2,-1.49,0
+gemma4:31b,The Wedding Date,Climax,134,128,128,0.9624,0.9624,0,0.0,1
+gemma4:31b,Total Recall (1990 film),Opportunity,163,8,16,0.0494,0.0988,-8,-4.91,0
+gemma4:31b,Total Recall (1990 film),Change of Plans,163,16,51 53 55,0.0988,0.3272,-35,-21.47,0
+gemma4:31b,Total Recall (1990 film),Point of No Return,163,53,72,0.3272,0.4444,-19,-11.66,0
+gemma4:31b,Total Recall (1990 film),Major Setback,163,113,112,0.6975,0.6914,1,0.61,1
+gemma4:31b,Total Recall (1990 film),Climax,163,137,145 146 147 148 149 150 151 152 153 154,0.8457,0.9228,-8,-4.91,0
+gemma4:31b,Unforgiven,Opportunity,106,7,6 7,0.0667,0.0619,0,0.0,1
+gemma4:31b,Unforgiven,Change of Plans,106,13,53,0.1238,0.5048,-40,-37.74,0
+gemma4:31b,Unforgiven,Point of No Return,106,75,88 91,0.7143,0.8524,-13,-12.26,0
+gemma4:31b,Unforgiven,Major Setback,106,96,95,0.9143,0.9048,1,0.94,1
+gemma4:31b,Unforgiven,Climax,106,99,98,0.9429,0.9333,1,0.94,1
+qwen3.8:27b,2012 (film),Opportunity,254,14,32,0.0553,0.1265,-18,-7.09,0
+qwen3.8:27b,2012 (film),Change of Plans,254,45,48 49 50 51 52 53,0.1779,0.1996,-3,-1.18,0
+qwen3.8:27b,2012 (film),Point of No Return,254,53,146,0.2095,0.5771,-93,-36.61,0
+qwen3.8:27b,2012 (film),Major Setback,254,213,203 204 206,0.8419,0.8076,7,2.76,0
+qwen3.8:27b,2012 (film),Climax,254,242,223 231 241,0.9565,0.9157,1,0.39,1
+qwen3.8:27b,500 Days of Summer,Opportunity,143,22,22,0.1549,0.1549,0,0.0,1
+qwen3.8:27b,500 Days of Summer,Change of Plans,143,32,46 47 49,0.2254,0.3333,-14,-9.79,0
+qwen3.8:27b,500 Days of Summer,Point of No Return,143,41,67,0.2887,0.4718,-26,-18.18,0
+qwen3.8:27b,500 Days of Summer,Major Setback,143,77,126 128,0.5423,0.8944,-49,-34.27,0
+qwen3.8:27b,500 Days of Summer,Climax,143,142,142,1.0,1.0,0,0.0,1
+qwen3.8:27b,A Walk to Remember,Opportunity,223,31,53 57,0.1396,0.2477,-22,-9.87,0
+qwen3.8:27b,A Walk to Remember,Change of Plans,223,58,62 63,0.2613,0.2815,-4,-1.79,0
+qwen3.8:27b,A Walk to Remember,Point of No Return,223,119,88 96,0.536,0.4144,23,10.31,0
+qwen3.8:27b,A Walk to Remember,Major Setback,223,152,152,0.6847,0.6847,0,0.0,1
+qwen3.8:27b,A Walk to Remember,Climax,223,220,222,0.991,1.0,-2,-0.9,0
+qwen3.8:27b,American Beauty (film),Opportunity,162,28,70 72 73 74,0.1739,0.4488,-42,-25.93,0
+qwen3.8:27b,American Beauty (film),Change of Plans,162,68,75 83 84,0.4224,0.501,-7,-4.32,0
+qwen3.8:27b,American Beauty (film),Point of No Return,162,75,107 108,0.4658,0.6677,-32,-19.75,0
+qwen3.8:27b,American Beauty (film),Major Setback,162,121,134,0.7516,0.8323,-13,-8.02,0
+qwen3.8:27b,American Beauty (film),Climax,162,145,147,0.9006,0.913,-2,-1.23,0
+qwen3.8:27b,American Gangster (film),Opportunity,299,28,3 5,0.094,0.0134,23,7.69,0
+qwen3.8:27b,American Gangster (film),Change of Plans,299,44,66 67 68,0.1477,0.2248,-22,-7.36,0
+qwen3.8:27b,American Gangster (film),Point of No Return,299,52,223 225,0.1745,0.7517,-171,-57.19,0
+qwen3.8:27b,American Gangster (film),Major Setback,299,211,250 254 263 274,0.7081,0.8733,-39,-13.04,0
+qwen3.8:27b,American Gangster (film),Climax,299,291,293,0.9765,0.9832,-2,-0.67,0
+qwen3.8:27b,Arbitrage (film),Opportunity,110,23,35 36 37,0.211,0.3303,-12,-10.91,0
+qwen3.8:27b,Arbitrage (film),Change of Plans,110,50,57 62,0.4587,0.5459,-7,-6.36,0
+qwen3.8:27b,Arbitrage (film),Point of No Return,110,92,67 87 88,0.844,0.7401,4,3.64,0
+qwen3.8:27b,Arbitrage (film),Major Setback,110,106,105,0.9725,0.9633,1,0.91,1
+qwen3.8:27b,Arbitrage (film),Climax,110,109,109,1.0,1.0,0,0.0,1
+qwen3.8:27b,Black Swan (film),Opportunity,112,7,10,0.0631,0.0901,-3,-2.68,0
+qwen3.8:27b,Black Swan (film),Change of Plans,112,20,28,0.1802,0.2523,-8,-7.14,0
+qwen3.8:27b,Black Swan (film),Point of No Return,112,96,73,0.8649,0.6577,23,20.54,0
+qwen3.8:27b,Black Swan (film),Major Setback,112,105,105,0.9459,0.9459,0,0.0,1
+qwen3.8:27b,Black Swan (film),Climax,112,107,111,0.964,1.0,-4,-3.57,0
+qwen3.8:27b,Collateral Damage (film),Opportunity,191,21,21 23,0.1105,0.1158,0,0.0,1
+qwen3.8:27b,Collateral Damage (film),Change of Plans,191,39,60 63,0.2053,0.3237,-21,-10.99,0
+qwen3.8:27b,Collateral Damage (film),Point of No Return,191,45,113,0.2368,0.5947,-68,-35.6,0
+qwen3.8:27b,Collateral Damage (film),Major Setback,191,114,166,0.6,0.8737,-52,-27.23,0
+qwen3.8:27b,Collateral Damage (film),Climax,191,189,189,0.9947,0.9947,0,0.0,1
+qwen3.8:27b,"Crazy, Stupid, Love",Opportunity,86,18,0 7,0.2118,0.0412,11,12.79,0
+qwen3.8:27b,"Crazy, Stupid, Love",Change of Plans,86,24,18,0.2824,0.2118,6,6.98,0
+qwen3.8:27b,"Crazy, Stupid, Love",Point of No Return,86,65,65,0.7647,0.7647,0,0.0,1
+qwen3.8:27b,"Crazy, Stupid, Love",Major Setback,86,80,80 81,0.9412,0.9471,0,0.0,1
+qwen3.8:27b,"Crazy, Stupid, Love",Climax,86,85,85,1.0,1.0,0,0.0,1
+qwen3.8:27b,Die Hard,Opportunity,118,5,11 12,0.0427,0.0983,-6,-5.08,0
+qwen3.8:27b,Die Hard,Change of Plans,118,26,26 28 30,0.2222,0.2393,0,0.0,1
+qwen3.8:27b,Die Hard,Point of No Return,118,34,99 100,0.2906,0.8504,-65,-55.08,0
+qwen3.8:27b,Die Hard,Major Setback,118,111,114 115,0.9487,0.9786,-3,-2.54,0
+qwen3.8:27b,Die Hard,Climax,118,115,116 117,0.9829,0.9957,-1,-0.85,1
+qwen3.8:27b,Easy A,Opportunity,106,9,14 15,0.0857,0.1381,-5,-4.72,0
+qwen3.8:27b,Easy A,Change of Plans,106,38,38 40 41 42 43 44 43,0.3619,0.3959,0,0.0,1
+qwen3.8:27b,Easy A,Point of No Return,106,53,90,0.5048,0.8571,-37,-34.91,0
+qwen3.8:27b,Easy A,Major Setback,106,94,95,0.8952,0.9048,-1,-0.94,1
+qwen3.8:27b,Easy A,Climax,106,102,102 103,0.9714,0.9762,0,0.0,1
+qwen3.8:27b,From Russia with Love (film),Opportunity,98,17,17,0.1753,0.1753,0,0.0,1
+qwen3.8:27b,From Russia with Love (film),Change of Plans,98,57,53,0.5876,0.5464,4,4.08,0
+qwen3.8:27b,From Russia with Love (film),Point of No Return,98,64,88,0.6598,0.9072,-24,-24.49,0
+qwen3.8:27b,From Russia with Love (film),Major Setback,98,75,97,0.7732,1.0,-22,-22.45,0
+qwen3.8:27b,From Russia with Love (film),Climax,98,97,97,1.0,1.0,0,0.0,1
+qwen3.8:27b,Gothika,Opportunity,158,12,13,0.0764,0.0828,-1,-0.63,1
+qwen3.8:27b,Gothika,Change of Plans,158,26,26,0.1656,0.1656,0,0.0,1
+qwen3.8:27b,Gothika,Point of No Return,158,112,104 114 121,0.7134,0.7197,-2,-1.27,0
+qwen3.8:27b,Gothika,Major Setback,158,137,137,0.8726,0.8726,0,0.0,1
+qwen3.8:27b,Gothika,Climax,158,148,150,0.9427,0.9554,-2,-1.27,0
+qwen3.8:27b,Heat (1995 film),Opportunity,245,13,23,0.0533,0.0943,-10,-4.08,0
+qwen3.8:27b,Heat (1995 film),Change of Plans,245,49,76 77 78 79 80 81 82 83 84 85,0.2008,0.3299,-27,-11.02,0
+qwen3.8:27b,Heat (1995 film),Point of No Return,245,120,180 181 182 183,0.4918,0.7439,-60,-24.49,0
+qwen3.8:27b,Heat (1995 film),Major Setback,245,163,201,0.668,0.8238,-38,-15.51,0
+qwen3.8:27b,Heat (1995 film),Climax,245,242,243,0.9918,0.9959,-1,-0.41,1
+qwen3.8:27b,House of 1000 Corpses,Opportunity,128,13,18 19,0.1024,0.1457,-5,-3.91,0
+qwen3.8:27b,House of 1000 Corpses,Change of Plans,128,45,63 64 65 66,0.3543,0.5079,-18,-14.06,0
+qwen3.8:27b,House of 1000 Corpses,Point of No Return,128,65,104 105 111,0.5118,0.8399,-39,-30.47,0
+qwen3.8:27b,House of 1000 Corpses,Major Setback,128,99,117 121,0.7795,0.937,-18,-14.06,0
+qwen3.8:27b,House of 1000 Corpses,Climax,128,127,126 127,1.0,0.9961,0,0.0,1
+qwen3.8:27b,Jane Eyre (2011 film),Opportunity,138,44,56,0.3212,0.4088,-12,-8.7,0
+qwen3.8:27b,Jane Eyre (2011 film),Change of Plans,138,56,59 60 61,0.4088,0.438,-3,-2.17,0
+qwen3.8:27b,Jane Eyre (2011 film),Point of No Return,138,93,106,0.6788,0.7737,-13,-9.42,0
+qwen3.8:27b,Jane Eyre (2011 film),Major Setback,138,106,125,0.7737,0.9124,-19,-13.77,0
+qwen3.8:27b,Jane Eyre (2011 film),Climax,138,136,136,0.9927,0.9927,0,0.0,1
+qwen3.8:27b,Juno (film),Opportunity,115,6,3,0.0526,0.0263,3,2.61,0
+qwen3.8:27b,Juno (film),Change of Plans,115,32,31 32,0.2807,0.2763,0,0.0,1
+qwen3.8:27b,Juno (film),Point of No Return,115,36,39 40 41,0.3158,0.3509,-3,-2.61,0
+qwen3.8:27b,Juno (film),Major Setback,115,87,86 87 89,0.7632,0.7661,0,0.0,1
+qwen3.8:27b,Juno (film),Climax,115,109,107,0.9561,0.9386,2,1.74,0
+qwen3.8:27b,Marley & Me (film),Opportunity,218,15,17,0.0691,0.0783,-2,-0.92,0
+qwen3.8:27b,Marley & Me (film),Change of Plans,218,17,50 58 59,0.0783,0.2565,-33,-15.14,0
+qwen3.8:27b,Marley & Me (film),Point of No Return,218,154,146,0.7097,0.6728,8,3.67,0
+qwen3.8:27b,Marley & Me (film),Major Setback,218,189,203,0.871,0.9355,-14,-6.42,0
+qwen3.8:27b,Marley & Me (film),Climax,218,216,205 209 211 216,0.9954,0.9689,0,0.0,1
+qwen3.8:27b,Moon (film),Opportunity,145,25,44 45,0.1736,0.309,-19,-13.1,0
+qwen3.8:27b,Moon (film),Change of Plans,145,69,68 69,0.4792,0.4757,0,0.0,1
+qwen3.8:27b,Moon (film),Point of No Return,145,104,83 84,0.7222,0.5799,20,13.79,0
+qwen3.8:27b,Moon (film),Major Setback,145,106,94,0.7361,0.6528,12,8.28,0
+qwen3.8:27b,Moon (film),Climax,145,130,143 144,0.9028,0.9965,-13,-8.97,0
+qwen3.8:27b,No Strings Attached (film),Opportunity,118,3,17,0.0256,0.1453,-14,-11.86,0
+qwen3.8:27b,No Strings Attached (film),Change of Plans,118,19,23 24,0.1624,0.2009,-4,-3.39,0
+qwen3.8:27b,No Strings Attached (film),Point of No Return,118,79,79 80 81 82,0.6752,0.688,0,0.0,1
+qwen3.8:27b,No Strings Attached (film),Major Setback,118,80,107,0.6838,0.9145,-27,-22.88,0
+qwen3.8:27b,No Strings Attached (film),Climax,118,114,114 115,0.9744,0.9786,0,0.0,1
+qwen3.8:27b,Oblivion (2013 film),Opportunity,166,10,54 56,0.0606,0.3333,-44,-26.51,0
+qwen3.8:27b,Oblivion (2013 film),Change of Plans,166,54,89 92,0.3273,0.5485,-35,-21.08,0
+qwen3.8:27b,Oblivion (2013 film),Point of No Return,166,120,141,0.7273,0.8545,-21,-12.65,0
+qwen3.8:27b,Oblivion (2013 film),Major Setback,166,108,143,0.6545,0.8667,-35,-21.08,0
+qwen3.8:27b,Oblivion (2013 film),Climax,166,161,160 161,0.9758,0.9727,0,0.0,1
+qwen3.8:27b,One Eight Seven,Opportunity,149,15,30 31,0.1014,0.2061,-15,-10.07,0
+qwen3.8:27b,One Eight Seven,Change of Plans,149,34,39,0.2297,0.2635,-5,-3.36,0
+qwen3.8:27b,One Eight Seven,Point of No Return,149,64,86 87 88 89,0.4324,0.5912,-22,-14.77,0
+qwen3.8:27b,One Eight Seven,Major Setback,149,114,142,0.7703,0.9595,-28,-18.79,0
+qwen3.8:27b,One Eight Seven,Climax,149,142,142,0.9595,0.9595,0,0.0,1
+qwen3.8:27b,Panic Room,Opportunity,167,18,17 18 20,0.1084,0.1104,0,0.0,1
+qwen3.8:27b,Panic Room,Change of Plans,167,58,56 58,0.3494,0.3434,0,0.0,1
+qwen3.8:27b,Panic Room,Point of No Return,167,82,135,0.494,0.8133,-53,-31.74,0
+qwen3.8:27b,Panic Room,Major Setback,167,139,148,0.8373,0.8916,-9,-5.39,0
+qwen3.8:27b,Panic Room,Climax,167,166,159 160,1.0,0.9608,6,3.59,0
+qwen3.8:27b,Sleepy Hollow (film),Opportunity,202,4,17,0.0199,0.0846,-13,-6.44,0
+qwen3.8:27b,Sleepy Hollow (film),Change of Plans,202,46,65,0.2289,0.3234,-19,-9.41,0
+qwen3.8:27b,Sleepy Hollow (film),Point of No Return,202,52,105,0.2587,0.5224,-53,-26.24,0
+qwen3.8:27b,Sleepy Hollow (film),Major Setback,202,138,164 165 166,0.6866,0.8209,-26,-12.87,0
+qwen3.8:27b,Sleepy Hollow (film),Climax,202,198,198,0.9851,0.9851,0,0.0,1
+qwen3.8:27b,Slumdog Millionaire,Opportunity,196,50,32,0.2564,0.1641,18,9.18,0
+qwen3.8:27b,Slumdog Millionaire,Change of Plans,196,131,108,0.6718,0.5538,23,11.73,0
+qwen3.8:27b,Slumdog Millionaire,Point of No Return,196,180,139,0.9231,0.7128,41,20.92,0
+qwen3.8:27b,Slumdog Millionaire,Major Setback,196,149,150 157,0.7641,0.7872,-1,-0.51,1
+qwen3.8:27b,Slumdog Millionaire,Climax,196,190,188 191,0.9744,0.9718,-1,-0.51,1
+qwen3.8:27b,Soldier (1998 American film),Opportunity,229,51,35,0.2237,0.1535,16,6.99,0
+qwen3.8:27b,Soldier (1998 American film),Change of Plans,229,119,51,0.5219,0.2237,68,29.69,0
+qwen3.8:27b,Soldier (1998 American film),Point of No Return,229,141,109,0.6184,0.4781,32,13.97,0
+qwen3.8:27b,Soldier (1998 American film),Major Setback,229,210,210,0.9211,0.9211,0,0.0,1
+qwen3.8:27b,Soldier (1998 American film),Climax,229,226,223,0.9912,0.9781,3,1.31,0
+qwen3.8:27b,The Back-up Plan,Opportunity,132,9,9 10,0.0687,0.0725,0,0.0,1
+qwen3.8:27b,The Back-up Plan,Change of Plans,132,30,40 41,0.229,0.3092,-10,-7.58,0
+qwen3.8:27b,The Back-up Plan,Point of No Return,132,67,82,0.5115,0.626,-15,-11.36,0
+qwen3.8:27b,The Back-up Plan,Major Setback,132,107,106 107 111,0.8168,0.8244,0,0.0,1
+qwen3.8:27b,The Back-up Plan,Climax,132,127,131,0.9695,1.0,-4,-3.03,0
+qwen3.8:27b,The Breakfast Club,Opportunity,42,9,5,0.2195,0.122,4,9.52,0
+qwen3.8:27b,The Breakfast Club,Change of Plans,42,13,20,0.3171,0.4878,-7,-16.67,0
+qwen3.8:27b,The Breakfast Club,Point of No Return,42,29,31,0.7073,0.7561,-2,-4.76,0
+qwen3.8:27b,The Breakfast Club,Major Setback,42,31,31,0.7561,0.7561,0,0.0,1
+qwen3.8:27b,The Breakfast Club,Climax,42,38,34 39,0.9268,0.8902,-1,-2.38,1
+qwen3.8:27b,The Crying Game,Opportunity,103,9,22 23,0.0882,0.2206,-13,-12.62,0
+qwen3.8:27b,The Crying Game,Change of Plans,103,22,34 35 36,0.2157,0.3431,-12,-11.65,0
+qwen3.8:27b,The Crying Game,Point of No Return,103,80,65 66,0.7843,0.6422,14,13.59,0
+qwen3.8:27b,The Crying Game,Major Setback,103,57,102,0.5588,1.0,-45,-43.69,0
+qwen3.8:27b,The Crying Game,Climax,103,102,102,1.0,1.0,0,0.0,1
+qwen3.8:27b,The Last Temptation of Christ (film),Opportunity,78,6,21,0.0779,0.2727,-15,-19.23,0
+qwen3.8:27b,The Last Temptation of Christ (film),Change of Plans,78,24,49 50,0.3117,0.6429,-25,-32.05,0
+qwen3.8:27b,The Last Temptation of Christ (film),Point of No Return,78,39,64 65,0.5065,0.8377,-25,-32.05,0
+qwen3.8:27b,The Last Temptation of Christ (film),Major Setback,78,51,74,0.6623,0.961,-23,-29.49,0
+qwen3.8:27b,The Last Temptation of Christ (film),Climax,78,64,76 77,0.8312,0.9935,-12,-15.38,0
+qwen3.8:27b,The Majestic (film),Opportunity,127,28,5,0.2222,0.0397,23,18.11,0
+qwen3.8:27b,The Majestic (film),Change of Plans,127,66,20,0.5238,0.1587,46,36.22,0
+qwen3.8:27b,The Majestic (film),Point of No Return,127,78,85 86,0.619,0.6786,-7,-5.51,0
+qwen3.8:27b,The Majestic (film),Major Setback,127,86,96 97 98,0.6825,0.7698,-10,-7.87,0
+qwen3.8:27b,The Majestic (film),Climax,127,120,122,0.9524,0.9683,-2,-1.57,0
+qwen3.8:27b,The Shining (film),Opportunity,230,6,6,0.0262,0.0262,0,0.0,1
+qwen3.8:27b,The Shining (film),Change of Plans,230,50,38,0.2183,0.1659,12,5.22,0
+qwen3.8:27b,The Shining (film),Point of No Return,230,144,76,0.6288,0.3319,68,29.57,0
+qwen3.8:27b,The Shining (film),Major Setback,230,204,177 178,0.8908,0.7751,26,11.3,0
+qwen3.8:27b,The Shining (film),Climax,230,229,223 225 227 228 229,1.0,0.9886,0,0.0,1
+qwen3.8:27b,The Talented Mr,Opportunity,128,8,8,0.063,0.063,0,0.0,1
+qwen3.8:27b,The Talented Mr,Change of Plans,128,56,56,0.4409,0.4409,0,0.0,1
+qwen3.8:27b,The Talented Mr,Point of No Return,128,74,59,0.5827,0.4646,15,11.72,0
+qwen3.8:27b,The Talented Mr,Major Setback,128,98,125,0.7717,0.9843,-27,-21.09,0
+qwen3.8:27b,The Talented Mr,Climax,128,125,126,0.9843,0.9921,-1,-0.78,1
+qwen3.8:27b,The Thing (1982 film),Opportunity,177,23,42,0.1307,0.2386,-19,-10.73,0
+qwen3.8:27b,The Thing (1982 film),Change of Plans,177,81,81,0.4602,0.4602,0,0.0,1
+qwen3.8:27b,The Thing (1982 film),Point of No Return,177,99,102 103,0.5625,0.5824,-3,-1.69,0
+qwen3.8:27b,The Thing (1982 film),Major Setback,177,103,152,0.5852,0.8636,-49,-27.68,0
+qwen3.8:27b,The Thing (1982 film),Climax,177,173,173,0.983,0.983,0,0.0,1
+qwen3.8:27b,The Tourist (2010 film),Opportunity,134,3,3 5,0.0226,0.0301,0,0.0,1
+qwen3.8:27b,The Tourist (2010 film),Change of Plans,134,39,39,0.2932,0.2932,0,0.0,1
+qwen3.8:27b,The Tourist (2010 film),Point of No Return,134,87,82 83,0.6541,0.6203,4,2.99,0
+qwen3.8:27b,The Tourist (2010 film),Major Setback,134,123,126,0.9248,0.9474,-3,-2.24,0
+qwen3.8:27b,The Tourist (2010 film),Climax,134,129,131,0.9699,0.985,-2,-1.49,0
+qwen3.8:27b,The Wedding Date,Opportunity,134,17,15,0.1278,0.1128,2,1.49,0
+qwen3.8:27b,The Wedding Date,Change of Plans,134,82,17 41 43,0.6165,0.2531,39,29.1,0
+qwen3.8:27b,The Wedding Date,Point of No Return,134,92,64 80 82,0.6917,0.5664,10,7.46,0
+qwen3.8:27b,The Wedding Date,Major Setback,134,98,102 104,0.7368,0.7744,-4,-2.99,0
+qwen3.8:27b,The Wedding Date,Climax,134,128,128,0.9624,0.9624,0,0.0,1
+qwen3.8:27b,Total Recall (1990 film),Opportunity,163,8,16,0.0494,0.0988,-8,-4.91,0
+qwen3.8:27b,Total Recall (1990 film),Change of Plans,163,16,51 53 55,0.0988,0.3272,-35,-21.47,0
+qwen3.8:27b,Total Recall (1990 film),Point of No Return,163,51,72,0.3148,0.4444,-21,-12.88,0
+qwen3.8:27b,Total Recall (1990 film),Major Setback,163,113,112,0.6975,0.6914,1,0.61,1
+qwen3.8:27b,Total Recall (1990 film),Climax,163,137,145 146 147 148 149 150 151 152 153 154,0.8457,0.9228,-8,-4.91,0
+qwen3.8:27b,Unforgiven,Opportunity,106,7,6 7,0.0667,0.0619,0,0.0,1
+qwen3.8:27b,Unforgiven,Change of Plans,106,20,53,0.1905,0.5048,-33,-31.13,0
+qwen3.8:27b,Unforgiven,Point of No Return,106,75,88 91,0.7143,0.8524,-13,-12.26,0
+qwen3.8:27b,Unforgiven,Major Setback,106,96,95,0.9143,0.9048,1,0.94,1
+qwen3.8:27b,Unforgiven,Climax,106,99,98,0.9429,0.9333,1,0.94,1
+gpt-oss:120b,2012 (film),Opportunity,254,2,32,0.0079,0.1265,-30,-11.81,0
+gpt-oss:120b,2012 (film),Change of Plans,254,30,48 49 50 51 52 53,0.1186,0.1996,-18,-7.09,0
+gpt-oss:120b,2012 (film),Point of No Return,254,26,146,0.1028,0.5771,-120,-47.24,0
+gpt-oss:120b,2012 (film),Major Setback,254,73,203 204 206,0.2885,0.8076,-130,-51.18,0
+gpt-oss:120b,2012 (film),Climax,254,253,223 231 241,1.0,0.9157,12,4.72,0
+gpt-oss:120b,500 Days of Summer,Opportunity,143,5,22,0.0352,0.1549,-17,-11.89,0
+gpt-oss:120b,500 Days of Summer,Change of Plans,143,20,46 47 49,0.1408,0.3333,-26,-18.18,0
+gpt-oss:120b,500 Days of Summer,Point of No Return,143,38,67,0.2676,0.4718,-29,-20.28,0
+gpt-oss:120b,500 Days of Summer,Major Setback,143,120,126 128,0.8451,0.8944,-6,-4.2,0
+gpt-oss:120b,500 Days of Summer,Climax,143,114,142,0.8028,1.0,-28,-19.58,0
+gpt-oss:120b,A Walk to Remember,Opportunity,223,6,53 57,0.027,0.2477,-47,-21.08,0
+gpt-oss:120b,A Walk to Remember,Change of Plans,223,52,62 63,0.2342,0.2815,-10,-4.48,0
+gpt-oss:120b,A Walk to Remember,Point of No Return,223,152,88 96,0.6847,0.4144,56,25.11,0
+gpt-oss:120b,A Walk to Remember,Major Setback,223,193,152,0.8694,0.6847,41,18.39,0
+gpt-oss:120b,A Walk to Remember,Climax,223,222,222,1.0,1.0,0,0.0,1
+gpt-oss:120b,American Beauty (film),Opportunity,162,0,70 72 73 74,0.0,0.4488,-70,-43.21,0
+gpt-oss:120b,American Beauty (film),Change of Plans,162,90,75 83 84,0.559,0.501,6,3.7,0
+gpt-oss:120b,American Beauty (film),Point of No Return,162,62,107 108,0.3851,0.6677,-45,-27.78,0
+gpt-oss:120b,American Beauty (film),Major Setback,162,97,134,0.6025,0.8323,-37,-22.84,0
+gpt-oss:120b,American Beauty (film),Climax,162,147,147,0.913,0.913,0,0.0,1
+gpt-oss:120b,American Gangster (film),Opportunity,299,5,3 5,0.0168,0.0134,0,0.0,1
+gpt-oss:120b,American Gangster (film),Change of Plans,299,16,66 67 68,0.0537,0.2248,-50,-16.72,0
+gpt-oss:120b,American Gangster (film),Point of No Return,299,72,223 225,0.2416,0.7517,-151,-50.5,0
+gpt-oss:120b,American Gangster (film),Major Setback,299,250,250 254 263 274,0.8389,0.8733,0,0.0,1
+gpt-oss:120b,American Gangster (film),Climax,299,298,293,1.0,0.9832,5,1.67,0
+gpt-oss:120b,Arbitrage (film),Opportunity,110,11,35 36 37,0.1009,0.3303,-24,-21.82,0
+gpt-oss:120b,Arbitrage (film),Change of Plans,110,16,57 62,0.1468,0.5459,-41,-37.27,0
+gpt-oss:120b,Arbitrage (film),Point of No Return,110,48,67 87 88,0.4404,0.7401,-19,-17.27,0
+gpt-oss:120b,Arbitrage (film),Major Setback,110,38,105,0.3486,0.9633,-67,-60.91,0
+gpt-oss:120b,Arbitrage (film),Climax,110,92,109,0.844,1.0,-17,-15.45,0
+gpt-oss:120b,Black Swan (film),Opportunity,112,7,10,0.0631,0.0901,-3,-2.68,0
+gpt-oss:120b,Black Swan (film),Change of Plans,112,18,28,0.1622,0.2523,-10,-8.93,0
+gpt-oss:120b,Black Swan (film),Point of No Return,112,30,73,0.2703,0.6577,-43,-38.39,0
+gpt-oss:120b,Black Swan (film),Major Setback,112,43,105,0.3874,0.9459,-62,-55.36,0
+gpt-oss:120b,Black Swan (film),Climax,112,107,111,0.964,1.0,-4,-3.57,0
+gpt-oss:120b,Collateral Damage (film),Opportunity,191,2,21 23,0.0105,0.1158,-19,-9.95,0
+gpt-oss:120b,Collateral Damage (film),Change of Plans,191,21,60 63,0.1105,0.3237,-39,-20.42,0
+gpt-oss:120b,Collateral Damage (film),Point of No Return,191,45,113,0.2368,0.5947,-68,-35.6,0
+gpt-oss:120b,Collateral Damage (film),Major Setback,191,60,166,0.3158,0.8737,-106,-55.5,0
+gpt-oss:120b,Collateral Damage (film),Climax,191,115,189,0.6053,0.9947,-74,-38.74,0
+gpt-oss:120b,"Crazy, Stupid, Love",Opportunity,86,7,0 7,0.0824,0.0412,0,0.0,1
+gpt-oss:120b,"Crazy, Stupid, Love",Change of Plans,86,14,18,0.1647,0.2118,-4,-4.65,0
+gpt-oss:120b,"Crazy, Stupid, Love",Point of No Return,86,19,65,0.2235,0.7647,-46,-53.49,0
+gpt-oss:120b,"Crazy, Stupid, Love",Major Setback,86,51,80 81,0.6,0.9471,-29,-33.72,0
+gpt-oss:120b,"Crazy, Stupid, Love",Climax,86,85,85,1.0,1.0,0,0.0,1
+gpt-oss:120b,Die Hard,Opportunity,118,12,11 12,0.1026,0.0983,0,0.0,1
+gpt-oss:120b,Die Hard,Change of Plans,118,24,26 28 30,0.2051,0.2393,-2,-1.69,0
+gpt-oss:120b,Die Hard,Point of No Return,118,117,99 100,1.0,0.8504,17,14.41,0
+gpt-oss:120b,Die Hard,Major Setback,118,95,114 115,0.812,0.9786,-19,-16.1,0
+gpt-oss:120b,Die Hard,Climax,118,116,116 117,0.9915,0.9957,0,0.0,1
+gpt-oss:120b,Easy A,Opportunity,106,0,14 15,0.0,0.1381,-14,-13.21,0
+gpt-oss:120b,Easy A,Change of Plans,106,8,38 40 41 42 43 44 43,0.0762,0.3959,-30,-28.3,0
+gpt-oss:120b,Easy A,Point of No Return,106,43,90,0.4095,0.8571,-47,-44.34,0
+gpt-oss:120b,Easy A,Major Setback,106,65,95,0.619,0.9048,-30,-28.3,0
+gpt-oss:120b,Easy A,Climax,106,104,102 103,0.9905,0.9762,1,0.94,1
+gpt-oss:120b,From Russia with Love (film),Opportunity,98,16,17,0.1649,0.1753,-1,-1.02,1
+gpt-oss:120b,From Russia with Love (film),Change of Plans,98,5,53,0.0515,0.5464,-48,-48.98,0
+gpt-oss:120b,From Russia with Love (film),Point of No Return,98,30,88,0.3093,0.9072,-58,-59.18,0
+gpt-oss:120b,From Russia with Love (film),Major Setback,98,88,97,0.9072,1.0,-9,-9.18,0
+gpt-oss:120b,From Russia with Love (film),Climax,98,95,97,0.9794,1.0,-2,-2.04,0
+gpt-oss:120b,Gothika,Opportunity,158,6,13,0.0382,0.0828,-7,-4.43,0
+gpt-oss:120b,Gothika,Change of Plans,158,20,26,0.1274,0.1656,-6,-3.8,0
+gpt-oss:120b,Gothika,Point of No Return,158,90,104 114 121,0.5732,0.7197,-14,-8.86,0
+gpt-oss:120b,Gothika,Major Setback,158,58,137,0.3694,0.8726,-79,-50.0,0
+gpt-oss:120b,Gothika,Climax,158,148,150,0.9427,0.9554,-2,-1.27,0
+gpt-oss:120b,Heat (1995 film),Opportunity,245,15,23,0.0615,0.0943,-8,-3.27,0
+gpt-oss:120b,Heat (1995 film),Change of Plans,245,13,76 77 78 79 80 81 82 83 84 85,0.0533,0.3299,-63,-25.71,0
+gpt-oss:120b,Heat (1995 film),Point of No Return,245,21,180 181 182 183,0.0861,0.7439,-159,-64.9,0
+gpt-oss:120b,Heat (1995 film),Major Setback,245,28,201,0.1148,0.8238,-173,-70.61,0
+gpt-oss:120b,Heat (1995 film),Climax,245,236,243,0.9672,0.9959,-7,-2.86,0
+gpt-oss:120b,House of 1000 Corpses,Opportunity,128,1,18 19,0.0079,0.1457,-17,-13.28,0
+gpt-oss:120b,House of 1000 Corpses,Change of Plans,128,18,63 64 65 66,0.1417,0.5079,-45,-35.16,0
+gpt-oss:120b,House of 1000 Corpses,Point of No Return,128,19,104 105 111,0.1496,0.8399,-85,-66.41,0
+gpt-oss:120b,House of 1000 Corpses,Major Setback,128,65,117 121,0.5118,0.937,-52,-40.62,0
+gpt-oss:120b,House of 1000 Corpses,Climax,128,127,126 127,1.0,0.9961,0,0.0,1
+gpt-oss:120b,Jane Eyre (2011 film),Opportunity,138,0,56,0.0,0.4088,-56,-40.58,0
+gpt-oss:120b,Jane Eyre (2011 film),Change of Plans,138,27,59 60 61,0.1971,0.438,-32,-23.19,0
+gpt-oss:120b,Jane Eyre (2011 film),Point of No Return,138,40,106,0.292,0.7737,-66,-47.83,0
+gpt-oss:120b,Jane Eyre (2011 film),Major Setback,138,90,125,0.6569,0.9124,-35,-25.36,0
+gpt-oss:120b,Jane Eyre (2011 film),Climax,138,131,136,0.9562,0.9927,-5,-3.62,0
+gpt-oss:120b,Juno (film),Opportunity,115,5,3,0.0439,0.0263,2,1.74,0
+gpt-oss:120b,Juno (film),Change of Plans,115,6,31 32,0.0526,0.2763,-25,-21.74,0
+gpt-oss:120b,Juno (film),Point of No Return,115,30,39 40 41,0.2632,0.3509,-9,-7.83,0
+gpt-oss:120b,Juno (film),Major Setback,115,87,86 87 89,0.7632,0.7661,0,0.0,1
+gpt-oss:120b,Juno (film),Climax,115,106,107,0.9298,0.9386,-1,-0.87,1
+gpt-oss:120b,Marley & Me (film),Opportunity,218,1,17,0.0046,0.0783,-16,-7.34,0
+gpt-oss:120b,Marley & Me (film),Change of Plans,218,11,50 58 59,0.0507,0.2565,-39,-17.89,0
+gpt-oss:120b,Marley & Me (film),Point of No Return,218,17,146,0.0783,0.6728,-129,-59.17,0
+gpt-oss:120b,Marley & Me (film),Major Setback,218,75,203,0.3456,0.9355,-128,-58.72,0
+gpt-oss:120b,Marley & Me (film),Climax,218,216,205 209 211 216,0.9954,0.9689,0,0.0,1
+gpt-oss:120b,Moon (film),Opportunity,145,4,44 45,0.0278,0.309,-40,-27.59,0
+gpt-oss:120b,Moon (film),Change of Plans,145,66,68 69,0.4583,0.4757,-2,-1.38,0
+gpt-oss:120b,Moon (film),Point of No Return,145,46,83 84,0.3194,0.5799,-37,-25.52,0
+gpt-oss:120b,Moon (film),Major Setback,145,99,94,0.6875,0.6528,5,3.45,0
+gpt-oss:120b,Moon (film),Climax,145,144,143 144,1.0,0.9965,0,0.0,1
+gpt-oss:120b,No Strings Attached (film),Opportunity,118,0,17,0.0,0.1453,-17,-14.41,0
+gpt-oss:120b,No Strings Attached (film),Change of Plans,118,4,23 24,0.0342,0.2009,-19,-16.1,0
+gpt-oss:120b,No Strings Attached (film),Point of No Return,118,22,79 80 81 82,0.188,0.688,-57,-48.31,0
+gpt-oss:120b,No Strings Attached (film),Major Setback,118,10,107,0.0855,0.9145,-97,-82.2,0
+gpt-oss:120b,No Strings Attached (film),Climax,118,117,114 115,1.0,0.9786,2,1.69,1
+gpt-oss:120b,Oblivion (2013 film),Opportunity,166,5,54 56,0.0303,0.3333,-49,-29.52,0
+gpt-oss:120b,Oblivion (2013 film),Change of Plans,166,9,89 92,0.0545,0.5485,-80,-48.19,0
+gpt-oss:120b,Oblivion (2013 film),Point of No Return,166,145,141,0.8788,0.8545,4,2.41,0
+gpt-oss:120b,Oblivion (2013 film),Major Setback,166,115,143,0.697,0.8667,-28,-16.87,0
+gpt-oss:120b,Oblivion (2013 film),Climax,166,161,160 161,0.9758,0.9727,0,0.0,1
+gpt-oss:120b,One Eight Seven,Opportunity,149,8,30 31,0.0541,0.2061,-22,-14.77,0
+gpt-oss:120b,One Eight Seven,Change of Plans,149,10,39,0.0676,0.2635,-29,-19.46,0
+gpt-oss:120b,One Eight Seven,Point of No Return,149,12,86 87 88 89,0.0811,0.5912,-74,-49.66,0
+gpt-oss:120b,One Eight Seven,Major Setback,149,126,142,0.8514,0.9595,-16,-10.74,0
+gpt-oss:120b,One Eight Seven,Climax,149,142,142,0.9595,0.9595,0,0.0,1
+gpt-oss:120b,Panic Room,Opportunity,167,3,17 18 20,0.0181,0.1104,-14,-8.38,0
+gpt-oss:120b,Panic Room,Change of Plans,167,8,56 58,0.0482,0.3434,-48,-28.74,0
+gpt-oss:120b,Panic Room,Point of No Return,167,58,135,0.3494,0.8133,-77,-46.11,0
+gpt-oss:120b,Panic Room,Major Setback,167,83,148,0.5,0.8916,-65,-38.92,0
+gpt-oss:120b,Panic Room,Climax,167,166,159 160,1.0,0.9608,6,3.59,0
+gpt-oss:120b,Sleepy Hollow (film),Opportunity,202,1,17,0.005,0.0846,-16,-7.92,0
+gpt-oss:120b,Sleepy Hollow (film),Change of Plans,202,4,65,0.0199,0.3234,-61,-30.2,0
+gpt-oss:120b,Sleepy Hollow (film),Point of No Return,202,46,105,0.2289,0.5224,-59,-29.21,0
+gpt-oss:120b,Sleepy Hollow (film),Major Setback,202,127,164 165 166,0.6318,0.8209,-37,-18.32,0
+gpt-oss:120b,Sleepy Hollow (film),Climax,202,188,198,0.9353,0.9851,-10,-4.95,0
+gpt-oss:120b,Slumdog Millionaire,Opportunity,196,3,32,0.0154,0.1641,-29,-14.8,0
+gpt-oss:120b,Slumdog Millionaire,Change of Plans,196,16,108,0.0821,0.5538,-92,-46.94,0
+gpt-oss:120b,Slumdog Millionaire,Point of No Return,196,150,139,0.7692,0.7128,11,5.61,0
+gpt-oss:120b,Slumdog Millionaire,Major Setback,196,33,150 157,0.1692,0.7872,-117,-59.69,0
+gpt-oss:120b,Slumdog Millionaire,Climax,196,190,188 191,0.9744,0.9718,-1,-0.51,1
+gpt-oss:120b,Soldier (1998 American film),Opportunity,229,0,35,0.0,0.1535,-35,-15.28,0
+gpt-oss:120b,Soldier (1998 American film),Change of Plans,229,11,51,0.0482,0.2237,-40,-17.47,0
+gpt-oss:120b,Soldier (1998 American film),Point of No Return,229,10,109,0.0439,0.4781,-99,-43.23,0
+gpt-oss:120b,Soldier (1998 American film),Major Setback,229,122,210,0.5351,0.9211,-88,-38.43,0
+gpt-oss:120b,Soldier (1998 American film),Climax,229,224,223,0.9825,0.9781,1,0.44,1
+gpt-oss:120b,The Back-up Plan,Opportunity,132,0,9 10,0.0,0.0725,-9,-6.82,0
+gpt-oss:120b,The Back-up Plan,Change of Plans,132,3,40 41,0.0229,0.3092,-37,-28.03,0
+gpt-oss:120b,The Back-up Plan,Point of No Return,132,4,82,0.0305,0.626,-78,-59.09,0
+gpt-oss:120b,The Back-up Plan,Major Setback,132,67,106 107 111,0.5115,0.8244,-39,-29.55,0
+gpt-oss:120b,The Back-up Plan,Climax,132,128,131,0.9771,1.0,-3,-2.27,0
+gpt-oss:120b,The Breakfast Club,Opportunity,42,5,5,0.122,0.122,0,0.0,1
+gpt-oss:120b,The Breakfast Club,Change of Plans,42,7,20,0.1707,0.4878,-13,-30.95,0
+gpt-oss:120b,The Breakfast Club,Point of No Return,42,20,31,0.4878,0.7561,-11,-26.19,0
+gpt-oss:120b,The Breakfast Club,Major Setback,42,22,31,0.5366,0.7561,-9,-21.43,0
+gpt-oss:120b,The Breakfast Club,Climax,42,41,34 39,1.0,0.8902,2,4.76,1
+gpt-oss:120b,The Crying Game,Opportunity,103,0,22 23,0.0,0.2206,-22,-21.36,0
+gpt-oss:120b,The Crying Game,Change of Plans,103,2,34 35 36,0.0196,0.3431,-32,-31.07,0
+gpt-oss:120b,The Crying Game,Point of No Return,103,27,65 66,0.2647,0.6422,-38,-36.89,0
+gpt-oss:120b,The Crying Game,Major Setback,103,32,102,0.3137,1.0,-70,-67.96,0
+gpt-oss:120b,The Crying Game,Climax,103,99,102,0.9706,1.0,-3,-2.91,0
+gpt-oss:120b,The Last Temptation of Christ (film),Opportunity,78,0,21,0.0,0.2727,-21,-26.92,0
+gpt-oss:120b,The Last Temptation of Christ (film),Change of Plans,78,1,49 50,0.013,0.6429,-48,-61.54,0
+gpt-oss:120b,The Last Temptation of Christ (film),Point of No Return,78,4,64 65,0.0519,0.8377,-60,-76.92,0
+gpt-oss:120b,The Last Temptation of Christ (film),Major Setback,78,47,74,0.6104,0.961,-27,-34.62,0
+gpt-oss:120b,The Last Temptation of Christ (film),Climax,78,63,76 77,0.8182,0.9935,-13,-16.67,0
+gpt-oss:120b,The Majestic (film),Opportunity,127,0,5,0.0,0.0397,-5,-3.94,0
+gpt-oss:120b,The Majestic (film),Change of Plans,127,5,20,0.0397,0.1587,-15,-11.81,0
+gpt-oss:120b,The Majestic (film),Point of No Return,127,57,85 86,0.4524,0.6786,-28,-22.05,0
+gpt-oss:120b,The Majestic (film),Major Setback,127,16,96 97 98,0.127,0.7698,-80,-62.99,0
+gpt-oss:120b,The Majestic (film),Climax,127,126,122,1.0,0.9683,4,3.15,0
+gpt-oss:120b,The Shining (film),Opportunity,230,6,6,0.0262,0.0262,0,0.0,1
+gpt-oss:120b,The Shining (film),Change of Plans,230,10,38,0.0437,0.1659,-28,-12.17,0
+gpt-oss:120b,The Shining (film),Point of No Return,230,108,76,0.4716,0.3319,32,13.91,0
+gpt-oss:120b,The Shining (film),Major Setback,230,204,177 178,0.8908,0.7751,26,11.3,0
+gpt-oss:120b,The Shining (film),Climax,230,229,223 225 227 228 229,1.0,0.9886,0,0.0,1
+gpt-oss:120b,The Talented Mr,Opportunity,128,1,8,0.0079,0.063,-7,-5.47,0
+gpt-oss:120b,The Talented Mr,Change of Plans,128,8,56,0.063,0.4409,-48,-37.5,0
+gpt-oss:120b,The Talented Mr,Point of No Return,128,13,59,0.1024,0.4646,-46,-35.94,0
+gpt-oss:120b,The Talented Mr,Major Setback,128,85,125,0.6693,0.9843,-40,-31.25,0
+gpt-oss:120b,The Talented Mr,Climax,128,56,126,0.4409,0.9921,-70,-54.69,0
+gpt-oss:120b,The Thing (1982 film),Opportunity,177,4,42,0.0227,0.2386,-38,-21.47,0
+gpt-oss:120b,The Thing (1982 film),Change of Plans,177,22,81,0.125,0.4602,-59,-33.33,0
+gpt-oss:120b,The Thing (1982 film),Point of No Return,177,25,102 103,0.142,0.5824,-77,-43.5,0
+gpt-oss:120b,The Thing (1982 film),Major Setback,177,63,152,0.358,0.8636,-89,-50.28,0
+gpt-oss:120b,The Thing (1982 film),Climax,177,173,173,0.983,0.983,0,0.0,1
+gpt-oss:120b,The Tourist (2010 film),Opportunity,134,2,3 5,0.015,0.0301,-1,-0.75,1
+gpt-oss:120b,The Tourist (2010 film),Change of Plans,134,3,39,0.0226,0.2932,-36,-26.87,0
+gpt-oss:120b,The Tourist (2010 film),Point of No Return,134,5,82 83,0.0376,0.6203,-77,-57.46,0
+gpt-oss:120b,The Tourist (2010 film),Major Setback,134,13,126,0.0977,0.9474,-113,-84.33,0
+gpt-oss:120b,The Tourist (2010 film),Climax,134,129,131,0.9699,0.985,-2,-1.49,0
+gpt-oss:120b,The Wedding Date,Opportunity,134,0,15,0.0,0.1128,-15,-11.19,0
+gpt-oss:120b,The Wedding Date,Change of Plans,134,3,17 41 43,0.0226,0.2531,-14,-10.45,0
+gpt-oss:120b,The Wedding Date,Point of No Return,134,17,64 80 82,0.1278,0.5664,-47,-35.07,0
+gpt-oss:120b,The Wedding Date,Major Setback,134,69,102 104,0.5188,0.7744,-33,-24.63,0
+gpt-oss:120b,The Wedding Date,Climax,134,129,128,0.9699,0.9624,1,0.75,1
+gpt-oss:120b,Total Recall (1990 film),Opportunity,163,8,16,0.0494,0.0988,-8,-4.91,0
+gpt-oss:120b,Total Recall (1990 film),Change of Plans,163,13,51 53 55,0.0802,0.3272,-38,-23.31,0
+gpt-oss:120b,Total Recall (1990 film),Point of No Return,163,14,72,0.0864,0.4444,-58,-35.58,0
+gpt-oss:120b,Total Recall (1990 film),Major Setback,163,24,112,0.1481,0.6914,-88,-53.99,0
+gpt-oss:120b,Total Recall (1990 film),Climax,163,154,145 146 147 148 149 150 151 152 153 154,0.9506,0.9228,0,0.0,1
+gpt-oss:120b,Unforgiven,Opportunity,106,1,6 7,0.0095,0.0619,-5,-4.72,0
+gpt-oss:120b,Unforgiven,Change of Plans,106,5,53,0.0476,0.5048,-48,-45.28,0
+gpt-oss:120b,Unforgiven,Point of No Return,106,6,88 91,0.0571,0.8524,-82,-77.36,0
+gpt-oss:120b,Unforgiven,Major Setback,106,45,95,0.4286,0.9048,-50,-47.17,0
+gpt-oss:120b,Unforgiven,Climax,106,99,98,0.9429,0.9333,1,0.94,1
+theory positions,2012 (film),Opportunity,254,25,32,0.0988,0.1265,-7,-2.76,0
+theory positions,2012 (film),Change of Plans,254,63,48 49 50 51 52 53,0.249,0.1996,10,3.94,0
+theory positions,2012 (film),Point of No Return,254,126,146,0.498,0.5771,-20,-7.87,0
+theory positions,2012 (film),Major Setback,254,190,203 204 206,0.751,0.8076,-13,-5.12,0
+theory positions,2012 (film),Climax,254,239,223 231 241,0.9447,0.9157,-2,-0.79,0
+theory positions,500 Days of Summer,Opportunity,143,14,22,0.0986,0.1549,-8,-5.59,0
+theory positions,500 Days of Summer,Change of Plans,143,36,46 47 49,0.2535,0.3333,-10,-6.99,0
+theory positions,500 Days of Summer,Point of No Return,143,71,67,0.5,0.4718,4,2.8,0
+theory positions,500 Days of Summer,Major Setback,143,106,126 128,0.7465,0.8944,-20,-13.99,0
+theory positions,500 Days of Summer,Climax,143,134,142,0.9437,1.0,-8,-5.59,0
+theory positions,A Walk to Remember,Opportunity,223,22,53 57,0.0991,0.2477,-31,-13.9,0
+theory positions,A Walk to Remember,Change of Plans,223,56,62 63,0.2523,0.2815,-6,-2.69,0
+theory positions,A Walk to Remember,Point of No Return,223,111,88 96,0.5,0.4144,15,6.73,0
+theory positions,A Walk to Remember,Major Setback,223,166,152,0.7477,0.6847,14,6.28,0
+theory positions,A Walk to Remember,Climax,223,210,222,0.9459,1.0,-12,-5.38,0
+theory positions,American Beauty (film),Opportunity,162,16,70 72 73 74,0.0994,0.4488,-54,-33.33,0
+theory positions,American Beauty (film),Change of Plans,162,40,75 83 84,0.2484,0.501,-35,-21.6,0
+theory positions,American Beauty (film),Point of No Return,162,80,107 108,0.4969,0.6677,-27,-16.67,0
+theory positions,American Beauty (film),Major Setback,162,121,134,0.7516,0.8323,-13,-8.02,0
+theory positions,American Beauty (film),Climax,162,152,147,0.9441,0.913,5,3.09,0
+theory positions,American Gangster (film),Opportunity,299,30,3 5,0.1007,0.0134,25,8.36,0
+theory positions,American Gangster (film),Change of Plans,299,74,66 67 68,0.2483,0.2248,6,2.01,0
+theory positions,American Gangster (film),Point of No Return,299,149,223 225,0.5,0.7517,-74,-24.75,0
+theory positions,American Gangster (film),Major Setback,299,224,250 254 263 274,0.7517,0.8733,-26,-8.7,0
+theory positions,American Gangster (film),Climax,299,282,293,0.9463,0.9832,-11,-3.68,0
+theory positions,Arbitrage (film),Opportunity,110,11,35 36 37,0.1009,0.3303,-24,-21.82,0
+theory positions,Arbitrage (film),Change of Plans,110,27,57 62,0.2477,0.5459,-30,-27.27,0
+theory positions,Arbitrage (film),Point of No Return,110,54,67 87 88,0.4954,0.7401,-13,-11.82,0
+theory positions,Arbitrage (film),Major Setback,110,82,105,0.7523,0.9633,-23,-20.91,0
+theory positions,Arbitrage (film),Climax,110,103,109,0.945,1.0,-6,-5.45,0
+theory positions,Black Swan (film),Opportunity,112,11,10,0.0991,0.0901,1,0.89,1
+theory positions,Black Swan (film),Change of Plans,112,28,28,0.2523,0.2523,0,0.0,1
+theory positions,Black Swan (film),Point of No Return,112,56,73,0.5045,0.6577,-17,-15.18,0
+theory positions,Black Swan (film),Major Setback,112,83,105,0.7477,0.9459,-22,-19.64,0
+theory positions,Black Swan (film),Climax,112,105,111,0.9459,1.0,-6,-5.36,0
+theory positions,Collateral Damage (film),Opportunity,191,19,21 23,0.1,0.1158,-2,-1.05,0
+theory positions,Collateral Damage (film),Change of Plans,191,48,60 63,0.2526,0.3237,-12,-6.28,0
+theory positions,Collateral Damage (film),Point of No Return,191,95,113,0.5,0.5947,-18,-9.42,0
+theory positions,Collateral Damage (film),Major Setback,191,142,166,0.7474,0.8737,-24,-12.57,0
+theory positions,Collateral Damage (film),Climax,191,180,189,0.9474,0.9947,-9,-4.71,0
+theory positions,"Crazy, Stupid, Love",Opportunity,86,8,0 7,0.0941,0.0412,1,1.16,1
+theory positions,"Crazy, Stupid, Love",Change of Plans,86,21,18,0.2471,0.2118,3,3.49,0
+theory positions,"Crazy, Stupid, Love",Point of No Return,86,42,65,0.4941,0.7647,-23,-26.74,0
+theory positions,"Crazy, Stupid, Love",Major Setback,86,64,80 81,0.7529,0.9471,-16,-18.6,0
+theory positions,"Crazy, Stupid, Love",Climax,86,80,85,0.9412,1.0,-5,-5.81,0
+theory positions,Die Hard,Opportunity,118,12,11 12,0.1026,0.0983,0,0.0,1
+theory positions,Die Hard,Change of Plans,118,29,26 28 30,0.2479,0.2393,1,0.85,1
+theory positions,Die Hard,Point of No Return,118,58,99 100,0.4957,0.8504,-41,-34.75,0
+theory positions,Die Hard,Major Setback,118,88,114 115,0.7521,0.9786,-26,-22.03,0
+theory positions,Die Hard,Climax,118,111,116 117,0.9487,0.9957,-5,-4.24,0
+theory positions,Easy A,Opportunity,106,10,14 15,0.0952,0.1381,-4,-3.77,0
+theory positions,Easy A,Change of Plans,106,26,38 40 41 42 43 44 43,0.2476,0.3959,-12,-11.32,0
+theory positions,Easy A,Point of No Return,106,52,90,0.4952,0.8571,-38,-35.85,0
+theory positions,Easy A,Major Setback,106,79,95,0.7524,0.9048,-16,-15.09,0
+theory positions,Easy A,Climax,106,99,102 103,0.9429,0.9762,-3,-2.83,0
+theory positions,From Russia with Love (film),Opportunity,98,10,17,0.1031,0.1753,-7,-7.14,0
+theory positions,From Russia with Love (film),Change of Plans,98,24,53,0.2474,0.5464,-29,-29.59,0
+theory positions,From Russia with Love (film),Point of No Return,98,48,88,0.4948,0.9072,-40,-40.82,0
+theory positions,From Russia with Love (film),Major Setback,98,73,97,0.7526,1.0,-24,-24.49,0
+theory positions,From Russia with Love (film),Climax,98,92,97,0.9485,1.0,-5,-5.1,0
+theory positions,Gothika,Opportunity,158,16,13,0.1019,0.0828,3,1.9,0
+theory positions,Gothika,Change of Plans,158,39,26,0.2484,0.1656,13,8.23,0
+theory positions,Gothika,Point of No Return,158,78,104 114 121,0.4968,0.7197,-26,-16.46,0
+theory positions,Gothika,Major Setback,158,118,137,0.7516,0.8726,-19,-12.03,0
+theory positions,Gothika,Climax,158,148,150,0.9427,0.9554,-2,-1.27,0
+theory positions,Heat (1995 film),Opportunity,245,24,23,0.0984,0.0943,1,0.41,1
+theory positions,Heat (1995 film),Change of Plans,245,61,76 77 78 79 80 81 82 83 84 85,0.25,0.3299,-15,-6.12,0
+theory positions,Heat (1995 film),Point of No Return,245,122,180 181 182 183,0.5,0.7439,-58,-23.67,0
+theory positions,Heat (1995 film),Major Setback,245,183,201,0.75,0.8238,-18,-7.35,0
+theory positions,Heat (1995 film),Climax,245,231,243,0.9467,0.9959,-12,-4.9,0
+theory positions,House of 1000 Corpses,Opportunity,128,13,18 19,0.1024,0.1457,-5,-3.91,0
+theory positions,House of 1000 Corpses,Change of Plans,128,32,63 64 65 66,0.252,0.5079,-31,-24.22,0
+theory positions,House of 1000 Corpses,Point of No Return,128,64,104 105 111,0.5039,0.8399,-40,-31.25,0
+theory positions,House of 1000 Corpses,Major Setback,128,95,117 121,0.748,0.937,-22,-17.19,0
+theory positions,House of 1000 Corpses,Climax,128,120,126 127,0.9449,0.9961,-6,-4.69,0
+theory positions,Jane Eyre (2011 film),Opportunity,138,14,56,0.1022,0.4088,-42,-30.43,0
+theory positions,Jane Eyre (2011 film),Change of Plans,138,34,59 60 61,0.2482,0.438,-25,-18.12,0
+theory positions,Jane Eyre (2011 film),Point of No Return,138,68,106,0.4964,0.7737,-38,-27.54,0
+theory positions,Jane Eyre (2011 film),Major Setback,138,103,125,0.7518,0.9124,-22,-15.94,0
+theory positions,Jane Eyre (2011 film),Climax,138,129,136,0.9416,0.9927,-7,-5.07,0
+theory positions,Juno (film),Opportunity,115,11,3,0.0965,0.0263,8,6.96,0
+theory positions,Juno (film),Change of Plans,115,28,31 32,0.2456,0.2763,-3,-2.61,0
+theory positions,Juno (film),Point of No Return,115,57,39 40 41,0.5,0.3509,16,13.91,0
+theory positions,Juno (film),Major Setback,115,86,86 87 89,0.7544,0.7661,0,0.0,1
+theory positions,Juno (film),Climax,115,108,107,0.9474,0.9386,1,0.87,1
+theory positions,Marley & Me (film),Opportunity,218,22,17,0.1014,0.0783,5,2.29,0
+theory positions,Marley & Me (film),Change of Plans,218,54,50 58 59,0.2488,0.2565,4,1.83,0
+theory positions,Marley & Me (film),Point of No Return,218,108,146,0.4977,0.6728,-38,-17.43,0
+theory positions,Marley & Me (film),Major Setback,218,163,203,0.7512,0.9355,-40,-18.35,0
+theory positions,Marley & Me (film),Climax,218,205,205 209 211 216,0.9447,0.9689,0,0.0,1
+theory positions,Moon (film),Opportunity,145,14,44 45,0.0972,0.309,-30,-20.69,0
+theory positions,Moon (film),Change of Plans,145,36,68 69,0.25,0.4757,-32,-22.07,0
+theory positions,Moon (film),Point of No Return,145,72,83 84,0.5,0.5799,-11,-7.59,0
+theory positions,Moon (film),Major Setback,145,108,94,0.75,0.6528,14,9.66,0
+theory positions,Moon (film),Climax,145,136,143 144,0.9444,0.9965,-7,-4.83,0
+theory positions,No Strings Attached (film),Opportunity,118,12,17,0.1026,0.1453,-5,-4.24,0
+theory positions,No Strings Attached (film),Change of Plans,118,29,23 24,0.2479,0.2009,5,4.24,0
+theory positions,No Strings Attached (film),Point of No Return,118,58,79 80 81 82,0.4957,0.688,-21,-17.8,0
+theory positions,No Strings Attached (film),Major Setback,118,88,107,0.7521,0.9145,-19,-16.1,0
+theory positions,No Strings Attached (film),Climax,118,111,114 115,0.9487,0.9786,-3,-2.54,0
+theory positions,Oblivion (2013 film),Opportunity,166,16,54 56,0.097,0.3333,-38,-22.89,0
+theory positions,Oblivion (2013 film),Change of Plans,166,41,89 92,0.2485,0.5485,-48,-28.92,0
+theory positions,Oblivion (2013 film),Point of No Return,166,82,141,0.497,0.8545,-59,-35.54,0
+theory positions,Oblivion (2013 film),Major Setback,166,124,143,0.7515,0.8667,-19,-11.45,0
+theory positions,Oblivion (2013 film),Climax,166,156,160 161,0.9455,0.9727,-4,-2.41,0
+theory positions,One Eight Seven,Opportunity,149,15,30 31,0.1014,0.2061,-15,-10.07,0
+theory positions,One Eight Seven,Change of Plans,149,37,39,0.25,0.2635,-2,-1.34,0
+theory positions,One Eight Seven,Point of No Return,149,74,86 87 88 89,0.5,0.5912,-12,-8.05,0
+theory positions,One Eight Seven,Major Setback,149,111,142,0.75,0.9595,-31,-20.81,0
+theory positions,One Eight Seven,Climax,149,140,142,0.9459,0.9595,-2,-1.34,0
+theory positions,Panic Room,Opportunity,167,17,17 18 20,0.1024,0.1104,0,0.0,1
+theory positions,Panic Room,Change of Plans,167,42,56 58,0.253,0.3434,-14,-8.38,0
+theory positions,Panic Room,Point of No Return,167,83,135,0.5,0.8133,-52,-31.14,0
+theory positions,Panic Room,Major Setback,167,124,148,0.747,0.8916,-24,-14.37,0
+theory positions,Panic Room,Climax,167,157,159 160,0.9458,0.9608,-2,-1.2,0
+theory positions,Sleepy Hollow (film),Opportunity,202,20,17,0.0995,0.0846,3,1.49,0
+theory positions,Sleepy Hollow (film),Change of Plans,202,50,65,0.2488,0.3234,-15,-7.43,0
+theory positions,Sleepy Hollow (film),Point of No Return,202,100,105,0.4975,0.5224,-5,-2.48,0
+theory positions,Sleepy Hollow (film),Major Setback,202,151,164 165 166,0.7512,0.8209,-13,-6.44,0
+theory positions,Sleepy Hollow (film),Climax,202,190,198,0.9453,0.9851,-8,-3.96,0
+theory positions,Slumdog Millionaire,Opportunity,196,20,32,0.1026,0.1641,-12,-6.12,0
+theory positions,Slumdog Millionaire,Change of Plans,196,49,108,0.2513,0.5538,-59,-30.1,0
+theory positions,Slumdog Millionaire,Point of No Return,196,98,139,0.5026,0.7128,-41,-20.92,0
+theory positions,Slumdog Millionaire,Major Setback,196,146,150 157,0.7487,0.7872,-4,-2.04,0
+theory positions,Slumdog Millionaire,Climax,196,184,188 191,0.9436,0.9718,-4,-2.04,0
+theory positions,Soldier (1998 American film),Opportunity,229,23,35,0.1009,0.1535,-12,-5.24,0
+theory positions,Soldier (1998 American film),Change of Plans,229,57,51,0.25,0.2237,6,2.62,0
+theory positions,Soldier (1998 American film),Point of No Return,229,114,109,0.5,0.4781,5,2.18,0
+theory positions,Soldier (1998 American film),Major Setback,229,171,210,0.75,0.9211,-39,-17.03,0
+theory positions,Soldier (1998 American film),Climax,229,215,223,0.943,0.9781,-8,-3.49,0
+theory positions,The Back-up Plan,Opportunity,132,13,9 10,0.0992,0.0725,3,2.27,0
+theory positions,The Back-up Plan,Change of Plans,132,33,40 41,0.2519,0.3092,-7,-5.3,0
+theory positions,The Back-up Plan,Point of No Return,132,66,82,0.5038,0.626,-16,-12.12,0
+theory positions,The Back-up Plan,Major Setback,132,98,106 107 111,0.7481,0.8244,-8,-6.06,0
+theory positions,The Back-up Plan,Climax,132,124,131,0.9466,1.0,-7,-5.3,0
+theory positions,The Breakfast Club,Opportunity,42,4,5,0.0976,0.122,-1,-2.38,1
+theory positions,The Breakfast Club,Change of Plans,42,10,20,0.2439,0.4878,-10,-23.81,0
+theory positions,The Breakfast Club,Point of No Return,42,20,31,0.4878,0.7561,-11,-26.19,0
+theory positions,The Breakfast Club,Major Setback,42,31,31,0.7561,0.7561,0,0.0,1
+theory positions,The Breakfast Club,Climax,42,39,34 39,0.9512,0.8902,0,0.0,1
+theory positions,The Crying Game,Opportunity,103,10,22 23,0.098,0.2206,-12,-11.65,0
+theory positions,The Crying Game,Change of Plans,103,26,34 35 36,0.2549,0.3431,-8,-7.77,0
+theory positions,The Crying Game,Point of No Return,103,51,65 66,0.5,0.6422,-14,-13.59,0
+theory positions,The Crying Game,Major Setback,103,76,102,0.7451,1.0,-26,-25.24,0
+theory positions,The Crying Game,Climax,103,96,102,0.9412,1.0,-6,-5.83,0
+theory positions,The Last Temptation of Christ (film),Opportunity,78,8,21,0.1039,0.2727,-13,-16.67,0
+theory positions,The Last Temptation of Christ (film),Change of Plans,78,19,49 50,0.2468,0.6429,-30,-38.46,0
+theory positions,The Last Temptation of Christ (film),Point of No Return,78,38,64 65,0.4935,0.8377,-26,-33.33,0
+theory positions,The Last Temptation of Christ (film),Major Setback,78,58,74,0.7532,0.961,-16,-20.51,0
+theory positions,The Last Temptation of Christ (film),Climax,78,73,76 77,0.9481,0.9935,-3,-3.85,0
+theory positions,The Majestic (film),Opportunity,127,13,5,0.1032,0.0397,8,6.3,0
+theory positions,The Majestic (film),Change of Plans,127,32,20,0.254,0.1587,12,9.45,0
+theory positions,The Majestic (film),Point of No Return,127,63,85 86,0.5,0.6786,-22,-17.32,0
+theory positions,The Majestic (film),Major Setback,127,94,96 97 98,0.746,0.7698,-2,-1.57,0
+theory positions,The Majestic (film),Climax,127,119,122,0.9444,0.9683,-3,-2.36,0
+theory positions,The Shining (film),Opportunity,230,23,6,0.1004,0.0262,17,7.39,0
+theory positions,The Shining (film),Change of Plans,230,57,38,0.2489,0.1659,19,8.26,0
+theory positions,The Shining (film),Point of No Return,230,114,76,0.4978,0.3319,38,16.52,0
+theory positions,The Shining (film),Major Setback,230,172,177 178,0.7511,0.7751,-5,-2.17,0
+theory positions,The Shining (film),Climax,230,216,223 225 227 228 229,0.9432,0.9886,-7,-3.04,0
+theory positions,The Talented Mr,Opportunity,128,13,8,0.1024,0.063,5,3.91,0
+theory positions,The Talented Mr,Change of Plans,128,32,56,0.252,0.4409,-24,-18.75,0
+theory positions,The Talented Mr,Point of No Return,128,64,59,0.5039,0.4646,5,3.91,0
+theory positions,The Talented Mr,Major Setback,128,95,125,0.748,0.9843,-30,-23.44,0
+theory positions,The Talented Mr,Climax,128,120,126,0.9449,0.9921,-6,-4.69,0
+theory positions,The Thing (1982 film),Opportunity,177,18,42,0.1023,0.2386,-24,-13.56,0
+theory positions,The Thing (1982 film),Change of Plans,177,44,81,0.25,0.4602,-37,-20.9,0
+theory positions,The Thing (1982 film),Point of No Return,177,88,102 103,0.5,0.5824,-14,-7.91,0
+theory positions,The Thing (1982 film),Major Setback,177,132,152,0.75,0.8636,-20,-11.3,0
+theory positions,The Thing (1982 film),Climax,177,166,173,0.9432,0.983,-7,-3.95,0
+theory positions,The Tourist (2010 film),Opportunity,134,13,3 5,0.0977,0.0301,8,5.97,0
+theory positions,The Tourist (2010 film),Change of Plans,134,33,39,0.2481,0.2932,-6,-4.48,0
+theory positions,The Tourist (2010 film),Point of No Return,134,66,82 83,0.4962,0.6203,-16,-11.94,0
+theory positions,The Tourist (2010 film),Major Setback,134,100,126,0.7519,0.9474,-26,-19.4,0
+theory positions,The Tourist (2010 film),Climax,134,126,131,0.9474,0.985,-5,-3.73,0
+theory positions,The Wedding Date,Opportunity,134,13,15,0.0977,0.1128,-2,-1.49,0
+theory positions,The Wedding Date,Change of Plans,134,33,17 41 43,0.2481,0.2531,-8,-5.97,0
+theory positions,The Wedding Date,Point of No Return,134,66,64 80 82,0.4962,0.5664,2,1.49,0
+theory positions,The Wedding Date,Major Setback,134,100,102 104,0.7519,0.7744,-2,-1.49,0
+theory positions,The Wedding Date,Climax,134,126,128,0.9474,0.9624,-2,-1.49,0
+theory positions,Total Recall (1990 film),Opportunity,163,16,16,0.0988,0.0988,0,0.0,1
+theory positions,Total Recall (1990 film),Change of Plans,163,40,51 53 55,0.2469,0.3272,-11,-6.75,0
+theory positions,Total Recall (1990 film),Point of No Return,163,81,72,0.5,0.4444,9,5.52,0
+theory positions,Total Recall (1990 film),Major Setback,163,122,112,0.7531,0.6914,10,6.13,0
+theory positions,Total Recall (1990 film),Climax,163,153,145 146 147 148 149 150 151 152 153 154,0.9444,0.9228,0,0.0,1
+theory positions,Unforgiven,Opportunity,106,10,6 7,0.0952,0.0619,3,2.83,0
+theory positions,Unforgiven,Change of Plans,106,26,53,0.2476,0.5048,-27,-25.47,0
+theory positions,Unforgiven,Point of No Return,106,52,88 91,0.4952,0.8524,-36,-33.96,0
+theory positions,Unforgiven,Major Setback,106,79,95,0.7524,0.9048,-16,-15.09,0
+theory positions,Unforgiven,Climax,106,99,98,0.9429,0.9333,1,0.94,1
+mean gold position (leave-one-out),2012 (film),Opportunity,254,38,32,0.1502,0.1265,6,2.36,0
+mean gold position (leave-one-out),2012 (film),Change of Plans,254,90,48 49 50 51 52 53,0.3557,0.1996,37,14.57,0
+mean gold position (leave-one-out),2012 (film),Point of No Return,254,167,146,0.6601,0.5771,21,8.27,0
+mean gold position (leave-one-out),2012 (film),Major Setback,254,220,203 204 206,0.8696,0.8076,14,5.51,0
+mean gold position (leave-one-out),2012 (film),Climax,254,247,223 231 241,0.9763,0.9157,6,2.36,0
+mean gold position (leave-one-out),500 Days of Summer,Opportunity,143,21,22,0.1479,0.1549,-1,-0.7,1
+mean gold position (leave-one-out),500 Days of Summer,Change of Plans,143,50,46 47 49,0.3521,0.3333,1,0.7,1
+mean gold position (leave-one-out),500 Days of Summer,Point of No Return,143,94,67,0.662,0.4718,27,18.88,0
+mean gold position (leave-one-out),500 Days of Summer,Major Setback,143,123,126 128,0.8662,0.8944,-3,-2.1,0
+mean gold position (leave-one-out),500 Days of Summer,Climax,143,138,142,0.9718,1.0,-4,-2.8,0
+mean gold position (leave-one-out),A Walk to Remember,Opportunity,223,33,53 57,0.1486,0.2477,-20,-8.97,0
+mean gold position (leave-one-out),A Walk to Remember,Change of Plans,223,78,62 63,0.3514,0.2815,15,6.73,0
+mean gold position (leave-one-out),A Walk to Remember,Point of No Return,223,148,88 96,0.6667,0.4144,52,23.32,0
+mean gold position (leave-one-out),A Walk to Remember,Major Setback,223,194,152,0.8739,0.6847,42,18.83,0
+mean gold position (leave-one-out),A Walk to Remember,Climax,223,216,222,0.973,1.0,-6,-2.69,0
+mean gold position (leave-one-out),American Beauty (film),Opportunity,162,23,70 72 73 74,0.1429,0.4488,-47,-29.01,0
+mean gold position (leave-one-out),American Beauty (film),Change of Plans,162,56,75 83 84,0.3478,0.501,-19,-11.73,0
+mean gold position (leave-one-out),American Beauty (film),Point of No Return,162,106,107 108,0.6584,0.6677,-1,-0.62,1
+mean gold position (leave-one-out),American Beauty (film),Major Setback,162,140,134,0.8696,0.8323,6,3.7,0
+mean gold position (leave-one-out),American Beauty (film),Climax,162,157,147,0.9752,0.913,10,6.17,0
+mean gold position (leave-one-out),American Gangster (film),Opportunity,299,46,3 5,0.1544,0.0134,41,13.71,0
+mean gold position (leave-one-out),American Gangster (film),Change of Plans,299,106,66 67 68,0.3557,0.2248,38,12.71,0
+mean gold position (leave-one-out),American Gangster (film),Point of No Return,299,195,223 225,0.6544,0.7517,-28,-9.36,0
+mean gold position (leave-one-out),American Gangster (film),Major Setback,299,259,250 254 263 274,0.8691,0.8733,-4,-1.34,0
+mean gold position (leave-one-out),American Gangster (film),Climax,299,290,293,0.9732,0.9832,-3,-1.0,0
+mean gold position (leave-one-out),Arbitrage (film),Opportunity,110,16,35 36 37,0.1468,0.3303,-19,-17.27,0
+mean gold position (leave-one-out),Arbitrage (film),Change of Plans,110,38,57 62,0.3486,0.5459,-19,-17.27,0
+mean gold position (leave-one-out),Arbitrage (film),Point of No Return,110,71,67 87 88,0.6514,0.7401,4,3.64,0
+mean gold position (leave-one-out),Arbitrage (film),Major Setback,110,94,105,0.8624,0.9633,-11,-10.0,0
+mean gold position (leave-one-out),Arbitrage (film),Climax,110,106,109,0.9725,1.0,-3,-2.73,0
+mean gold position (leave-one-out),Black Swan (film),Opportunity,112,17,10,0.1532,0.0901,7,6.25,0
+mean gold position (leave-one-out),Black Swan (film),Change of Plans,112,39,28,0.3514,0.2523,11,9.82,0
+mean gold position (leave-one-out),Black Swan (film),Point of No Return,112,73,73,0.6577,0.6577,0,0.0,1
+mean gold position (leave-one-out),Black Swan (film),Major Setback,112,96,105,0.8649,0.9459,-9,-8.04,0
+mean gold position (leave-one-out),Black Swan (film),Climax,112,108,111,0.973,1.0,-3,-2.68,0
+mean gold position (leave-one-out),Collateral Damage (film),Opportunity,191,29,21 23,0.1526,0.1158,6,3.14,0
+mean gold position (leave-one-out),Collateral Damage (film),Change of Plans,191,67,60 63,0.3526,0.3237,4,2.09,0
+mean gold position (leave-one-out),Collateral Damage (film),Point of No Return,191,125,113,0.6579,0.5947,12,6.28,0
+mean gold position (leave-one-out),Collateral Damage (film),Major Setback,191,165,166,0.8684,0.8737,-1,-0.52,1
+mean gold position (leave-one-out),Collateral Damage (film),Climax,191,185,189,0.9737,0.9947,-4,-2.09,0
+mean gold position (leave-one-out),"Crazy, Stupid, Love",Opportunity,86,13,0 7,0.1529,0.0412,6,6.98,0
+mean gold position (leave-one-out),"Crazy, Stupid, Love",Change of Plans,86,30,18,0.3529,0.2118,12,13.95,0
+mean gold position (leave-one-out),"Crazy, Stupid, Love",Point of No Return,86,56,65,0.6588,0.7647,-9,-10.47,0
+mean gold position (leave-one-out),"Crazy, Stupid, Love",Major Setback,86,74,80 81,0.8706,0.9471,-6,-6.98,0
+mean gold position (leave-one-out),"Crazy, Stupid, Love",Climax,86,83,85,0.9765,1.0,-2,-2.33,0
+mean gold position (leave-one-out),Die Hard,Opportunity,118,18,11 12,0.1538,0.0983,6,5.08,0
+mean gold position (leave-one-out),Die Hard,Change of Plans,118,41,26 28 30,0.3504,0.2393,11,9.32,0
+mean gold position (leave-one-out),Die Hard,Point of No Return,118,76,99 100,0.6496,0.8504,-23,-19.49,0
+mean gold position (leave-one-out),Die Hard,Major Setback,118,101,114 115,0.8632,0.9786,-13,-11.02,0
+mean gold position (leave-one-out),Die Hard,Climax,118,114,116 117,0.9744,0.9957,-2,-1.69,0
+mean gold position (leave-one-out),Easy A,Opportunity,106,16,14 15,0.1524,0.1381,1,0.94,1
+mean gold position (leave-one-out),Easy A,Change of Plans,106,37,38 40 41 42 43 44 43,0.3524,0.3959,-1,-0.94,1
+mean gold position (leave-one-out),Easy A,Point of No Return,106,69,90,0.6571,0.8571,-21,-19.81,0
+mean gold position (leave-one-out),Easy A,Major Setback,106,91,95,0.8667,0.9048,-4,-3.77,0
+mean gold position (leave-one-out),Easy A,Climax,106,102,102 103,0.9714,0.9762,0,0.0,1
+mean gold position (leave-one-out),From Russia with Love (film),Opportunity,98,14,17,0.1443,0.1753,-3,-3.06,0
+mean gold position (leave-one-out),From Russia with Love (film),Change of Plans,98,34,53,0.3505,0.5464,-19,-19.39,0
+mean gold position (leave-one-out),From Russia with Love (film),Point of No Return,98,63,88,0.6495,0.9072,-25,-25.51,0
+mean gold position (leave-one-out),From Russia with Love (film),Major Setback,98,84,97,0.866,1.0,-13,-13.27,0
+mean gold position (leave-one-out),From Russia with Love (film),Climax,98,95,97,0.9794,1.0,-2,-2.04,0
+mean gold position (leave-one-out),Gothika,Opportunity,158,24,13,0.1529,0.0828,11,6.96,0
+mean gold position (leave-one-out),Gothika,Change of Plans,158,56,26,0.3567,0.1656,30,18.99,0
+mean gold position (leave-one-out),Gothika,Point of No Return,158,103,104 114 121,0.6561,0.7197,-1,-0.63,1
+mean gold position (leave-one-out),Gothika,Major Setback,158,136,137,0.8662,0.8726,-1,-0.63,1
+mean gold position (leave-one-out),Gothika,Climax,158,153,150,0.9745,0.9554,3,1.9,0
+mean gold position (leave-one-out),Heat (1995 film),Opportunity,245,37,23,0.1516,0.0943,14,5.71,0
+mean gold position (leave-one-out),Heat (1995 film),Change of Plans,245,86,76 77 78 79 80 81 82 83 84 85,0.3525,0.3299,1,0.41,1
+mean gold position (leave-one-out),Heat (1995 film),Point of No Return,245,160,180 181 182 183,0.6557,0.7439,-20,-8.16,0
+mean gold position (leave-one-out),Heat (1995 film),Major Setback,245,212,201,0.8689,0.8238,11,4.49,0
+mean gold position (leave-one-out),Heat (1995 film),Climax,245,238,243,0.9754,0.9959,-5,-2.04,0
+mean gold position (leave-one-out),House of 1000 Corpses,Opportunity,128,19,18 19,0.1496,0.1457,0,0.0,1
+mean gold position (leave-one-out),House of 1000 Corpses,Change of Plans,128,44,63 64 65 66,0.3465,0.5079,-19,-14.84,0
+mean gold position (leave-one-out),House of 1000 Corpses,Point of No Return,128,83,104 105 111,0.6535,0.8399,-21,-16.41,0
+mean gold position (leave-one-out),House of 1000 Corpses,Major Setback,128,110,117 121,0.8661,0.937,-7,-5.47,0
+mean gold position (leave-one-out),House of 1000 Corpses,Climax,128,124,126 127,0.9764,0.9961,-2,-1.56,0
+mean gold position (leave-one-out),Jane Eyre (2011 film),Opportunity,138,20,56,0.146,0.4088,-36,-26.09,0
+mean gold position (leave-one-out),Jane Eyre (2011 film),Change of Plans,138,48,59 60 61,0.3504,0.438,-11,-7.97,0
+mean gold position (leave-one-out),Jane Eyre (2011 film),Point of No Return,138,90,106,0.6569,0.7737,-16,-11.59,0
+mean gold position (leave-one-out),Jane Eyre (2011 film),Major Setback,138,119,125,0.8686,0.9124,-6,-4.35,0
+mean gold position (leave-one-out),Jane Eyre (2011 film),Climax,138,134,136,0.9781,0.9927,-2,-1.45,0
+mean gold position (leave-one-out),Juno (film),Opportunity,115,17,3,0.1491,0.0263,14,12.17,0
+mean gold position (leave-one-out),Juno (film),Change of Plans,115,40,31 32,0.3509,0.2763,8,6.96,0
+mean gold position (leave-one-out),Juno (film),Point of No Return,115,76,39 40 41,0.6667,0.3509,35,30.43,0
+mean gold position (leave-one-out),Juno (film),Major Setback,115,99,86 87 89,0.8684,0.7661,10,8.7,0
+mean gold position (leave-one-out),Juno (film),Climax,115,111,107,0.9737,0.9386,4,3.48,0
+mean gold position (leave-one-out),Marley & Me (film),Opportunity,218,33,17,0.1521,0.0783,16,7.34,0
+mean gold position (leave-one-out),Marley & Me (film),Change of Plans,218,77,50 58 59,0.3548,0.2565,18,8.26,0
+mean gold position (leave-one-out),Marley & Me (film),Point of No Return,218,143,146,0.659,0.6728,-3,-1.38,0
+mean gold position (leave-one-out),Marley & Me (film),Major Setback,218,188,203,0.8664,0.9355,-15,-6.88,0
+mean gold position (leave-one-out),Marley & Me (film),Climax,218,212,205 209 211 216,0.977,0.9689,1,0.46,1
+mean gold position (leave-one-out),Moon (film),Opportunity,145,21,44 45,0.1458,0.309,-23,-15.86,0
+mean gold position (leave-one-out),Moon (film),Change of Plans,145,50,68 69,0.3472,0.4757,-18,-12.41,0
+mean gold position (leave-one-out),Moon (film),Point of No Return,145,95,83 84,0.6597,0.5799,11,7.59,0
+mean gold position (leave-one-out),Moon (film),Major Setback,145,126,94,0.875,0.6528,32,22.07,0
+mean gold position (leave-one-out),Moon (film),Climax,145,140,143 144,0.9722,0.9965,-3,-2.07,0
+mean gold position (leave-one-out),No Strings Attached (film),Opportunity,118,18,17,0.1538,0.1453,1,0.85,1
+mean gold position (leave-one-out),No Strings Attached (film),Change of Plans,118,42,23 24,0.359,0.2009,18,15.25,0
+mean gold position (leave-one-out),No Strings Attached (film),Point of No Return,118,77,79 80 81 82,0.6581,0.688,-2,-1.69,0
+mean gold position (leave-one-out),No Strings Attached (film),Major Setback,118,102,107,0.8718,0.9145,-5,-4.24,0
+mean gold position (leave-one-out),No Strings Attached (film),Climax,118,114,114 115,0.9744,0.9786,0,0.0,1
+mean gold position (leave-one-out),Oblivion (2013 film),Opportunity,166,24,54 56,0.1455,0.3333,-30,-18.07,0
+mean gold position (leave-one-out),Oblivion (2013 film),Change of Plans,166,57,89 92,0.3455,0.5485,-32,-19.28,0
+mean gold position (leave-one-out),Oblivion (2013 film),Point of No Return,166,108,141,0.6545,0.8545,-33,-19.88,0
+mean gold position (leave-one-out),Oblivion (2013 film),Major Setback,166,143,143,0.8667,0.8667,0,0.0,1
+mean gold position (leave-one-out),Oblivion (2013 film),Climax,166,161,160 161,0.9758,0.9727,0,0.0,1
+mean gold position (leave-one-out),One Eight Seven,Opportunity,149,22,30 31,0.1486,0.2061,-8,-5.37,0
+mean gold position (leave-one-out),One Eight Seven,Change of Plans,149,52,39,0.3514,0.2635,13,8.72,0
+mean gold position (leave-one-out),One Eight Seven,Point of No Return,149,98,86 87 88 89,0.6622,0.5912,9,6.04,0
+mean gold position (leave-one-out),One Eight Seven,Major Setback,149,128,142,0.8649,0.9595,-14,-9.4,0
+mean gold position (leave-one-out),One Eight Seven,Climax,149,144,142,0.973,0.9595,2,1.34,0
+mean gold position (leave-one-out),Panic Room,Opportunity,167,25,17 18 20,0.1506,0.1104,5,2.99,0
+mean gold position (leave-one-out),Panic Room,Change of Plans,167,58,56 58,0.3494,0.3434,0,0.0,1
+mean gold position (leave-one-out),Panic Room,Point of No Return,167,109,135,0.6566,0.8133,-26,-15.57,0
+mean gold position (leave-one-out),Panic Room,Major Setback,167,144,148,0.8675,0.8916,-4,-2.4,0
+mean gold position (leave-one-out),Panic Room,Climax,167,162,159 160,0.9759,0.9608,2,1.2,0
+mean gold position (leave-one-out),Sleepy Hollow (film),Opportunity,202,30,17,0.1493,0.0846,13,6.44,0
+mean gold position (leave-one-out),Sleepy Hollow (film),Change of Plans,202,71,65,0.3532,0.3234,6,2.97,0
+mean gold position (leave-one-out),Sleepy Hollow (film),Point of No Return,202,133,105,0.6617,0.5224,28,13.86,0
+mean gold position (leave-one-out),Sleepy Hollow (film),Major Setback,202,175,164 165 166,0.8706,0.8209,9,4.46,0
+mean gold position (leave-one-out),Sleepy Hollow (film),Climax,202,196,198,0.9751,0.9851,-2,-0.99,0
+mean gold position (leave-one-out),Slumdog Millionaire,Opportunity,196,29,32,0.1487,0.1641,-3,-1.53,0
+mean gold position (leave-one-out),Slumdog Millionaire,Change of Plans,196,67,108,0.3436,0.5538,-41,-20.92,0
+mean gold position (leave-one-out),Slumdog Millionaire,Point of No Return,196,128,139,0.6564,0.7128,-11,-5.61,0
+mean gold position (leave-one-out),Slumdog Millionaire,Major Setback,196,170,150 157,0.8718,0.7872,13,6.63,0
+mean gold position (leave-one-out),Slumdog Millionaire,Climax,196,190,188 191,0.9744,0.9718,-1,-0.51,1
+mean gold position (leave-one-out),Soldier (1998 American film),Opportunity,229,34,35,0.1491,0.1535,-1,-0.44,1
+mean gold position (leave-one-out),Soldier (1998 American film),Change of Plans,229,81,51,0.3553,0.2237,30,13.1,0
+mean gold position (leave-one-out),Soldier (1998 American film),Point of No Return,229,151,109,0.6623,0.4781,42,18.34,0
+mean gold position (leave-one-out),Soldier (1998 American film),Major Setback,229,198,210,0.8684,0.9211,-12,-5.24,0
+mean gold position (leave-one-out),Soldier (1998 American film),Climax,229,222,223,0.9737,0.9781,-1,-0.44,1
+mean gold position (leave-one-out),The Back-up Plan,Opportunity,132,20,9 10,0.1527,0.0725,10,7.58,0
+mean gold position (leave-one-out),The Back-up Plan,Change of Plans,132,46,40 41,0.3511,0.3092,5,3.79,0
+mean gold position (leave-one-out),The Back-up Plan,Point of No Return,132,86,82,0.6565,0.626,4,3.03,0
+mean gold position (leave-one-out),The Back-up Plan,Major Setback,132,114,106 107 111,0.8702,0.8244,3,2.27,0
+mean gold position (leave-one-out),The Back-up Plan,Climax,132,128,131,0.9771,1.0,-3,-2.27,0
+mean gold position (leave-one-out),The Breakfast Club,Opportunity,42,6,5,0.1463,0.122,1,2.38,1
+mean gold position (leave-one-out),The Breakfast Club,Change of Plans,42,14,20,0.3415,0.4878,-6,-14.29,0
+mean gold position (leave-one-out),The Breakfast Club,Point of No Return,42,27,31,0.6585,0.7561,-4,-9.52,0
+mean gold position (leave-one-out),The Breakfast Club,Major Setback,42,36,31,0.878,0.7561,5,11.9,0
+mean gold position (leave-one-out),The Breakfast Club,Climax,42,40,34 39,0.9756,0.8902,1,2.38,1
+mean gold position (leave-one-out),The Crying Game,Opportunity,103,15,22 23,0.1471,0.2206,-7,-6.8,0
+mean gold position (leave-one-out),The Crying Game,Change of Plans,103,36,34 35 36,0.3529,0.3431,0,0.0,1
+mean gold position (leave-one-out),The Crying Game,Point of No Return,103,67,65 66,0.6569,0.6422,1,0.97,1
+mean gold position (leave-one-out),The Crying Game,Major Setback,103,88,102,0.8627,1.0,-14,-13.59,0
+mean gold position (leave-one-out),The Crying Game,Climax,103,99,102,0.9706,1.0,-3,-2.91,0
+mean gold position (leave-one-out),The Last Temptation of Christ (film),Opportunity,78,11,21,0.1429,0.2727,-10,-12.82,0
+mean gold position (leave-one-out),The Last Temptation of Christ (film),Change of Plans,78,26,49 50,0.3377,0.6429,-23,-29.49,0
+mean gold position (leave-one-out),The Last Temptation of Christ (film),Point of No Return,78,50,64 65,0.6494,0.8377,-14,-17.95,0
+mean gold position (leave-one-out),The Last Temptation of Christ (film),Major Setback,78,67,74,0.8701,0.961,-7,-8.97,0
+mean gold position (leave-one-out),The Last Temptation of Christ (film),Climax,78,75,76 77,0.974,0.9935,-1,-1.28,1
+mean gold position (leave-one-out),The Majestic (film),Opportunity,127,19,5,0.1508,0.0397,14,11.02,0
+mean gold position (leave-one-out),The Majestic (film),Change of Plans,127,45,20,0.3571,0.1587,25,19.69,0
+mean gold position (leave-one-out),The Majestic (film),Point of No Return,127,83,85 86,0.6587,0.6786,-2,-1.57,0
+mean gold position (leave-one-out),The Majestic (film),Major Setback,127,110,96 97 98,0.873,0.7698,12,9.45,0
+mean gold position (leave-one-out),The Majestic (film),Climax,127,123,122,0.9762,0.9683,1,0.79,1
+mean gold position (leave-one-out),The Shining (film),Opportunity,230,35,6,0.1528,0.0262,29,12.61,0
+mean gold position (leave-one-out),The Shining (film),Change of Plans,230,82,38,0.3581,0.1659,44,19.13,0
+mean gold position (leave-one-out),The Shining (film),Point of No Return,230,153,76,0.6681,0.3319,77,33.48,0
+mean gold position (leave-one-out),The Shining (film),Major Setback,230,200,177 178,0.8734,0.7751,22,9.57,0
+mean gold position (leave-one-out),The Shining (film),Climax,230,223,223 225 227 228 229,0.9738,0.9886,0,0.0,1
+mean gold position (leave-one-out),The Talented Mr,Opportunity,128,19,8,0.1496,0.063,11,8.59,0
+mean gold position (leave-one-out),The Talented Mr,Change of Plans,128,44,56,0.3465,0.4409,-12,-9.38,0
+mean gold position (leave-one-out),The Talented Mr,Point of No Return,128,84,59,0.6614,0.4646,25,19.53,0
+mean gold position (leave-one-out),The Talented Mr,Major Setback,128,110,125,0.8661,0.9843,-15,-11.72,0
+mean gold position (leave-one-out),The Talented Mr,Climax,128,124,126,0.9764,0.9921,-2,-1.56,0
+mean gold position (leave-one-out),The Thing (1982 film),Opportunity,177,26,42,0.1477,0.2386,-16,-9.04,0
+mean gold position (leave-one-out),The Thing (1982 film),Change of Plans,177,61,81,0.3466,0.4602,-20,-11.3,0
+mean gold position (leave-one-out),The Thing (1982 film),Point of No Return,177,116,102 103,0.6591,0.5824,13,7.34,0
+mean gold position (leave-one-out),The Thing (1982 film),Major Setback,177,153,152,0.8693,0.8636,1,0.56,1
+mean gold position (leave-one-out),The Thing (1982 film),Climax,177,172,173,0.9773,0.983,-1,-0.56,1
+mean gold position (leave-one-out),The Tourist (2010 film),Opportunity,134,20,3 5,0.1504,0.0301,15,11.19,0
+mean gold position (leave-one-out),The Tourist (2010 film),Change of Plans,134,47,39,0.3534,0.2932,8,5.97,0
+mean gold position (leave-one-out),The Tourist (2010 film),Point of No Return,134,88,82 83,0.6617,0.6203,5,3.73,0
+mean gold position (leave-one-out),The Tourist (2010 film),Major Setback,134,115,126,0.8647,0.9474,-11,-8.21,0
+mean gold position (leave-one-out),The Tourist (2010 film),Climax,134,130,131,0.9774,0.985,-1,-0.75,1
+mean gold position (leave-one-out),The Wedding Date,Opportunity,134,20,15,0.1504,0.1128,5,3.73,0
+mean gold position (leave-one-out),The Wedding Date,Change of Plans,134,47,17 41 43,0.3534,0.2531,4,2.99,0
+mean gold position (leave-one-out),The Wedding Date,Point of No Return,134,88,64 80 82,0.6617,0.5664,6,4.48,0
+mean gold position (leave-one-out),The Wedding Date,Major Setback,134,116,102 104,0.8722,0.7744,12,8.96,0
+mean gold position (leave-one-out),The Wedding Date,Climax,134,130,128,0.9774,0.9624,2,1.49,0
+mean gold position (leave-one-out),Total Recall (1990 film),Opportunity,163,24,16,0.1481,0.0988,8,4.91,0
+mean gold position (leave-one-out),Total Recall (1990 film),Change of Plans,163,57,51 53 55,0.3519,0.3272,2,1.23,0
+mean gold position (leave-one-out),Total Recall (1990 film),Point of No Return,163,108,72,0.6667,0.4444,36,22.09,0
+mean gold position (leave-one-out),Total Recall (1990 film),Major Setback,163,142,112,0.8765,0.6914,30,18.4,0
+mean gold position (leave-one-out),Total Recall (1990 film),Climax,163,158,145 146 147 148 149 150 151 152 153 154,0.9753,0.9228,4,2.45,0
+mean gold position (leave-one-out),Unforgiven,Opportunity,106,16,6 7,0.1524,0.0619,9,8.49,0
+mean gold position (leave-one-out),Unforgiven,Change of Plans,106,36,53,0.3429,0.5048,-17,-16.04,0
+mean gold position (leave-one-out),Unforgiven,Point of No Return,106,69,88 91,0.6571,0.8524,-19,-17.92,0
+mean gold position (leave-one-out),Unforgiven,Major Setback,106,91,95,0.8667,0.9048,-4,-3.77,0
+mean gold position (leave-one-out),Unforgiven,Climax,106,102,98,0.9714,0.9333,4,3.77,0

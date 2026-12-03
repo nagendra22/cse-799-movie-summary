@@ -1,0 +1,24 @@
+{
+  "movie": "The Wedding Date",
+  "model": "gemma4:31b",
+  "n_scenes": 134,
+  "num_ctx": 131072,
+  "prompt_tokens": 22381,
+  "output_tokens": 1929,
+  "wall_seconds": 191.0,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Kat meets Nick, the professional escort she hired to be her date, which initiates the central relationship of the story.\", \"scene\": 17}, \"change_of_plans\": {\"reason\": \"Kat and Nick cross the professional boundary and share an intimate night on the boat, shifting their dynamic from a transaction to a real romance.\", \"scene\": 64}, \"point_of_no_return\": {\"reason\": \"The magical dance sequence demonstrates an undeniable connection between Kat and Nick, committing them emotionally to one another.\", \"scene\": 80}, \"major_setback\": {\"reason\": \"Following the revelation of the affair between Amy and Jeffrey, Kat and Nick have a volatile argument that ends with Nick walking away from her.\", \"scene\": 100}, \"climax\": {\"reason\": \"Nick returns to the church and reunites with Kat in a final romantic kiss, resolving the conflict and confirming their love.\", \"scene\": 128}}",
+  "scenes": [
+    17,
+    64,
+    80,
+    100,
+    128
+  ],
+  "reasons": [
+    "Kat meets Nick, the professional escort she hired to be her date, which initiates the central relationship of the story.",
+    "Kat and Nick cross the professional boundary and share an intimate night on the boat, shifting their dynamic from a transaction to a real romance.",
+    "The magical dance sequence demonstrates an undeniable connection between Kat and Nick, committing them emotionally to one another.",
+    "Following the revelation of the affair between Amy and Jeffrey, Kat and Nick have a volatile argument that ends with Nick walking away from her.",
+    "Nick returns to the church and reunites with Kat in a final romantic kiss, resolving the conflict and confirming their love."
+  ]
+}

@@ -1,0 +1,26 @@
+method,turning_point,TA,PA,D,median_signed_gap_percent
+gemma4:31b,Opportunity,32.2,39.47,5.54,0.0
+gemma4:31b,Change of Plans,11.24,21.05,10.49,-2.84
+gemma4:31b,Point of No Return,13.24,13.16,19.01,-11.52
+gemma4:31b,Major Setback,27.59,34.21,9.17,-3.79
+gemma4:31b,Climax,48.48,65.79,0.78,0.0
+qwen3.8:27b,Opportunity,22.03,26.32,6.48,-1.8
+qwen3.8:27b,Change of Plans,12.36,23.68,9.22,-2.76
+qwen3.8:27b,Point of No Return,4.41,5.26,16.89,-7.47
+qwen3.8:27b,Major Setback,27.59,34.21,9.97,-4.19
+qwen3.8:27b,Climax,45.45,63.16,1.03,0.0
+gpt-oss:120b,Opportunity,13.56,18.42,10.95,-9.17
+gpt-oss:120b,Change of Plans,0.0,0.0,22.64,-22.46
+gpt-oss:120b,Point of No Return,0.0,0.0,37.61,-37.64
+gpt-oss:120b,Major Setback,5.17,5.26,35.84,-34.17
+gpt-oss:120b,Climax,40.91,52.63,4.43,0.0
+theory positions,Opportunity,15.25,18.42,6.96,-1.94
+theory positions,Change of Plans,3.37,5.26,11.32,-6.52
+theory positions,Point of No Return,0.0,0.0,16.96,-15.82
+theory positions,Major Setback,5.17,5.26,11.88,-13.28
+theory positions,Climax,10.61,13.16,2.65,-3.71
+mean gold position (leave-one-out),Opportunity,11.86,15.79,7.33,2.69
+mean gold position (leave-one-out),Change of Plans,6.74,13.16,9.88,1.66
+mean gold position (leave-one-out),Point of No Return,5.88,10.53,10.97,-0.31
+mean gold position (leave-one-out),Major Setback,6.9,10.53,6.57,-1.72
+mean gold position (leave-one-out),Climax,22.73,31.58,1.07,-0.66

@@ -1,0 +1,24 @@
+{
+  "movie": "Panic Room",
+  "model": "gemma4:31b",
+  "n_scenes": 167,
+  "num_ctx": 131072,
+  "prompt_tokens": 24822,
+  "output_tokens": 2105,
+  "wall_seconds": 206.0,
+  "raw_content": "{\"opportunity\": {\"reason\": \"The discovery of the panic room introduces the central plot device and the setting's unique danger.\", \"scene\": 8}, \"change_of_plans\": {\"reason\": \"The intruders' goal to steal 14 million dollars from the safe is revealed, shifting the narrative into a survival thriller.\", \"scene\": 26}, \"point_of_no_return\": {\"reason\": \"Meg and Sarah lock themselves inside the panic room, committing to a desperate standoff against the intruders.\", \"scene\": 58}, \"major_setback\": {\"reason\": \"Sarah suffers a life-threatening diabetic crisis, forcing Meg to risk their safety to obtain medicine.\", \"scene\": 139}, \"climax\": {\"reason\": \"The primary conflict is resolved when Raoul is killed by the panic room door during the final struggle.\", \"scene\": 165}}",
+  "scenes": [
+    8,
+    26,
+    58,
+    139,
+    165
+  ],
+  "reasons": [
+    "The discovery of the panic room introduces the central plot device and the setting's unique danger.",
+    "The intruders' goal to steal 14 million dollars from the safe is revealed, shifting the narrative into a survival thriller.",
+    "Meg and Sarah lock themselves inside the panic room, committing to a desperate standoff against the intruders.",
+    "Sarah suffers a life-threatening diabetic crisis, forcing Meg to risk their safety to obtain medicine.",
+    "The primary conflict is resolved when Raoul is killed by the panic room door during the final struggle."
+  ]
+}

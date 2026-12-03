@@ -1,0 +1,24 @@
+{
+  "movie": "Panic Room",
+  "model": "qwen3.8:27b",
+  "n_scenes": 167,
+  "num_ctx": 131072,
+  "prompt_tokens": 25211,
+  "output_tokens": 3732,
+  "wall_seconds": 223.6,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"A man in dark clothes arrives at the house at night and begins his attempt to break in, setting the central conflict of the story in motion.\",\n    \"scene\": 18\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Meg and Sarah lock themselves inside the panic room, shifting their goal from simply moving into the house to surviving the intruders, and the action escalates from this point forward.\",\n    \"scene\": 58\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Meg reaches into the air duct with a lighter to ignite the propane gas, fully committing to fighting back at the risk of her own life rather than passively hiding.\",\n    \"scene\": 82\n  },\n  \"major_setback\": {\n    \"reason\": \"Sarah suffers a severe convulsion and is dying from her medical condition while trapped in the panic room, causing everything to fall apart for the protagonists.\",\n    \"scene\": 139\n  },\n  \"climax\": {\n    \"reason\": \"Burnham is shot and killed by the police at the front door, and the $14 million in bonds are blown away by the wind, delivering the final resolution and the story's biggest spoiler.\",\n    \"scene\": 166\n  }\n}",
+  "scenes": [
+    18,
+    58,
+    82,
+    139,
+    166
+  ],
+  "reasons": [
+    "A man in dark clothes arrives at the house at night and begins his attempt to break in, setting the central conflict of the story in motion.",
+    "Meg and Sarah lock themselves inside the panic room, shifting their goal from simply moving into the house to surviving the intruders, and the action escalates from this point forward.",
+    "Meg reaches into the air duct with a lighter to ignite the propane gas, fully committing to fighting back at the risk of her own life rather than passively hiding.",
+    "Sarah suffers a severe convulsion and is dying from her medical condition while trapped in the panic room, causing everything to fall apart for the protagonists.",
+    "Burnham is shot and killed by the police at the front door, and the $14 million in bonds are blown away by the wind, delivering the final resolution and the story's biggest spoiler."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "The Back-up Plan",
+  "model": "qwen3.8:27b",
+  "n_scenes": 132,
+  "num_ctx": 131072,
+  "prompt_tokens": 22355,
+  "output_tokens": 2590,
+  "wall_seconds": 164.1,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Zoe and Stan first meet when she 'steals' his cab, introducing the romantic element that will drive the central conflict of the story after her background (desiring a baby and undergoing insemination) has been established.\",\n    \"scene\": 9\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Zoe discovers she is pregnant via a positive test, defining the main goal of navigating motherhood and a new romantic relationship simultaneously and escalating the story's stakes.\",\n    \"scene\": 30\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Zoe confesses to Stan that she is pregnant with another man's baby, fully committing to the relationship and making the situation irreversible.\",\n    \"scene\": 67\n  },\n  \"major_setback\": {\n    \"reason\": \"Stan tells Zoe 'they're not mine' at the farmer's market, causing the relationship to completely shatter and Zoe to flee in tears.\",\n    \"scene\": 107\n  },\n  \"climax\": {\n    \"reason\": \"In active labor, Zoe runs through the streets to find Stan, and they reconcile with a passionate declaration of love, resolving the central conflict of the story.\",\n    \"scene\": 127\n  }\n}",
+  "scenes": [
+    9,
+    30,
+    67,
+    107,
+    127
+  ],
+  "reasons": [
+    "Zoe and Stan first meet when she 'steals' his cab, introducing the romantic element that will drive the central conflict of the story after her background (desiring a baby and undergoing insemination) has been established.",
+    "Zoe discovers she is pregnant via a positive test, defining the main goal of navigating motherhood and a new romantic relationship simultaneously and escalating the story's stakes.",
+    "Zoe confesses to Stan that she is pregnant with another man's baby, fully committing to the relationship and making the situation irreversible.",
+    "Stan tells Zoe 'they're not mine' at the farmer's market, causing the relationship to completely shatter and Zoe to flee in tears.",
+    "In active labor, Zoe runs through the streets to find Stan, and they reconcile with a passionate declaration of love, resolving the central conflict of the story."
+  ]
+}

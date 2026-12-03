@@ -1,0 +1,24 @@
+{
+  "movie": "Sleepy Hollow (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 202,
+  "num_ctx": 131072,
+  "prompt_tokens": 28577,
+  "output_tokens": 2851,
+  "wall_seconds": 266.8,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Ichabod is assigned by the high constable to travel to Sleepy Hollow to investigate a series of decapitations.\", \"scene\": 4}, \"change_of_plans\": {\"reason\": \"Ichabod decides to stop being a passive investigator and actively hunt the Horseman in the Western Woods to end the killings.\", \"scene\": 52}, \"point_of_no_return\": {\"reason\": \"After almost leaving town, Ichabod discovers the truth about the protection spell and commits to returning to save Katrina.\", \"scene\": 152}, \"major_setback\": {\"reason\": \"Following the death of Baltus and his heartbreak over Katrina, Ichabod decides to abandon the town in total defeat.\", \"scene\": 143}, \"climax\": {\"reason\": \"Ichabod returns the skull to the Horseman, who becomes whole and carries the villainous Lady Van Tassel away to her doom.\", \"scene\": 198}}",
+  "scenes": [
+    4,
+    52,
+    152,
+    143,
+    198
+  ],
+  "reasons": [
+    "Ichabod is assigned by the high constable to travel to Sleepy Hollow to investigate a series of decapitations.",
+    "Ichabod decides to stop being a passive investigator and actively hunt the Horseman in the Western Woods to end the killings.",
+    "After almost leaving town, Ichabod discovers the truth about the protection spell and commits to returning to save Katrina.",
+    "Following the death of Baltus and his heartbreak over Katrina, Ichabod decides to abandon the town in total defeat.",
+    "Ichabod returns the skull to the Horseman, who becomes whole and carries the villainous Lady Van Tassel away to her doom."
+  ]
+}

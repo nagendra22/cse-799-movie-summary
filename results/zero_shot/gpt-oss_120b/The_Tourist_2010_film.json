@@ -1,0 +1,24 @@
+{
+  "movie": "The Tourist (2010 film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 134,
+  "num_ctx": 131072,
+  "prompt_tokens": 21348,
+  "output_tokens": 969,
+  "wall_seconds": 56.1,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Cara receives a mysterious ticket for the Orient\u202fExpress and a cryptic letter from Alexander, presenting her with the chance to embark on the dangerous journey.\",\n    \"scene\": 2\n  },\n  \"change_of_plans\": {\n    \"reason\": \"She decides to board the 425\u202fOrient\u202fExpress and begins scanning the platform for a suitable companion, turning the story toward a covert mission on the train.\",\n    \"scene\": 3\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Cara asks the stranger Frank for help with her stuck zipper, forcing her to involve him and committing both of them to the unfolding conspiracy.\",\n    \"scene\": 5\n  },\n  \"major_setback\": {\n    \"reason\": \"Interpol\u2019s Ackerman bursts into Cara\u2019s hotel suite, arrests her and locks her in a room, shattering her plan and leaving her in the hands of the authorities.\",\n    \"scene\": 13\n  },\n  \"climax\": {\n    \"reason\": \"In the final showdown at Alexander\u202fPearce\u2019s villa, Frank confronts and kills Demidov, rescuing Cara and ending the deadly cat\u2011and\u2011mouse game.\",\n    \"scene\": 129\n  }\n}",
+  "scenes": [
+    2,
+    3,
+    5,
+    13,
+    129
+  ],
+  "reasons": [
+    "Cara receives a mysterious ticket for the Orient\u202fExpress and a cryptic letter from Alexander, presenting her with the chance to embark on the dangerous journey.",
+    "She decides to board the 425\u202fOrient\u202fExpress and begins scanning the platform for a suitable companion, turning the story toward a covert mission on the train.",
+    "Cara asks the stranger Frank for help with her stuck zipper, forcing her to involve him and committing both of them to the unfolding conspiracy.",
+    "Interpol\u2019s Ackerman bursts into Cara\u2019s hotel suite, arrests her and locks her in a room, shattering her plan and leaving her in the hands of the authorities.",
+    "In the final showdown at Alexander\u202fPearce\u2019s villa, Frank confronts and kills Demidov, rescuing Cara and ending the deadly cat\u2011and\u2011mouse game."
+  ]
+}

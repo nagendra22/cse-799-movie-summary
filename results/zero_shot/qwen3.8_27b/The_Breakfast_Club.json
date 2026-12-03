@@ -1,0 +1,24 @@
+{
+  "movie": "The Breakfast Club",
+  "model": "qwen3.8:27b",
+  "n_scenes": 42,
+  "num_ctx": 131072,
+  "prompt_tokens": 14324,
+  "output_tokens": 2572,
+  "wall_seconds": 135.6,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Bender removes a screw and the library door slams shut, locking the five students in together and creating the enclosed situation that makes their interactions possible.\",\n    \"scene\": 9\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The group shifts from hostile silence to a genuine conversation about their parents, homes, and lives, defining the story's central goal of mutual understanding and marking the point where the action truly begins to build.\",\n    \"scene\": 13\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Each character lays bare their deepest wounds and secrets\u2014Andrew's abusive father, Brian's flare gun, Claire's emotional manipulation, Allison's loneliness\u2014fully committing them to seeing one another as real people rather than stereotypes.\",\n    \"scene\": 29\n  },\n  \"major_setback\": {\n    \"reason\": \"Claire and Bender erupt into a vicious, personal fight in which they tear each other apart with the cruelest truths, nearly destroying the fragile bonds they have built and threatening to undo everything.\",\n    \"scene\": 31\n  },\n  \"climax\": {\n    \"reason\": \"Claire kisses Bender, Brian kisses his finished essay, and the group collectively accepts one another, resolving the central conflict of misunderstanding and transforming five strangers into friends.\",\n    \"scene\": 38\n  }\n}",
+  "scenes": [
+    9,
+    13,
+    29,
+    31,
+    38
+  ],
+  "reasons": [
+    "Bender removes a screw and the library door slams shut, locking the five students in together and creating the enclosed situation that makes their interactions possible.",
+    "The group shifts from hostile silence to a genuine conversation about their parents, homes, and lives, defining the story's central goal of mutual understanding and marking the point where the action truly begins to build.",
+    "Each character lays bare their deepest wounds and secrets\u2014Andrew's abusive father, Brian's flare gun, Claire's emotional manipulation, Allison's loneliness\u2014fully committing them to seeing one another as real people rather than stereotypes.",
+    "Claire and Bender erupt into a vicious, personal fight in which they tear each other apart with the cruelest truths, nearly destroying the fragile bonds they have built and threatening to undo everything.",
+    "Claire kisses Bender, Brian kisses his finished essay, and the group collectively accepts one another, resolving the central conflict of misunderstanding and transforming five strangers into friends."
+  ]
+}
