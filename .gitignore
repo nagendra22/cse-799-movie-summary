@@ -1,0 +1,20 @@
+# Source films and everything cut or rendered from them stay out of git
+data/raw/
+data/clips/
+data/renders/
+data/outputs/*/embeddings/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editor and OS
+.DS_Store
+.vscode/
+.idea/
+
+# Local Claude Code settings
+.claude/settings.local.json
