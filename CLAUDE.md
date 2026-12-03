@@ -27,8 +27,9 @@ weighting or automatic scene selection unless asked.
 
 Work on ONE film end to end before starting the next. Order:
 
-1. Charade (1963) - public domain, no script; use shot/scene detection
-2. Valkaama (2010) - CC BY-SA 3.0, has a screenplay PDF; use script alignment
+1. Valkaama (2010) - CC BY-SA 3.0, has a screenplay PDF; use script alignment.
+   Audio track 0 ("music by Michael Georgi") is the one used throughout.
+2. Charade (1963) - public domain, no script; use shot/scene detection
 3. Night of the Living Dead (1968) - public domain
 4. His Girl Friday (1940) - public domain, dialogue-heavy
 5. Honey - Creative Commons, from the HLVU dataset
@@ -39,16 +40,22 @@ missing, stop and tell me which one.
 
 ## Hardware
 
-- MacBook (M4 Pro, 48 GB): data prep, segmentation, alignment, clip
-  cutting, text-model steps, analysis, plots. No Qwen inference here.
-- Jetson AGX Thor (128 GB, CUDA, ARM, Jetson Linux): Qwen-Omni inference
-  only. Use NVIDIA's PyTorch container; plain pip torch wheels may not
-  work. Some packages may need building from source.
+- Jetson AGX Thor (128 GB, CUDA, ARM, Jetson Linux): the whole pilot runs
+  here. Qwen-Omni inference uses NVIDIA's PyTorch container; plain pip
+  torch wheels may not work. Some packages may need building from source.
+- MacBook (M4 Pro, 48 GB): optional. The code must stay machine-agnostic:
+  the Qwen step takes `--device auto|cuda|mps|cpu`, and the data root comes
+  from `config.yaml` or the `MOVIESUM_DATA` environment variable.
 
 Write scripts so the Qwen step reads clips and writes outputs from a
 shared folder, with no dependence on the other steps' environment.
 If you are unsure which machine you are on, check before installing
 anything.
+
+The Thor's system ffmpeg is NVIDIA's cut-down build: no software H.264 or
+AAC decoder, no `scale` filter, no libx264 or AAC encoder. `ffprobe` works.
+Frame reading currently goes through OpenCV. Clip cutting and rendering
+need a full ffmpeg build (not chosen yet).
 
 ## Directory layout
 
@@ -178,7 +185,7 @@ All times are seconds from the start of the video file, as floats.
 
 ## Environment
 
-- Python 3.11, virtual environment in `.venv`, dependencies pinned in
+- Python 3.12 on the Thor (3.11 or later elsewhere), virtual environment in `.venv`, dependencies pinned in
   `requirements.txt` (Mac) and `requirements-thor.txt` (Thor).
 - ffmpeg must be installed; check with `ffmpeg -version`.
 - Expected Mac packages: numpy, pandas, matplotlib, pysrt, rapidfuzz,

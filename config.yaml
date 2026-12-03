@@ -1,0 +1,55 @@
+# All tunable values for the pipeline live here. Nothing is hard-coded in src/.
+# Thresholds are starting values (see CLAUDE.md); change them only on purpose.
+
+# Root of the data/ tree. Override with the MOVIESUM_DATA environment variable.
+data_root: data
+
+films:
+  valkaama-2010:
+    title: Valkaama (2010)
+    licence: CC BY-SA 3.0
+    attribution: "Valkaama Open Source Movie Project (www.valkaama.com), directed by Tim Baumann"
+    segmentation: script_alignment
+    # Index among the AUDIO streams (0 = first). Track 0 is "music by Michael Georgi".
+    audio_track: 0
+
+shot_detection:
+  detector: content          # content | adaptive
+  threshold: 27.0            # PySceneDetect ContentDetector default
+  min_shot_len_frames: 15
+
+script_parsing:
+  # Scene heading: a numbered line such as "12) INT. HOTEL - ROOM - NIGHT".
+  heading_regex: '^\s*(\d+)\)\s*(.+)$'
+  credits_regex: 'CREDITS'
+  # Left edge (PDF points) of each kind of line, with a tolerance.
+  indent_tolerance: 6
+  indent_action: 108
+  indent_dialogue: 180
+  indent_parenthetical: 216
+  indent_character: 252
+
+alignment:
+  min_score: 85              # rapidfuzz partial_ratio needed to count a subtitle/script match
+  min_chars: 8               # ignore matches where the shorter text is under this many characters
+  min_scene_match_chars: 20  # matched characters a scene needs before it counts as found
+  moved_scene_min_chars: 40  # out-of-order evidence needed to report a scene as "possibly moved"
+  moved_scene_window_s: 180  # ... and it must fall within one stretch of the film this long
+
+boundaries:
+  snap_slack_s: 0.5          # a shot change this far outside the dialogue gap is still acceptable
+  min_interpolated_scene_s: 5.0   # a dialogue-free scene given less room than this is dropped as cut
+
+# Step 3 (not built yet)
+normalise:
+  min_scene_s: 10
+  max_scene_s: 75
+  max_window_s: 60
+  window_overlap_s: 5
+
+# Step 4 (not built yet)
+clips:
+  fps: 1
+  short_side_px: 448
+  audio_rate_hz: 16000
+  audio_channels: 1

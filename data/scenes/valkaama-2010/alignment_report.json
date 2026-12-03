@@ -1,0 +1,513 @@
+{
+  "film": "valkaama-2010",
+  "video": "Valkaama_1080p.mkv",
+  "duration": 5585.96,
+  "fps": 25.0,
+  "script_scenes": 57,
+  "script_dialogue_sentences": 1398,
+  "subtitle_cues": 705,
+  "subtitle_cues_matched": 579,
+  "shot_changes": 653,
+  "scenes_placed": 46,
+  "tiling_problems": [],
+  "scenes": [
+    {
+      "scene_id": "valkaama-2010_s001",
+      "script_scene_number": 2,
+      "matched_cues": 22,
+      "matched_sentences": 29,
+      "script_sentences": 42,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 0.0
+    },
+    {
+      "scene_id": "valkaama-2010_s002",
+      "script_scene_number": 4,
+      "matched_cues": 23,
+      "matched_sentences": 31,
+      "script_sentences": 68,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 36.08
+    },
+    {
+      "scene_id": "valkaama-2010_s003",
+      "script_scene_number": 5,
+      "matched_cues": 9,
+      "matched_sentences": 11,
+      "script_sentences": 38,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 39.4
+    },
+    {
+      "scene_id": "valkaama-2010_s004",
+      "script_scene_number": 6,
+      "matched_cues": 8,
+      "matched_sentences": 11,
+      "script_sentences": 12,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 48.26
+    },
+    {
+      "scene_id": "valkaama-2010_s005",
+      "script_scene_number": 7,
+      "matched_cues": 29,
+      "matched_sentences": 38,
+      "script_sentences": 53,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 20.92
+    },
+    {
+      "scene_id": "valkaama-2010_s006",
+      "script_scene_number": 8,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 144.29
+    },
+    {
+      "scene_id": "valkaama-2010_s007",
+      "script_scene_number": 10,
+      "matched_cues": 20,
+      "matched_sentences": 23,
+      "script_sentences": 52,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 144.29
+    },
+    {
+      "scene_id": "valkaama-2010_s008",
+      "script_scene_number": 11,
+      "matched_cues": 22,
+      "matched_sentences": 29,
+      "script_sentences": 36,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 22.89
+    },
+    {
+      "scene_id": "valkaama-2010_s009",
+      "script_scene_number": 13,
+      "matched_cues": 54,
+      "matched_sentences": 58,
+      "script_sentences": 70,
+      "start_snapped_to_shot_change": false,
+      "start_gap_s": 55.59
+    },
+    {
+      "scene_id": "valkaama-2010_s010",
+      "script_scene_number": 14,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 175.63
+    },
+    {
+      "scene_id": "valkaama-2010_s011",
+      "script_scene_number": 15,
+      "matched_cues": 31,
+      "matched_sentences": 36,
+      "script_sentences": 54,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 175.63
+    },
+    {
+      "scene_id": "valkaama-2010_s012",
+      "script_scene_number": 16,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 49.9
+    },
+    {
+      "scene_id": "valkaama-2010_s013",
+      "script_scene_number": 17,
+      "matched_cues": 5,
+      "matched_sentences": 6,
+      "script_sentences": 16,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 49.9
+    },
+    {
+      "scene_id": "valkaama-2010_s014",
+      "script_scene_number": 18,
+      "matched_cues": 9,
+      "matched_sentences": 10,
+      "script_sentences": 54,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 11.25
+    },
+    {
+      "scene_id": "valkaama-2010_s015",
+      "script_scene_number": 21,
+      "matched_cues": 4,
+      "matched_sentences": 5,
+      "script_sentences": 12,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 55.64
+    },
+    {
+      "scene_id": "valkaama-2010_s016",
+      "script_scene_number": 22,
+      "matched_cues": 26,
+      "matched_sentences": 30,
+      "script_sentences": 81,
+      "start_snapped_to_shot_change": false,
+      "start_gap_s": 2.79
+    },
+    {
+      "scene_id": "valkaama-2010_s017",
+      "script_scene_number": 23,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 95.16
+    },
+    {
+      "scene_id": "valkaama-2010_s018",
+      "script_scene_number": 25,
+      "matched_cues": 16,
+      "matched_sentences": 17,
+      "script_sentences": 24,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 95.16
+    },
+    {
+      "scene_id": "valkaama-2010_s019",
+      "script_scene_number": 26,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 133.54
+    },
+    {
+      "scene_id": "valkaama-2010_s020",
+      "script_scene_number": 27,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 133.54
+    },
+    {
+      "scene_id": "valkaama-2010_s021",
+      "script_scene_number": 28,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 133.54
+    },
+    {
+      "scene_id": "valkaama-2010_s022",
+      "script_scene_number": 29,
+      "matched_cues": 34,
+      "matched_sentences": 44,
+      "script_sentences": 51,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 133.54
+    },
+    {
+      "scene_id": "valkaama-2010_s023",
+      "script_scene_number": 31,
+      "matched_cues": 17,
+      "matched_sentences": 22,
+      "script_sentences": 63,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 16.74
+    },
+    {
+      "scene_id": "valkaama-2010_s024",
+      "script_scene_number": 32,
+      "matched_cues": 14,
+      "matched_sentences": 16,
+      "script_sentences": 28,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 65.01
+    },
+    {
+      "scene_id": "valkaama-2010_s025",
+      "script_scene_number": 33,
+      "matched_cues": 33,
+      "matched_sentences": 38,
+      "script_sentences": 48,
+      "start_snapped_to_shot_change": false,
+      "start_gap_s": 39.55
+    },
+    {
+      "scene_id": "valkaama-2010_s026",
+      "script_scene_number": 34,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 53.19
+    },
+    {
+      "scene_id": "valkaama-2010_s027",
+      "script_scene_number": 35,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 53.19
+    },
+    {
+      "scene_id": "valkaama-2010_s028",
+      "script_scene_number": 36,
+      "matched_cues": 4,
+      "matched_sentences": 5,
+      "script_sentences": 6,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 53.19
+    },
+    {
+      "scene_id": "valkaama-2010_s029",
+      "script_scene_number": 37,
+      "matched_cues": 3,
+      "matched_sentences": 3,
+      "script_sentences": 3,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 40.94
+    },
+    {
+      "scene_id": "valkaama-2010_s030",
+      "script_scene_number": 38,
+      "matched_cues": 27,
+      "matched_sentences": 27,
+      "script_sentences": 30,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 26.85
+    },
+    {
+      "scene_id": "valkaama-2010_s031",
+      "script_scene_number": 39,
+      "matched_cues": 35,
+      "matched_sentences": 38,
+      "script_sentences": 57,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 35.37
+    },
+    {
+      "scene_id": "valkaama-2010_s032",
+      "script_scene_number": 40,
+      "matched_cues": 9,
+      "matched_sentences": 14,
+      "script_sentences": 16,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 21.93
+    },
+    {
+      "scene_id": "valkaama-2010_s033",
+      "script_scene_number": 41,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 198.42
+    },
+    {
+      "scene_id": "valkaama-2010_s034",
+      "script_scene_number": 42,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 198.42
+    },
+    {
+      "scene_id": "valkaama-2010_s035",
+      "script_scene_number": 44,
+      "matched_cues": 17,
+      "matched_sentences": 25,
+      "script_sentences": 34,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 198.42
+    },
+    {
+      "scene_id": "valkaama-2010_s036",
+      "script_scene_number": 45,
+      "matched_cues": 5,
+      "matched_sentences": 7,
+      "script_sentences": 56,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 31.78
+    },
+    {
+      "scene_id": "valkaama-2010_s037",
+      "script_scene_number": 46,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 77.53
+    },
+    {
+      "scene_id": "valkaama-2010_s038",
+      "script_scene_number": 47,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 77.53
+    },
+    {
+      "scene_id": "valkaama-2010_s039",
+      "script_scene_number": 48,
+      "matched_cues": 26,
+      "matched_sentences": 35,
+      "script_sentences": 48,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 77.53
+    },
+    {
+      "scene_id": "valkaama-2010_s040",
+      "script_scene_number": 49,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 31.57
+    },
+    {
+      "scene_id": "valkaama-2010_s041",
+      "script_scene_number": 50,
+      "matched_cues": 13,
+      "matched_sentences": 15,
+      "script_sentences": 26,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 31.57
+    },
+    {
+      "scene_id": "valkaama-2010_s042",
+      "script_scene_number": 52,
+      "matched_cues": 10,
+      "matched_sentences": 11,
+      "script_sentences": 18,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 46.07
+    },
+    {
+      "scene_id": "valkaama-2010_s043",
+      "script_scene_number": 54,
+      "matched_cues": 24,
+      "matched_sentences": 31,
+      "script_sentences": 56,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 89.29
+    },
+    {
+      "scene_id": "valkaama-2010_s044",
+      "script_scene_number": 55,
+      "matched_cues": 23,
+      "matched_sentences": 30,
+      "script_sentences": 71,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 29.16
+    },
+    {
+      "scene_id": "valkaama-2010_s045",
+      "script_scene_number": 56,
+      "matched_cues": 7,
+      "matched_sentences": 8,
+      "script_sentences": 17,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 38.92
+    },
+    {
+      "scene_id": "valkaama-2010_s046",
+      "script_scene_number": 57,
+      "matched_cues": 0,
+      "matched_sentences": 0,
+      "script_sentences": 0,
+      "start_snapped_to_shot_change": true,
+      "start_gap_s": 261.03
+    }
+  ],
+  "dropped_scenes": [
+    {
+      "script_scene_number": 1,
+      "heading": "EXT. HALMSTAD - PARK – DAY",
+      "reason": "dialogue not found in subtitles",
+      "script_sentences": 16,
+      "found_out_of_order": null
+    },
+    {
+      "script_scene_number": 3,
+      "heading": "* VARIOUS SCENES",
+      "reason": "dialogue-free scene with no room between its neighbours",
+      "script_sentences": 0,
+      "found_out_of_order": null
+    },
+    {
+      "script_scene_number": 9,
+      "heading": "INT. GOTHENBURG - MAGNUS’ FLAT – MORNING",
+      "reason": "dialogue not found in subtitles",
+      "script_sentences": 22,
+      "found_out_of_order": null
+    },
+    {
+      "script_scene_number": 12,
+      "heading": "INT. GOTHENBURG - ARI’S FLAT – EVENING",
+      "reason": "dialogue not found in subtitles",
+      "script_sentences": 2,
+      "found_out_of_order": null
+    },
+    {
+      "script_scene_number": 19,
+      "heading": "EXT. VÄNERSBORG - ORPHANAGE SMÖDHELM - GARDEN – DAY",
+      "reason": "dialogue not found in subtitles",
+      "script_sentences": 109,
+      "found_out_of_order": {
+        "matched_chars": 98.1,
+        "cues": 9,
+        "first_time": 2099.5,
+        "last_time": 2255.4
+      }
+    },
+    {
+      "script_scene_number": 20,
+      "heading": "* VARIOUS SCENES",
+      "reason": "dialogue-free scene with no room between its neighbours",
+      "script_sentences": 0,
+      "found_out_of_order": null
+    },
+    {
+      "script_scene_number": 24,
+      "heading": "INT. GOTHENBURG - ERIK’S FLAT – NIGHT",
+      "reason": "dialogue not found in subtitles",
+      "script_sentences": 3,
+      "found_out_of_order": null
+    },
+    {
+      "script_scene_number": 30,
+      "heading": "EXT. VILLAGE - IN FRONT OF THE CHURCH – DAY",
+      "reason": "dialogue-free scene with no room between its neighbours",
+      "script_sentences": 0,
+      "found_out_of_order": null
+    },
+    {
+      "script_scene_number": 43,
+      "heading": "EXT. GÄLLIVARE - CAMP – NIGHT",
+      "reason": "dialogue not found in subtitles",
+      "script_sentences": 3,
+      "found_out_of_order": null
+    },
+    {
+      "script_scene_number": 51,
+      "heading": "* VARIOUS SCENES",
+      "reason": "dialogue-free scene with no room between its neighbours",
+      "script_sentences": 0,
+      "found_out_of_order": null
+    },
+    {
+      "script_scene_number": 53,
+      "heading": "INT. INARI - WILDERNESS - COTTAGE – DAY",
+      "reason": "dialogue not found in subtitles",
+      "script_sentences": 3,
+      "found_out_of_order": null
+    }
+  ]
+}
