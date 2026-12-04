@@ -37,3 +37,22 @@ def probe(video: Path) -> dict:
         elif s["codec_type"] == "subtitle":
             info["subtitles"].append(base)
     return info
+
+
+def ffmpeg_exe(cfg: dict) -> str:
+    """Path of an ffmpeg that can decode and encode H.264/AAC and has the scale filter.
+
+    Order: MOVIESUM_FFMPEG environment variable, `ffmpeg.binary` in config.yaml, then the
+    static build shipped by the imageio-ffmpeg package, then whatever `ffmpeg` is on PATH.
+    (The Thor's system ffmpeg is a cut-down NVIDIA build and cannot do this.)
+    """
+    import os
+
+    chosen = os.environ.get("MOVIESUM_FFMPEG") or (cfg.get("ffmpeg") or {}).get("binary") or "auto"
+    if chosen != "auto":
+        return chosen
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except ImportError:
+        return "ffmpeg"

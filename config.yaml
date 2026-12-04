@@ -48,9 +48,18 @@ normalise:
   window_overlap_s: 5
   window_snap_s: 8           # a window's end moves to a shot change this close to its ideal end
 
-# Step 4 (not built yet)
+# Which ffmpeg to use for cutting and rendering. "auto" = the static build from the
+# imageio-ffmpeg package (the Thor's system ffmpeg cannot encode or scale). Or give a path.
+# The MOVIESUM_FFMPEG environment variable overrides this.
+ffmpeg:
+  binary: auto
+
+# Step 4
 clips:
   fps: 1
   short_side_px: 448
   audio_rate_hz: 16000
   audio_channels: 1
+  video_crf: 20              # x264 quality of the analysis clips (lower = better)
+  audio_bitrate: 48k
+  workers: 4                 # clips cut in parallel
