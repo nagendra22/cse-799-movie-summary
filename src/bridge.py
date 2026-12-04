@@ -1,0 +1,136 @@
+"""Hybrid summary, trial: generate a short bridge between two real scenes.
+
+The bridge starts on the last real frame of scene A and ends on the first real frame of scene B
+(both taken from the ORIGINAL film); a first/last-frame video model generates the frames between.
+Everything is written under data/renders/<film>/bridges/<A>_<B>/ and stays local.
+
+Runs in its own environment (.venv-wan, requirements-wan-thor.txt).
+"""
+from __future__ import annotations
+
+import json
+import subprocess
+import time
+from pathlib import Path
+
+from src.media import ffmpeg_exe
+
+
+def scene_by_suffix(scenes: list[dict], sid: str) -> dict:
+    """`sid` may be a full scene id or its short form, e.g. s023."""
+    for s in scenes:
+        if s["scene_id"] == sid or s["scene_id"].endswith("_" + sid):
+            return s
+    raise SystemExit(f"no scene '{sid}' in scenes.json")
+
+
+def anchor_times(scene_a: dict, scene_b: dict, fps: float) -> tuple[float, float]:
+    """Seek times for the last frame of A and the first frame of B. ffmpeg returns the first frame
+    at or after the seek time, so each time sits a quarter of a frame before the frame wanted."""
+    quarter = 0.25 / fps
+    return scene_a["end"] - 1.0 / fps - quarter, scene_b["start"] - quarter
+
+
+def extract_frame(cfg: dict, video: Path, t: float, out: Path, width: int, height: int) -> None:
+    """One frame of the original film at time t, scaled to the generator's size (square pixels)."""
+    out.parent.mkdir(parents=True, exist_ok=True)
+    cmd = [ffmpeg_exe(cfg), "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{t:.3f}", "-i", str(video),
+           "-frames:v", "1", "-vf", f"scale={width}:{height}:flags=lanczos,setsar=1", str(out)]
+    subprocess.run(cmd, check=True)
+
+
+def first_sentences(text: str | None, n: int = 2) -> str:
+    parts = [p.strip() for p in (text or "").replace("\n", " ").split(". ") if p.strip()]
+    out = ". ".join(parts[:n])
+    return out + ("." if out and not out.endswith(".") else "")
+
+
+def build_prompt(desc_a: dict | None, desc_b: dict | None) -> str:
+    """Text prompt from the descriptions of the last window of A and the first window of B."""
+    bits = ["A continuous, realistic live-action film shot that moves from one place to another."]
+    if desc_a:
+        bits.append(f"It begins in: {(desc_a.get('location') or 'the first place').rstrip('. ')}.")
+    if desc_b:
+        bits.append(f"It ends in: {(desc_b.get('location') or 'the second place').rstrip('. ')}. "
+                    f"{first_sentences(desc_b.get('events'), 1)}")
+    bits.append("Natural motion, consistent people and clothing, no text, no captions.")
+    return " ".join(b for b in bits if b)
+
+
+def window_descriptions(path: Path) -> dict[str, dict]:
+    if not path.exists():
+        return {}
+    return {r["window_id"]: r for r in map(json.loads, path.read_text(encoding="utf-8").splitlines()) if r}
+
+
+class Bridger:
+    def __init__(self, bc: dict, device: str = "cuda"):
+        import torch
+        from diffusers import AutoencoderKLWan, WanImageToVideoPipeline
+        from transformers import CLIPVisionModel
+
+        self.bc, self.torch = bc, torch
+        t = time.time()
+        kw = {"revision": bc["revision"]}
+        vae = AutoencoderKLWan.from_pretrained(bc["model"], subfolder="vae", torch_dtype=torch.float32, **kw)
+        enc = CLIPVisionModel.from_pretrained(bc["model"], subfolder="image_encoder", torch_dtype=torch.float32, **kw)
+        self.pipe = WanImageToVideoPipeline.from_pretrained(
+            bc["model"], vae=vae, image_encoder=enc, torch_dtype=getattr(torch, bc["dtype"]), **kw)
+        self.pipe.to(device)
+        self.load_s = time.time() - t
+
+    def generate(self, first, last, prompt: str, steps: int, frames: int, seed: int):
+        bc, torch = self.bc, self.torch
+        step_times, t0 = [], [time.time()]
+
+        def on_step(pipe, i, ts, kwargs):
+            now = time.time()
+            step_times.append(now - t0[0])
+            t0[0] = now
+            print(f"  step {i + 1}/{steps}: {step_times[-1]:.1f} s", flush=True)
+            return kwargs
+
+        t = time.time()
+        out = self.pipe(image=first, last_image=last, prompt=prompt, negative_prompt=bc["negative_prompt"],
+                        height=bc["height"], width=bc["width"], num_frames=frames, num_inference_steps=steps,
+                        guidance_scale=bc["guidance_scale"],
+                        generator=torch.Generator("cpu").manual_seed(seed),
+                        callback_on_step_end=on_step).frames[0]
+        peak = torch.cuda.max_memory_allocated() / 2**30 if torch.cuda.is_available() else None
+        return out, {"seconds_total": time.time() - t, "seconds_per_step": step_times, "peak_gpu_gb": peak}
+
+
+def run(film: str, paths, cfg: dict, scene_a: str, scene_b: str, steps: int | None = None,
+        frames: int | None = None, prompt: str | None = None, seed: int = 0, tag: str | None = None,
+        device: str = "cuda") -> dict:
+    from diffusers.utils import export_to_video, load_image
+
+    from src import scenes as scenes_io
+    from src.config import resolve_variant
+
+    bc = cfg["bridge"]
+    steps, frames = steps or bc["steps"], frames or bc["num_frames"]
+    scenes = scenes_io.read_scenes(paths.scenes_json)
+    a, b = scene_by_suffix(scenes, scene_a), scene_by_suffix(scenes, scene_b)
+    out_dir = paths.data_root / "renders" / film / "bridges" / f"{a['scene_id'].rsplit('_', 1)[1]}_{b['scene_id'].rsplit('_', 1)[1]}"
+    ta, tb = anchor_times(a, b, cfg["bridge"]["source_fps"])
+    first_png, last_png = out_dir / "first.png", out_dir / "last.png"
+    extract_frame(cfg, paths.video, ta, first_png, bc["width"], bc["height"])
+    extract_frame(cfg, paths.video, tb, last_png, bc["width"], bc["height"])
+
+    if prompt is None:
+        variant = resolve_variant(cfg, None)
+        base = paths.data_root / "outputs" / film
+        d = window_descriptions((base / "variants" / variant if variant else base) / "windows" / "descriptions.jsonl")
+        prompt = build_prompt(d.get(a["windows"][-1]["window_id"]), d.get(b["windows"][0]["window_id"]))
+
+    bridger = Bridger(bc, device)
+    video, timing = bridger.generate(load_image(str(first_png)), load_image(str(last_png)), prompt, steps, frames, seed)
+    name = f"bridge_{tag or f'{steps}steps_{frames}f_seed{seed}'}"
+    export_to_video(video, str(out_dir / f"{name}.mp4"), fps=bc["fps"])
+    meta = {"film": film, "from_scene": a["scene_id"], "to_scene": b["scene_id"], "first_frame_time": ta,
+            "last_frame_time": tb, "prompt": prompt, "model": bc["model"], "revision": bc["revision"],
+            "steps": steps, "num_frames": frames, "fps": bc["fps"], "width": bc["width"], "height": bc["height"],
+            "guidance_scale": bc["guidance_scale"], "seed": seed, "model_load_s": bridger.load_s, **timing}
+    (out_dir / f"{name}.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
+    return {**meta, "output": str(out_dir / f"{name}.mp4")}

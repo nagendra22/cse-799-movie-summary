@@ -155,3 +155,18 @@ describe_variants:
     retries: 2
     retry_temperature: 0.6
     token_budget: 20000
+
+# Hybrid summary trial (scripts/bridge.py): a generated bridge from the last real frame of one
+# scene to the first real frame of the next. Runs in .venv-wan (requirements-wan-thor.txt).
+bridge:
+  model: Wan-AI/Wan2.1-FLF2V-14B-720P-diffusers
+  revision: 17c30769b1e0b5dcaa1799b117bf20a9c31f59d7
+  dtype: bfloat16
+  width: 1280
+  height: 720
+  num_frames: 81             # 5 s at 16 fps; must be 4k+1
+  fps: 16
+  steps: 50
+  guidance_scale: 5.5
+  source_fps: 25             # frame rate of the film, for picking the anchor frames
+  negative_prompt: "blurry, low quality, distorted faces, extra limbs, deformed hands, subtitles, text, watermark, static image, overexposed"
