@@ -195,6 +195,23 @@ bridge_models:
       file: wan2.1_i2v_lora_rank64_lightx2v_4step.safetensors
       revision: 27ae38da91014b947dd39cc3fa78b97cd7b386dd
       scale: 1.0
+  wan21-flf2v-14b-4step-480p:   # as above at 832x480 (the weights are published for 720p)
+    pipeline: wan_flf
+    model: Wan-AI/Wan2.1-FLF2V-14B-720P-diffusers
+    revision: 17c30769b1e0b5dcaa1799b117bf20a9c31f59d7
+    dtype: bfloat16
+    width: 832
+    height: 480
+    num_frames: 81
+    fps: 16
+    steps: 4
+    guidance_scale: 1.0
+    flow_shift: 5.0
+    lora:
+      repo: lightx2v/Wan2.1-Distill-Loras
+      file: wan2.1_i2v_lora_rank64_lightx2v_4step.safetensors
+      revision: 27ae38da91014b947dd39cc3fa78b97cd7b386dd
+      scale: 1.0
   skyreels-v2-df-1.3b:       # small model, 540p. (The I2V-1.3B variant does not accept a last frame.)
     pipeline: skyreels_df
     model: Skywork/SkyReels-V2-DF-1.3B-540P-Diffusers
@@ -208,3 +225,10 @@ bridge_models:
     guidance_scale: 5.0
     flow_shift: 5.0
     extra_args: {ar_step: 0, base_num_frames: 97, fps: 24}
+
+# Hybrid reconstruction (scripts/hybrid.py): inside every shot one real frame is kept every
+# piece_frames - 1 generated-grid frames, and a bridge model generates the frames between.
+hybrid:
+  model: wan21-flf2v-14b-4step-480p
+  piece_frames: 33           # 4k+1; at 16 fps a real frame every 2 s
+  min_piece_frames: 5        # shorter remainders of a shot stay real
