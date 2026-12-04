@@ -110,14 +110,19 @@ def pool(hidden: "np.ndarray", ids: "np.ndarray", video_id: int, audio_id: int) 
 class Describer:
     def __init__(self, dc: dict, device: str):
         import torch
-        from transformers import Qwen2_5OmniForConditionalGeneration, Qwen2_5OmniProcessor
+        import transformers
 
         self.torch = torch
         self.dc = dc
         self.device = pick_device(device)
         dtype = getattr(torch, dc["dtype"]) if self.device != "cpu" else torch.float32
-        self.processor = Qwen2_5OmniProcessor.from_pretrained(dc["model"])
-        model = Qwen2_5OmniForConditionalGeneration.from_pretrained(dc["model"], dtype=dtype)
+        # Qwen2.5-Omni and Qwen3-Omni share the same processor interface and thinker/talker layout.
+        prefix = "Qwen3OmniMoe" if dc.get("backend") == "qwen3_omni" else "Qwen2_5Omni"
+        self.system_prompt = dc.get("system_prompt", SYSTEM_PROMPT)
+        revision = dc.get("revision")
+        self.processor = getattr(transformers, prefix + "Processor").from_pretrained(dc["model"], revision=revision)
+        model = getattr(transformers, prefix + "ForConditionalGeneration").from_pretrained(
+            dc["model"], revision=revision, dtype=dtype)
         model.disable_talker()  # text only; the speech generator is not needed
         self.thinker = model.thinker.to(self.device).eval()
         self.video_id = self.processor.video_token_id
@@ -131,10 +136,13 @@ class Describer:
         frames, audio = read_clip(clip_path, audio_rate)
         if len(frames) % 2:  # the model reads frames in pairs
             frames = np.concatenate([frames, frames[-1:]])
-        messages = [{"role": "system", "content": [{"type": "text", "text": SYSTEM_PROMPT}]},
-                    {"role": "user", "content": [{"type": "video"},
+        messages = [{"role": "user", "content": [{"type": "video"},
                                                  {"type": "text", "text": prompt or build_prompt(title, subtitles)}]}]
-        text = self.processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+        if self.system_prompt:
+            messages.insert(0, {"role": "system", "content": [{"type": "text", "text": self.system_prompt}]})
+        template_kwargs = {"enable_thinking": self.dc["enable_thinking"]} if "enable_thinking" in self.dc else {}
+        text = self.processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True,
+                                                  **template_kwargs)
         has_audio = len(audio) >= audio_rate // 10
         kwargs = dict(text=text, videos=[frames], return_tensors="pt",
                       videos_kwargs={"fps": fps, "do_sample_frames": False})
@@ -147,14 +155,18 @@ class Describer:
         ids = inputs["input_ids"][0]
         n_in = int(ids.shape[0])
         t1 = time.time()
-        gen = dict(max_new_tokens=self.dc["max_new_tokens"], repetition_penalty=self.dc["repetition_penalty"])
+        tok = self.processor.tokenizer
+        # The thinker's own generation config does not always carry the end-of-turn token.
+        stops = {t for t in (tok.eos_token_id, tok.convert_tokens_to_ids("<|im_end|>")) if isinstance(t, int) and t >= 0}
+        gen = dict(max_new_tokens=self.dc["max_new_tokens"], repetition_penalty=self.dc["repetition_penalty"],
+                   eos_token_id=sorted(stops))
         with torch.inference_mode():
             out = self.thinker.generate(**inputs, **gen, do_sample=False,
                                         return_dict_in_generate=True, output_hidden_states=True)
         # hidden_states[0] is the pass over the prompt; its last entry is the final layer.
         hidden = out.hidden_states[0][-1][0].float().cpu().numpy()
         new_tokens = out.sequences[0, n_in:]
-        reply = self.processor.decode(new_tokens, skip_special_tokens=True).strip()
+        reply = self._reply(new_tokens)
         del out
         retries = 0
         while parse_description(reply) is None and retries < self.dc["retries"]:
@@ -164,7 +176,7 @@ class Describer:
             with torch.inference_mode():
                 seq = self.thinker.generate(**inputs, **gen, do_sample=True, temperature=self.dc["retry_temperature"])
             new_tokens = seq[0, n_in:]
-            reply = self.processor.decode(new_tokens, skip_special_tokens=True).strip()
+            reply = self._reply(new_tokens)
         ids_np = ids.cpu().numpy()
         t2 = time.time()
         return {
@@ -180,6 +192,10 @@ class Describer:
             "seconds_prepare": round(t1 - t0, 2),
             "seconds_model": round(t2 - t1, 2),
         }
+
+    def _reply(self, tokens) -> str:
+        text = self.processor.decode(tokens, skip_special_tokens=True)
+        return text.split("</think>")[-1].strip()  # a reasoning model's answer follows its reasoning
 
 
 def load_done(jsonl: Path) -> dict[str, dict]:

@@ -24,6 +24,7 @@ def main() -> None:
     ap.add_argument("--force", action="store_true", help="describe clips again even if already done")
     ap.add_argument("--limit", type=int, help="only the next N clips that are not done (timing test)")
     ap.add_argument("--only", nargs="+", help="only these window ids")
+    ap.add_argument("--clips-file", help="only the window ids listed in this file (one per line, # comments)")
     ap.add_argument("--variant", help="another model from describe_variants in config.yaml, e.g. wemm-video-9b "
                                       "(output under variants/<name>/; run it in that model's environment)")
     ap.add_argument("--first", type=int, help="restrict the run to the first N clips of the film")
@@ -36,6 +37,9 @@ def main() -> None:
     data_root = Path(os.environ.get("MOVIESUM_DATA", cfg.get("data_root", "data")))
     if not data_root.is_absolute():
         data_root = ROOT / data_root
+    if args.clips_file:
+        lines = Path(args.clips_file).read_text(encoding="utf-8").splitlines()
+        args.only = (args.only or []) + [x.strip() for x in lines if x.strip() and not x.startswith("#")]
     t = time.time()
     if args.memory:
         from src import describe_memory

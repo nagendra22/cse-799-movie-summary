@@ -111,3 +111,40 @@ describe_variants:
     retries: 2
     retry_temperature: 0.7
     token_budget: 20000
+  wemm-video-9b-thinking:    # same weights as wemm-video-9b, reasoning mode
+    backend: wemm
+    model: tencent/WeMM-Video-9B
+    revision: ec3dd8cf0f2108072f7a3ab998d87a7ff0ace764
+    dtype: bfloat16
+    enable_thinking: true
+    video_reader: pyav
+    max_frames: 128
+    max_new_tokens: 3072       # reasoning plus the answer
+    repetition_penalty: 1.0    # a penalty over a long reasoning text distorts the answer
+    retries: 2
+    retry_temperature: 0.6
+    token_budget: 20000
+  wemm-video-35b-a3b:
+    backend: wemm
+    model: tencent/WeMM-Video-35BA3B
+    revision: 71cb9de2800e57dda5fdf438655b3b5c865fd74b
+    dtype: bfloat16
+    enable_thinking: false
+    video_reader: pyav
+    max_frames: 128
+    max_new_tokens: 512
+    repetition_penalty: 1.1
+    retries: 2
+    retry_temperature: 0.7
+    token_budget: 20000
+  qwen3-omni-30b-thinking:   # runs in .venv-qwen
+    backend: qwen3_omni
+    model: Qwen/Qwen3-Omni-30B-A3B-Thinking
+    revision: 2f443cfc4c54b14a815c0e2bb9a9d6cbcd9a748b
+    system_prompt: null
+    dtype: bfloat16
+    max_new_tokens: 3072       # reasoning plus the answer (the model reasons even when asked not to)
+    repetition_penalty: 1.0
+    retries: 2
+    retry_temperature: 0.6
+    token_budget: 20000
