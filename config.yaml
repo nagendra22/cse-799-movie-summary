@@ -159,16 +159,52 @@ describe_variants:
 # Hybrid summary trial (scripts/bridge.py): a generated bridge from the last real frame of one
 # scene to the first real frame of the next. Runs in .venv-wan (requirements-wan-thor.txt).
 bridge:
-  name: wan21-flf2v-14b      # used in output file names
-  model: Wan-AI/Wan2.1-FLF2V-14B-720P-diffusers
-  revision: 17c30769b1e0b5dcaa1799b117bf20a9c31f59d7
-  dtype: bfloat16
-  width: 1280
-  height: 720
-  num_frames: 81             # 5 s at 16 fps; must be 4k+1
-  fps: 16
-  steps: 50
-  guidance_scale: 5.5
+  default_model: wan21-flf2v-14b
   source_fps: 25             # frame rate of the film, for picking the anchor frames
   negative_prompt: "blurry, low quality, distorted faces, extra limbs, deformed hands, subtitles, text, watermark, static image, overexposed"
   label_fonts: [/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf, /System/Library/Fonts/Helvetica.ttc]
+
+# First/last-frame video models compared in the regeneration test (scripts/bridge.py --model NAME).
+# num_frames must be 4k+1.
+bridge_models:
+  wan21-flf2v-14b:           # quality reference
+    pipeline: wan_flf
+    model: Wan-AI/Wan2.1-FLF2V-14B-720P-diffusers
+    revision: 17c30769b1e0b5dcaa1799b117bf20a9c31f59d7
+    dtype: bfloat16
+    width: 1280
+    height: 720
+    num_frames: 81           # 5 s at 16 fps
+    fps: 16
+    steps: 50
+    guidance_scale: 5.5
+  wan21-flf2v-14b-4step:     # same weights with the lightx2v step-distilled LoRA (made for Wan 2.1 I2V)
+    pipeline: wan_flf
+    model: Wan-AI/Wan2.1-FLF2V-14B-720P-diffusers
+    revision: 17c30769b1e0b5dcaa1799b117bf20a9c31f59d7
+    dtype: bfloat16
+    width: 1280
+    height: 720
+    num_frames: 81
+    fps: 16
+    steps: 4
+    guidance_scale: 1.0      # no guidance pass: half the work per step
+    flow_shift: 5.0
+    lora:
+      repo: lightx2v/Wan2.1-Distill-Loras
+      file: wan2.1_i2v_lora_rank64_lightx2v_4step.safetensors
+      revision: 27ae38da91014b947dd39cc3fa78b97cd7b386dd
+      scale: 1.0
+  skyreels-v2-df-1.3b:       # small model, 540p. (The I2V-1.3B variant does not accept a last frame.)
+    pipeline: skyreels_df
+    model: Skywork/SkyReels-V2-DF-1.3B-540P-Diffusers
+    revision: 958acd63685c7e632e4b194549f2a703e34bd98b
+    dtype: bfloat16
+    width: 960
+    height: 544
+    num_frames: 97           # 4 s at 24 fps
+    fps: 24
+    steps: 30
+    guidance_scale: 5.0
+    flow_shift: 5.0
+    extra_args: {ar_step: 0, base_num_frames: 97, fps: 24}

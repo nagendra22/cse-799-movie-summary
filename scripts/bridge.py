@@ -25,6 +25,8 @@ def main() -> None:
     ap.add_argument("--steps", type=int, help="denoising steps (default: bridge.steps in config.yaml)")
     ap.add_argument("--frames", type=int, help="frames to generate, 4k+1 (default: bridge.num_frames)")
     ap.add_argument("--prompt", help="text prompt (default: built from the two scenes' descriptions)")
+    ap.add_argument("--model", help="entry of bridge_models in config.yaml (default: bridge.default_model)")
+    ap.add_argument("--seconds", type=float, help="length to generate, instead of --frames")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--tag", help="name for the output file")
     ap.add_argument("--device", default="cuda")
@@ -33,7 +35,8 @@ def main() -> None:
     cfg = load_config()
     if args.regen_at is not None:
         r = bridge.run_span(args.film, film_paths(cfg, args.film), cfg, args.regen_at, steps=args.steps,
-                            frames=args.frames, prompt=args.prompt, seed=args.seed, device=args.device)
+                            frames=args.frames, prompt=args.prompt, seed=args.seed, device=args.device,
+                            model=args.model, seconds=args.seconds)
         per = r["seconds_per_step"]
         print(f"prompt: {r['prompt']}")
         print(f"piece {r['start']:.2f}-{r['end']:.2f} s; model load {r['model_load_s']:.0f} s; {r['steps']} steps, "
@@ -45,7 +48,8 @@ def main() -> None:
     if not (args.scene_a and args.scene_b):
         ap.error("give --from and --to, or --regen-at")
     r = bridge.run(args.film, film_paths(cfg, args.film), cfg, args.scene_a, args.scene_b, steps=args.steps,
-                   frames=args.frames, prompt=args.prompt, seed=args.seed, tag=args.tag, device=args.device)
+                   frames=args.frames, prompt=args.prompt, seed=args.seed, tag=args.tag, device=args.device,
+                   model=args.model, seconds=args.seconds)
     per = r["seconds_per_step"]
     print(f"prompt: {r['prompt']}")
     print(f"model load {r['model_load_s']:.0f} s; {r['steps']} steps, {r['num_frames']} frames at "

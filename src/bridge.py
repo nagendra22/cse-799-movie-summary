@@ -63,19 +63,54 @@ def window_descriptions(path: Path) -> dict[str, dict]:
     return {r["window_id"]: r for r in map(json.loads, path.read_text(encoding="utf-8").splitlines()) if r}
 
 
+def model_config(cfg: dict, name: str | None) -> dict:
+    """Common `bridge` settings overlaid with one entry of `bridge_models` (default: bridge.default_model)."""
+    name = name or cfg["bridge"]["default_model"]
+    if name not in cfg["bridge_models"]:
+        raise SystemExit(f"unknown bridge model '{name}'; choose from: {', '.join(cfg['bridge_models'])}")
+    return {**cfg["bridge"], **cfg["bridge_models"][name], "name": name}
+
+
+def frames_for(bc: dict, seconds: float | None, frames: int | None) -> int:
+    """Number of frames to generate: given directly, or the 4k+1 count closest to `seconds`."""
+    if frames:
+        return frames
+    if seconds:
+        return 4 * round(seconds * bc["fps"] / 4) + 1
+    return bc["num_frames"]
+
+
 class Bridger:
+    """A first/last-frame video model behind one interface. `pipeline` in the model's config
+    selects the diffusers pipeline: wan_flf (Wan 2.1 FLF2V) or skyreels_df (SkyReels-V2 diffusion forcing)."""
+
     def __init__(self, bc: dict, device: str = "cuda"):
         import torch
-        from diffusers import AutoencoderKLWan, WanImageToVideoPipeline
-        from transformers import CLIPVisionModel
+        from diffusers import AutoencoderKLWan, UniPCMultistepScheduler
 
         self.bc, self.torch = bc, torch
         t = time.time()
         kw = {"revision": bc["revision"]}
+        dtype = getattr(torch, bc["dtype"])
         vae = AutoencoderKLWan.from_pretrained(bc["model"], subfolder="vae", torch_dtype=torch.float32, **kw)
-        enc = CLIPVisionModel.from_pretrained(bc["model"], subfolder="image_encoder", torch_dtype=torch.float32, **kw)
-        self.pipe = WanImageToVideoPipeline.from_pretrained(
-            bc["model"], vae=vae, image_encoder=enc, torch_dtype=getattr(torch, bc["dtype"]), **kw)
+        if bc["pipeline"] == "wan_flf":
+            from diffusers import WanImageToVideoPipeline
+            from transformers import CLIPVisionModel
+            enc = CLIPVisionModel.from_pretrained(bc["model"], subfolder="image_encoder", torch_dtype=torch.float32, **kw)
+            self.pipe = WanImageToVideoPipeline.from_pretrained(bc["model"], vae=vae, image_encoder=enc,
+                                                                torch_dtype=dtype, **kw)
+        elif bc["pipeline"] == "skyreels_df":
+            from diffusers import SkyReelsV2DiffusionForcingImageToVideoPipeline as P
+            self.pipe = P.from_pretrained(bc["model"], vae=vae, torch_dtype=dtype, **kw)
+        else:
+            raise SystemExit(f"unknown bridge pipeline '{bc['pipeline']}'")
+        if bc.get("flow_shift") is not None:
+            self.pipe.scheduler = UniPCMultistepScheduler.from_config(self.pipe.scheduler.config,
+                                                                      flow_shift=bc["flow_shift"])
+        if bc.get("lora"):
+            lo = bc["lora"]
+            self.pipe.load_lora_weights(lo["repo"], weight_name=lo["file"], revision=lo["revision"], adapter_name="distill")
+            self.pipe.set_adapters(["distill"], adapter_weights=[lo.get("scale", 1.0)])
         self.pipe.to(device)
         self.load_s = time.time() - t
 
@@ -93,7 +128,7 @@ class Bridger:
         t = time.time()
         out = self.pipe(image=first, last_image=last, prompt=prompt, negative_prompt=bc["negative_prompt"],
                         height=bc["height"], width=bc["width"], num_frames=frames, num_inference_steps=steps,
-                        guidance_scale=bc["guidance_scale"],
+                        guidance_scale=bc["guidance_scale"], **bc.get("extra_args", {}),
                         generator=torch.Generator("cpu").manual_seed(seed),
                         callback_on_step_end=on_step).frames[0]
         peak = torch.cuda.max_memory_allocated() / 2**30 if torch.cuda.is_available() else None
@@ -102,18 +137,18 @@ class Bridger:
 
 def run(film: str, paths, cfg: dict, scene_a: str, scene_b: str, steps: int | None = None,
         frames: int | None = None, prompt: str | None = None, seed: int = 0, tag: str | None = None,
-        device: str = "cuda") -> dict:
+        device: str = "cuda", model: str | None = None, seconds: float | None = None) -> dict:
     from diffusers.utils import export_to_video, load_image
 
     from src import scenes as scenes_io
     from src.config import resolve_variant
 
-    bc = cfg["bridge"]
-    steps, frames = steps or bc["steps"], frames or bc["num_frames"]
+    bc = model_config(cfg, model)
+    steps, frames = steps or bc["steps"], frames_for(bc, seconds, frames)
     scenes = scenes_io.read_scenes(paths.scenes_json)
     a, b = scene_by_suffix(scenes, scene_a), scene_by_suffix(scenes, scene_b)
     out_dir = paths.data_root / "renders" / film / "bridges" / f"{a['scene_id'].rsplit('_', 1)[1]}_{b['scene_id'].rsplit('_', 1)[1]}"
-    ta, tb = anchor_times(a, b, cfg["bridge"]["source_fps"])
+    ta, tb = anchor_times(a, b, bc["source_fps"])
     first_png, last_png = out_dir / "first.png", out_dir / "last.png"
     extract_frame(cfg, paths.video, ta, first_png, bc["width"], bc["height"])
     extract_frame(cfg, paths.video, tb, last_png, bc["width"], bc["height"])
@@ -126,10 +161,10 @@ def run(film: str, paths, cfg: dict, scene_a: str, scene_b: str, steps: int | No
 
     bridger = Bridger(bc, device)
     video, timing = bridger.generate(load_image(str(first_png)), load_image(str(last_png)), prompt, steps, frames, seed)
-    name = f"bridge_{tag or f'{steps}steps_{frames}f_seed{seed}'}"
+    name = f"bridge_{tag or f'{bc['name']}_{steps}steps_{frames}f_seed{seed}'}"
     export_to_video(video, str(out_dir / f"{name}.mp4"), fps=bc["fps"])
     meta = {"film": film, "from_scene": a["scene_id"], "to_scene": b["scene_id"], "first_frame_time": ta,
-            "last_frame_time": tb, "prompt": prompt, "model": bc["model"], "revision": bc["revision"],
+            "last_frame_time": tb, "prompt": prompt, "model_name": bc["name"], "model": bc["model"], "lora": bc.get("lora"), "revision": bc["revision"],
             "steps": steps, "num_frames": frames, "fps": bc["fps"], "width": bc["width"], "height": bc["height"],
             "guidance_scale": bc["guidance_scale"], "seed": seed, "model_load_s": bridger.load_s, **timing}
     (out_dir / f"{name}.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
@@ -185,22 +220,24 @@ def span_caption(scenes: list[dict], descriptions: dict[str, dict], start: float
 
 
 def run_span(film: str, paths, cfg: dict, start: float, steps: int | None = None, frames: int | None = None,
-             prompt: str | None = None, seed: int = 0, device: str = "cuda") -> dict:
+             prompt: str | None = None, seed: int = 0, device: str = "cuda", model: str | None = None,
+             seconds: float | None = None) -> dict:
     """Regenerate the piece of the film that starts at `start` and lasts `frames` generator frames."""
     from diffusers.utils import export_to_video, load_image
 
     from src import scenes as scenes_io
     from src.config import resolve_variant
 
-    bc = cfg["bridge"]
-    steps, frames = steps or bc["steps"], frames or bc["num_frames"]
+    bc = model_config(cfg, model)
+    steps, frames = steps or bc["steps"], frames_for(bc, seconds, frames)
     end = start + (frames - 1) / bc["fps"]            # time of the last generated frame
     quarter = 0.25 / bc["source_fps"]
-    out_dir = paths.data_root / "renders" / film / "regen" / f"{start:.2f}_{end:.2f}"
-    first_png, last_png = out_dir / "first.png", out_dir / "last.png"
+    out_dir = paths.data_root / "renders" / film / "regen" / f"{start:.2f}_{(frames - 1) / bc['fps']:.1f}s"
+    size = f"{bc['width']}x{bc['height']}_{bc['fps']}fps"
+    first_png, last_png = out_dir / f"first_{bc['width']}x{bc['height']}.png", out_dir / f"last_{bc['width']}x{bc['height']}.png"
     extract_frame(cfg, paths.video, start - quarter, first_png, bc["width"], bc["height"])
     extract_frame(cfg, paths.video, end - quarter, last_png, bc["width"], bc["height"])
-    original = out_dir / "original.mp4"
+    original = out_dir / f"original_{size}.mp4"
     cut_original(cfg, paths.video, start - quarter, frames, bc["fps"], original, bc["width"], bc["height"])
 
     if prompt is None:
@@ -216,7 +253,7 @@ def run_span(film: str, paths, cfg: dict, start: float, steps: int | None = None
     export_to_video(video, str(generated), fps=bc["fps"])
     font = next((f for f in bc.get("label_fonts", []) if Path(f).exists()), None)
     side_by_side(cfg, original, generated, out_dir / f"{name}_vs_original.mp4", font)
-    meta = {"film": film, "start": start, "end": end, "prompt": prompt, "model": bc["model"],
+    meta = {"film": film, "start": start, "end": end, "prompt": prompt, "model_name": bc["name"], "model": bc["model"], "lora": bc.get("lora"),
             "revision": bc["revision"], "steps": steps, "num_frames": frames, "fps": bc["fps"],
             "width": bc["width"], "height": bc["height"], "guidance_scale": bc["guidance_scale"], "seed": seed,
             "model_load_s": bridger.load_s, **timing, **similarity(cfg, generated, original)}
