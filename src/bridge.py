@@ -134,3 +134,91 @@ def run(film: str, paths, cfg: dict, scene_a: str, scene_b: str, steps: int | No
             "guidance_scale": bc["guidance_scale"], "seed": seed, "model_load_s": bridger.load_s, **timing}
     (out_dir / f"{name}.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
     return {**meta, "output": str(out_dir / f"{name}.mp4")}
+
+
+# ---------------------------------------------------------------------------------------------
+# Regeneration test: recreate a real piece of the film from its first frame, last frame and a
+# text description, then compare the generated piece with the original.
+
+def cut_original(cfg: dict, video: Path, start: float, frames: int, fps: int, out: Path, width: int, height: int) -> None:
+    """The original piece, resampled to the generator's size and frame rate (video only)."""
+    cmd = [ffmpeg_exe(cfg), "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{start:.3f}", "-i", str(video),
+           "-map", "0:v:0", "-vf", f"fps={fps},scale={width}:{height}:flags=lanczos,setsar=1,format=yuv420p",
+           "-frames:v", str(frames), "-c:v", "libx264", "-crf", "16", str(out)]
+    subprocess.run(cmd, check=True)
+
+
+def similarity(cfg: dict, generated: Path, original: Path) -> dict:
+    """Mean SSIM and PSNR of the generated frames against the original frames (same index)."""
+    import re
+    cmd = [ffmpeg_exe(cfg), "-hide_banner", "-i", str(generated), "-i", str(original), "-filter_complex",
+           "[0:v]format=yuv420p[a];[1:v]format=yuv420p[b];[a][b]ssim;[0:v][1:v]psnr", "-f", "null", "-"]
+    err = subprocess.run(cmd, capture_output=True, text=True).stderr
+    ssim = re.search(r"SSIM.*All:([0-9.]+)", err)
+    psnr = re.search(r"PSNR.*average:([0-9.inf]+)", err)
+    return {"ssim": float(ssim.group(1)) if ssim else None, "psnr_db": float(psnr.group(1)) if psnr else None}
+
+
+def side_by_side(cfg: dict, original: Path, generated: Path, out: Path, font: str | None) -> None:
+    def label(text: str, colour: str) -> str:
+        if not font:
+            return "null"
+        return (f"drawtext=fontfile={font}:text='{text}':fontsize=32:fontcolor=white:box=1:"
+                f"boxcolor={colour}@0.7:boxborderw=10:x=24:y=24")
+    fc = (f"[0:v]{label('ORIGINAL', 'black')}[a];[1:v]{label('GENERATED', 'red')}[b];[a][b]hstack=inputs=2,"
+          f"scale=1920:-2,format=yuv420p")
+    cmd = [ffmpeg_exe(cfg), "-hide_banner", "-loglevel", "error", "-y", "-i", str(original), "-i", str(generated),
+           "-filter_complex", fc, "-c:v", "libx264", "-crf", "18", str(out)]
+    subprocess.run(cmd, check=True)
+
+
+def span_caption(scenes: list[dict], descriptions: dict[str, dict], start: float, end: float) -> str:
+    """Prompt for a piece of the film: location and first event sentence of the window that covers it."""
+    mid = (start + end) / 2
+    for s in scenes:
+        for w in s.get("windows", []):
+            if w["start"] <= mid < w["end"] and w["window_id"] in descriptions:
+                d = descriptions[w["window_id"]]
+                return (f"A realistic live-action film shot. {(d.get('location') or '').rstrip('. ')}. "
+                        f"{first_sentences(d.get('events'), 1)} Natural motion, no text, no captions.")
+    return "A realistic live-action film shot. Natural motion, no text, no captions."
+
+
+def run_span(film: str, paths, cfg: dict, start: float, steps: int | None = None, frames: int | None = None,
+             prompt: str | None = None, seed: int = 0, device: str = "cuda") -> dict:
+    """Regenerate the piece of the film that starts at `start` and lasts `frames` generator frames."""
+    from diffusers.utils import export_to_video, load_image
+
+    from src import scenes as scenes_io
+    from src.config import resolve_variant
+
+    bc = cfg["bridge"]
+    steps, frames = steps or bc["steps"], frames or bc["num_frames"]
+    end = start + (frames - 1) / bc["fps"]            # time of the last generated frame
+    quarter = 0.25 / bc["source_fps"]
+    out_dir = paths.data_root / "renders" / film / "regen" / f"{start:.2f}_{end:.2f}"
+    first_png, last_png = out_dir / "first.png", out_dir / "last.png"
+    extract_frame(cfg, paths.video, start - quarter, first_png, bc["width"], bc["height"])
+    extract_frame(cfg, paths.video, end - quarter, last_png, bc["width"], bc["height"])
+    original = out_dir / "original.mp4"
+    cut_original(cfg, paths.video, start - quarter, frames, bc["fps"], original, bc["width"], bc["height"])
+
+    if prompt is None:
+        variant = resolve_variant(cfg, None)
+        base = paths.data_root / "outputs" / film
+        d = window_descriptions((base / "variants" / variant if variant else base) / "windows" / "descriptions.jsonl")
+        prompt = span_caption(scenes_io.read_scenes(paths.scenes_json), d, start, end)
+
+    bridger = Bridger(bc, device)
+    video, timing = bridger.generate(load_image(str(first_png)), load_image(str(last_png)), prompt, steps, frames, seed)
+    name = f"{bc['name']}_{steps}steps_{frames}f_seed{seed}"
+    generated = out_dir / f"{name}.mp4"
+    export_to_video(video, str(generated), fps=bc["fps"])
+    font = next((f for f in bc.get("label_fonts", []) if Path(f).exists()), None)
+    side_by_side(cfg, original, generated, out_dir / f"{name}_vs_original.mp4", font)
+    meta = {"film": film, "start": start, "end": end, "prompt": prompt, "model": bc["model"],
+            "revision": bc["revision"], "steps": steps, "num_frames": frames, "fps": bc["fps"],
+            "width": bc["width"], "height": bc["height"], "guidance_scale": bc["guidance_scale"], "seed": seed,
+            "model_load_s": bridger.load_s, **timing, **similarity(cfg, generated, original)}
+    (out_dir / f"{name}.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
+    return {**meta, "output": str(generated), "comparison": str(out_dir / f"{name}_vs_original.mp4")}
