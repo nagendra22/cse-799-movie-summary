@@ -24,6 +24,9 @@ def main() -> None:
     ap.add_argument("--force", action="store_true", help="describe clips again even if already done")
     ap.add_argument("--limit", type=int, help="only the next N clips that are not done (timing test)")
     ap.add_argument("--only", nargs="+", help="only these window ids")
+    ap.add_argument("--memory", action="store_true",
+                    help="memory variant: clips in film order, each with the model's notes so far "
+                         "(output under variants/memory/; --limit then means the first N clips of the film)")
     args = ap.parse_args()
 
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
@@ -31,6 +34,20 @@ def main() -> None:
     if not data_root.is_absolute():
         data_root = ROOT / data_root
     t = time.time()
+    if args.memory:
+        from src import describe_memory
+        r = describe_memory.run(args.film, data_root / "clips" / args.film, data_root / "outputs" / args.film, cfg,
+                                device=args.device, force=args.force, limit=args.limit)
+        if not r["described_now"]:
+            print(f"all {r['total']} clips are already described; use --force to redo.")
+            return
+        recs = r["records"]
+        qwen = sum(x["seconds_prepare"] + x["seconds_model"] for x in recs) / len(recs)
+        notes = sum(x["seconds_notes"] for x in recs) / len(recs)
+        print(f"described {len(recs)} of {r['total']} clips with memory in {time.time() - t:.0f} s "
+              f"(per clip: Qwen {qwen:.1f} s, notes {notes:.1f} s); "
+              f"invalid JSON replies: {sum(x['characters'] is None for x in recs)}")
+        return
     r = describe.run(args.film, data_root / "clips" / args.film, data_root / "outputs" / args.film, cfg,
                      device=args.device, force=args.force, limit=args.limit, only=args.only)
     if not r["described_now"]:

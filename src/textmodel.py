@@ -11,11 +11,17 @@ def slug(model: str) -> str:
     return re.sub(r"[^a-z0-9.]+", "-", model.lower()).strip("-")
 
 
-def chat_json(tc: dict, model: str, system: str, user: str, schema: dict, retries: int = 2) -> tuple[dict, dict]:
-    """Ask `model` for a JSON object matching `schema`. Returns (object, usage)."""
+def chat_json(tc: dict, model: str, system: str, user: str, schema: dict, retries: int = 2,
+              think: bool | str | None = None) -> tuple[dict, dict]:
+    """Ask `model` for a JSON object matching `schema`. Returns (object, usage).
+
+    `think` switches the model's hidden reasoning (False = off); None leaves the model's default.
+    """
     body = {"model": model, "stream": False, "format": schema,
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
             "options": {"temperature": tc["temperature"], "num_ctx": tc["num_ctx"], "num_predict": tc["max_output_tokens"]}}
+    if think is not None:
+        body["think"] = think
     last = None
     for attempt in range(retries + 1):
         t = time.time()

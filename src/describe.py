@@ -58,13 +58,15 @@ def read_clip(path: Path, audio_rate: int) -> tuple[np.ndarray, np.ndarray]:
     return frames, np.concatenate(chunks).astype(np.float32) if chunks else np.zeros(0, dtype=np.float32)
 
 
-def build_prompt(title: str, subtitles: list[dict]) -> str:
+def subtitle_block(subtitles: list[dict]) -> str:
     if subtitles:
         lines = "\n".join(f"[{round(s['t'])} s] {s['text']}" for s in subtitles)
-        block = f"\nSubtitles for this clip (time from the start of the clip):\n{lines}\n"
-    else:
-        block = "\nThis clip has no subtitles.\n"
-    return INSTRUCTIONS.format(title=title, subtitle_block=block)
+        return f"\nSubtitles for this clip (time from the start of the clip):\n{lines}\n"
+    return "\nThis clip has no subtitles.\n"
+
+
+def build_prompt(title: str, subtitles: list[dict]) -> str:
+    return INSTRUCTIONS.format(title=title, subtitle_block=subtitle_block(subtitles))
 
 
 def parse_description(text: str) -> dict | None:
@@ -121,7 +123,9 @@ class Describer:
         self.video_id = self.processor.video_token_id
         self.audio_id = self.processor.audio_token_id
 
-    def describe(self, clip_path: Path, title: str, subtitles: list[dict], fps: float, audio_rate: int) -> dict:
+    def describe(self, clip_path: Path, title: str, subtitles: list[dict], fps: float, audio_rate: int,
+                 prompt: str | None = None) -> dict:
+        """Describe one clip. `prompt` replaces the standard prompt (used by the memory variant)."""
         torch = self.torch
         t0 = time.time()
         frames, audio = read_clip(clip_path, audio_rate)
@@ -129,7 +133,7 @@ class Describer:
             frames = np.concatenate([frames, frames[-1:]])
         messages = [{"role": "system", "content": [{"type": "text", "text": SYSTEM_PROMPT}]},
                     {"role": "user", "content": [{"type": "video"},
-                                                 {"type": "text", "text": build_prompt(title, subtitles)}]}]
+                                                 {"type": "text", "text": prompt or build_prompt(title, subtitles)}]}]
         text = self.processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
         has_audio = len(audio) >= audio_rate // 10
         kwargs = dict(text=text, videos=[frames], return_tensors="pt",

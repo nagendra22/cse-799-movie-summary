@@ -1,0 +1,54 @@
+{
+ "before": {
+  "cast": [
+   {
+    "id": "P1",
+    "name": "",
+    "appearance": "Child riding a tricycle in a park.",
+    "about": "A child who falls off a tricycle but gets back up."
+   },
+   {
+    "id": "P2",
+    "name": "",
+    "appearance": "Woman watching the child, then an older man in a grey coat.",
+    "about": "A woman who watches the child; an older man who approaches after the fall."
+   },
+   {
+    "id": "P3",
+    "name": "Lasse",
+    "appearance": "Not visually described in this clip.",
+    "about": "A person mentioned in dialogue regarding email access."
+   }
+  ],
+  "story": "In a calm park setting, a child rides a tricycle and falls off but quickly regains balance. A woman watches from a distance, and an older man in a grey coat approaches the child after the fall. There is no dialogue in this visual sequence. In a separate audio track, a conversation occurs where someone asks if they can send an email tonight using a laptop. They clarify they do not have an email account and wish to use the other person's. The name 'Lasse' is spoken, likely addressing the person with the laptop."
+ },
+ "after": {
+  "cast": [
+   {
+    "id": "P1",
+    "name": "",
+    "appearance": "Child riding a tricycle in a park.",
+    "about": "A child who falls off a tricycle but gets back up."
+   },
+   {
+    "id": "P2",
+    "name": "",
+    "appearance": "Woman watching the child; older man in grey coat.",
+    "about": "A woman who watches the child; an older man who approaches after the fall."
+   },
+   {
+    "id": "P3",
+    "name": "Lasse",
+    "appearance": "Not visually described.",
+    "about": "A poet who writes for himself, not for fame or money. He views writing and traveling as integral parts of his identity."
+   },
+   {
+    "id": "P4",
+    "name": "Runa",
+    "appearance": "Not visually described.",
+    "about": "A person who encourages Lasse to publish his poems, suggesting he has written hundreds since they met."
+   }
+  ],
+  "story": "In a calm park, a child rides a tricycle, falls, and gets back up. A woman watches from a distance, and an older man in a grey coat approaches. In a separate audio track, a conversation occurs about using a laptop to send an email, with the name 'Lasse' mentioned. Later, on a balcony with greenery, Runa asks Lasse why he won't show her his poems, noting he has likely written hundreds since they met. Lasse explains he writes for himself, not for fame or money, and refuses Runa's offer to connect him with a publisher. He states that writing and poetry are simply part of him, along with traveling. Runa questions if he is writing to scrape through life as a poor poet, but Lasse clarifies his purpose is different. The tone is calm and reflective."
+ }
+}
