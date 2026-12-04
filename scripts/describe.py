@@ -25,8 +25,8 @@ def main() -> None:
     ap.add_argument("--limit", type=int, help="only the next N clips that are not done (timing test)")
     ap.add_argument("--only", nargs="+", help="only these window ids")
     ap.add_argument("--clips-file", help="only the window ids listed in this file (one per line, # comments)")
-    ap.add_argument("--variant", help="another model from describe_variants in config.yaml, e.g. wemm-video-9b "
-                                      "(output under variants/<name>/; run it in that model's environment)")
+    ap.add_argument('--variant', help='describe model: default is describe.default_variant in config.yaml; "base" = Qwen2.5-Omni-7B; or any key under describe_variants '
+                                      '(run it in that model\'s environment)')
     ap.add_argument("--first", type=int, help="restrict the run to the first N clips of the film")
     ap.add_argument("--memory", action="store_true",
                     help="memory variant: clips in film order, each with the model's notes so far "
@@ -40,6 +40,9 @@ def main() -> None:
     if args.clips_file:
         lines = Path(args.clips_file).read_text(encoding="utf-8").splitlines()
         args.only = (args.only or []) + [x.strip() for x in lines if x.strip() and not x.startswith("#")]
+    from src.config import resolve_variant
+    variant = None if args.memory else resolve_variant(cfg, args.variant)
+    print(f"describe model: {variant or 'base (Qwen2.5-Omni-7B)'}")
     t = time.time()
     if args.memory:
         from src import describe_memory
@@ -57,7 +60,7 @@ def main() -> None:
         return
     r = describe.run(args.film, data_root / "clips" / args.film, data_root / "outputs" / args.film, cfg,
                      device=args.device, force=args.force, limit=args.limit, only=args.only,
-                     variant=args.variant, first=args.first)
+                     variant=variant, first=args.first)
     if not r["described_now"]:
         print(f"all {r['total']} clips are already described; use --force to redo.")
         return

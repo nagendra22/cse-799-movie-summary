@@ -64,8 +64,15 @@ clips:
   audio_bitrate: 48k
   workers: 4                 # clips cut in parallel
 
-# Step 5 (runs in the Qwen environment, see requirements-thor.txt)
+# Step 5. `default_variant` names the model the describe, merge-windows and synopsis scripts use
+# when --variant is not given: a key under describe_variants below, or `base` for the settings in
+# this block (Qwen2.5-Omni-7B). Chosen from notes/valkaama-2010_model_eval.md; provisional until
+# checked on a second film. Each model runs in its own environment:
+#   base, qwen3-omni-*  .venv-qwen  (requirements-thor.txt)
+#   wemm-*              .venv-wemm  (requirements-wemm-thor.txt)
+# Outputs: base under outputs/<film>/, every variant under outputs/<film>/variants/<name>/.
 describe:
+  default_variant: wemm-video-9b
   model: Qwen/Qwen2.5-Omni-7B
   dtype: bfloat16
   max_new_tokens: 512

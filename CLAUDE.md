@@ -96,8 +96,12 @@ resumable: skip work whose output already exists unless `--force`.
    cutting at shot changes where possible. Save a length histogram.
 4. **cut clips** - ffmpeg, 1 fps video, short side 448 px, audio kept
    at 16 kHz mono. Record each clip's start/end time in the film.
-5. **describe** (Thor) - run Qwen2.5-Omni-7B on each clip with that
-   clip's subtitle text in the prompt. Save the structured description
+5. **describe** (Thor) - run the describe model on each clip with that
+   clip's subtitle text in the prompt. The model is WeMM-Video-9B for now
+   (`describe.default_variant` in `config.yaml`; provisional, see
+   `notes/valkaama-2010_model_eval.md`). Qwen2.5-Omni-7B (`--variant base`),
+   WeMM-Video-35B-A3B and Qwen3-Omni-30B-Thinking stay available as
+   `--variant` alternatives. Save the structured description
    and a pooled embedding. Log input token count per clip.
 6. **merge windows** - combine window descriptions into one per scene
    with a text model; average window embeddings per scene, keeping the

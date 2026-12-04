@@ -93,6 +93,22 @@ class FilmPaths:
         return self._one((".pdf",), "screenplay PDF")
 
 
+BASE_VARIANT = "base"   # --variant base = the `describe` block itself (Qwen2.5-Omni-7B)
+
+
+def resolve_variant(cfg: dict, variant: str | None) -> str | None:
+    """The describe variant to use: the one asked for, else describe.default_variant.
+    Returns None for the base `describe` block, whose outputs sit directly under outputs/<film>/."""
+    if variant is None:
+        variant = cfg.get("describe", {}).get("default_variant")
+    if variant in (None, BASE_VARIANT):
+        return None
+    if variant not in cfg.get("describe_variants", {}):
+        raise SystemExit(f"unknown describe variant '{variant}'; choose from: "
+                         f"{', '.join([BASE_VARIANT, *cfg.get('describe_variants', {})])}")
+    return variant
+
+
 def film_paths(cfg: dict, film: str, variant: str | None = None) -> FilmPaths:
     root = Path(os.environ.get("MOVIESUM_DATA", cfg.get("data_root", "data")))
     if not root.is_absolute():
