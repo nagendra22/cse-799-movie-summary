@@ -22,3 +22,4 @@ __pycache__/
 # Frames from the films
 data/scenes/*/*.jpg
 .venv-qwen/
+.venv-wemm/

@@ -24,6 +24,9 @@ def main() -> None:
     ap.add_argument("--force", action="store_true", help="describe clips again even if already done")
     ap.add_argument("--limit", type=int, help="only the next N clips that are not done (timing test)")
     ap.add_argument("--only", nargs="+", help="only these window ids")
+    ap.add_argument("--variant", help="another model from describe_variants in config.yaml, e.g. wemm-video-9b "
+                                      "(output under variants/<name>/; run it in that model's environment)")
+    ap.add_argument("--first", type=int, help="restrict the run to the first N clips of the film")
     ap.add_argument("--memory", action="store_true",
                     help="memory variant: clips in film order, each with the model's notes so far "
                          "(output under variants/memory/; --limit then means the first N clips of the film)")
@@ -49,7 +52,8 @@ def main() -> None:
               f"invalid JSON replies: {sum(x['characters'] is None for x in recs)}")
         return
     r = describe.run(args.film, data_root / "clips" / args.film, data_root / "outputs" / args.film, cfg,
-                     device=args.device, force=args.force, limit=args.limit, only=args.only)
+                     device=args.device, force=args.force, limit=args.limit, only=args.only,
+                     variant=args.variant, first=args.first)
     if not r["described_now"]:
         print(f"all {r['total']} clips are already described; use --force to redo.")
         return

@@ -1,0 +1,19 @@
+# Jetson Thor: environment for the WeMM-Video variant of the describe step.
+#   python3 -m venv .venv-wemm && .venv-wemm/bin/python -m pip install -r requirements-wemm-thor.txt
+# transformers is pinned to the version the model's own code was written for.
+--extra-index-url https://download.pytorch.org/whl/cu132
+accelerate==1.16.0
+av==19.0.2
+huggingface_hub==1.33.0
+librosa==1.0.1
+numpy==2.5.5
+pillow==13.0.0
+PyYAML==6.0.4
+requests==2.34.2
+safetensors==0.8.0
+scipy==1.18.1
+soundfile==0.14.0
+tokenizers==0.22.2
+torch==2.15.0+cu132
+torchvision==0.29.2+cu132
+transformers==5.2.0

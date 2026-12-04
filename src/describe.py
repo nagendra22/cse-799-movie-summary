@@ -189,8 +189,15 @@ def load_done(jsonl: Path) -> dict[str, dict]:
 
 
 def run(film: str, clips_dir: Path, out_dir: Path, cfg: dict, device: str = "auto", force: bool = False,
-        limit: int | None = None, only: list[str] | None = None) -> dict:
-    dc = cfg["describe"]
+        limit: int | None = None, only: list[str] | None = None, variant: str | None = None,
+        first: int | None = None) -> dict:
+    """`variant` = a key under describe_variants in config.yaml (another model, output under
+    variants/<variant>/). `first` restricts the run to the first N clips of the film."""
+    if variant:
+        dc = cfg["describe_variants"][variant]
+        out_dir = out_dir / "variants" / variant
+    else:
+        dc = cfg["describe"]
     manifest = json.loads((clips_dir / "clips.json").read_text(encoding="utf-8"))
     title = cfg["films"][film]["title"]
     jsonl = out_dir / "windows" / "descriptions.jsonl"
@@ -199,16 +206,21 @@ def run(film: str, clips_dir: Path, out_dir: Path, cfg: dict, device: str = "aut
     jsonl.parent.mkdir(parents=True, exist_ok=True)
 
     done = {} if force else load_done(jsonl)
-    todo = [c for c in manifest["clips"]
+    todo = [c for i, c in enumerate(manifest["clips"])
             if (only is None or c["window_id"] in only)
-            and not (c["window_id"] in done and (emb_dir / f"{c['window_id']}.npz").exists())]
+            and not (c["window_id"] in done and (emb_dir / f"{c['window_id']}.npz").exists())
+            and (first is None or i < first)]
     if limit:
         todo = todo[:limit]
     if not todo:
         return {"described_now": 0, "total": len(manifest["clips"]), "records": []}
 
     t_load = time.time()
-    describer = Describer(dc, device)
+    if dc.get("backend") == "wemm":
+        from .describe_wemm import WemmDescriber
+        describer = WemmDescriber(dc, device)
+    else:
+        describer = Describer(dc, device)
     load_s = time.time() - t_load
     records = []
     for c in todo:

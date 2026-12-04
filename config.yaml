@@ -95,3 +95,19 @@ memory:
   notes_think: false         # hidden reasoning off: the notes update is a simple rewrite
   max_cast: 12
   story_words: 250
+
+# Other models for step 5, for comparison: scripts/describe.py <film> --variant <name>
+describe_variants:
+  wemm-video-9b:
+    backend: wemm
+    model: tencent/WeMM-Video-9B
+    revision: ec3dd8cf0f2108072f7a3ab998d87a7ff0ace764   # pins the weights and the model's own code
+    dtype: bfloat16
+    enable_thinking: false     # instruct mode; true = reasoning mode (slower)
+    video_reader: pyav         # pyav | torchcodec (the model's default reader)
+    max_frames: 128
+    max_new_tokens: 512
+    repetition_penalty: 1.1
+    retries: 2
+    retry_temperature: 0.7
+    token_budget: 20000
