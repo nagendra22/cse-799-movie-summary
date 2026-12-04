@@ -15,10 +15,11 @@ def main() -> None:
     ap.add_argument("film", help="film slug, e.g. valkaama-2010")
     ap.add_argument("--model", nargs="+", help="text model(s); default: all under text_models.models in config.yaml")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--variant", help="work on a describe variant (outputs/<film>/variants/<name>/)")
     args = ap.parse_args()
 
     cfg = load_config()
-    paths = film_paths(cfg, args.film)
+    paths = film_paths(cfg, args.film, args.variant)
     n = mw.average_embeddings(paths, scenes_io.read_scenes(paths.scenes_json), force=args.force)
     print(f"scene embeddings written: {n}")
     for model in args.model or cfg["text_models"]["models"]:

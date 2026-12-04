@@ -29,6 +29,7 @@ class FilmPaths:
     film: str
     data_root: Path
     notes: Path
+    variant: str | None = None   # a describe variant: its outputs live under outputs/<film>/variants/<variant>/
 
     @property
     def raw(self) -> Path:
@@ -58,7 +59,8 @@ class FilmPaths:
 
     @property
     def outputs_dir(self) -> Path:
-        return self.data_root / "outputs" / self.film
+        base = self.data_root / "outputs" / self.film
+        return base / "variants" / self.variant if self.variant else base
 
     @property
     def shots_json(self) -> Path:
@@ -91,8 +93,8 @@ class FilmPaths:
         return self._one((".pdf",), "screenplay PDF")
 
 
-def film_paths(cfg: dict, film: str) -> FilmPaths:
+def film_paths(cfg: dict, film: str, variant: str | None = None) -> FilmPaths:
     root = Path(os.environ.get("MOVIESUM_DATA", cfg.get("data_root", "data")))
     if not root.is_absolute():
         root = REPO_ROOT / root
-    return FilmPaths(film=film, data_root=root, notes=REPO_ROOT / "notes")
+    return FilmPaths(film=film, data_root=root, notes=REPO_ROOT / "notes", variant=variant)
