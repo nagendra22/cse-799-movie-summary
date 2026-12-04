@@ -1,0 +1,12 @@
+{
+ "step": "merge_windows",
+ "model": "gemma4:31b",
+ "scenes": 43,
+ "single": 16,
+ "merged": 27,
+ "missing": 0,
+ "seconds": 1795.2,
+ "input_tokens": 22873,
+ "output_tokens": 39492,
+ "calls_retried": 0
+}

@@ -1,0 +1,103 @@
+{
+ "sentences": [
+  {
+   "paragraph": 1,
+   "text": "Lasse and Runa meet in a park, share a laptop to send an email, discuss Lasse’s poetry, and after a calm conversation decide to leave together because the weather is beautiful.",
+   "scenes": [
+    "s001"
+   ]
+  },
+  {
+   "paragraph": 2,
+   "text": "A separate tense encounter shows a man confronting a woman in a bedroom, warning her about passivity, expressing feelings of being a loser yet special, and the interaction becomes increasingly confrontational.",
+   "scenes": [
+    "s002",
+    "s003"
+   ]
+  },
+  {
+   "paragraph": 3,
+   "text": "A woman in a white robe awakens, works at a laptop while a child sleeps, and reassures someone that they will return home together and meet again at their usual spot.",
+   "scenes": [
+    "s004"
+   ]
+  },
+  {
+   "paragraph": 4,
+   "text": "In a kitchen, a woman in a blue tank top argues with a man in a blue robe about a letter and anger, and the man decides to leave unexpectedly, declaring he is moving on while she cries.",
+   "scenes": [
+    "s005"
+   ]
+  },
+  {
+   "paragraph": 5,
+   "text": "A man in a black leather jacket exits a room, leaving another man at a desk who continues reading a chat between “Soulwalker” and “Lazarus”, indicating ongoing online communication.",
+   "scenes": [
+    "s006"
+   ]
+  },
+  {
+   "paragraph": 6,
+   "text": "Magnus confronts a blonde woman about a troublesome father, accuses her of being wasted, and she retorts that he has destroyed everything and disappeared, shifting their relationship to a strained confrontation.",
+   "scenes": [
+    "s007"
+   ]
+  },
+  {
+   "paragraph": 7,
+   "text": "A man accuses a woman of infidelity, then tells her he must move on, thanks her from the bottom of his heart, and departs, leaving both parties agreeing to keep in touch.",
+   "scenes": [
+    "s008"
+   ]
+  },
+  {
+   "paragraph": 8,
+   "text": "A young man in a black leather jacket meets a wheelchair‑bound man, gives him keys and instructions to find a promised legacy, while a woman discovers that Lasse Ljandi does not exist, deepening the mystery.",
+   "scenes": [
+    "s009"
+   ]
+  },
+  {
+   "paragraph": 9,
+   "text": "Petri Smödhelm, working in an office, informs a determined woman that Lasse Ljandi traveled to Gothenburg but cannot provide his address, giving her a lead on his whereabouts.",
+   "scenes": [
+    "s014"
+   ]
+  },
+  {
+   "paragraph": 10,
+   "text": "A curly‑haired man writing on a park bench meets a suited older man, learns the older man has recorded five years of travel in a book of letters, and they plan to meet in Gothenburg to take photographs.",
+   "scenes": [
+    "s011"
+   ]
+  },
+  {
+   "paragraph": 11,
+   "text": "Across several train and station scenes, the curly‑haired and long‑haired men discuss traveling to Inarijärvi, decide to travel together by train, and the curly‑haired man learns he has been chosen for the community called Valkaama.",
+   "scenes": [
+    "s023",
+    "s024",
+    "s025",
+    "s027",
+    "s028",
+    "s029"
+   ]
+  },
+  {
+   "paragraph": 12,
+   "text": "Later, a woman seeking to join the community confronts Teemu, who harshly rejects her as too weak and accuses her of racism, after which Teemu leaves, showing the community’s gatekeeping.",
+   "scenes": [
+    "s040"
+   ]
+  },
+  {
+   "paragraph": 13,
+   "text": "Finally, the characters arrange to meet in Inari, with Lasse and his companions planning to return to the orphanage, search for Ari’s death, and solidify their commitment to the Valkaama project, bringing the fragmented journeys to a shared purpose.",
+   "scenes": [
+    "s034",
+    "s036",
+    "s038"
+   ]
+  }
+ ]
+}

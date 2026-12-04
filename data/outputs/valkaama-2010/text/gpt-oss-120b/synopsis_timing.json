@@ -1,0 +1,14 @@
+{
+ "step": "synopsis",
+ "model": "gpt-oss:120b",
+ "sentences": 13,
+ "words": 449,
+ "scenes_cited": 21,
+ "scenes_total": 43,
+ "seconds": 108.8,
+ "input_tokens": 9276,
+ "output_tokens": 2393,
+ "attempts": 1,
+ "citation_problems": [],
+ "wall_seconds": 108.8
+}

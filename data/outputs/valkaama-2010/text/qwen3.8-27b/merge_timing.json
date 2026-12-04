@@ -1,0 +1,12 @@
+{
+ "step": "merge_windows",
+ "model": "qwen3.8:27b",
+ "scenes": 43,
+ "single": 16,
+ "merged": 27,
+ "missing": 0,
+ "seconds": 994.3,
+ "input_tokens": 22700,
+ "output_tokens": 30590,
+ "calls_retried": 0
+}
