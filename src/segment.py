@@ -67,15 +67,15 @@ def segment_with_script(film: str, paths: FilmPaths, cfg: dict, redo_shots: bool
     }
     if problems:
         raise RuntimeError("Scenes do not tile the film: " + "; ".join(problems))
-    scenes_io.write_scenes(paths.scenes_json, entries)
+    scenes_io.write_scenes(paths.segmented_json, entries)
     paths.alignment_report.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return report
 
 
 def segment(film: str, paths: FilmPaths, cfg: dict, force: bool = False,
             redo_shots: bool = False) -> dict | None:
-    """Returns the report, or None if scenes.json already exists and force is off."""
-    if paths.scenes_json.exists() and not (force or redo_shots):
+    """Returns the report, or None if scenes_segmented.json already exists and force is off."""
+    if paths.segmented_json.exists() and not (force or redo_shots):
         return None
     method = film_config(cfg, film)["segmentation"]
     if method == "script_alignment":

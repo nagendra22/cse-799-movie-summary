@@ -1,0 +1,830 @@
+[
+  {
+    "scene_id": "valkaama-2010_s001",
+    "start": 0.0,
+    "end": 202.84,
+    "source": "script_alignment",
+    "script_heading": "EXT. HALMSTAD - STREET - CAFE – DAY",
+    "match_confidence": 0.69,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s001_w0",
+        "start": 0.0,
+        "end": 202.84
+      }
+    ],
+    "script_scene_number": 2,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s002",
+    "start": 202.84,
+    "end": 371.72,
+    "source": "script_alignment",
+    "script_heading": "INT. GOTHENBURG - HOTEL - ROOM – NIGHT",
+    "match_confidence": 0.456,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s002_w0",
+        "start": 202.84,
+        "end": 371.72
+      }
+    ],
+    "script_scene_number": 4,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s003",
+    "start": 371.72,
+    "end": 470.04,
+    "source": "script_alignment",
+    "script_heading": "INT. GOTHENBURG - HOTEL - ROOM – NIGHT",
+    "match_confidence": 0.289,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s003_w0",
+        "start": 371.72,
+        "end": 470.04
+      }
+    ],
+    "script_scene_number": 5,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s004",
+    "start": 470.04,
+    "end": 549.6,
+    "source": "script_alignment",
+    "script_heading": "INT. HALMSTAD - RUNA’S HOME – MORNING",
+    "match_confidence": 0.917,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s004_w0",
+        "start": 470.04,
+        "end": 549.6
+      }
+    ],
+    "script_scene_number": 6,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s005",
+    "start": 549.6,
+    "end": 764.24,
+    "source": "script_alignment",
+    "script_heading": "INT. HALMSTAD - RUNA’S HOME - KITCHEN – MORNING",
+    "match_confidence": 0.717,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s005_w0",
+        "start": 549.6,
+        "end": 764.24
+      }
+    ],
+    "script_scene_number": 7,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s006",
+    "start": 764.24,
+    "end": 830.68,
+    "source": "script_alignment",
+    "script_heading": "EXT. GOTHENBURG - STREET / MAGNUS’ FLAT – MORNING",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s006_w0",
+        "start": 764.24,
+        "end": 830.68
+      }
+    ],
+    "script_scene_number": 8,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s007",
+    "start": 830.68,
+    "end": 959.6,
+    "source": "script_alignment",
+    "script_heading": "INT. GOTHENBURG - MAGNUS’ FLAT - LIVING ROOM - MORNING",
+    "match_confidence": 0.442,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s007_w0",
+        "start": 830.68,
+        "end": 959.6
+      }
+    ],
+    "script_scene_number": 10,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s008",
+    "start": 959.6,
+    "end": 1140.16,
+    "source": "script_alignment",
+    "script_heading": "INT. HALMSTAD - RUNA’S HOME – DAY",
+    "match_confidence": 0.806,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s008_w0",
+        "start": 959.6,
+        "end": 1140.16
+      }
+    ],
+    "script_scene_number": 11,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s009",
+    "start": 1140.16,
+    "end": 1751.92,
+    "source": "script_alignment",
+    "script_heading": "EXT. GOTHENBURG - CONSTRUCTION SITE - SUNSET / NIGHT",
+    "match_confidence": 0.829,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s009_w0",
+        "start": 1140.16,
+        "end": 1751.92
+      }
+    ],
+    "script_scene_number": 13,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s010",
+    "start": 1751.92,
+    "end": 1808.56,
+    "source": "script_alignment",
+    "script_heading": "INT. HALMSTAD - RUNA’S HOME – DAY",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s010_w0",
+        "start": 1751.92,
+        "end": 1808.56
+      }
+    ],
+    "script_scene_number": 14,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s011",
+    "start": 1808.56,
+    "end": 2043.2,
+    "source": "script_alignment",
+    "script_heading": "EXT. PARK – DAY",
+    "match_confidence": 0.667,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s011_w0",
+        "start": 1808.56,
+        "end": 2043.2
+      }
+    ],
+    "script_scene_number": 15,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s012",
+    "start": 2043.2,
+    "end": 2055.04,
+    "source": "script_alignment",
+    "script_heading": "* VARIOUS SCENES",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s012_w0",
+        "start": 2043.2,
+        "end": 2055.04
+      }
+    ],
+    "script_scene_number": 16,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s013",
+    "start": 2055.04,
+    "end": 2108.4,
+    "source": "script_alignment",
+    "script_heading": "EXT. VÄNERSBORG - ORPHANAGE SMÖDHELM – DAY",
+    "match_confidence": 0.375,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s013_w0",
+        "start": 2055.04,
+        "end": 2108.4
+      }
+    ],
+    "script_scene_number": 17,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s014",
+    "start": 2108.4,
+    "end": 2196.64,
+    "source": "script_alignment",
+    "script_heading": "INT. VÄNERSBORG - ORPHANAGE SMÖDHELM – DAY",
+    "match_confidence": 0.185,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s014_w0",
+        "start": 2108.4,
+        "end": 2196.64
+      }
+    ],
+    "script_scene_number": 18,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s015",
+    "start": 2196.64,
+    "end": 2231.08,
+    "source": "script_alignment",
+    "script_heading": "EXT. GOTHENBURG - ARI’S HOUSE – AFTERNOON",
+    "match_confidence": 0.417,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s015_w0",
+        "start": 2196.64,
+        "end": 2231.08
+      }
+    ],
+    "script_scene_number": 21,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s016",
+    "start": 2231.08,
+    "end": 2385.12,
+    "source": "script_alignment",
+    "script_heading": "INT. GOTHENBURG - ERIK’S FLAT – AFTERNOON",
+    "match_confidence": 0.37,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s016_w0",
+        "start": 2231.08,
+        "end": 2385.12
+      }
+    ],
+    "script_scene_number": 22,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s017",
+    "start": 2385.12,
+    "end": 2435.16,
+    "source": "script_alignment",
+    "script_heading": "INT. GOTHENBURG – MAGNUS’ ROOM – EVENING",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s017_w0",
+        "start": 2385.12,
+        "end": 2435.16
+      }
+    ],
+    "script_scene_number": 23,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s018",
+    "start": 2435.16,
+    "end": 2667.08,
+    "source": "script_alignment",
+    "script_heading": "INT. GOTHENBURG - ARI’S FLAT – NIGHT",
+    "match_confidence": 0.708,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s018_w0",
+        "start": 2435.16,
+        "end": 2667.08
+      }
+    ],
+    "script_scene_number": 25,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s019",
+    "start": 2667.08,
+    "end": 2706.48,
+    "source": "script_alignment",
+    "script_heading": "EXT. GOTHENBURG - VIEWPOINT – NIGHT",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s019_w0",
+        "start": 2667.08,
+        "end": 2706.48
+      }
+    ],
+    "script_scene_number": 26,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s020",
+    "start": 2706.48,
+    "end": 2739.24,
+    "source": "script_alignment",
+    "script_heading": "INT. VILLAGE - CHURCH – DAY",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s020_w0",
+        "start": 2706.48,
+        "end": 2739.24
+      }
+    ],
+    "script_scene_number": 27,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s021",
+    "start": 2739.24,
+    "end": 2772.8,
+    "source": "script_alignment",
+    "script_heading": "INT. GOTHENBURG - ERIK’S FLAT – DAY",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s021_w0",
+        "start": 2739.24,
+        "end": 2772.8
+      }
+    ],
+    "script_scene_number": 28,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s022",
+    "start": 2772.8,
+    "end": 2942.76,
+    "source": "script_alignment",
+    "script_heading": "INT. GOTHENBURG - MAGNUS’ FLAT – DAY",
+    "match_confidence": 0.863,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s022_w0",
+        "start": 2772.8,
+        "end": 2942.76
+      }
+    ],
+    "script_scene_number": 29,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s023",
+    "start": 2942.76,
+    "end": 3142.76,
+    "source": "script_alignment",
+    "script_heading": "EXT. GOTHENBURG - RIVERBANK – DAY",
+    "match_confidence": 0.349,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s023_w0",
+        "start": 2942.76,
+        "end": 3142.76
+      }
+    ],
+    "script_scene_number": 31,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s024",
+    "start": 3142.76,
+    "end": 3217.8,
+    "source": "script_alignment",
+    "script_heading": "INT. GOTHENBURG - TRAIN STATION – DAY",
+    "match_confidence": 0.571,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s024_w0",
+        "start": 3142.76,
+        "end": 3217.8
+      }
+    ],
+    "script_scene_number": 32,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s025",
+    "start": 3217.8,
+    "end": 3471.72,
+    "source": "script_alignment",
+    "script_heading": "INT. TRAIN – AFTERNOON",
+    "match_confidence": 0.792,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s025_w0",
+        "start": 3217.8,
+        "end": 3471.72
+      }
+    ],
+    "script_scene_number": 33,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s026",
+    "start": 3471.72,
+    "end": 3481.68,
+    "source": "script_alignment",
+    "script_heading": "* VARIOUS SCENES",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s026_w0",
+        "start": 3471.72,
+        "end": 3481.68
+      }
+    ],
+    "script_scene_number": 34,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s027",
+    "start": 3481.68,
+    "end": 3485.16,
+    "source": "script_alignment",
+    "script_heading": "* VARIOUS SCENES",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s027_w0",
+        "start": 3481.68,
+        "end": 3485.16
+      }
+    ],
+    "script_scene_number": 35,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s028",
+    "start": 3485.16,
+    "end": 3526.72,
+    "source": "script_alignment",
+    "script_heading": "EXT. GÄLLIVARE - TRAIN STATION – AFTERNOON",
+    "match_confidence": 0.833,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s028_w0",
+        "start": 3485.16,
+        "end": 3526.72
+      }
+    ],
+    "script_scene_number": 36,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s029",
+    "start": 3526.72,
+    "end": 3575.28,
+    "source": "script_alignment",
+    "script_heading": "INT. GÄLLIVARE - SHOP – AFTERNOON",
+    "match_confidence": 1.0,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s029_w0",
+        "start": 3526.72,
+        "end": 3575.28
+      }
+    ],
+    "script_scene_number": 37,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s030",
+    "start": 3575.28,
+    "end": 3786.44,
+    "source": "script_alignment",
+    "script_heading": "EXT. CAMP – AFTERNOON",
+    "match_confidence": 0.9,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s030_w0",
+        "start": 3575.28,
+        "end": 3786.44
+      }
+    ],
+    "script_scene_number": 38,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s031",
+    "start": 3786.44,
+    "end": 4006.72,
+    "source": "script_alignment",
+    "script_heading": "INT. GÄLLIVARE - PUB – EVENING",
+    "match_confidence": 0.667,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s031_w0",
+        "start": 3786.44,
+        "end": 4006.72
+      }
+    ],
+    "script_scene_number": 39,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s032",
+    "start": 4006.72,
+    "end": 4056.76,
+    "source": "script_alignment",
+    "script_heading": "EXT. GÄLLIVARE - IN FRONT OF THE PUB",
+    "match_confidence": 0.875,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s032_w0",
+        "start": 4006.72,
+        "end": 4056.76
+      }
+    ],
+    "script_scene_number": 40,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s033",
+    "start": 4056.76,
+    "end": 4160.12,
+    "source": "script_alignment",
+    "script_heading": "EXT. GÄLLIVARE - CAMP – NIGHT",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s033_w0",
+        "start": 4056.76,
+        "end": 4160.12
+      }
+    ],
+    "script_scene_number": 41,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s034",
+    "start": 4160.12,
+    "end": 4199.16,
+    "source": "script_alignment",
+    "script_heading": "EXT. GÄLLIVARE - FOREST – NIGHT",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s034_w0",
+        "start": 4160.12,
+        "end": 4199.16
+      }
+    ],
+    "script_scene_number": 42,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s035",
+    "start": 4199.16,
+    "end": 4338.56,
+    "source": "script_alignment",
+    "script_heading": "EXT. GÄLLIVARE / INT. HALMSTAD - RUNA’S HOME – NIGHT",
+    "match_confidence": 0.735,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s035_w0",
+        "start": 4199.16,
+        "end": 4338.56
+      }
+    ],
+    "script_scene_number": 44,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s036",
+    "start": 4338.56,
+    "end": 4441.2,
+    "source": "script_alignment",
+    "script_heading": "INT. HALMSTAD - RUNA’S HOME – NIGHT",
+    "match_confidence": 0.125,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s036_w0",
+        "start": 4338.56,
+        "end": 4441.2
+      }
+    ],
+    "script_scene_number": 45,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s037",
+    "start": 4441.2,
+    "end": 4444.12,
+    "source": "script_alignment",
+    "script_heading": "* VARIOUS SCENES",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s037_w0",
+        "start": 4441.2,
+        "end": 4444.12
+      }
+    ],
+    "script_scene_number": 46,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s038",
+    "start": 4444.12,
+    "end": 4447.6,
+    "source": "script_alignment",
+    "script_heading": "EXT. INARI - CENTER – EVENING",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s038_w0",
+        "start": 4444.12,
+        "end": 4447.6
+      }
+    ],
+    "script_scene_number": 47,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s039",
+    "start": 4447.6,
+    "end": 4673.44,
+    "source": "script_alignment",
+    "script_heading": "EXT. INARI - CHURCH – EVENING",
+    "match_confidence": 0.729,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s039_w0",
+        "start": 4447.6,
+        "end": 4673.44
+      }
+    ],
+    "script_scene_number": 48,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s040",
+    "start": 4673.44,
+    "end": 4702.52,
+    "source": "script_alignment",
+    "script_heading": "* VARIOUS SCENES",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s040_w0",
+        "start": 4673.44,
+        "end": 4702.52
+      }
+    ],
+    "script_scene_number": 49,
+    "tag": null,
+    "interpolated": true
+  },
+  {
+    "scene_id": "valkaama-2010_s041",
+    "start": 4702.52,
+    "end": 4814.92,
+    "source": "script_alignment",
+    "script_heading": "EXT. INARI - WILDERNESS – DAY",
+    "match_confidence": 0.577,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s041_w0",
+        "start": 4702.52,
+        "end": 4814.92
+      }
+    ],
+    "script_scene_number": 50,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s042",
+    "start": 4814.92,
+    "end": 4924.16,
+    "source": "script_alignment",
+    "script_heading": "EXT. INARI - WILDERNESS – EVENING",
+    "match_confidence": 0.611,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s042_w0",
+        "start": 4814.92,
+        "end": 4924.16
+      }
+    ],
+    "script_scene_number": 52,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s043",
+    "start": 4924.16,
+    "end": 5107.48,
+    "source": "script_alignment",
+    "script_heading": "EXT. INARI - WILDERNESS - COTTAGE – DAY",
+    "match_confidence": 0.554,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s043_w0",
+        "start": 4924.16,
+        "end": 5107.48
+      }
+    ],
+    "script_scene_number": 54,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s044",
+    "start": 5107.48,
+    "end": 5265.32,
+    "source": "script_alignment",
+    "script_heading": "EXT. INARI - WILDERNESS – DAY",
+    "match_confidence": 0.423,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s044_w0",
+        "start": 5107.48,
+        "end": 5265.32
+      }
+    ],
+    "script_scene_number": 55,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s045",
+    "start": 5265.32,
+    "end": 5564.04,
+    "source": "script_alignment",
+    "script_heading": "EXT. INARI - INARIJÄRVI - SHORE – DAY",
+    "match_confidence": 0.471,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s045_w0",
+        "start": 5265.32,
+        "end": 5564.04
+      }
+    ],
+    "script_scene_number": 56,
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "valkaama-2010_s046",
+    "start": 5564.04,
+    "end": 5585.96,
+    "source": "script_alignment",
+    "script_heading": "*CREDITS",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "valkaama-2010_s046_w0",
+        "start": 5564.04,
+        "end": 5585.96
+      }
+    ],
+    "script_scene_number": 57,
+    "tag": "credits",
+    "interpolated": true
+  }
+]

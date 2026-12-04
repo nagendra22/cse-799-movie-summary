@@ -32,7 +32,7 @@ def length_stats(scenes: list[dict], cfg: dict) -> dict:
 
 
 def write_table(film: str, paths: FilmPaths, cfg: dict) -> Path:
-    scenes = read_scenes(paths.scenes_json)
+    scenes = read_scenes(paths.segmented_json)
     report = json.loads(paths.alignment_report.read_text(encoding="utf-8"))
     detail = {d["scene_id"]: d for d in report["scenes"]}
     st = length_stats(scenes, cfg)
@@ -79,7 +79,7 @@ def write_table(film: str, paths: FilmPaths, cfg: dict) -> Path:
 
 
 def write_histogram(film: str, paths: FilmPaths, cfg: dict) -> Path:
-    scenes = read_scenes(paths.scenes_json)
+    scenes = read_scenes(paths.segmented_json)
     lengths = [s["end"] - s["start"] for s in scenes]
     nc = cfg["normalise"]
     fig, ax = plt.subplots(figsize=(8, 4))
@@ -111,7 +111,7 @@ def _frame(cap: cv2.VideoCapture, t: float, fps: float, size: tuple[int, int]) -
 
 def write_contact_sheet(film: str, paths: FilmPaths, fps: float, columns: int = 4) -> Path:
     """One cell per scene: its first frame (left) and last frame (right)."""
-    scenes = read_scenes(paths.scenes_json)
+    scenes = read_scenes(paths.segmented_json)
     cap = cv2.VideoCapture(str(paths.video))
     thumb, label_h, pad = (240, 135), 34, 8
     cell_w, cell_h = thumb[0] * 2 + pad, thumb[1] + label_h + pad

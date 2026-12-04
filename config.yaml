@@ -40,12 +40,13 @@ boundaries:
   snap_slack_s: 0.5          # a shot change this far outside the dialogue gap is still acceptable
   min_interpolated_scene_s: 5.0   # a dialogue-free scene given less room than this is dropped as cut
 
-# Step 3 (not built yet)
+# Step 3
 normalise:
   min_scene_s: 10
   max_scene_s: 75
   max_window_s: 60
   window_overlap_s: 5
+  window_snap_s: 8           # a window's end moves to a shot change this close to its ideal end
 
 # Step 4 (not built yet)
 clips:

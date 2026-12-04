@@ -39,8 +39,26 @@ class FilmPaths:
         return self.data_root / "scenes" / self.film
 
     @property
+    def segmented_json(self) -> Path:
+        """Step 2 output: scenes as segmented, before length normalisation."""
+        return self.scenes_dir / "scenes_segmented.json"
+
+    @property
     def scenes_json(self) -> Path:
+        """Step 3 output: the final scenes (short ones merged, windows added). Later steps read this."""
         return self.scenes_dir / "scenes.json"
+
+    @property
+    def clips_dir(self) -> Path:
+        return self.data_root / "clips" / self.film
+
+    @property
+    def clips_manifest(self) -> Path:
+        return self.clips_dir / "clips.json"
+
+    @property
+    def outputs_dir(self) -> Path:
+        return self.data_root / "outputs" / self.film
 
     @property
     def shots_json(self) -> Path:
