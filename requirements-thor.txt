@@ -1,0 +1,15 @@
+# Jetson Thor (CUDA 13.2, Python 3.12, aarch64): environment for the describe step (Qwen2.5-Omni).
+#   python3 -m venv .venv-qwen && .venv-qwen/bin/python -m pip install -r requirements-thor.txt
+# The other steps use requirements.txt in .venv.
+--extra-index-url https://download.pytorch.org/whl/cu132
+accelerate==1.16.0
+av==19.0.2
+huggingface_hub==2.5.0
+numpy==2.5.5
+pillow==13.0.0
+PyYAML==6.0.4
+safetensors==0.8.0
+tokenizers==0.23.3
+torch==2.15.0+cu132
+torchvision==0.29.2+cu132
+transformers==5.25.1

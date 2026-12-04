@@ -63,3 +63,28 @@ clips:
   video_crf: 20              # x264 quality of the analysis clips (lower = better)
   audio_bitrate: 48k
   workers: 4                 # clips cut in parallel
+
+# Step 5 (runs in the Qwen environment, see requirements-thor.txt)
+describe:
+  model: Qwen/Qwen2.5-Omni-7B
+  dtype: bfloat16
+  max_new_tokens: 512
+  repetition_penalty: 1.1    # stops the model looping on short clips with little content
+  retries: 2                 # if the reply is not valid JSON, try again with sampling
+  retry_temperature: 0.7
+  token_budget: 20000        # clips with more input tokens than this are listed in the QA note
+
+# Steps 6-7: text models (local Ollama server). Each model's output is kept separately under
+# data/outputs/<film>/text/<model>/ so they can be compared. `default` is the one later steps
+# use; it is not chosen yet.
+text_models:
+  host: http://localhost:11434
+  models: [gpt-oss:120b, qwen3.8:27b, gemma4:31b]
+  default: null
+  temperature: 0.2
+  num_ctx: 32768
+  max_output_tokens: 8192    # includes the model's hidden reasoning, if it reasons
+  timeout_s: 1800
+
+synopsis:
+  words: 400
