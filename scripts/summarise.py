@@ -26,7 +26,7 @@ def main() -> None:
     ap.add_argument("--plan", help="use this plan file instead of scoring")
     ap.add_argument("--name", help="name of the output folder (default: scorer and share)")
     ap.add_argument("--render", action="store_true", help="render the plan and write its synopsis")
-    ap.add_argument("--force", action="store_true", help="score again even if scores exist")
+    ap.add_argument("--force", action="store_true", help="score and trim again even if results exist")
     ap.add_argument("--variant", help="describe model whose descriptions are used (default: config)")
     args = ap.parse_args()
 
@@ -64,13 +64,29 @@ def main() -> None:
                 name = f"tp_{name}"
         elif sc.get("must_keep"):
             raise SystemExit(f"unknown summary.must_keep '{sc['must_keep']}'")
-        chosen = sm.fill_budget(scenes, scores, share * film_s, must)
+        trims = {}
+        if sc.get("max_scene_s"):
+            tr = sm.trim_long_scenes(args.film, paths, cfg, sc["text_model"], float(sc["max_scene_s"]), args.force)
+            trims = tr["trims"]
+            for sid, t in trims.items():
+                notes[sid] = (f"TRIMMED from {t['scene_seconds']:.0f} s to parts {t['kept_parts'][0]}-{t['kept_parts'][1]} "
+                              f"of {t['parts']}: {t['reason']} | " + notes.get(sid, ""))
+            if not args.name:
+                name = f"{name}_trim"
+        lengths = {sid: t["end"] - t["start"] for sid, t in trims.items()}
+        chosen = sm.fill_budget(scenes, scores, share * film_s, must, lengths)
         plan_path = sm.summary_dir(paths) / f"plan_{name}.txt"
-        sm.write_plan(plan_path, [(sm.short(s["scene_id"]), s["start"], s["end"]) for s in chosen], by_short,
+        ranges_out = []
+        for s in chosen:
+            t = trims.get(sm.short(s["scene_id"]))
+            ranges_out.append((sm.short(s["scene_id"]), t["start"] if t else s["start"], t["end"] if t else s["end"]))
+        sm.write_plan(plan_path, ranges_out, by_short,
                       [f"{args.film}: summary plan, target {share:.0%} of the film",
                        f"kept first: {sc.get('must_keep') or 'nothing'}"
                        + (" (zero-shot, from the SCREENPLAY, by the turning-point project)" if must else ""),
-                       f"rest filled by scorer {sc['scorer']} (trained: {scored.get('trained')})"],
+                       f"rest filled by scorer {sc['scorer']} (trained: {scored.get('trained')})",
+                       f"scenes over {sc.get('max_scene_s')} s trimmed to their key stretch by a text model (untrained)"
+                       if trims else "no trimming"],
                       notes)
         dist = {}
         for v in scores.values():

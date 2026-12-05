@@ -125,20 +125,99 @@ def turning_point_scores(film: str, paths: FilmPaths, cfg: dict) -> dict:
     return out
 
 
+TRIM_SCHEMA = {"type": "object",
+               "properties": {"first": {"type": "string"}, "last": {"type": "string"}, "key": {"type": "string"},
+                              "reason": {"type": "string"}},
+               "required": ["first", "last", "key", "reason"]}
+
+TRIM_SYSTEM = "You choose which part of a film scene to keep in a summary. Reply with JSON only."
+
+TRIM_PROMPT = """One scene of the film "{title}" is too long for the summary ({length:.0f} s). It was described in consecutive parts; each part was written by a model that watched only that part:
+
+{parts}
+
+Choose the run of CONSECUTIVE parts to keep: the stretch in which the scene's most important event happens (what changes for the characters: a decision, a revelation, an irreversible act). The kept parts should total at most about {limit:.0f} s. Leave out parts in which nothing changes, parts that show other people or places unrelated to that event, and titles or credits.
+
+Return a JSON object {{"first": "<id of the first kept part>", "last": "<id of the last kept part>", "key": "<id of the single most important part>", "reason": "<one short sentence>"}}."""
+
+
+def shrink_to_limit(windows: list[dict], first: int, last: int, key: int, limit_s: float) -> tuple[int, int]:
+    """Drop parts from the end farther from the key part until the kept stretch fits the limit
+    (or only the key part is left)."""
+    first, last = min(first, key), max(last, key)
+    while first < last and windows[last]["end"] - windows[first]["start"] > limit_s + 1e-6:
+        if key - first >= last - key:
+            first += 1
+        else:
+            last -= 1
+    return first, last
+
+
+def trim_scene(cfg: dict, model: str, title: str, scene: dict, wdesc: dict[str, dict], limit_s: float) -> dict:
+    """Ask the text model which consecutive windows of a long scene to keep (untrained placeholder)."""
+    windows = scene["windows"]
+    ids = [f"p{i + 1}" for i in range(len(windows))]
+    parts = []
+    for pid, w in zip(ids, windows):
+        d = wdesc.get(w["window_id"], {})
+        parts.append(f"{pid} ({w['end'] - w['start']:.0f} s)\n  events: {d.get('events')}\n  state_change: "
+                     f"{d.get('state_change')}\n  dialogue: {d.get('dialogue_summary')}")
+    prompt = TRIM_PROMPT.format(title=title, length=scene["end"] - scene["start"], limit=limit_s,
+                                parts="\n".join(parts))
+    seconds, attempts, obj = 0.0, 0, None
+    for _ in range(3):
+        obj, usage = textmodel.chat_json(cfg["text_models"], model, TRIM_SYSTEM, prompt, TRIM_SCHEMA)
+        seconds += usage["seconds"]
+        attempts += 1
+        if all(obj[k] in ids for k in ("first", "last", "key")) and ids.index(obj["first"]) <= ids.index(obj["last"]):
+            break
+    else:
+        raise RuntimeError(f"{scene['scene_id']}: no valid trim from {model}: {obj}")
+    f0, l0, k = (ids.index(obj[x]) for x in ("first", "last", "key"))
+    f, l = shrink_to_limit(windows, f0, l0, k, limit_s)
+    return {"start": windows[f]["start"], "end": windows[l]["end"], "kept_parts": [f + 1, l + 1],
+            "model_choice": [f0 + 1, l0 + 1], "key_part": k + 1, "parts": len(windows), "reason": obj["reason"],
+            "scene_seconds": scene["end"] - scene["start"], "seconds": round(seconds, 1), "attempts": attempts}
+
+
+def trim_long_scenes(film: str, paths: FilmPaths, cfg: dict, model: str, limit_s: float, force: bool = False) -> dict:
+    """Trim every non-credits scene longer than the limit; cached in trims_text_model.json."""
+    from .merge_windows import load_window_descriptions
+    f = summary_dir(paths) / "trims_text_model.json"
+    if f.exists() and not force:
+        cached = json.loads(f.read_text(encoding="utf-8"))
+        if cached.get("limit_s") == limit_s and cached.get("model") == model:
+            return cached
+    wdesc = load_window_descriptions(paths)
+    title = cfg["films"][film]["title"]
+    trims = {}
+    for s in scenes_io.read_scenes(paths.scenes_json):
+        if s.get("tag") != "credits" and s["end"] - s["start"] > limit_s and len(s.get("windows", [])) > 1:
+            trims[short(s["scene_id"])] = trim_scene(cfg, model, title, s, wdesc, limit_s)
+    out = {"trimmer": "text_model", "trained": False, "model": model, "film": film, "limit_s": limit_s, "trims": trims}
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return out
+
+
 def fill_budget(scenes: list[dict], scores: dict[str, float], budget_s: float,
-                must_keep: list[str] | None = None) -> list[dict]:
+                must_keep: list[str] | None = None, lengths: dict[str, float] | None = None) -> list[dict]:
     """`must_keep` scenes are taken first, whatever their score (and even if together they exceed
     the budget). The rest of the budget is filled with whole scenes in order of score (highest
     first; earlier scene on a tie). A scene that does not fit is skipped and smaller ones may
-    still be taken. Credits are never taken. Returns the chosen scenes in story order."""
+    still be taken. Credits are never taken. `lengths` gives the kept length of trimmed scenes.
+    Returns the chosen scenes in story order."""
+    def length_of(s: dict) -> float:
+        return (lengths or {}).get(short(s["scene_id"]), s["end"] - s["start"])
+
     keep = set(must_keep or [])
     chosen = [s for s in scenes if short(s["scene_id"]) in keep]
-    used = sum(s["end"] - s["start"] for s in chosen)
+    used = sum(length_of(s) for s in chosen)
     candidates = [s for s in scenes if s.get("tag") != "credits" and short(s["scene_id"]) in scores
                   and short(s["scene_id"]) not in keep]
     order = sorted(candidates, key=lambda s: (-scores[short(s["scene_id"])], s["start"]))
     for s in order:
-        length = s["end"] - s["start"]
+        length = length_of(s)
         if used + length <= budget_s + 1e-6:
             chosen.append(s)
             used += length

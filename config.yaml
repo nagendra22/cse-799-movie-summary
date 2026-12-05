@@ -103,6 +103,8 @@ synopsis:
 summary:
   target_share: 0.33         # summary length as a share of the film
   must_keep: turning_points  # scenes taken before the scorer fills the rest; null = none
+  max_scene_s: 180           # longer scenes are trimmed to their key stretch of windows by the text
+                             # model (untrained placeholder); null = keep scenes whole
   scorer: text_model
   text_model: gpt-oss:120b   # used by the placeholder scorer and for the summary synopsis
   synopsis_words: 250

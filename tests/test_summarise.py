@@ -43,3 +43,25 @@ def test_must_keep_scenes_are_taken_first_whatever_their_score():
     assert [sm.short(s["scene_id"]) for s in chosen] == ["s001", "s002"]
     over = sm.fill_budget(sc, {"s001": 9, "s002": 1, "s003": 8, "s004": 7}, 150, must_keep=["s002", "s004"])
     assert [sm.short(s["scene_id"]) for s in over] == ["s002", "s004"]      # kept even when over budget
+
+
+def windows(lengths):
+    out, t = [], 0.0
+    for n in lengths:
+        out.append({"start": t, "end": t + n})
+        t += n
+    return out
+
+
+def test_shrink_keeps_the_key_part_and_drops_the_far_end_first():
+    w = windows([60] * 6)
+    assert sm.shrink_to_limit(w, 0, 5, 4, 180) == (3, 5)        # key near the end: drop from the start
+    assert sm.shrink_to_limit(w, 0, 5, 1, 180) == (0, 2)        # key near the start: drop from the end
+    assert sm.shrink_to_limit(w, 2, 3, 2, 180) == (2, 3)        # already fits
+    assert sm.shrink_to_limit(w, 3, 4, 0, 60) == (0, 0)         # key outside the choice: the key wins
+
+
+def test_trimmed_lengths_are_used_when_filling_the_budget():
+    sc = scenes([600, 100, 100])
+    chosen = sm.fill_budget(sc, {"s001": 9, "s002": 5, "s003": 4}, 250, lengths={"s001": 120})
+    assert [sm.short(s["scene_id"]) for s in chosen] == ["s001", "s002"]
