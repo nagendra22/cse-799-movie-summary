@@ -1,0 +1,23 @@
+{
+  "movie": "Slumdog Millionaire",
+  "title_given": "Slumdog Millionaire",
+  "model": "gemma4:31b",
+  "n_scenes": 196,
+  "wall_seconds": 65.4,
+  "raw_content": "{\n    \"knows_film\": true,\n    \"opportunity\": {\n        \"reason\": \"Jamal arrives at the television studio to participate in the 'Who Wants to be a Millionaire?' game show.\",\n        \"scene\": 15\n    },\n    \"change_of_plans\": {\n        \"reason\": \"Jamal is arrested and tortured by the police, shifting the narrative from a simple game show to a struggle to prove his innocence and recount his life story.\",\n        \"scene\": 35\n    },\n    \"point_of_no_return\": {\n        \"reason\": \"Jamal commits to continuing the game despite the danger and pressure, viewing the show as his only way to signal and reunite with Latika.\",\n        \"scene\": 100\n    },\n    \"major_setback\": {\n        \"reason\": \"Jamal faces the penultimate questions under extreme psychological pressure and skepticism from the host and the authorities, nearly breaking his resolve.\",\n        \"scene\": 165\n    },\n    \"climax\": {\n        \"reason\": \"Jamal correctly answers the final question to win the million rupees and successfully reunites with Latika at the railway station.\",\n        \"scene\": 192\n    }\n}",
+  "scenes": [
+    15,
+    35,
+    100,
+    165,
+    192
+  ],
+  "reasons": [
+    "Jamal arrives at the television studio to participate in the 'Who Wants to be a Millionaire?' game show.",
+    "Jamal is arrested and tortured by the police, shifting the narrative from a simple game show to a struggle to prove his innocence and recount his life story.",
+    "Jamal commits to continuing the game despite the danger and pressure, viewing the show as his only way to signal and reunite with Latika.",
+    "Jamal faces the penultimate questions under extreme psychological pressure and skepticism from the host and the authorities, nearly breaking his resolve.",
+    "Jamal correctly answers the final question to win the million rupees and successfully reunites with Latika at the railway station."
+  ],
+  "knows_film": true
+}

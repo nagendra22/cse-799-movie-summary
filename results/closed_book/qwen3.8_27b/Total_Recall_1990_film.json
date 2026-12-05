@@ -1,0 +1,23 @@
+{
+  "movie": "Total Recall (1990 film)",
+  "title_given": "Total Recall (1990 film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 163,
+  "wall_seconds": 54.3,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"After a night of vivid Mars dreams and a tense dinner with his wife Lori, Douglas Quaid walks into the Rekall office to purchase a memory implant of a Martian vacation, setting the entire plot in motion.\",\n    \"scene\": 15\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The Rekall procedure malfunctions, implanting a full spy-on-Mars memory, and Quaid\u2014now convinced he is a secret agent\u2014decides to travel to Mars to discover who he really is, defining the story's central goal.\",\n    \"scene\": 30\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Captured by the Martian resistance, Quaid is told the truth: he is not a factory worker but Douglas Quaid, the resistance's own operative, and he is fully committed to the cause with no way back to his old life.\",\n    \"scene\": 58\n  },\n  \"major_setback\": {\n    \"reason\": \"Quaid is captured by Benichaski's forces and the resistance is betrayed and nearly destroyed, leaving him seemingly defeated and the cause on the verge of annihilation.\",\n    \"scene\": 108\n  },\n  \"climax\": {\n    \"reason\": \"In the final confrontation at Benichaski's compound, Quaid defeats the villain and his army, saving the Martian resistance and resolving the mystery of his own identity.\",\n    \"scene\": 155\n  }\n}",
+  "scenes": [
+    15,
+    30,
+    58,
+    108,
+    155
+  ],
+  "reasons": [
+    "After a night of vivid Mars dreams and a tense dinner with his wife Lori, Douglas Quaid walks into the Rekall office to purchase a memory implant of a Martian vacation, setting the entire plot in motion.",
+    "The Rekall procedure malfunctions, implanting a full spy-on-Mars memory, and Quaid\u2014now convinced he is a secret agent\u2014decides to travel to Mars to discover who he really is, defining the story's central goal.",
+    "Captured by the Martian resistance, Quaid is told the truth: he is not a factory worker but Douglas Quaid, the resistance's own operative, and he is fully committed to the cause with no way back to his old life.",
+    "Quaid is captured by Benichaski's forces and the resistance is betrayed and nearly destroyed, leaving him seemingly defeated and the cause on the verge of annihilation.",
+    "In the final confrontation at Benichaski's compound, Quaid defeats the villain and his army, saving the Martian resistance and resolving the mystery of his own identity."
+  ],
+  "knows_film": true
+}

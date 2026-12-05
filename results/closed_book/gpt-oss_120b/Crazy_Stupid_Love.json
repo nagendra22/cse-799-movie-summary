@@ -1,0 +1,23 @@
+{
+  "movie": "Crazy, Stupid, Love",
+  "title_given": "Crazy, Stupid, Love",
+  "model": "gpt-oss:120b",
+  "n_scenes": 86,
+  "wall_seconds": 46.0,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Cal discovers his wife Emily has left him and files for divorce, shattering his ordinary life.\", \"scene\": 5}, \"change_of_plans\": {\"reason\": \"At a bar, Cal meets Jacob, who offers to teach him how to pick up women, giving Cal a new goal of rebuilding his confidence and winning Emily back.\", \"scene\": 12}, \"point_of_no_return\": {\"reason\": \"After successfully flirting with a woman at the bar and experiencing a night of transformation, Cal fully commits to Jacob\u2019s play\u2011boy lifestyle, abandoning his old self\u2011image.\", \"scene\": 20}, \"major_setback\": {\"reason\": \"Cal\u2019s attempt to reconnect with Emily backfires when he sees her happily dating a coworker, and Jacob\u2019s budding romance with Hannah collapses, leaving both men feeling defeated.\", \"scene\": 55}, \"climax\": {\"reason\": \"At the wedding of their friend, Cal finally confesses his love to Emily, and they reconcile, resolving the central conflict.\", \"scene\": 78}}",
+  "scenes": [
+    5,
+    12,
+    20,
+    55,
+    78
+  ],
+  "reasons": [
+    "Cal discovers his wife Emily has left him and files for divorce, shattering his ordinary life.",
+    "At a bar, Cal meets Jacob, who offers to teach him how to pick up women, giving Cal a new goal of rebuilding his confidence and winning Emily back.",
+    "After successfully flirting with a woman at the bar and experiencing a night of transformation, Cal fully commits to Jacob\u2019s play\u2011boy lifestyle, abandoning his old self\u2011image.",
+    "Cal\u2019s attempt to reconnect with Emily backfires when he sees her happily dating a coworker, and Jacob\u2019s budding romance with Hannah collapses, leaving both men feeling defeated.",
+    "At the wedding of their friend, Cal finally confesses his love to Emily, and they reconcile, resolving the central conflict."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "Jane Eyre (2011 film)",
+  "title_given": "Jane Eyre (2011 film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 138,
+  "wall_seconds": 84.4,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"After establishing Jane's miserable life as an orphan at Gateshead and her time at Lowood School, she sees an advertisement for a governess position at Thornfield Hall and decides to leave Lowood to take it, launching the central story.\",\n    \"scene\": 40\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Rochester proposes to Jane, shifting the story's goal from her survival as a governess to their union and marriage, and the narrative momentum accelerates toward the wedding.\",\n    \"scene\": 80\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jane accepts Rochester's proposal and commits to leaving her independent life to marry him, fully dedicating herself to a future with him at Thornfield.\",\n    \"scene\": 88\n  },\n  \"major_setback\": {\n    \"reason\": \"On the wedding day, the truth is revealed that Rochester is already married to the madwoman Bertha Mason locked in the attic, and Jane is forced to flee Thornfield, shattering everything she has built.\",\n    \"scene\": 97\n  },\n  \"climax\": {\n    \"reason\": \"Jane returns to the burned and ruined Thornfield and finds Rochester blind and maimed, choosing to stay with him and begin their life together as equals, resolving the central conflict of the story.\",\n    \"scene\": 135\n  }\n}",
+  "scenes": [
+    40,
+    80,
+    88,
+    97,
+    135
+  ],
+  "reasons": [
+    "After establishing Jane's miserable life as an orphan at Gateshead and her time at Lowood School, she sees an advertisement for a governess position at Thornfield Hall and decides to leave Lowood to take it, launching the central story.",
+    "Rochester proposes to Jane, shifting the story's goal from her survival as a governess to their union and marriage, and the narrative momentum accelerates toward the wedding.",
+    "Jane accepts Rochester's proposal and commits to leaving her independent life to marry him, fully dedicating herself to a future with him at Thornfield.",
+    "On the wedding day, the truth is revealed that Rochester is already married to the madwoman Bertha Mason locked in the attic, and Jane is forced to flee Thornfield, shattering everything she has built.",
+    "Jane returns to the burned and ruined Thornfield and finds Rochester blind and maimed, choosing to stay with him and begin their life together as equals, resolving the central conflict of the story."
+  ],
+  "knows_film": true
+}

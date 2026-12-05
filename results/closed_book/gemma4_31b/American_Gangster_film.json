@@ -1,0 +1,23 @@
+{
+  "movie": "American Gangster (film)",
+  "title_given": "American Gangster (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 299,
+  "wall_seconds": 55.7,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Frank Lucas realizes he can bypass the middleman and import high-quality heroin directly from the Golden Triangle in Southeast Asia.\",\n    \"scene\": 42\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Frank establishes his own empire and introduces 'Blue Magic' to the Harlem streets, shifting from a lieutenant to the primary kingpin.\",\n    \"scene\": 78\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Detective Richie Roberts discovers the purity of the new heroin and commits himself to building a case to take down the elusive Frank Lucas.\",\n    \"scene\": 145\n  },\n  \"major_setback\": {\n    \"reason\": \"The police begin to dismantle Frank's infrastructure and flip his inner circle, compromising his wall of silence.\",\n    \"scene\": 235\n  },\n  \"climax\": {\n    \"reason\": \"Frank Lucas is finally arrested and brought to justice after a long-term investigation and the betrayal of his associates.\",\n    \"scene\": 282\n  }\n}",
+  "scenes": [
+    42,
+    78,
+    145,
+    235,
+    282
+  ],
+  "reasons": [
+    "Frank Lucas realizes he can bypass the middleman and import high-quality heroin directly from the Golden Triangle in Southeast Asia.",
+    "Frank establishes his own empire and introduces 'Blue Magic' to the Harlem streets, shifting from a lieutenant to the primary kingpin.",
+    "Detective Richie Roberts discovers the purity of the new heroin and commits himself to building a case to take down the elusive Frank Lucas.",
+    "The police begin to dismantle Frank's infrastructure and flip his inner circle, compromising his wall of silence.",
+    "Frank Lucas is finally arrested and brought to justice after a long-term investigation and the betrayal of his associates."
+  ],
+  "knows_film": true
+}

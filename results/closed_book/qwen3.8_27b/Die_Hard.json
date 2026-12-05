@@ -1,0 +1,23 @@
+{
+  "movie": "Die Hard",
+  "title_given": "Die Hard",
+  "model": "qwen3.8:27b",
+  "n_scenes": 118,
+  "wall_seconds": 72.6,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"The terrorists storm Nakatomi Plaza and take all the party guests hostage, transforming a corporate Christmas party into a siege and creating the central conflict.\",\n    \"scene\": 20\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After the first Japanese executives are executed, McClane realizes he can no longer simply hide and must actively fight to save the remaining hostages, defining his goal as taking down the terrorists.\",\n    \"scene\": 33\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"McClane is captured by the terrorists and tied up, fully committing to the fight with no possibility of walking away or letting the FBI handle it from outside.\",\n    \"scene\": 62\n  },\n  \"major_setback\": {\n    \"reason\": \"The FBI's tactical raid goes catastrophically wrong, killing hostages and leaving McClane seemingly defeated and out of options as the terrorists regroup.\",\n    \"scene\": 88\n  },\n  \"climax\": {\n    \"reason\": \"McClane confronts Hans Gruber on the roof in a final gunfight, killing him and ending the siege.\",\n    \"scene\": 112\n  }\n}",
+  "scenes": [
+    20,
+    33,
+    62,
+    88,
+    112
+  ],
+  "reasons": [
+    "The terrorists storm Nakatomi Plaza and take all the party guests hostage, transforming a corporate Christmas party into a siege and creating the central conflict.",
+    "After the first Japanese executives are executed, McClane realizes he can no longer simply hide and must actively fight to save the remaining hostages, defining his goal as taking down the terrorists.",
+    "McClane is captured by the terrorists and tied up, fully committing to the fight with no possibility of walking away or letting the FBI handle it from outside.",
+    "The FBI's tactical raid goes catastrophically wrong, killing hostages and leaving McClane seemingly defeated and out of options as the terrorists regroup.",
+    "McClane confronts Hans Gruber on the roof in a final gunfight, killing him and ending the siege."
+  ],
+  "knows_film": true
+}

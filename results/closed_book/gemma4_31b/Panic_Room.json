@@ -1,0 +1,23 @@
+{
+  "movie": "Panic Room",
+  "title_given": "Panic Room",
+  "model": "gemma4:31b",
+  "n_scenes": 167,
+  "wall_seconds": 64.4,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Three criminals break into the brownstone to steal a hidden fortune, initiating the conflict.\",\n    \"scene\": 25\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Meg and Sarah retreat into the panic room, shifting their goal from settling into a new home to surviving the intruders.\",\n    \"scene\": 40\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The intruders realize the women are trapped in the room and commit to a siege, ensuring that the only way out is through a confrontation.\",\n    \"scene\": 75\n  },\n  \"major_setback\": {\n    \"reason\": \"Sarah suffers a severe asthma attack, forcing Meg to leave the safety of the panic room to retrieve her medication.\",\n    \"scene\": 120\n  },\n  \"climax\": {\n    \"reason\": \"Meg engages in a final physical and psychological struggle with the remaining intruder to secure the bond and save her daughter.\",\n    \"scene\": 155\n  }\n}",
+  "scenes": [
+    25,
+    40,
+    75,
+    120,
+    155
+  ],
+  "reasons": [
+    "Three criminals break into the brownstone to steal a hidden fortune, initiating the conflict.",
+    "Meg and Sarah retreat into the panic room, shifting their goal from settling into a new home to surviving the intruders.",
+    "The intruders realize the women are trapped in the room and commit to a siege, ensuring that the only way out is through a confrontation.",
+    "Sarah suffers a severe asthma attack, forcing Meg to leave the safety of the panic room to retrieve her medication.",
+    "Meg engages in a final physical and psychological struggle with the remaining intruder to secure the bond and save her daughter."
+  ],
+  "knows_film": true
+}

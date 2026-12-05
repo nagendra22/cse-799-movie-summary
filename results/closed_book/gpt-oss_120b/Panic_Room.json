@@ -1,0 +1,23 @@
+{
+  "movie": "Panic Room",
+  "title_given": "Panic Room",
+  "model": "gpt-oss:120b",
+  "n_scenes": 167,
+  "wall_seconds": 45.5,
+  "raw_content": "{ \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"The burglars break into the house while Meg and Sarah are still settling in, thrusting the story into danger.\",\n    \"scene\": 25\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Meg locks the hidden panic\u2011room door and decides that surviving the intruders and protecting Sarah is now the primary goal.\",\n    \"scene\": 32\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The intruders discover the panic\u2011room\u2019s hidden entrance and begin forcing their way in, leaving Meg no option but to fight back fully.\",\n    \"scene\": 55\n  },\n  \"major_setback\": {\n    \"reason\": \"The SWAT team is shot and killed by the burglars, stripping Meg of external help and leaving her and Sarah completely on their own.\",\n    \"scene\": 115\n  },\n  \"climax\": {\n    \"reason\": \"Meg uses the panic\u2011room\u2019s mechanisms to trap the burglars, the police finally breach the house, and the intruders are neutralized, allowing Meg and Sarah to escape.\",\n    \"scene\": 155\n  } }",
+  "scenes": [
+    25,
+    32,
+    55,
+    115,
+    155
+  ],
+  "reasons": [
+    "The burglars break into the house while Meg and Sarah are still settling in, thrusting the story into danger.",
+    "Meg locks the hidden panic\u2011room door and decides that surviving the intruders and protecting Sarah is now the primary goal.",
+    "The intruders discover the panic\u2011room\u2019s hidden entrance and begin forcing their way in, leaving Meg no option but to fight back fully.",
+    "The SWAT team is shot and killed by the burglars, stripping Meg of external help and leaving her and Sarah completely on their own.",
+    "Meg uses the panic\u2011room\u2019s mechanisms to trap the burglars, the police finally breach the house, and the intruders are neutralized, allowing Meg and Sarah to escape."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "Moon (film)",
+  "title_given": "Moon (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 145,
+  "wall_seconds": 34.5,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Sam discovers a dead body in the lunar habitat, realizing something is seriously wrong with his mission.\", \"scene\": 32}, \"change_of_plans\": {\"reason\": \"After exiting the base he meets another Sam \u2013 a clone \u2013 and learns that he is part of a corporate cloning program, redefining his goal to expose the truth.\", \"scene\": 71}, \"point_of_no_return\": {\"reason\": \"Sam decides to stay on the Moon, sabotage the launch and get the other Sam back to Earth, fully committing to the fight against the corporation.\", \"scene\": 96}, \"major_setback\": {\"reason\": \"Corporate security forces arrive, the launch sequence is re\u2011initiated and Sam is forced onto the rocket, threatening to lose everything he\u2019s fought for.\", \"scene\": 117}, \"climax\": {\"reason\": \"The launch erupts, the clone Sam lands safely on Earth and reunites with his family while the original Sam is left behind on the Moon, completing the story\u2019s resolution.\", \"scene\": 134}}",
+  "scenes": [
+    32,
+    71,
+    96,
+    117,
+    134
+  ],
+  "reasons": [
+    "Sam discovers a dead body in the lunar habitat, realizing something is seriously wrong with his mission.",
+    "After exiting the base he meets another Sam \u2013 a clone \u2013 and learns that he is part of a corporate cloning program, redefining his goal to expose the truth.",
+    "Sam decides to stay on the Moon, sabotage the launch and get the other Sam back to Earth, fully committing to the fight against the corporation.",
+    "Corporate security forces arrive, the launch sequence is re\u2011initiated and Sam is forced onto the rocket, threatening to lose everything he\u2019s fought for.",
+    "The launch erupts, the clone Sam lands safely on Earth and reunites with his family while the original Sam is left behind on the Moon, completing the story\u2019s resolution."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "American Gangster (film)",
+  "title_given": "American Gangster (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 299,
+  "wall_seconds": 61.0,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"After returning from Vietnam and re-establishing himself in New York, Frank Lucas sees the Vietnamese war coffins arriving at the port and realizes he can smuggle high-purity heroin hidden inside them, giving him a direct supply line that bypasses the Italian mob.\",\n    \"scene\": 30\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Frank decides to cut out the Italian distributors entirely and sell his product directly to the street-level dealers, defining his goal of building an independent drug empire and setting the escalating conflict with both the mob and the police in motion.\",\n    \"scene\": 62\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Frank eliminates a key threat to his operation (killing a man who could expose him), fully committing to a life of violence and criminal enterprise from which there is no going back, while Richie Roberts simultaneously locks in his personal mission to bring the kingpin down.\",\n    \"scene\": 120\n  },\n  \"major_setback\": {\n    \"reason\": \"Frank's empire begins to collapse as his inner circle is arrested, his wife Delia is killed (or he is forced to kill her) to protect the operation, and he is driven into hiding, losing the infrastructure and people he built.\",\n    \"scene\": 200\n  },\n  \"climax\": {\n    \"reason\": \"Frank Lucas is finally cornered and arrested by Richie Roberts, leading to his trial and the full exposure of his coffin-smuggling operation, resolving the central cat-and-mouse conflict of the film.\",\n    \"scene\": 285\n  }\n}",
+  "scenes": [
+    30,
+    62,
+    120,
+    200,
+    285
+  ],
+  "reasons": [
+    "After returning from Vietnam and re-establishing himself in New York, Frank Lucas sees the Vietnamese war coffins arriving at the port and realizes he can smuggle high-purity heroin hidden inside them, giving him a direct supply line that bypasses the Italian mob.",
+    "Frank decides to cut out the Italian distributors entirely and sell his product directly to the street-level dealers, defining his goal of building an independent drug empire and setting the escalating conflict with both the mob and the police in motion.",
+    "Frank eliminates a key threat to his operation (killing a man who could expose him), fully committing to a life of violence and criminal enterprise from which there is no going back, while Richie Roberts simultaneously locks in his personal mission to bring the kingpin down.",
+    "Frank's empire begins to collapse as his inner circle is arrested, his wife Delia is killed (or he is forced to kill her) to protect the operation, and he is driven into hiding, losing the infrastructure and people he built.",
+    "Frank Lucas is finally cornered and arrested by Richie Roberts, leading to his trial and the full exposure of his coffin-smuggling operation, resolving the central cat-and-mouse conflict of the film."
+  ],
+  "knows_film": true
+}

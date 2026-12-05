@@ -1,0 +1,23 @@
+{
+  "movie": "The Last Temptation of Christ (film)",
+  "title_given": "The Last Temptation of Christ (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 78,
+  "wall_seconds": 26.7,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Jesus (Jude) is baptized by John, marking the moment he is publicly called to a divine mission.\", \"scene\": 6}, \"change_of_plans\": {\"reason\": \"After the desert temptation, Jesus returns to Galilee and deliberately calls his first disciples, defining his goal to gather followers and proclaim his message.\", \"scene\": 13}, \"point_of_no_return\": {\"reason\": \"During the Last Supper, Jesus openly declares his impending sacrifice and resolves to go to Jerusalem, committing irrevocably to the path of crucifixion.\", \"scene\": 48}, \"major_setback\": {\"reason\": \"Jesus is betrayed, arrested, tried, and sentenced to death \u2013 the narrative\u2019s lowest point where his mission seems utterly defeated.\", \"scene\": 66}, \"climax\": {\"reason\": \"The film\u2019s ultimate revelation \u2013 the resurrection and ascension of Jesus, confirming the fulfillment of his divine purpose.\", \"scene\": 72}}",
+  "scenes": [
+    6,
+    13,
+    48,
+    66,
+    72
+  ],
+  "reasons": [
+    "Jesus (Jude) is baptized by John, marking the moment he is publicly called to a divine mission.",
+    "After the desert temptation, Jesus returns to Galilee and deliberately calls his first disciples, defining his goal to gather followers and proclaim his message.",
+    "During the Last Supper, Jesus openly declares his impending sacrifice and resolves to go to Jerusalem, committing irrevocably to the path of crucifixion.",
+    "Jesus is betrayed, arrested, tried, and sentenced to death \u2013 the narrative\u2019s lowest point where his mission seems utterly defeated.",
+    "The film\u2019s ultimate revelation \u2013 the resurrection and ascension of Jesus, confirming the fulfillment of his divine purpose."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "Gothika",
+  "title_given": "Gothika",
+  "model": "qwen3.8:27b",
+  "n_scenes": 158,
+  "wall_seconds": 50.1,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"The university party scene where Miriam Cross's relationships, her affair with Vane, and the tension with Blau are established, setting up the events that will follow.\", \"scene\": 15}, \"change_of_plans\": {\"reason\": \"Miriam wakes up in the Gothika mental institution and is told she has murdered her husband and colleague, defining her goal of uncovering the truth and escaping.\", \"scene\": 28}, \"point_of_no_return\": {\"reason\": \"After being locked in a cell and subjected to forced treatment, Miriam fully commits to fighting her way out and uncovering what really happened, with no possibility of simply returning to her old life.\", \"scene\": 65}, \"major_setback\": {\"reason\": \"Miriam is recaptured after an escape attempt and the truth is revealed that she may indeed be the killer, causing her to lose her allies and her grip on reality.\", \"scene\": 110}, \"climax\": {\"reason\": \"The final confrontation at Gothika where Miriam faces the truth about her identity and the murders, leading to the ultimate resolution and her escape or downfall.\", \"scene\": 150}}",
+  "scenes": [
+    15,
+    28,
+    65,
+    110,
+    150
+  ],
+  "reasons": [
+    "The university party scene where Miriam Cross's relationships, her affair with Vane, and the tension with Blau are established, setting up the events that will follow.",
+    "Miriam wakes up in the Gothika mental institution and is told she has murdered her husband and colleague, defining her goal of uncovering the truth and escaping.",
+    "After being locked in a cell and subjected to forced treatment, Miriam fully commits to fighting her way out and uncovering what really happened, with no possibility of simply returning to her old life.",
+    "Miriam is recaptured after an escape attempt and the truth is revealed that she may indeed be the killer, causing her to lose her allies and her grip on reality.",
+    "The final confrontation at Gothika where Miriam faces the truth about her identity and the murders, leading to the ultimate resolution and her escape or downfall."
+  ],
+  "knows_film": true
+}

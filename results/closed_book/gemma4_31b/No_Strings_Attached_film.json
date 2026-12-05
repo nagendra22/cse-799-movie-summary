@@ -1,0 +1,23 @@
+{
+  "movie": "No Strings Attached (film)",
+  "title_given": "No Strings Attached (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 118,
+  "wall_seconds": 56.0,
+  "raw_content": "{\n\"knows_film\": true,\n\"opportunity\": {\n\"reason\": \"Emma and Alex reconnect and realize they both share a cynical view of love and a desire for a casual sexual relationship.\",\n\"scene\": 12\n},\n\"change_of_plans\": {\n\"reason\": \"The two formally agree to a 'no strings attached' arrangement, establishing the primary goal of maintaining a purely physical relationship.\",\n\"scene\": 28\n},\n\"point_of_no_return\": {\n\"reason\": \"They begin breaking their own rules by spending non-sexual time together and developing a genuine friendship, making it impossible to return to a purely casual bond.\",\n\"scene\": 58\n},\n\"major_setback\": {\n\"reason\": \"Emotional tensions and jealousy peak, leading to a confrontation where their feelings clash and they decide to stop seeing each other.\",\n\"scene\": 92\n},\n\"climax\": {\n\"reason\": \"Alex makes a grand gesture to prove his love for Emma, leading to a final reconciliation and the admission that they want a committed relationship.\",\n\"scene\": 110\n}\n}",
+  "scenes": [
+    12,
+    28,
+    58,
+    92,
+    110
+  ],
+  "reasons": [
+    "Emma and Alex reconnect and realize they both share a cynical view of love and a desire for a casual sexual relationship.",
+    "The two formally agree to a 'no strings attached' arrangement, establishing the primary goal of maintaining a purely physical relationship.",
+    "They begin breaking their own rules by spending non-sexual time together and developing a genuine friendship, making it impossible to return to a purely casual bond.",
+    "Emotional tensions and jealousy peak, leading to a confrontation where their feelings clash and they decide to stop seeing each other.",
+    "Alex makes a grand gesture to prove his love for Emma, leading to a final reconciliation and the admission that they want a committed relationship."
+  ],
+  "knows_film": true
+}

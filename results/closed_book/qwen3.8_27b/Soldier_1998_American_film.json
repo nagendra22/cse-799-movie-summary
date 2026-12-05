@@ -1,0 +1,23 @@
+{
+  "movie": "Soldier (1998 American film)",
+  "title_given": "Soldier (1998 American film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 229,
+  "wall_seconds": 75.8,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"After the prologue depicting the nuclear war and the introduction of Sergeant Doorner and his special-operations unit in the post-apocalyptic U.S., the Army assigns them the mission to retrieve and escort a scientist who has developed a new weapon, setting the story in motion.\",\n    \"scene\": 28\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Doorner discovers that the Army's true intention is not defense but to use the scientist's weapon to annihilate the remaining free civilian settlements and consolidate total military control, shifting his goal from completing the escort mission to preventing the weapon's deployment.\",\n    \"scene\": 78\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Doorner is forced to turn his weapons against his own fellow soldiers and defy a direct order from his commanding officer, making him an official traitor to the Army and sealing his commitment to the rebellion.\",\n    \"scene\": 118\n  },\n  \"major_setback\": {\n    \"reason\": \"Doorner's unit is largely destroyed in an ambush and the scientist is killed or recaptured by the Army, leaving Doorner isolated, outgunned, and seemingly unable to stop the weapon from being used.\",\n    \"scene\": 165\n  },\n  \"climax\": {\n    \"reason\": \"In the final confrontation, Doorner storms the Army's stronghold and destroys the weapon (or prevents its activation) in a last stand against the General and his forces, resolving the central conflict.\",\n    \"scene\": 220\n  }\n}",
+  "scenes": [
+    28,
+    78,
+    118,
+    165,
+    220
+  ],
+  "reasons": [
+    "After the prologue depicting the nuclear war and the introduction of Sergeant Doorner and his special-operations unit in the post-apocalyptic U.S., the Army assigns them the mission to retrieve and escort a scientist who has developed a new weapon, setting the story in motion.",
+    "Doorner discovers that the Army's true intention is not defense but to use the scientist's weapon to annihilate the remaining free civilian settlements and consolidate total military control, shifting his goal from completing the escort mission to preventing the weapon's deployment.",
+    "Doorner is forced to turn his weapons against his own fellow soldiers and defy a direct order from his commanding officer, making him an official traitor to the Army and sealing his commitment to the rebellion.",
+    "Doorner's unit is largely destroyed in an ambush and the scientist is killed or recaptured by the Army, leaving Doorner isolated, outgunned, and seemingly unable to stop the weapon from being used.",
+    "In the final confrontation, Doorner storms the Army's stronghold and destroys the weapon (or prevents its activation) in a last stand against the General and his forces, resolving the central conflict."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "Sleepy Hollow (film)",
+  "title_given": "Sleepy Hollow (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 202,
+  "wall_seconds": 71.7,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Ichabod Crane arrives in Sleepy Hollow and is formally tasked by the local magistrate to investigate the string of beheading murders, setting him on the path of the story.\",\n    \"scene\": 17\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After examining a victim's body and hearing the townspeople's legend, Ichabod realizes the murders are tied to the supernatural Headless Horseman and commits to solving the case rather than simply collecting his bounty and leaving.\",\n    \"scene\": 50\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Ichabod uncovers the full truth of Brom's pact with the devil and the origin of the Horseman, and is then directly attacked by the creature, making it impossible for him to walk away from the investigation.\",\n    \"scene\": 95\n  },\n  \"major_setback\": {\n    \"reason\": \"Ichabod is ambushed by the Headless Horseman in a dark, confined space and is seemingly beheaded, leaving him apparently dead and the case seemingly unsolvable.\",\n    \"scene\": 158\n  },\n  \"climax\": {\n    \"reason\": \"In the final confrontation, Ichabod rides his horse in a desperate chase as the Headless Horseman pursues him, culminating in the Horseman's destruction and Ichabod's apparent death (before the modern-day coda).\",\n    \"scene\": 193\n  }\n}",
+  "scenes": [
+    17,
+    50,
+    95,
+    158,
+    193
+  ],
+  "reasons": [
+    "Ichabod Crane arrives in Sleepy Hollow and is formally tasked by the local magistrate to investigate the string of beheading murders, setting him on the path of the story.",
+    "After examining a victim's body and hearing the townspeople's legend, Ichabod realizes the murders are tied to the supernatural Headless Horseman and commits to solving the case rather than simply collecting his bounty and leaving.",
+    "Ichabod uncovers the full truth of Brom's pact with the devil and the origin of the Horseman, and is then directly attacked by the creature, making it impossible for him to walk away from the investigation.",
+    "Ichabod is ambushed by the Headless Horseman in a dark, confined space and is seemingly beheaded, leaving him apparently dead and the case seemingly unsolvable.",
+    "In the final confrontation, Ichabod rides his horse in a desperate chase as the Headless Horseman pursues him, culminating in the Horseman's destruction and Ichabod's apparent death (before the modern-day coda)."
+  ],
+  "knows_film": true
+}

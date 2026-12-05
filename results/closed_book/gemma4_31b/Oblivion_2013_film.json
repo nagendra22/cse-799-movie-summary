@@ -1,0 +1,23 @@
+{
+  "movie": "Oblivion (2013 film)",
+  "title_given": "Oblivion (2013 film)",
+  "model": "gemma4:31b",
+  "n_scenes": 166,
+  "wall_seconds": 51.7,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Jack discovers a crashed spacecraft and rescues a woman named Julia, which disrupts his routine existence.\",\n    \"scene\": 22\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Julia reveals the existence of a human resistance and convinces Jack to question the narrative provided by the Tet.\",\n    \"scene\": 48\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jack discovers the clone facility and realizes he is one of many identical copies, committing himself to fighting the Tet.\",\n    \"scene\": 82\n  },\n  \"major_setback\": {\n    \"reason\": \"The Tet's forces launch a massive assault on the human resistance base, putting the survival of the remaining humans at risk.\",\n    \"scene\": 130\n  },\n  \"climax\": {\n    \"reason\": \"Jack sacrifices himself to detonate the Tet's core, destroying the alien intelligence and liberating Earth.\",\n    \"scene\": 158\n  }\n}",
+  "scenes": [
+    22,
+    48,
+    82,
+    130,
+    158
+  ],
+  "reasons": [
+    "Jack discovers a crashed spacecraft and rescues a woman named Julia, which disrupts his routine existence.",
+    "Julia reveals the existence of a human resistance and convinces Jack to question the narrative provided by the Tet.",
+    "Jack discovers the clone facility and realizes he is one of many identical copies, committing himself to fighting the Tet.",
+    "The Tet's forces launch a massive assault on the human resistance base, putting the survival of the remaining humans at risk.",
+    "Jack sacrifices himself to detonate the Tet's core, destroying the alien intelligence and liberating Earth."
+  ],
+  "knows_film": true
+}

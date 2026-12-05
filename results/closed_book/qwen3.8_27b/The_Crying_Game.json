@@ -1,0 +1,23 @@
+{
+  "movie": "The Crying Game",
+  "title_given": "The Crying Game",
+  "model": "qwen3.8:27b",
+  "n_scenes": 103,
+  "wall_seconds": 74.6,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Fergus, an IRA member in Belfast, walks into a bar and meets Dilys, the woman who will become the centre of his life and the engine of the entire story.\",\n    \"scene\": 13\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Fergus is ordered by the IRA to carry out a hit and simultaneously decides to leave Belfast with Dilys, locking in the dual trajectory of violence and romance that drives the rest of the film.\",\n    \"scene\": 34\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Now in London, Fergus and Dilys are fully committed to each other and to a life together, and Fergus is about to execute the IRA mission, making it impossible to walk away from either path.\",\n    \"scene\": 58\n  },\n  \"major_setback\": {\n    \"reason\": \"Fergus discovers that Dilys is actually Jodie, his childhood friend who underwent sex-reassignment surgery, shattering his entire understanding of the relationship and the person he loves.\",\n    \"scene\": 79\n  },\n  \"climax\": {\n    \"reason\": \"In the final confrontation, Fergus faces James (the British soldier) and must choose between his IRA loyalty and his humanity, delivering the film's ultimate resolution and its most devastating emotional beat.\",\n    \"scene\": 100\n  }\n}",
+  "scenes": [
+    13,
+    34,
+    58,
+    79,
+    100
+  ],
+  "reasons": [
+    "Fergus, an IRA member in Belfast, walks into a bar and meets Dilys, the woman who will become the centre of his life and the engine of the entire story.",
+    "Fergus is ordered by the IRA to carry out a hit and simultaneously decides to leave Belfast with Dilys, locking in the dual trajectory of violence and romance that drives the rest of the film.",
+    "Now in London, Fergus and Dilys are fully committed to each other and to a life together, and Fergus is about to execute the IRA mission, making it impossible to walk away from either path.",
+    "Fergus discovers that Dilys is actually Jodie, his childhood friend who underwent sex-reassignment surgery, shattering his entire understanding of the relationship and the person he loves.",
+    "In the final confrontation, Fergus faces James (the British soldier) and must choose between his IRA loyalty and his humanity, delivering the film's ultimate resolution and its most devastating emotional beat."
+  ],
+  "knows_film": true
+}

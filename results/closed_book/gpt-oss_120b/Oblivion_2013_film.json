@@ -1,0 +1,23 @@
+{
+  "movie": "Oblivion (2013 film)",
+  "title_given": "Oblivion (2013 film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 166,
+  "wall_seconds": 35.5,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Jack receives a forbidden distress signal from Earth and decides to investigate the source, breaking his routine assignment.\", \"scene\": 12}, \"change_of_plans\": {\"reason\": \"He lands on the ruined surface, discovers the crashed ship and the woman (Julia) in the photograph, and sets his new goal of uncovering the truth about the mission.\", \"scene\": 38}, \"point_of_no_return\": {\"reason\": \"Jack learns from the recovered survivor that the Tet is the enemy and that he is a clone, committing himself to stop the alien AI despite his orders.\", \"scene\": 71}, \"major_setback\": {\"reason\": \"The Tet\u2019s drones kill his partner Victoria and capture Jack, shattering his plan and leaving him isolated.\", \"scene\": 102}, \"climax\": {\"reason\": \"Jack pilots the massive drone into the Tet, detonating the nuclear payload and destroying the alien AI, sacrificing himself to save humanity.\", \"scene\": 150}}",
+  "scenes": [
+    12,
+    38,
+    71,
+    102,
+    150
+  ],
+  "reasons": [
+    "Jack receives a forbidden distress signal from Earth and decides to investigate the source, breaking his routine assignment.",
+    "He lands on the ruined surface, discovers the crashed ship and the woman (Julia) in the photograph, and sets his new goal of uncovering the truth about the mission.",
+    "Jack learns from the recovered survivor that the Tet is the enemy and that he is a clone, committing himself to stop the alien AI despite his orders.",
+    "The Tet\u2019s drones kill his partner Victoria and capture Jack, shattering his plan and leaving him isolated.",
+    "Jack pilots the massive drone into the Tet, detonating the nuclear payload and destroying the alien AI, sacrificing himself to save humanity."
+  ],
+  "knows_film": true
+}

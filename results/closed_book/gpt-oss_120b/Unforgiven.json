@@ -1,0 +1,23 @@
+{
+  "movie": "Unforgiven",
+  "title_given": "Unforgiven",
+  "model": "gpt-oss:120b",
+  "n_scenes": 106,
+  "wall_seconds": 52.5,
+  "raw_content": "{\"knows_film\":true,\"opportunity\":{\"reason\":\"Delilah Fitzgerald comes to William\u202fMunny with a cash\u2011filled offer to avenge the two cowboys who brutalised her, giving the retired gunslinger a chance to return to violence.\",\"scene\":12},\"change_of_plans\":{\"reason\":\"Munny accepts the job, arms himself and his old partner Ned Logan, and rides toward Big\u202fWhiskey to hunt the men, setting the revenge plot in motion.\",\"scene\":25},\"point_of_no_return\":{\"reason\":\"In the saloon Munny and Ned shoot the two cowboys dead, crossing the line from hired gun to murderer and sealing their commitment to the mission.\",\"scene\":48},\"major_setback\":{\"reason\":\"Sheriff Little\u202fBill arrests Munny and Ned, sentences them to hang, and the townsfolk turn against the sheriff, leaving Munny\u2019s plan in ruins and his life in mortal danger.\",\"scene\":78},\"climax\":{\"reason\":\"Munny confronts Little\u202fBill in the final showdown, kills the sheriff, and ends the cycle of vengeance, delivering the story\u2019s decisive resolution.\",\"scene\":101}}",
+  "scenes": [
+    12,
+    25,
+    48,
+    78,
+    101
+  ],
+  "reasons": [
+    "Delilah Fitzgerald comes to William\u202fMunny with a cash\u2011filled offer to avenge the two cowboys who brutalised her, giving the retired gunslinger a chance to return to violence.",
+    "Munny accepts the job, arms himself and his old partner Ned Logan, and rides toward Big\u202fWhiskey to hunt the men, setting the revenge plot in motion.",
+    "In the saloon Munny and Ned shoot the two cowboys dead, crossing the line from hired gun to murderer and sealing their commitment to the mission.",
+    "Sheriff Little\u202fBill arrests Munny and Ned, sentences them to hang, and the townsfolk turn against the sheriff, leaving Munny\u2019s plan in ruins and his life in mortal danger.",
+    "Munny confronts Little\u202fBill in the final showdown, kills the sheriff, and ends the cycle of vengeance, delivering the story\u2019s decisive resolution."
+  ],
+  "knows_film": true
+}

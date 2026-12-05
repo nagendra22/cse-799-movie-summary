@@ -1,0 +1,23 @@
+{
+  "movie": "The Thing (1982 film)",
+  "title_given": "The Thing (1982 film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 177,
+  "wall_seconds": 27.7,
+  "raw_content": "{ \"knows_film\": true, \"opportunity\": { \"reason\": \"The American team discovers the abandoned Norwegian camp and the mysterious, frozen alien spacecraft, then finds the dead dog that begins to crawl toward them.\", \"scene\": 5 }, \"change_of_plans\": { \"reason\": \"MacReady and the others realize the dog is not a dog but an alien organism and decide to kill it, establishing the goal of stopping the Thing before it spreads.\", \"scene\": 22 }, \"point_of_no_return\": { \"reason\": \"After Blair\u2019s betrayal and the blood\u2011test reveals the true nature of the creature, MacReady commits to a full\u2011scale fight, ordering the base to be sealed and the explosives set.\", \"scene\": 84 }, \"major_setback\": { \"reason\": \"The Thing breaks out of the furnace, kills several remaining men, and the base\u2019s power fails, leaving the survivors isolated and outnumbered.\", \"scene\": 124 }, \"climax\": { \"reason\": \"MacReady confronts the final, shape\u2011shifting Thing in the burning ruins of the base, leading to the ambiguous ending with him and Childs sitting together as the fire consumes everything.\", \"scene\": 169 } }",
+  "scenes": [
+    5,
+    22,
+    84,
+    124,
+    169
+  ],
+  "reasons": [
+    "The American team discovers the abandoned Norwegian camp and the mysterious, frozen alien spacecraft, then finds the dead dog that begins to crawl toward them.",
+    "MacReady and the others realize the dog is not a dog but an alien organism and decide to kill it, establishing the goal of stopping the Thing before it spreads.",
+    "After Blair\u2019s betrayal and the blood\u2011test reveals the true nature of the creature, MacReady commits to a full\u2011scale fight, ordering the base to be sealed and the explosives set.",
+    "The Thing breaks out of the furnace, kills several remaining men, and the base\u2019s power fails, leaving the survivors isolated and outnumbered.",
+    "MacReady confronts the final, shape\u2011shifting Thing in the burning ruins of the base, leading to the ambiguous ending with him and Childs sitting together as the fire consumes everything."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "Heat (1995 film)",
+  "title_given": "Heat (1995 film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 245,
+  "wall_seconds": 39.9,
+  "raw_content": "{ \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"The opening downtown bank robbery gives Neil McCauley the cash and confidence to plan a much larger score.\",\n    \"scene\": 0\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After the robbery, McCauley\u2019s crew meets and decides to hit the armored\u2011car depot at the bank\u2019s cash\u2011handling facility \u2013 the central goal of the film.\",\n    \"scene\": 18\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The crew carries out the high\u2011risk armored\u2011car heist, crossing the line into a crime that puts the entire LAPD on their trail.\",\n    \"scene\": 78\n  },\n  \"major_setback\": {\n    \"reason\": \"Hanna\u2019s police team ambushes the crew at the warehouse, killing a key member and blowing the loot, forcing McCauley into a desperate flight.\",\n    \"scene\": 138\n  },\n  \"climax\": {\n    \"reason\": \"In the final showdown at the downtown parking garage, Hanna confronts McCauley and shoots him, ending the cat\u2011and\u2011mouse chase.\",\n    \"scene\": 224\n  }\n}",
+  "scenes": [
+    0,
+    18,
+    78,
+    138,
+    224
+  ],
+  "reasons": [
+    "The opening downtown bank robbery gives Neil McCauley the cash and confidence to plan a much larger score.",
+    "After the robbery, McCauley\u2019s crew meets and decides to hit the armored\u2011car depot at the bank\u2019s cash\u2011handling facility \u2013 the central goal of the film.",
+    "The crew carries out the high\u2011risk armored\u2011car heist, crossing the line into a crime that puts the entire LAPD on their trail.",
+    "Hanna\u2019s police team ambushes the crew at the warehouse, killing a key member and blowing the loot, forcing McCauley into a desperate flight.",
+    "In the final showdown at the downtown parking garage, Hanna confronts McCauley and shoots him, ending the cat\u2011and\u2011mouse chase."
+  ],
+  "knows_film": true
+}

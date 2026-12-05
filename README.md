@@ -47,6 +47,9 @@ PYTHONPATH=src python3 -m tp.zero_shot --model gemma4:31b                # all 3
 PYTHONPATH=src python3 -m tp.zero_shot --model gemma4:31b --score-only   # rescore saved results
 PYTHONPATH=src python3 -m tp.report                 # results tables and gold position figure
 PYTHONPATH=src python3 -m tp.analysis               # breakdowns of the zero-shot results
+PYTHONPATH=src python3 -m tp.closed_book --model gemma4:31b   # title-only control
+PYTHONPATH=src python3 -m tp.popularity             # Wikipedia page views (needs internet)
+PYTHONPATH=src python3 -m tp.memorisation           # memorisation tables
 ```
 
 To predict for a film outside TRIPOD, convert its screenplay to scenes and run the same
@@ -124,8 +127,25 @@ What the breakdowns in `results/tables/analysis.md` show:
 - Climax is hit most often (about two thirds of movies for Gemma and Qwen) and Point of No
   Return least (13% and 5%).
 
-Not yet checked: how much the models rely on having seen these films or their plot
-summaries in training.
+### Is it memorisation?
+
+Two checks, in `results/memorisation/memorisation.md`:
+
+| Model | Title only (TA) | Reading (TA) | Gain from reading |
+|---|---|---|---|
+| gemma4:31b | 8.24 | 25.29 | +17.06 [+10.70, +23.23] |
+| qwen3.8:27b | 8.82 | 21.47 | +12.65 [+7.37, +18.49] |
+| gpt-oss:120b | 3.24 | 11.18 | +7.94 [+4.28, +11.82] |
+
+- **Title only:** the model gets the film's title and scene count, with no screenplay. Every
+  model says it knows every film, yet none reaches the mean gold position baseline (10.59).
+- **Popularity:** a film's Wikipedia page views in 2025 do not predict its score for Gemma
+  or Qwen (rank correlation -0.11 and +0.10). They do for gpt-oss (+0.39, p = 0.016).
+
+So recall of the films does not explain the scores. Not tested: whether knowing a plot
+helps a model while it reads. That needs renamed characters or films the models have not
+seen. One title-only answer (Gemma, *Easy A*) was produced with the model's reasoning
+switched off, because its reasoning did not terminate.
 
 The full table, with the paper's other rows, is in `results/tables/`.
 `results/figures/gold_positions.png` shows where the gold turning points fall.

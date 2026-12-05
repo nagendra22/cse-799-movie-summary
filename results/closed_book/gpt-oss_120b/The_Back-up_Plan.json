@@ -1,0 +1,23 @@
+{
+  "movie": "The Back-up Plan",
+  "title_given": "The Back-up Plan",
+  "model": "gpt-oss:120b",
+  "n_scenes": 132,
+  "wall_seconds": 24.1,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Zoe decides to become a single mother by scheduling an artificial\u2011insemination appointment, setting the whole story in motion.\", \"scene\": 7}, \"change_of_plans\": {\"reason\": \"On the flight to New York, Zoe meets Stan, they share a spontaneous night together and Zoe\u2019s goal shifts from just having a baby to also trying to make a relationship work while pregnant.\", \"scene\": 34}, \"point_of_no_return\": {\"reason\": \"Zoe discovers that Stan is also expecting a child (his ex\u2011girlfriend is pregnant), forcing both of them to confront the reality of their intertwined futures.\", \"scene\": 78}, \"major_setback\": {\"reason\": \"Stan\u2019s ex\u2011girlfriend Megan shows up, reveals her pregnancy and tries to win Stan back, causing Zoe to doubt the relationship and consider walking away.\", \"scene\": 102}, \"climax\": {\"reason\": \"Zoe goes into labor, gives birth, and Stan rushes to the hospital; they decide to stay together as a family, resolving the central conflict.\", \"scene\": 124}}",
+  "scenes": [
+    7,
+    34,
+    78,
+    102,
+    124
+  ],
+  "reasons": [
+    "Zoe decides to become a single mother by scheduling an artificial\u2011insemination appointment, setting the whole story in motion.",
+    "On the flight to New York, Zoe meets Stan, they share a spontaneous night together and Zoe\u2019s goal shifts from just having a baby to also trying to make a relationship work while pregnant.",
+    "Zoe discovers that Stan is also expecting a child (his ex\u2011girlfriend is pregnant), forcing both of them to confront the reality of their intertwined futures.",
+    "Stan\u2019s ex\u2011girlfriend Megan shows up, reveals her pregnancy and tries to win Stan back, causing Zoe to doubt the relationship and consider walking away.",
+    "Zoe goes into labor, gives birth, and Stan rushes to the hospital; they decide to stay together as a family, resolving the central conflict."
+  ],
+  "knows_film": true
+}

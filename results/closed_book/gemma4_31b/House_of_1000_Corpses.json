@@ -1,0 +1,23 @@
+{
+  "movie": "House of 1000 Corpses",
+  "title_given": "House of 1000 Corpses",
+  "model": "gemma4:31b",
+  "n_scenes": 128,
+  "wall_seconds": 50.1,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"The group of college students decides to stop and visit Captain Spaulding's Museum of Death and Monsters.\",\n    \"scene\": 25\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The group enters the Firefly residence, shifting the narrative from a road trip to a claustrophobic horror scenario.\",\n    \"scene\": 42\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The group is captured and imprisoned by the Firefly family, leaving them with no choice but to fight for survival.\",\n    \"scene\": 58\n  },\n  \"major_setback\": {\n    \"reason\": \"The brutal deaths of Zoey's companions occur, leaving her isolated and hopeless against the family's sadism.\",\n    \"scene\": 102\n  },\n  \"climax\": {\n    \"reason\": \"Zoey faces the final confrontation with the Fireflys, ending in the bleak revelation that she has become a permanent part of their collection.\",\n    \"scene\": 124\n  }\n}",
+  "scenes": [
+    25,
+    42,
+    58,
+    102,
+    124
+  ],
+  "reasons": [
+    "The group of college students decides to stop and visit Captain Spaulding's Museum of Death and Monsters.",
+    "The group enters the Firefly residence, shifting the narrative from a road trip to a claustrophobic horror scenario.",
+    "The group is captured and imprisoned by the Firefly family, leaving them with no choice but to fight for survival.",
+    "The brutal deaths of Zoey's companions occur, leaving her isolated and hopeless against the family's sadism.",
+    "Zoey faces the final confrontation with the Fireflys, ending in the bleak revelation that she has become a permanent part of their collection."
+  ],
+  "knows_film": true
+}

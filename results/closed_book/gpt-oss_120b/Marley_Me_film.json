@@ -1,0 +1,23 @@
+{
+  "movie": "Marley & Me (film)",
+  "title_given": "Marley & Me (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 218,
+  "wall_seconds": 31.9,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"John and Jenny visit the animal shelter and impulsively adopt the unruly Labrador puppy Marley, setting the story in motion.\", \"scene\": 12}, \"change_of_plans\": {\"reason\": \"Jenny discovers she\u2019s pregnant (later giving birth to their first child), turning the couple\u2019s focus from just a new pet to building a full\u2011size family while still caring for Marley.\", \"scene\": 48}, \"point_of_no_return\": {\"reason\": \"After Marley destroys the living\u2011room couch and the couple seriously consider giving him away, they instead choose to keep him, fully committing to the chaos and love he brings.\", \"scene\": 84}, \"major_setback\": {\"reason\": \"Marley is diagnosed with terminal cancer, plunging the family into grief and forcing them to confront the inevitable loss.\", \"scene\": 152}, \"climax\": {\"reason\": \"Marley\u2019s final moments and peaceful passing, followed by the family\u2019s emotional farewell and the closing montage that celebrates his life.\", \"scene\": 211}}",
+  "scenes": [
+    12,
+    48,
+    84,
+    152,
+    211
+  ],
+  "reasons": [
+    "John and Jenny visit the animal shelter and impulsively adopt the unruly Labrador puppy Marley, setting the story in motion.",
+    "Jenny discovers she\u2019s pregnant (later giving birth to their first child), turning the couple\u2019s focus from just a new pet to building a full\u2011size family while still caring for Marley.",
+    "After Marley destroys the living\u2011room couch and the couple seriously consider giving him away, they instead choose to keep him, fully committing to the chaos and love he brings.",
+    "Marley is diagnosed with terminal cancer, plunging the family into grief and forcing them to confront the inevitable loss.",
+    "Marley\u2019s final moments and peaceful passing, followed by the family\u2019s emotional farewell and the closing montage that celebrates his life."
+  ],
+  "knows_film": true
+}

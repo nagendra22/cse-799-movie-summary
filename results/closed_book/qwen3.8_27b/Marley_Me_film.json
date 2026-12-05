@@ -1,0 +1,23 @@
+{
+  "movie": "Marley & Me (film)",
+  "title_given": "Marley & Me (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 218,
+  "wall_seconds": 55.7,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"John and Jennifer encounter the chaotic, lovable Labrador mix puppy Marley at a pet store and decide to bring him home, setting the central relationship of the film in motion.\",\n    \"scene\": 30\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jennifer discovers she is pregnant, fundamentally altering the couple's plans and raising the stakes of their already chaotic life with Marley.\",\n    \"scene\": 75\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The birth of their baby solidifies the family unit with Marley as a permanent, irreplaceable member, fully committing them to the life they have built together.\",\n    \"scene\": 115\n  },\n  \"major_setback\": {\n    \"reason\": \"Marley, now old and frail, falls seriously ill, shattering the family's daily routine and forcing them to confront the loss they have been dreading.\",\n    \"scene\": 180\n  },\n  \"climax\": {\n    \"reason\": \"Marley peacefully dies in the family's home, delivering the film's emotional resolution and the bittersweet end of the central relationship.\",\n    \"scene\": 205\n  }\n}",
+  "scenes": [
+    30,
+    75,
+    115,
+    180,
+    205
+  ],
+  "reasons": [
+    "John and Jennifer encounter the chaotic, lovable Labrador mix puppy Marley at a pet store and decide to bring him home, setting the central relationship of the film in motion.",
+    "Jennifer discovers she is pregnant, fundamentally altering the couple's plans and raising the stakes of their already chaotic life with Marley.",
+    "The birth of their baby solidifies the family unit with Marley as a permanent, irreplaceable member, fully committing them to the life they have built together.",
+    "Marley, now old and frail, falls seriously ill, shattering the family's daily routine and forcing them to confront the loss they have been dreading.",
+    "Marley peacefully dies in the family's home, delivering the film's emotional resolution and the bittersweet end of the central relationship."
+  ],
+  "knows_film": true
+}

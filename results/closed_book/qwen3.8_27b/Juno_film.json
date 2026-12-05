@@ -1,0 +1,23 @@
+{
+  "movie": "Juno (film)",
+  "title_given": "Juno (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 115,
+  "wall_seconds": 63.1,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Juno takes a pregnancy test and confirms she is pregnant, the event that creates the possibility for the entire adoption story after her everyday life (art class, parents, Paulie) has been established.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Juno calls the pregnancy hotline and decides to give the baby up for adoption, defining her main goal and shifting the story from a personal crisis into an active quest to find the right adoptive parents.\",\n    \"scene\": 20\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Juno meets Mark and Vanessa and they agree to take the baby, locking her into the adoption plan and making it impossible to simply walk away from the commitment.\",\n    \"scene\": 33\n  },\n  \"major_setback\": {\n    \"reason\": \"Mark and Vanessa's marriage collapses under the stress of the pregnancy and their own unresolved issues, threatening to unravel the adoption and the entire plan Juno has built.\",\n    \"scene\": 82\n  },\n  \"climax\": {\n    \"reason\": \"Juno gives birth and the baby is handed over to Mark and Vanessa, resolving the central conflict and delivering the film's biggest emotional payoff as Juno says her final line about not being a virgin anymore.\",\n    \"scene\": 107\n  }\n}",
+  "scenes": [
+    12,
+    20,
+    33,
+    82,
+    107
+  ],
+  "reasons": [
+    "Juno takes a pregnancy test and confirms she is pregnant, the event that creates the possibility for the entire adoption story after her everyday life (art class, parents, Paulie) has been established.",
+    "Juno calls the pregnancy hotline and decides to give the baby up for adoption, defining her main goal and shifting the story from a personal crisis into an active quest to find the right adoptive parents.",
+    "Juno meets Mark and Vanessa and they agree to take the baby, locking her into the adoption plan and making it impossible to simply walk away from the commitment.",
+    "Mark and Vanessa's marriage collapses under the stress of the pregnancy and their own unresolved issues, threatening to unravel the adoption and the entire plan Juno has built.",
+    "Juno gives birth and the baby is handed over to Mark and Vanessa, resolving the central conflict and delivering the film's biggest emotional payoff as Juno says her final line about not being a virgin anymore."
+  ],
+  "knows_film": true
+}

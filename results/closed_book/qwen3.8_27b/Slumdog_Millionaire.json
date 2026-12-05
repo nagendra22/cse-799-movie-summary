@@ -1,0 +1,23 @@
+{
+  "movie": "Slumdog Millionaire",
+  "title_given": "Slumdog Millionaire",
+  "model": "qwen3.8:27b",
+  "n_scenes": 196,
+  "wall_seconds": 124.4,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Jamal and Latika are at the train station and he seizes the chance to appear on Who Wants to Be a Millionaire, setting the entire story in motion.\",\n    \"scene\": 20\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After the first few on-air questions and the police begin their investigation, Jamal resolves to keep playing and use the show as his way to find Latika, shifting the goal from mere prize money to a personal quest.\",\n    \"scene\": 55\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Beaten and interrogated in the police station, Jamal refuses to walk away from the show or from Latika, fully committing to the path that will lead him back to her.\",\n    \"scene\": 85\n  },\n  \"major_setback\": {\n    \"reason\": \"The Mughal gangsters seize Latika and force her into their world, tearing her away from Jamal and making it seem as though he will never see her again.\",\n    \"scene\": 130\n  },\n  \"climax\": {\n    \"reason\": \"Jamal answers the final million-rupee question on air and, in the resolution, discovers that Latika is the woman he has been searching for all along, reuniting them in front of the cameras.\",\n    \"scene\": 190\n  }\n}",
+  "scenes": [
+    20,
+    55,
+    85,
+    130,
+    190
+  ],
+  "reasons": [
+    "Jamal and Latika are at the train station and he seizes the chance to appear on Who Wants to Be a Millionaire, setting the entire story in motion.",
+    "After the first few on-air questions and the police begin their investigation, Jamal resolves to keep playing and use the show as his way to find Latika, shifting the goal from mere prize money to a personal quest.",
+    "Beaten and interrogated in the police station, Jamal refuses to walk away from the show or from Latika, fully committing to the path that will lead him back to her.",
+    "The Mughal gangsters seize Latika and force her into their world, tearing her away from Jamal and making it seem as though he will never see her again.",
+    "Jamal answers the final million-rupee question on air and, in the resolution, discovers that Latika is the woman he has been searching for all along, reuniting them in front of the cameras."
+  ],
+  "knows_film": true
+}

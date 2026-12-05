@@ -1,0 +1,23 @@
+{
+  "movie": "Easy A",
+  "title_given": "Easy A",
+  "model": "qwen3.8:27b",
+  "n_scenes": 106,
+  "wall_seconds": 60.2,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Olive has a one-night stand with a boy she barely knows at a party, which becomes the inciting incident that sets the entire story in motion.\",\n    \"scene\": 15\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After being ostracized and labeled a 'slut,' Olive decides to lean into the reputation and starts a sex column in the school newspaper, defining her new goal of turning the stigma into a personal brand.\",\n    \"scene\": 28\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Oive begins taking 'assignments' from other students, actively participating in their sexual experiences, fully committing to the role and making it impossible to simply walk away from the persona she has created.\",\n    \"scene\": 52\n  },\n  \"major_setback\": {\n    \"reason\": \"The truth surfaces that Olive never actually had sex with the boy and that the 'assignments' were largely fabricated, causing her reputation to collapse and her relationships to fracture.\",\n    \"scene\": 82\n  },\n  \"climax\": {\n    \"reason\": \"At the school assembly, Olive is forced to address the entire student body and publicly tells the truth about the one-night stand and the assignments, resolving the central conflict and redefining her identity on her own terms.\",\n    \"scene\": 97\n  }\n}",
+  "scenes": [
+    15,
+    28,
+    52,
+    82,
+    97
+  ],
+  "reasons": [
+    "Olive has a one-night stand with a boy she barely knows at a party, which becomes the inciting incident that sets the entire story in motion.",
+    "After being ostracized and labeled a 'slut,' Olive decides to lean into the reputation and starts a sex column in the school newspaper, defining her new goal of turning the stigma into a personal brand.",
+    "Oive begins taking 'assignments' from other students, actively participating in their sexual experiences, fully committing to the role and making it impossible to simply walk away from the persona she has created.",
+    "The truth surfaces that Olive never actually had sex with the boy and that the 'assignments' were largely fabricated, causing her reputation to collapse and her relationships to fracture.",
+    "At the school assembly, Olive is forced to address the entire student body and publicly tells the truth about the one-night stand and the assignments, resolving the central conflict and redefining her identity on her own terms."
+  ],
+  "knows_film": true
+}

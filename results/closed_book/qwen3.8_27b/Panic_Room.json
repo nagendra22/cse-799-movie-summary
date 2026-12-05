@@ -1,0 +1,23 @@
+{
+  "movie": "Panic Room",
+  "title_given": "Panic Room",
+  "model": "qwen3.8:27b",
+  "n_scenes": 167,
+  "wall_seconds": 49.9,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Meg and Samuel discover the hidden panic room in the basement of their new house, establishing the central resource that will define the rest of the story.\",\n    \"scene\": 25\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The three burglars break into the house at night, forcing Meg and Samuel to abandon their goal of settling in and instead barricade themselves inside the panic room to survive.\",\n    \"scene\": 52\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The burglars locate the panic room and begin systematically trying to force their way in, making it clear that passive hiding will no longer suffice and Meg must actively fight to keep them out.\",\n    \"scene\": 82\n  },\n  \"major_setback\": {\n    \"reason\": \"The intruders gain a critical advantage\u2014cutting the power and getting dangerously close to breaching the room\u2014making it seem as though Meg and Samuel will be overpowered and killed.\",\n    \"scene\": 118\n  },\n  \"climax\": {\n    \"reason\": \"Meg and Samuel finally escape the panic room, confront the burglars in the open, and the police arrive to end the siege, resolving the central conflict.\",\n    \"scene\": 156\n  }\n}",
+  "scenes": [
+    25,
+    52,
+    82,
+    118,
+    156
+  ],
+  "reasons": [
+    "Meg and Samuel discover the hidden panic room in the basement of their new house, establishing the central resource that will define the rest of the story.",
+    "The three burglars break into the house at night, forcing Meg and Samuel to abandon their goal of settling in and instead barricade themselves inside the panic room to survive.",
+    "The burglars locate the panic room and begin systematically trying to force their way in, making it clear that passive hiding will no longer suffice and Meg must actively fight to keep them out.",
+    "The intruders gain a critical advantage\u2014cutting the power and getting dangerously close to breaching the room\u2014making it seem as though Meg and Samuel will be overpowered and killed.",
+    "Meg and Samuel finally escape the panic room, confront the burglars in the open, and the police arrive to end the siege, resolving the central conflict."
+  ],
+  "knows_film": true
+}

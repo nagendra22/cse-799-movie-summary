@@ -1,0 +1,23 @@
+{
+  "movie": "The Crying Game",
+  "title_given": "The Crying Game",
+  "model": "gpt-oss:120b",
+  "n_scenes": 103,
+  "wall_seconds": 31.0,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Fergus and his IRA unit ambush a British convoy and kidnap the soldier Jody, launching the story\u2019s central conflict.\", \"scene\": 5}, \"change_of_plans\": {\"reason\": \"After bringing Jody to a safe\u2011house, Fergus decides to protect her and keep her alive rather than turn her over, redefining his goal from a political mission to a personal one.\", \"scene\": 22}, \"point_of_no_return\": {\"reason\": \"Fergus volunteers to infiltrate the British base and rescue Jody, fully committing himself to the dangerous rescue plan.\", \"scene\": 38}, \"major_setback\": {\"reason\": \"The rescue goes wrong \u2013 Fergus is captured and tortured, and Jody disappears, leaving him seemingly defeated.\", \"scene\": 68}, \"climax\": {\"reason\": \"Fergus finally sees Jody in the bathroom mirror, learns she is a trans woman, and they reunite, delivering the film\u2019s ultimate emotional resolution.\", \"scene\": 95}}",
+  "scenes": [
+    5,
+    22,
+    38,
+    68,
+    95
+  ],
+  "reasons": [
+    "Fergus and his IRA unit ambush a British convoy and kidnap the soldier Jody, launching the story\u2019s central conflict.",
+    "After bringing Jody to a safe\u2011house, Fergus decides to protect her and keep her alive rather than turn her over, redefining his goal from a political mission to a personal one.",
+    "Fergus volunteers to infiltrate the British base and rescue Jody, fully committing himself to the dangerous rescue plan.",
+    "The rescue goes wrong \u2013 Fergus is captured and tortured, and Jody disappears, leaving him seemingly defeated.",
+    "Fergus finally sees Jody in the bathroom mirror, learns she is a trans woman, and they reunite, delivering the film\u2019s ultimate emotional resolution."
+  ],
+  "knows_film": true
+}

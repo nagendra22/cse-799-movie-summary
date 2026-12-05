@@ -81,17 +81,23 @@ def response_schema(n_scenes):
     return {"type": "object", "properties": {k: point for k in KEYS}, "required": KEYS}
 
 
-def ask(model, scenes, timeout=3600):
+def chat(model, prompt, schema, num_ctx=NUM_CTX, timeout=3600, max_output=None,
+         think=None):
+    """Send one prompt to Ollama and return its reply, with the wall time added."""
     payload = {
         "model": model,
         "messages": [
             {"role": "system", "content": SYSTEM},
-            {"role": "user", "content": build_prompt(scenes)},
+            {"role": "user", "content": prompt},
         ],
-        "format": response_schema(len(scenes)),
-        "options": {"num_ctx": NUM_CTX, "temperature": 0},
+        "format": schema,
+        "options": {"num_ctx": num_ctx, "temperature": 0},
         "stream": False,
     }
+    if max_output:
+        payload["options"]["num_predict"] = max_output
+    if think is not None:  # None leaves the model's default reasoning behaviour
+        payload["think"] = think
     request = urllib.request.Request(
         OLLAMA_URL,
         data=json.dumps(payload).encode(),
@@ -102,6 +108,10 @@ def ask(model, scenes, timeout=3600):
         reply = json.load(response)
     reply["wall_seconds"] = round(time.time() - started, 1)
     return reply
+
+
+def ask(model, scenes, timeout=3600):
+    return chat(model, build_prompt(scenes), response_schema(len(scenes)), timeout=timeout)
 
 
 def parse(content, n_scenes):

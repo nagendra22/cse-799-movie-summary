@@ -1,0 +1,23 @@
+{
+  "movie": "Total Recall (1990 film)",
+  "title_given": "Total Recall (1990 film)",
+  "model": "gemma4:31b",
+  "n_scenes": 163,
+  "wall_seconds": 49.0,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Douglas Quaid visits Rekall to have memories of a secret agent mission on Mars implanted in his mind.\",\n    \"scene\": 15\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The Rekall procedure triggers a violent reaction, revealing Quaid is a sleeper agent and turning him into a fugitive hunted by Cohaagen's men.\",\n    \"scene\": 35\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Quaid travels to Mars, fully committing himself to uncovering his true identity and dismantling Cohaagen's regime.\",\n    \"scene\": 75\n  },\n  \"major_setback\": {\n    \"reason\": \"Quaid discovers the devastating truth that he is actually Hauser, the man he was tasked to kill, and that his memories were manipulated.\",\n    \"scene\": 125\n  },\n  \"climax\": {\n    \"reason\": \"Quaid activates the atmospheric reactor to give Mars air, effectively liberating the planet and defeating Cohaagen.\",\n    \"scene\": 158\n  }\n}",
+  "scenes": [
+    15,
+    35,
+    75,
+    125,
+    158
+  ],
+  "reasons": [
+    "Douglas Quaid visits Rekall to have memories of a secret agent mission on Mars implanted in his mind.",
+    "The Rekall procedure triggers a violent reaction, revealing Quaid is a sleeper agent and turning him into a fugitive hunted by Cohaagen's men.",
+    "Quaid travels to Mars, fully committing himself to uncovering his true identity and dismantling Cohaagen's regime.",
+    "Quaid discovers the devastating truth that he is actually Hauser, the man he was tasked to kill, and that his memories were manipulated.",
+    "Quaid activates the atmospheric reactor to give Mars air, effectively liberating the planet and defeating Cohaagen."
+  ],
+  "knows_film": true
+}

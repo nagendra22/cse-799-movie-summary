@@ -1,0 +1,23 @@
+{
+  "movie": "Arbitrage (film)",
+  "title_given": "Arbitrage (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 110,
+  "wall_seconds": 76.7,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"After establishing Robert Miller's world as a powerful hedge fund manager, the film presents the lucrative opportunity to sell his fund to a larger buyer, which becomes the central prize he must protect.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Robert discovers his partner Harry has been embezzling millions and, rather than report it, decides to cover up the theft and his son's scandalous pregnancy to keep the sale alive, defining his true goal as preserving his empire at any cost.\",\n    \"scene\": 38\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Robert attempts to kill his business partner Harry to silence him about the embezzlement, an irreversible act that transforms him from a cover-up artist into a murderer and fully commits him to a path of destruction.\",\n    \"scene\": 67\n  },\n  \"major_setback\": {\n    \"reason\": \"The FBI investigation tightens its grip, his wife's affair is exposed, and the embezzlement is uncovered, causing every pillar of his carefully constructed life\u2014business, marriage, and family\u2014to collapse simultaneously.\",\n    \"scene\": 88\n  },\n  \"climax\": {\n    \"reason\": \"In the final confrontation, Robert's world is fully dismantled: the fund deal is lost, his family is shattered, and he is left exposed and powerless, the ultimate spoiler being that his attempt to control everything through manipulation and violence has destroyed it all.\",\n    \"scene\": 107\n  }\n}",
+  "scenes": [
+    12,
+    38,
+    67,
+    88,
+    107
+  ],
+  "reasons": [
+    "After establishing Robert Miller's world as a powerful hedge fund manager, the film presents the lucrative opportunity to sell his fund to a larger buyer, which becomes the central prize he must protect.",
+    "Robert discovers his partner Harry has been embezzling millions and, rather than report it, decides to cover up the theft and his son's scandalous pregnancy to keep the sale alive, defining his true goal as preserving his empire at any cost.",
+    "Robert attempts to kill his business partner Harry to silence him about the embezzlement, an irreversible act that transforms him from a cover-up artist into a murderer and fully commits him to a path of destruction.",
+    "The FBI investigation tightens its grip, his wife's affair is exposed, and the embezzlement is uncovered, causing every pillar of his carefully constructed life\u2014business, marriage, and family\u2014to collapse simultaneously.",
+    "In the final confrontation, Robert's world is fully dismantled: the fund deal is lost, his family is shattered, and he is left exposed and powerless, the ultimate spoiler being that his attempt to control everything through manipulation and violence has destroyed it all."
+  ],
+  "knows_film": true
+}

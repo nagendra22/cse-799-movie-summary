@@ -1,0 +1,23 @@
+{
+  "movie": "American Gangster (film)",
+  "title_given": "American Gangster (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 299,
+  "wall_seconds": 38.2,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Frank Lucas returns from Vietnam, sees the cheap, high\u2011purity heroin flooding Harlem, and decides he can run the business himself.\", \"scene\": 12}, \"change_of_plans\": {\"reason\": \"He meets a Thai supplier and resolves to import the \u201cBlue Magic\u201d directly, cutting out the Italian middlemen and setting his goal of becoming the city\u2019s top dealer.\", \"scene\": 48}, \"point_of_no_return\": {\"reason\": \"Frank orders the hit that eliminates the Italian mob boss, sealing his commitment to the empire and making any retreat impossible.\", \"scene\": 84}, \"major_setback\": {\"reason\": \"Richie Roberts\u2019 investigation culminates in a DEA raid, Frank\u2019s arrest, and the murder of his brother, shattering his operation.\", \"scene\": 152}, \"climax\": {\"reason\": \"Frank is sentenced, later released on parole, and shares a final, reflective conversation with Richie on the pier, bringing the story to its resolution.\", \"scene\": 276}}",
+  "scenes": [
+    12,
+    48,
+    84,
+    152,
+    276
+  ],
+  "reasons": [
+    "Frank Lucas returns from Vietnam, sees the cheap, high\u2011purity heroin flooding Harlem, and decides he can run the business himself.",
+    "He meets a Thai supplier and resolves to import the \u201cBlue Magic\u201d directly, cutting out the Italian middlemen and setting his goal of becoming the city\u2019s top dealer.",
+    "Frank orders the hit that eliminates the Italian mob boss, sealing his commitment to the empire and making any retreat impossible.",
+    "Richie Roberts\u2019 investigation culminates in a DEA raid, Frank\u2019s arrest, and the murder of his brother, shattering his operation.",
+    "Frank is sentenced, later released on parole, and shares a final, reflective conversation with Richie on the pier, bringing the story to its resolution."
+  ],
+  "knows_film": true
+}

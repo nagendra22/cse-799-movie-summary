@@ -1,0 +1,23 @@
+{
+  "movie": "The Talented Mr",
+  "title_given": "The Talented Mr. Ripley",
+  "model": "gemma4:31b",
+  "n_scenes": 128,
+  "wall_seconds": 59.2,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Tom Ripley is approached by Herbert Greenleaf and offered the chance to travel to Italy to bring his son, Dickie, back to America.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After arriving in Italy, Tom decides to abandon his original mission and instead attempts to manipulate his way into Dickie's inner circle to steal his lifestyle.\",\n    \"scene\": 35\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Tom murders Dickie on a boat, committing an irrevocable crime that forces him to assume Dickie's identity to survive.\",\n    \"scene\": 62\n  },\n  \"major_setback\": {\n    \"reason\": \"Marge's growing suspicions and her efforts to alert the authorities threaten to expose Tom's fraud and his crime.\",\n    \"scene\": 95\n  },\n  \"climax\": {\n    \"reason\": \"Tom kills Peter to eliminate the final witness to his deception, ensuring his secret remains safe but leaving him eternally isolated.\",\n    \"scene\": 124\n  }\n}",
+  "scenes": [
+    12,
+    35,
+    62,
+    95,
+    124
+  ],
+  "reasons": [
+    "Tom Ripley is approached by Herbert Greenleaf and offered the chance to travel to Italy to bring his son, Dickie, back to America.",
+    "After arriving in Italy, Tom decides to abandon his original mission and instead attempts to manipulate his way into Dickie's inner circle to steal his lifestyle.",
+    "Tom murders Dickie on a boat, committing an irrevocable crime that forces him to assume Dickie's identity to survive.",
+    "Marge's growing suspicions and her efforts to alert the authorities threaten to expose Tom's fraud and his crime.",
+    "Tom kills Peter to eliminate the final witness to his deception, ensuring his secret remains safe but leaving him eternally isolated."
+  ],
+  "knows_film": true
+}

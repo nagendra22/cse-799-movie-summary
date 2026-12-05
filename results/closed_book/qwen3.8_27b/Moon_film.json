@@ -1,0 +1,23 @@
+{
+  "movie": "Moon (film)",
+  "title_given": "Moon (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 145,
+  "wall_seconds": 56.2,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Sam Bell, a lone lunar miner nearing the end of his three-year contract, discovers a hidden bunker containing a second, deteriorating version of himself, which shatters his understanding of his own identity and sets the story in motion.\",\n    \"scene\": 22\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Sam Bell 2 reveals the truth that both men are disposable clones manufactured by UHC, and the two Sams decide they must expose the corporation's cloning program to the outside world, shifting the goal from simply going home to fighting back.\",\n    \"scene\": 48\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The two Sams commit to hacking UHC's communications system to broadcast the truth, fully accepting that they will be destroyed if caught, with no possibility of simply returning to their routine.\",\n    \"scene\": 72\n  },\n  \"major_setback\": {\n    \"reason\": \"UHC's security systems activate and the base is locked down, while Sam Bell 2's rapidly deteriorating health makes it clear the plan may be impossible to complete, and everything they have built seems to collapse.\",\n    \"scene\": 98\n  },\n  \"climax\": {\n    \"reason\": \"Sam Bell 2 dies in the bunker as the message is finally sent, and Sam Bell is left alone to face UHC's final confrontation, the full weight of the cloning revelation landing as the story's ultimate spoiler and resolution.\",\n    \"scene\": 136\n  }\n}",
+  "scenes": [
+    22,
+    48,
+    72,
+    98,
+    136
+  ],
+  "reasons": [
+    "Sam Bell, a lone lunar miner nearing the end of his three-year contract, discovers a hidden bunker containing a second, deteriorating version of himself, which shatters his understanding of his own identity and sets the story in motion.",
+    "Sam Bell 2 reveals the truth that both men are disposable clones manufactured by UHC, and the two Sams decide they must expose the corporation's cloning program to the outside world, shifting the goal from simply going home to fighting back.",
+    "The two Sams commit to hacking UHC's communications system to broadcast the truth, fully accepting that they will be destroyed if caught, with no possibility of simply returning to their routine.",
+    "UHC's security systems activate and the base is locked down, while Sam Bell 2's rapidly deteriorating health makes it clear the plan may be impossible to complete, and everything they have built seems to collapse.",
+    "Sam Bell 2 dies in the bunker as the message is finally sent, and Sam Bell is left alone to face UHC's final confrontation, the full weight of the cloning revelation landing as the story's ultimate spoiler and resolution."
+  ],
+  "knows_film": true
+}

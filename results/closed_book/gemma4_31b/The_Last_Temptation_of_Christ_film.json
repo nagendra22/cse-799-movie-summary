@@ -1,0 +1,23 @@
+{
+  "movie": "The Last Temptation of Christ (film)",
+  "title_given": "The Last Temptation of Christ (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 78,
+  "wall_seconds": 51.8,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Jesus is baptized by John the Baptist, marking the beginning of his spiritual awakening and his awareness of a higher calling.\",\n    \"scene\": 8\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After his struggle in the wilderness, Jesus commits to preaching the Kingdom of God and gathering his disciples to spread his message.\",\n    \"scene\": 18\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jesus enters Jerusalem in triumph, knowingly initiating a direct confrontation with the religious and political authorities from which there is no turning back.\",\n    \"scene\": 40\n  },\n  \"major_setback\": {\n    \"reason\": \"Jesus is betrayed by Judas and arrested in the Garden of Gethsemane, leading to his trial and condemnation to death.\",\n    \"scene\": 60\n  },\n  \"climax\": {\n    \"reason\": \"While on the cross, Jesus rejects the vivid temptation of a normal human life with Mary Magdalene and chooses to embrace his divine sacrifice.\",\n    \"scene\": 76\n  }\n}",
+  "scenes": [
+    8,
+    18,
+    40,
+    60,
+    76
+  ],
+  "reasons": [
+    "Jesus is baptized by John the Baptist, marking the beginning of his spiritual awakening and his awareness of a higher calling.",
+    "After his struggle in the wilderness, Jesus commits to preaching the Kingdom of God and gathering his disciples to spread his message.",
+    "Jesus enters Jerusalem in triumph, knowingly initiating a direct confrontation with the religious and political authorities from which there is no turning back.",
+    "Jesus is betrayed by Judas and arrested in the Garden of Gethsemane, leading to his trial and condemnation to death.",
+    "While on the cross, Jesus rejects the vivid temptation of a normal human life with Mary Magdalene and chooses to embrace his divine sacrifice."
+  ],
+  "knows_film": true
+}

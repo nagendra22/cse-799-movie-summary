@@ -1,0 +1,23 @@
+{
+  "movie": "House of 1000 Corpses",
+  "title_given": "House of 1000 Corpses",
+  "model": "qwen3.8:27b",
+  "n_scenes": 128,
+  "wall_seconds": 66.7,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"After the group of teenagers is introduced on their road trip, they spot the small town and decide to stop at the local bar, setting the story in motion.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The group enters the bar and the Firefly family's true cannibalistic nature is revealed with the first kill, shifting the goal from a night out to survival.\",\n    \"scene\": 33\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The survivors are trapped inside the house with the exits sealed and the family closing in, forcing them to fully commit to fighting back rather than fleeing.\",\n    \"scene\": 58\n  },\n  \"major_setback\": {\n    \"reason\": \"A key surviving member of the group is killed by the Firefly family, leaving the remaining characters isolated and seemingly outmatched.\",\n    \"scene\": 82\n  },\n  \"climax\": {\n    \"reason\": \"The last surviving character(s) confront the Firefly family in a final violent showdown that resolves the story and reveals the full extent of the family's atrocities.\",\n    \"scene\": 120\n  }\n}",
+  "scenes": [
+    12,
+    33,
+    58,
+    82,
+    120
+  ],
+  "reasons": [
+    "After the group of teenagers is introduced on their road trip, they spot the small town and decide to stop at the local bar, setting the story in motion.",
+    "The group enters the bar and the Firefly family's true cannibalistic nature is revealed with the first kill, shifting the goal from a night out to survival.",
+    "The survivors are trapped inside the house with the exits sealed and the family closing in, forcing them to fully commit to fighting back rather than fleeing.",
+    "A key surviving member of the group is killed by the Firefly family, leaving the remaining characters isolated and seemingly outmatched.",
+    "The last surviving character(s) confront the Firefly family in a final violent showdown that resolves the story and reveals the full extent of the family's atrocities."
+  ],
+  "knows_film": true
+}

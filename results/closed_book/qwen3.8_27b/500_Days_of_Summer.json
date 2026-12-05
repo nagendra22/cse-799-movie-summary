@@ -1,0 +1,23 @@
+{
+  "movie": "500 Days of Summer",
+  "title_given": "500 Days of Summer",
+  "model": "qwen3.8:27b",
+  "n_scenes": 143,
+  "wall_seconds": 59.3,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Tom Hansen, a young man working at a greeting card company, meets the free-spirited Summer Finn at a party (Day 1), which sets the entire romantic story in motion.\",\n    \"scene\": 8\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After Summer tells Tom she does not believe in relationships, Tom decides to actively pursue her and the two begin their unconventional courtship, defining the central goal of the story.\",\n    \"scene\": 18\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Tom and Summer's relationship deepens to the point where Tom is fully emotionally invested and committed to Summer, making it impossible for him to simply walk away from the connection.\",\n    \"scene\": 48\n  },\n  \"major_setback\": {\n    \"reason\": \"Summer abruptly ends the relationship with Tom, telling him she does not want to be in a committed partnership, shattering his world and the foundation of the story.\",\n    \"scene\": 82\n  },\n  \"climax\": {\n    \"reason\": \"On Day 500, Tom attends Summer's wedding to Patrick and, in the aftermath, meets Autumn, the woman who will truly be his partner, resolving the central question of whether Summer was 'the one.'\",\n    \"scene\": 140\n  }\n}",
+  "scenes": [
+    8,
+    18,
+    48,
+    82,
+    140
+  ],
+  "reasons": [
+    "Tom Hansen, a young man working at a greeting card company, meets the free-spirited Summer Finn at a party (Day 1), which sets the entire romantic story in motion.",
+    "After Summer tells Tom she does not believe in relationships, Tom decides to actively pursue her and the two begin their unconventional courtship, defining the central goal of the story.",
+    "Tom and Summer's relationship deepens to the point where Tom is fully emotionally invested and committed to Summer, making it impossible for him to simply walk away from the connection.",
+    "Summer abruptly ends the relationship with Tom, telling him she does not want to be in a committed partnership, shattering his world and the foundation of the story.",
+    "On Day 500, Tom attends Summer's wedding to Patrick and, in the aftermath, meets Autumn, the woman who will truly be his partner, resolving the central question of whether Summer was 'the one.'"
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "Moon (film)",
+  "title_given": "Moon (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 145,
+  "wall_seconds": 58.3,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Sam suffers an accident that disrupts his routine and leads to the discovery of another version of himself.\",\n    \"scene\": 22\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The encounter between the two Sams shifts the goal from completing the mission to uncovering the truth about his identity.\",\n    \"scene\": 38\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Sam discovers the truth about the cloning process and the fabrication of his life on Earth, committing himself to defying the company.\",\n    \"scene\": 75\n  },\n  \"major_setback\": {\n    \"reason\": \"Sam realizes that his clone lifespan is nearly exhausted and that there is no possibility of returning to Earth.\",\n    \"scene\": 112\n  },\n  \"climax\": {\n    \"reason\": \"The final resolution where the clones face their end and the truth about the lunar operation is transmitted back to Earth.\",\n    \"scene\": 138\n  }\n}",
+  "scenes": [
+    22,
+    38,
+    75,
+    112,
+    138
+  ],
+  "reasons": [
+    "Sam suffers an accident that disrupts his routine and leads to the discovery of another version of himself.",
+    "The encounter between the two Sams shifts the goal from completing the mission to uncovering the truth about his identity.",
+    "Sam discovers the truth about the cloning process and the fabrication of his life on Earth, committing himself to defying the company.",
+    "Sam realizes that his clone lifespan is nearly exhausted and that there is no possibility of returning to Earth.",
+    "The final resolution where the clones face their end and the truth about the lunar operation is transmitted back to Earth."
+  ],
+  "knows_film": true
+}

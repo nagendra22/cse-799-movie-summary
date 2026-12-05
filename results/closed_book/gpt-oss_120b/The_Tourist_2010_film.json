@@ -1,0 +1,23 @@
+{
+  "movie": "The Tourist (2010 film)",
+  "title_given": "The Tourist (2010 film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 134,
+  "wall_seconds": 19.1,
+  "raw_content": "{\"knows_film\": true,\n \"opportunity\": {\n   \"reason\": \"While on a train to Venice, Frank (the \u201ctourist\u201d) meets Elise, a mysterious woman who asks for his help, thrusting him into a world of intrigue he never imagined.\",\n   \"scene\": 7\n },\n \"change_of_plans\": {\n   \"reason\": \"After the train\u2011station chase, Frank discovers that Elise is a covert operative and that the briefcase she gave him contains a priceless micro\u2011film, defining his new goal: protect the micro\u2011film and stay alive.\",\n   \"scene\": 22\n },\n \"point_of_no_return\": {\n   \"reason\": \"When Frank is forced to kill a hit\u2011man in the Venetian alley and realizes the CIA and the Russian mob are both after him, he fully commits to staying in the game and protecting Elise.\",\n   \"scene\": 48\n },\n \"major_setback\": {\n   \"reason\": \"Frank is captured, the micro\u2011film is taken, and Elise appears to betray him, leaving him alone, wounded, and seemingly out of options.\",\n   \"scene\": 86\n },\n \"climax\": {\n   \"reason\": \"In the final showdown on the rooftop of the Palazzo, Frank outsmarts both the CIA and the Russian assassin, rescues Elise, and secures the micro\u2011film, resolving the central conflict.\",\n   \"scene\": 124\n }}",
+  "scenes": [
+    7,
+    22,
+    48,
+    86,
+    124
+  ],
+  "reasons": [
+    "While on a train to Venice, Frank (the \u201ctourist\u201d) meets Elise, a mysterious woman who asks for his help, thrusting him into a world of intrigue he never imagined.",
+    "After the train\u2011station chase, Frank discovers that Elise is a covert operative and that the briefcase she gave him contains a priceless micro\u2011film, defining his new goal: protect the micro\u2011film and stay alive.",
+    "When Frank is forced to kill a hit\u2011man in the Venetian alley and realizes the CIA and the Russian mob are both after him, he fully commits to staying in the game and protecting Elise.",
+    "Frank is captured, the micro\u2011film is taken, and Elise appears to betray him, leaving him alone, wounded, and seemingly out of options.",
+    "In the final showdown on the rooftop of the Palazzo, Frank outsmarts both the CIA and the Russian assassin, rescues Elise, and secures the micro\u2011film, resolving the central conflict."
+  ],
+  "knows_film": true
+}

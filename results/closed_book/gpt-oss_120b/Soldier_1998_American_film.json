@@ -1,0 +1,23 @@
+{
+  "movie": "Soldier (1998 American film)",
+  "title_given": "Soldier (1998 American film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 229,
+  "wall_seconds": 23.7,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"After a quiet life on his farm, Todd 346 receives an urgent summons to return to duty when the new\u2011generation soldiers go missing on a hostile planet.\", \"scene\": 12}, \"change_of_plans\": {\"reason\": \"Todd learns that his mission is not a routine patrol but a rescue\u2011operation to locate and extract the lost troops before the enemy can capture them.\", \"scene\": 31}, \"point_of_no_return\": {\"reason\": \"He lands on the alien world, engages the enemy forces, and commits himself to the rescue, knowing there is no turning back to his peaceful life.\", \"scene\": 58}, \"major_setback\": {\"reason\": \"Todd discovers that the command hierarchy has abandoned the mission, the survivors are trapped in a heavily fortified bunker, and his own equipment is sabotaged, leaving him vastly outgunned.\", \"scene\": 124}, \"climax\": {\"reason\": \"In a final showdown, Todd defeats the rogue commander, destroys the enemy strong\u2011hold, and frees the surviving soldiers, securing the mission\u2019s ultimate success.\", \"scene\": 202}}",
+  "scenes": [
+    12,
+    31,
+    58,
+    124,
+    202
+  ],
+  "reasons": [
+    "After a quiet life on his farm, Todd 346 receives an urgent summons to return to duty when the new\u2011generation soldiers go missing on a hostile planet.",
+    "Todd learns that his mission is not a routine patrol but a rescue\u2011operation to locate and extract the lost troops before the enemy can capture them.",
+    "He lands on the alien world, engages the enemy forces, and commits himself to the rescue, knowing there is no turning back to his peaceful life.",
+    "Todd discovers that the command hierarchy has abandoned the mission, the survivors are trapped in a heavily fortified bunker, and his own equipment is sabotaged, leaving him vastly outgunned.",
+    "In a final showdown, Todd defeats the rogue commander, destroys the enemy strong\u2011hold, and frees the surviving soldiers, securing the mission\u2019s ultimate success."
+  ],
+  "knows_film": true
+}

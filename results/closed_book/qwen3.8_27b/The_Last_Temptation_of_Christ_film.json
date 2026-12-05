@@ -1,0 +1,23 @@
+{
+  "movie": "The Last Temptation of Christ (film)",
+  "title_given": "The Last Temptation of Christ (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 78,
+  "wall_seconds": 73.1,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Jesus is baptized by John the Baptist in the Jordan River and the Holy Spirit descends upon him, anointing him and setting his public mission in motion after the film has established the Roman-occupied Judea and the religious tensions of the era.\",\n    \"scene\": 8\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jesus resolves to travel to Jerusalem for the Passover despite his disciples' warnings, thereby defining the story's central goal\u2014fulfilling his sacrificial mission\u2014and the narrative's action and tension begin to accelerate toward the end.\",\n    \"scene\": 42\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"In the Garden of Gethsemane, Jesus prays 'not my will, but yours be done,' fully accepting the cup of suffering, and is then arrested by Roman soldiers, sealing his commitment to the path of the cross.\",\n    \"scene\": 52\n  },\n  \"major_setback\": {\n    \"reason\": \"Jesus is nailed to the cross and dies, the moment of total defeat and apparent failure of his mission, from which the narrative must find its ultimate resolution.\",\n    \"scene\": 60\n  },\n  \"climax\": {\n    \"reason\": \"In the 'temptation' vision Jesus lives an entire ordinary life with Mary Magdalene\u2014marriage, children, old age\u2014and then wakes on the cross, consciously choosing to reject that life and embrace death, which is the film's final and most devastating resolution.\",\n    \"scene\": 75\n  }\n}",
+  "scenes": [
+    8,
+    42,
+    52,
+    60,
+    75
+  ],
+  "reasons": [
+    "Jesus is baptized by John the Baptist in the Jordan River and the Holy Spirit descends upon him, anointing him and setting his public mission in motion after the film has established the Roman-occupied Judea and the religious tensions of the era.",
+    "Jesus resolves to travel to Jerusalem for the Passover despite his disciples' warnings, thereby defining the story's central goal\u2014fulfilling his sacrificial mission\u2014and the narrative's action and tension begin to accelerate toward the end.",
+    "In the Garden of Gethsemane, Jesus prays 'not my will, but yours be done,' fully accepting the cup of suffering, and is then arrested by Roman soldiers, sealing his commitment to the path of the cross.",
+    "Jesus is nailed to the cross and dies, the moment of total defeat and apparent failure of his mission, from which the narrative must find its ultimate resolution.",
+    "In the 'temptation' vision Jesus lives an entire ordinary life with Mary Magdalene\u2014marriage, children, old age\u2014and then wakes on the cross, consciously choosing to reject that life and embrace death, which is the film's final and most devastating resolution."
+  ],
+  "knows_film": true
+}

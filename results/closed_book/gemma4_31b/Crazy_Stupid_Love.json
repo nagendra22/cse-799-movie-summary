@@ -1,0 +1,23 @@
+{
+  "movie": "Crazy, Stupid, Love",
+  "title_given": "Crazy, Stupid, Love",
+  "model": "gemma4:31b",
+  "n_scenes": 86,
+  "wall_seconds": 52.0,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Cal, devastated by his wife's request for a divorce, meets the charismatic playboy Jacob at a bar.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jacob offers to mentor Cal in the art of seduction and dating to help him regain his confidence.\",\n    \"scene\": 18\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Cal successfully uses Jacob's techniques to pick up a woman for the first time, fully committing to his transformation.\",\n    \"scene\": 28\n  },\n  \"major_setback\": {\n    \"reason\": \"The various plotlines collide in a chaotic confrontation where Cal discovers that Jacob is dating his daughter, Hannah.\",\n    \"scene\": 72\n  },\n  \"climax\": {\n    \"reason\": \"Cal and Emily reconcile their marriage and find a path toward forgiveness and love after the family turmoil.\",\n    \"scene\": 82\n  }\n}",
+  "scenes": [
+    12,
+    18,
+    28,
+    72,
+    82
+  ],
+  "reasons": [
+    "Cal, devastated by his wife's request for a divorce, meets the charismatic playboy Jacob at a bar.",
+    "Jacob offers to mentor Cal in the art of seduction and dating to help him regain his confidence.",
+    "Cal successfully uses Jacob's techniques to pick up a woman for the first time, fully committing to his transformation.",
+    "The various plotlines collide in a chaotic confrontation where Cal discovers that Jacob is dating his daughter, Hannah.",
+    "Cal and Emily reconcile their marriage and find a path toward forgiveness and love after the family turmoil."
+  ],
+  "knows_film": true
+}

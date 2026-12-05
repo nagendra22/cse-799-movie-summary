@@ -1,0 +1,23 @@
+{
+  "movie": "The Talented Mr",
+  "title_given": "The Talented Mr. Ripley",
+  "model": "qwen3.8:27b",
+  "n_scenes": 128,
+  "wall_seconds": 66.5,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Tom Ripley, a lonely and aimless young man in New York, is recruited by the wealthy Herbert Greenleaf to travel to Italy and persuade his wayward son Dickie to come home, setting the entire plot in motion.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Tom murders Dickie in the small boat and resolves to steal his identity, shifting his goal from bringing Dickie home to permanently becoming him.\",\n    \"scene\": 55\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Tom kills Marge Sherwood when she threatens to expose his deception, making it impossible for him to ever return to his former life and fully committing him to a life of murder and lies.\",\n    \"scene\": 88\n  },\n  \"major_setback\": {\n    \"reason\": \"FBI agent Freddie Miles begins closing in on Tom's web of lies, forcing Tom to murder Herb and revealing that his carefully constructed identity is collapsing around him.\",\n    \"scene\": 112\n  },\n  \"climax\": {\n    \"reason\": \"Tom murders Freddie Miles on the boat and flees into the night, fully embracing his criminal identity with no way back, as the film ends with him on the run.\",\n    \"scene\": 126\n  }\n}",
+  "scenes": [
+    12,
+    55,
+    88,
+    112,
+    126
+  ],
+  "reasons": [
+    "Tom Ripley, a lonely and aimless young man in New York, is recruited by the wealthy Herbert Greenleaf to travel to Italy and persuade his wayward son Dickie to come home, setting the entire plot in motion.",
+    "Tom murders Dickie in the small boat and resolves to steal his identity, shifting his goal from bringing Dickie home to permanently becoming him.",
+    "Tom kills Marge Sherwood when she threatens to expose his deception, making it impossible for him to ever return to his former life and fully committing him to a life of murder and lies.",
+    "FBI agent Freddie Miles begins closing in on Tom's web of lies, forcing Tom to murder Herb and revealing that his carefully constructed identity is collapsing around him.",
+    "Tom murders Freddie Miles on the boat and flees into the night, fully embracing his criminal identity with no way back, as the film ends with him on the run."
+  ],
+  "knows_film": true
+}

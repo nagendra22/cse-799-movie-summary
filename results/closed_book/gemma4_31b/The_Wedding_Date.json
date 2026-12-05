@@ -1,0 +1,23 @@
+{
+  "movie": "The Wedding Date",
+  "title_given": "The Wedding Date",
+  "model": "gemma4:31b",
+  "n_scenes": 134,
+  "wall_seconds": 53.1,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Avery, feeling the pressure of her family's expectations, discovers the professional escort service that provides fake dates for social events.\",\n    \"scene\": 15\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Avery decides to hire Nick to pretend to be her boyfriend for her sister's wedding, establishing the primary goal of the plot.\",\n    \"scene\": 30\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Avery and Nick arrive at her family home and present themselves as a couple, committing fully to the deception in front of her relatives.\",\n    \"scene\": 45\n  },\n  \"major_setback\": {\n    \"reason\": \"The truth about Nick's professional role as a paid escort is revealed to Avery's family, shattering the illusion and causing emotional conflict.\",\n    \"scene\": 105\n  },\n  \"climax\": {\n    \"reason\": \"Avery realizes her genuine love for Nick and makes a public declaration of her feelings, resolving their relationship from fake to real.\",\n    \"scene\": 125\n  }\n}",
+  "scenes": [
+    15,
+    30,
+    45,
+    105,
+    125
+  ],
+  "reasons": [
+    "Avery, feeling the pressure of her family's expectations, discovers the professional escort service that provides fake dates for social events.",
+    "Avery decides to hire Nick to pretend to be her boyfriend for her sister's wedding, establishing the primary goal of the plot.",
+    "Avery and Nick arrive at her family home and present themselves as a couple, committing fully to the deception in front of her relatives.",
+    "The truth about Nick's professional role as a paid escort is revealed to Avery's family, shattering the illusion and causing emotional conflict.",
+    "Avery realizes her genuine love for Nick and makes a public declaration of her feelings, resolving their relationship from fake to real."
+  ],
+  "knows_film": true
+}

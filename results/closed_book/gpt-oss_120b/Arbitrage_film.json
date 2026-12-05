@@ -1,0 +1,23 @@
+{
+  "movie": "Arbitrage (film)",
+  "title_given": "Arbitrage (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 110,
+  "wall_seconds": 48.7,
+  "raw_content": "{\"knows_film\": true,\n \"opportunity\": {\n   \"reason\": \"Robert Miller learns that a British investment bank is ready to buy his hedge\u2011fund, giving him the chance to cash out before his personal scandal can surface.\",\n   \"scene\": 13\n },\n \"change_of_plans\": {\n   \"reason\": \"He decides to conceal his son\u2019s hit\u2011and\u2011run murder and to push the sale forward at any cost, turning the cover\u2011up into his primary objective.\",\n   \"scene\": 22\n },\n \"point_of_no_return\": {\n   \"reason\": \"When the FBI discovers the wrecked car and begins an official investigation, Robert orders the destruction of evidence and commits fully to the illegal cover\u2011up.\",\n   \"scene\": 48\n },\n \"major_setback\": {\n   \"reason\": \"The British bank\u2019s due\u2011diligence team uncovers the police investigation, the deal collapses, and his wife threatens to expose him, leaving his empire on the brink of ruin.\",\n   \"scene\": 81\n },\n \"climax\": {\n   \"reason\": \"Robert is arrested by federal agents as the investigation closes, his son is taken into custody, and the sale is lost \u2013 the final, irreversible consequence of his choices.\",\n   \"scene\": 106\n }}",
+  "scenes": [
+    13,
+    22,
+    48,
+    81,
+    106
+  ],
+  "reasons": [
+    "Robert Miller learns that a British investment bank is ready to buy his hedge\u2011fund, giving him the chance to cash out before his personal scandal can surface.",
+    "He decides to conceal his son\u2019s hit\u2011and\u2011run murder and to push the sale forward at any cost, turning the cover\u2011up into his primary objective.",
+    "When the FBI discovers the wrecked car and begins an official investigation, Robert orders the destruction of evidence and commits fully to the illegal cover\u2011up.",
+    "The British bank\u2019s due\u2011diligence team uncovers the police investigation, the deal collapses, and his wife threatens to expose him, leaving his empire on the brink of ruin.",
+    "Robert is arrested by federal agents as the investigation closes, his son is taken into custody, and the sale is lost \u2013 the final, irreversible consequence of his choices."
+  ],
+  "knows_film": true
+}

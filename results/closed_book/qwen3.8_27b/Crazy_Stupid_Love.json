@@ -1,0 +1,23 @@
+{
+  "movie": "Crazy, Stupid, Love",
+  "title_given": "Crazy, Stupid, Love",
+  "model": "qwen3.8:27b",
+  "n_scenes": 86,
+  "wall_seconds": 58.0,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Cal's wife Hannah announces she is leaving him for a younger man, shattering his stable suburban life and setting the entire story in motion.\",\n    \"scene\": 10\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After a night at a bar, Cal agrees to let the young playboy Jacob take him out and begin exploring the single life, defining his new goal of reinventing himself and finding a relationship.\",\n    \"scene\": 19\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Cal and Emily share their first night together and he fully commits to pursuing a real relationship with her, abandoning any pretense of casual dating.\",\n    \"scene\": 40\n  },\n  \"major_setback\": {\n    \"reason\": \"Cal's jealousy and insecurity cause a serious rift with Emily, and their relationship effectively falls apart as he pushes her away.\",\n    \"scene\": 61\n  },\n  \"climax\": {\n    \"reason\": \"Cal publicly reconciles with Emily, resolving the central romantic conflict and bringing all the intertwined relationships in the film to their conclusion.\",\n    \"scene\": 80\n  }\n}",
+  "scenes": [
+    10,
+    19,
+    40,
+    61,
+    80
+  ],
+  "reasons": [
+    "Cal's wife Hannah announces she is leaving him for a younger man, shattering his stable suburban life and setting the entire story in motion.",
+    "After a night at a bar, Cal agrees to let the young playboy Jacob take him out and begin exploring the single life, defining his new goal of reinventing himself and finding a relationship.",
+    "Cal and Emily share their first night together and he fully commits to pursuing a real relationship with her, abandoning any pretense of casual dating.",
+    "Cal's jealousy and insecurity cause a serious rift with Emily, and their relationship effectively falls apart as he pushes her away.",
+    "Cal publicly reconciles with Emily, resolving the central romantic conflict and bringing all the intertwined relationships in the film to their conclusion."
+  ],
+  "knows_film": true
+}

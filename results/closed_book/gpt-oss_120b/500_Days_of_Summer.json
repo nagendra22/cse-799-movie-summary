@@ -1,0 +1,23 @@
+{
+  "movie": "500 Days of Summer",
+  "title_given": "500 Days of Summer",
+  "model": "gpt-oss:120b",
+  "n_scenes": 143,
+  "wall_seconds": 31.3,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Tom first meets Summer when she asks him for a coffee at the greeting\u2011card office, sparking his curiosity and the story\u2019s inciting incident.\", \"scene\": 5}, \"change_of_plans\": {\"reason\": \"After the coffee, Tom decides to ask Summer out on a real date, turning his vague attraction into a concrete goal.\", \"scene\": 12}, \"point_of_no_return\": {\"reason\": \"Tom and Summer become an official couple, committing Tom fully to the pursuit of a relationship despite Summer\u2019s earlier disclaimer about love.\", \"scene\": 20}, \"major_setback\": {\"reason\": \"Summer abruptly ends the relationship, leaving Tom heart\u2011broken and forcing him to confront the collapse of his plans.\", \"scene\": 85}, \"climax\": {\"reason\": \"Tom meets Autumn at the greeting\u2011card store, they bond over architecture, and the film ends with a hopeful new connection, resolving Tom\u2019s arc.\", \"scene\": 135}}",
+  "scenes": [
+    5,
+    12,
+    20,
+    85,
+    135
+  ],
+  "reasons": [
+    "Tom first meets Summer when she asks him for a coffee at the greeting\u2011card office, sparking his curiosity and the story\u2019s inciting incident.",
+    "After the coffee, Tom decides to ask Summer out on a real date, turning his vague attraction into a concrete goal.",
+    "Tom and Summer become an official couple, committing Tom fully to the pursuit of a relationship despite Summer\u2019s earlier disclaimer about love.",
+    "Summer abruptly ends the relationship, leaving Tom heart\u2011broken and forcing him to confront the collapse of his plans.",
+    "Tom meets Autumn at the greeting\u2011card store, they bond over architecture, and the film ends with a hopeful new connection, resolving Tom\u2019s arc."
+  ],
+  "knows_film": true
+}

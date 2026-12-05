@@ -1,0 +1,23 @@
+{
+  "movie": "The Majestic (film)",
+  "title_given": "The Majestic (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 127,
+  "wall_seconds": 62.9,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Peter Appleton, a successful Hollywood screenwriter, is called to testify before HUAC, refuses to name names, and is blacklisted, forcing him to leave Hollywood and seek work in a small Texas town.\",\n    \"scene\": 20\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After arriving in Majestic, Texas and falling for Brenda, Peter decides to stay and actively help the struggling town and its theater rather than simply passing through, defining the story's central goal of fighting the blacklist from the ground up.\",\n    \"scene\": 55\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Peter publicly commits to the town's cause by standing up before the community and the blacklist committee, fully embracing the fight against the Hollywood blacklist and making it impossible for him to quietly walk away.\",\n    \"scene\": 85\n  },\n  \"major_setback\": {\n    \"reason\": \"Peter is arrested and the town of Majestic faces the imminent shutdown of its theater, causing the community's resistance to crumble and seemingly dooming their cause.\",\n    \"scene\": 105\n  },\n  \"climax\": {\n    \"reason\": \"Peter delivers his final, defiant testimony/stand before the authorities, publicly exposing the blacklist's injustice and securing the town's freedom, resolving the central conflict.\",\n    \"scene\": 120\n  }\n}",
+  "scenes": [
+    20,
+    55,
+    85,
+    105,
+    120
+  ],
+  "reasons": [
+    "Peter Appleton, a successful Hollywood screenwriter, is called to testify before HUAC, refuses to name names, and is blacklisted, forcing him to leave Hollywood and seek work in a small Texas town.",
+    "After arriving in Majestic, Texas and falling for Brenda, Peter decides to stay and actively help the struggling town and its theater rather than simply passing through, defining the story's central goal of fighting the blacklist from the ground up.",
+    "Peter publicly commits to the town's cause by standing up before the community and the blacklist committee, fully embracing the fight against the Hollywood blacklist and making it impossible for him to quietly walk away.",
+    "Peter is arrested and the town of Majestic faces the imminent shutdown of its theater, causing the community's resistance to crumble and seemingly dooming their cause.",
+    "Peter delivers his final, defiant testimony/stand before the authorities, publicly exposing the blacklist's injustice and securing the town's freedom, resolving the central conflict."
+  ],
+  "knows_film": true
+}

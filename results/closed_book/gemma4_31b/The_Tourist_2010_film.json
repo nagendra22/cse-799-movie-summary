@@ -1,0 +1,23 @@
+{
+  "movie": "The Tourist (2010 film)",
+  "title_given": "The Tourist (2010 film)",
+  "model": "gemma4:31b",
+  "n_scenes": 134,
+  "wall_seconds": 59.5,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Frank arrives in Venice and is approached by Elise, who recognizes him as a perfect double for the fugitive Alexander Pearce.\",\n    \"scene\": 15\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Elise begins actively manipulating Frank and altering his appearance to convince the world he is actually Alexander Pearce.\",\n    \"scene\": 35\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Frank is targeted by both the police and criminals, making it impossible for him to simply leave Venice and forcing him to play the game to survive.\",\n    \"scene\": 65\n  },\n  \"major_setback\": {\n    \"reason\": \"Frank discovers the depth of the deception and realizes he has been used as a pawn in a high-stakes game of espionage and theft.\",\n    \"scene\": 105\n  },\n  \"climax\": {\n    \"reason\": \"The real Alexander Pearce is revealed, and the true nature of Elise's identity and her relationship with Pearce is uncovered.\",\n    \"scene\": 128\n  }\n}",
+  "scenes": [
+    15,
+    35,
+    65,
+    105,
+    128
+  ],
+  "reasons": [
+    "Frank arrives in Venice and is approached by Elise, who recognizes him as a perfect double for the fugitive Alexander Pearce.",
+    "Elise begins actively manipulating Frank and altering his appearance to convince the world he is actually Alexander Pearce.",
+    "Frank is targeted by both the police and criminals, making it impossible for him to simply leave Venice and forcing him to play the game to survive.",
+    "Frank discovers the depth of the deception and realizes he has been used as a pawn in a high-stakes game of espionage and theft.",
+    "The real Alexander Pearce is revealed, and the true nature of Elise's identity and her relationship with Pearce is uncovered."
+  ],
+  "knows_film": true
+}

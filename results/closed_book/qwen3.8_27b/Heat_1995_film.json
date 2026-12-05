@@ -1,0 +1,23 @@
+{
+  "movie": "Heat (1995 film)",
+  "title_given": "Heat (1995 film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 245,
+  "wall_seconds": 89.1,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"After establishing Neil McCauley's code, his apartment, and his crew, the first armored-car robbery puts the team into action and sets the heist world in motion.\",\n    \"scene\": 13\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Neil and his crew decide to target the bank, defining the film's central goal and escalating the stakes from routine jobs to a major score that will draw the full force of the law.\",\n    \"scene\": 35\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The bank heist is executed and the ensuing shootout with police leaves dead on the street, making it impossible for Neil's crew to walk away or for Hanna to drop the case.\",\n    \"scene\": 55\n  },\n  \"major_setback\": {\n    \"reason\": \"Paranoia and internal betrayal fracture Neil's crew as they turn on each other and on witnesses, and Hanna's investigation closes in, causing the team's world to collapse around them.\",\n    \"scene\": 170\n  },\n  \"climax\": {\n    \"reason\": \"The final bank-and-armored-car heist ends in a massive shootout in which Neil McCauley is killed, resolving the central conflict between thief and detective.\",\n    \"scene\": 225\n  }\n}",
+  "scenes": [
+    13,
+    35,
+    55,
+    170,
+    225
+  ],
+  "reasons": [
+    "After establishing Neil McCauley's code, his apartment, and his crew, the first armored-car robbery puts the team into action and sets the heist world in motion.",
+    "Neil and his crew decide to target the bank, defining the film's central goal and escalating the stakes from routine jobs to a major score that will draw the full force of the law.",
+    "The bank heist is executed and the ensuing shootout with police leaves dead on the street, making it impossible for Neil's crew to walk away or for Hanna to drop the case.",
+    "Paranoia and internal betrayal fracture Neil's crew as they turn on each other and on witnesses, and Hanna's investigation closes in, causing the team's world to collapse around them.",
+    "The final bank-and-armored-car heist ends in a massive shootout in which Neil McCauley is killed, resolving the central conflict between thief and detective."
+  ],
+  "knows_film": true
+}
