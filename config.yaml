@@ -102,9 +102,18 @@ synopsis:
 # emotion) are to replace it; they only need to write the same scores file.
 summary:
   target_share: 0.33         # summary length as a share of the film
+  must_keep: turning_points  # scenes taken before the scorer fills the rest; null = none
   scorer: text_model
   text_model: gpt-oss:120b   # used by the placeholder scorer and for the summary synopsis
   synopsis_words: 250
+
+# Turning points come from a separate project (github: movie-turning-points). It predicts the five
+# turning points zero-shot FROM THE SCREENPLAY and writes <results_dir>/<model>/<film>.json; this
+# pipeline only reads that file and maps the picks to its own scenes through the script alignment.
+# Works only for films with a screenplay. Not derived from the video.
+turning_points:
+  results_dir: ~/ub/graphtp-tripod/results/zero_shot
+  model: gemma4:31b
 
 # Step 8: cutting from the original film
 render:

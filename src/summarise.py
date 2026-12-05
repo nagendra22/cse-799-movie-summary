@@ -84,13 +84,59 @@ def score_scenes_text_model(film: str, paths: FilmPaths, cfg: dict, model: str) 
     return out
 
 
-def fill_budget(scenes: list[dict], scores: dict[str, float], budget_s: float) -> list[dict]:
-    """Whole scenes in order of score (highest first; earlier scene on a tie) until the budget is
-    full. A scene that does not fit is skipped and smaller ones may still be taken. Credits are
-    never taken. Returns the chosen scenes in story order."""
-    candidates = [s for s in scenes if s.get("tag") != "credits" and short(s["scene_id"]) in scores]
+def turning_point_scores(film: str, paths: FilmPaths, cfg: dict) -> dict:
+    """Turning points predicted by the separate turning-point project FROM THE SCREENPLAY.
+
+    Reads that project's result file for the film (five picks, as screenplay scene numbers) and
+    maps each pick to this pipeline's scene through the script alignment in scenes.json. A pick
+    whose screenplay scene was not found in the film maps to no scene and is reported, not guessed.
+    Not derived from the video: usable only for films with a screenplay.
+    """
+    tc = cfg["turning_points"]
+    root = Path(tc["results_dir"]).expanduser()
+    src = root / tc["model"].replace(":", "_") / f"{film}.json"
+    if not src.exists():
+        raise SystemExit(f"no turning-point result for {film}: {src} is missing. Run the turning-point project "
+                         f"on this film's screenplay first, or set summary.must_keep to null.")
+    data = json.loads(src.read_text(encoding="utf-8"))
+    by_script = {}
+    for s in scenes_io.read_scenes(paths.scenes_json):
+        for part in s.get("parts") or [s]:
+            if part.get("script_scene_number") is not None:
+                by_script[part["script_scene_number"]] = s
+    picks, scores = [], {}
+    for p in data["picks"]:
+        s = by_script.get(p["script_scene"])
+        sid = short(s["scene_id"]) if s else None
+        picks.append({"turning_point": p["turning_point"], "script_scene": p["script_scene"],
+                      "heading": p.get("heading"), "scene": sid, "reason": p.get("reason")})
+        if sid:
+            label = p["turning_point"].replace("_", " ")
+            scores[sid] = {"score": 10, "reason": f"turning point ({label}): {p.get('reason')}"}
+    repo = root.parent.parent
+    commit = subprocess.run(["git", "-C", str(repo), "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
+    tracked = subprocess.run(["git", "-C", str(repo), "ls-files", "--error-unmatch", str(src)], capture_output=True).returncode == 0
+    out = {"scorer": "turning_points", "trained": False, "source": "screenplay", "model": data.get("model"),
+           "film": film, "source_file": str(src), "source_repo_commit": commit, "source_file_committed": tracked,
+           "unmapped": [p["turning_point"] for p in picks if not p["scene"]], "picks": picks, "scores": scores}
+    d = summary_dir(paths)
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "scores_turning_points.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return out
+
+
+def fill_budget(scenes: list[dict], scores: dict[str, float], budget_s: float,
+                must_keep: list[str] | None = None) -> list[dict]:
+    """`must_keep` scenes are taken first, whatever their score (and even if together they exceed
+    the budget). The rest of the budget is filled with whole scenes in order of score (highest
+    first; earlier scene on a tie). A scene that does not fit is skipped and smaller ones may
+    still be taken. Credits are never taken. Returns the chosen scenes in story order."""
+    keep = set(must_keep or [])
+    chosen = [s for s in scenes if short(s["scene_id"]) in keep]
+    used = sum(s["end"] - s["start"] for s in chosen)
+    candidates = [s for s in scenes if s.get("tag") != "credits" and short(s["scene_id"]) in scores
+                  and short(s["scene_id"]) not in keep]
     order = sorted(candidates, key=lambda s: (-scores[short(s["scene_id"])], s["start"]))
-    chosen, used = [], 0.0
     for s in order:
         length = s["end"] - s["start"]
         if used + length <= budget_s + 1e-6:

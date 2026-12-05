@@ -35,3 +35,11 @@ def test_plan_round_trip_and_validation(tmp_path):
         p.write_text(bad)
         with pytest.raises(ValueError):
             sm.read_plan(p, by)
+
+
+def test_must_keep_scenes_are_taken_first_whatever_their_score():
+    sc = scenes([100, 100, 100, 100])
+    chosen = sm.fill_budget(sc, {"s001": 9, "s002": 1, "s003": 8, "s004": 7}, 200, must_keep=["s002"])
+    assert [sm.short(s["scene_id"]) for s in chosen] == ["s001", "s002"]
+    over = sm.fill_budget(sc, {"s001": 9, "s002": 1, "s003": 8, "s004": 7}, 150, must_keep=["s002", "s004"])
+    assert [sm.short(s["scene_id"]) for s in over] == ["s002", "s004"]      # kept even when over budget

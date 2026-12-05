@@ -52,12 +52,26 @@ def main() -> None:
         else:
             raise SystemExit(f"no scores file {scores_file} for scorer '{sc['scorer']}'")
         scores = {k: v["score"] for k, v in scored["scores"].items()}
-        chosen = sm.fill_budget(scenes, scores, share * film_s)
+        notes = {k: f"score {v['score']}: {v['reason']}" for k, v in scored["scores"].items()}
+        must = []
+        if sc.get("must_keep") == "turning_points":
+            tp = sm.turning_point_scores(args.film, paths, cfg)
+            must = sorted(tp["scores"])
+            for p in tp["picks"]:
+                print(f"turning point {p['turning_point']:<19} script scene {p['script_scene']:>2} -> {p['scene'] or 'NOT FOUND IN THE FILM'}")
+            notes.update({k: f"TURNING POINT. {v['reason']}" for k, v in tp["scores"].items()})
+            if not args.name:
+                name = f"tp_{name}"
+        elif sc.get("must_keep"):
+            raise SystemExit(f"unknown summary.must_keep '{sc['must_keep']}'")
+        chosen = sm.fill_budget(scenes, scores, share * film_s, must)
         plan_path = sm.summary_dir(paths) / f"plan_{name}.txt"
         sm.write_plan(plan_path, [(sm.short(s["scene_id"]), s["start"], s["end"]) for s in chosen], by_short,
-                      [f"{args.film}: summary plan, scorer {sc['scorer']} (trained: {scored.get('trained')}), "
-                       f"target {share:.0%} of the film"],
-                      {k: f"score {v['score']}: {v['reason']}" for k, v in scored["scores"].items()})
+                      [f"{args.film}: summary plan, target {share:.0%} of the film",
+                       f"kept first: {sc.get('must_keep') or 'nothing'}"
+                       + (" (zero-shot, from the SCREENPLAY, by the turning-point project)" if must else ""),
+                       f"rest filled by scorer {sc['scorer']} (trained: {scored.get('trained')})"],
+                      notes)
         dist = {}
         for v in scores.values():
             dist[v] = dist.get(v, 0) + 1
