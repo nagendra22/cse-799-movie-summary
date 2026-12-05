@@ -1,0 +1,62 @@
+{
+  "movie": "valkaama-2010",
+  "model": "gemma4:31b",
+  "n_scenes": 56,
+  "num_ctx": 131072,
+  "prompt_tokens": 14596,
+  "output_tokens": 2015,
+  "wall_seconds": 173.3,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Runa discovers a mysterious letter mentioning a homecoming, which triggers her curiosity and disrupts the status quo.\", \"scene\": 5}, \"change_of_plans\": {\"reason\": \"Magnus and Lasse meet and decide to travel together toward the poetic community of Valkaama, establishing the main journey of the story.\", \"scene\": 30}, \"point_of_no_return\": {\"reason\": \"Runa books an expensive and immediate flight to Finland, fully committing herself to finding Lasse regardless of the cost.\", \"scene\": 44}, \"major_setback\": {\"reason\": \"Lasse discovers the truth about Magnus's identity and disappears, shattering their partnership and leaving the quest in jeopardy.\", \"scene\": 42}, \"climax\": {\"reason\": \"The violent confrontation between Lasse, Magnus, and the delusional Teemu reveals that Valkaama is a myth and ends in Teemu's death.\", \"scene\": 54}}",
+  "scenes": [
+    5,
+    30,
+    44,
+    42,
+    54
+  ],
+  "reasons": [
+    "Runa discovers a mysterious letter mentioning a homecoming, which triggers her curiosity and disrupts the status quo.",
+    "Magnus and Lasse meet and decide to travel together toward the poetic community of Valkaama, establishing the main journey of the story.",
+    "Runa books an expensive and immediate flight to Finland, fully committing herself to finding Lasse regardless of the cost.",
+    "Lasse discovers the truth about Magnus's identity and disappears, shattering their partnership and leaving the quest in jeopardy.",
+    "The violent confrontation between Lasse, Magnus, and the delusional Teemu reveals that Valkaama is a myth and ends in Teemu's death."
+  ],
+  "scene_numbering": "scene_index counts scenes from 0 in the order given to the model, skipping headings with no text; script_scene is the scene's own number in the screenplay, counted from 1 over all headings",
+  "picks": [
+    {
+      "turning_point": "opportunity",
+      "scene_index": 5,
+      "script_scene": 6,
+      "heading": "INT. HALMSTAD - RUNA’S HOME – MORNING",
+      "reason": "Runa discovers a mysterious letter mentioning a homecoming, which triggers her curiosity and disrupts the status quo."
+    },
+    {
+      "turning_point": "change_of_plans",
+      "scene_index": 30,
+      "script_scene": 31,
+      "heading": "EXT. GOTHENBURG - RIVERBANK – DAY",
+      "reason": "Magnus and Lasse meet and decide to travel together toward the poetic community of Valkaama, establishing the main journey of the story."
+    },
+    {
+      "turning_point": "point_of_no_return",
+      "scene_index": 44,
+      "script_scene": 45,
+      "heading": "INT. HALMSTAD - RUNA’S HOME – NIGHT",
+      "reason": "Runa books an expensive and immediate flight to Finland, fully committing herself to finding Lasse regardless of the cost."
+    },
+    {
+      "turning_point": "major_setback",
+      "scene_index": 42,
+      "script_scene": 43,
+      "heading": "EXT. GÄLLIVARE - CAMP – NIGHT",
+      "reason": "Lasse discovers the truth about Magnus's identity and disappears, shattering their partnership and leaving the quest in jeopardy."
+    },
+    {
+      "turning_point": "climax",
+      "scene_index": 54,
+      "script_scene": 55,
+      "heading": "EXT. INARI - WILDERNESS – DAY",
+      "reason": "The violent confrontation between Lasse, Magnus, and the delusional Teemu reveals that Valkaama is a myth and ends in Teemu's death."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "movie": "valkaama-2010",
+  "model": "qwen3.8:27b",
+  "n_scenes": 56,
+  "num_ctx": 131072,
+  "prompt_tokens": 14817,
+  "output_tokens": 2888,
+  "wall_seconds": 152.6,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Runa discovers Lasse's secret email about a 'homecoming' and the word written on a piece of paper, revealing his hidden plans and setting the entire story in motion.\",\n    \"scene\": 5\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Runa actively begins her search for Lasse by looking up the puppet's name online and finding the orphanage in Vänersborg, defining her goal and escalating the action.\",\n    \"scene\": 13\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Runa books a flight to Inari, Finland, arranges for her sister's care, and fully commits to leaving her life behind to find Lasse.\",\n    \"scene\": 44\n  },\n  \"major_setback\": {\n    \"reason\": \"Runa meets Teemu and learns the devastating truth that Valkaama is a cult that rejected Ari, shattering her understanding of Lasse and his world.\",\n    \"scene\": 53\n  },\n  \"climax\": {\n    \"reason\": \"In the glade, Teemu attacks in a frenzy, Magnus kills him, and the full truth is revealed as Runa sees Magnus and realizes he was in Ari's flat, bringing all storylines to their resolution.\",\n    \"scene\": 54\n  }\n}",
+  "scenes": [
+    5,
+    13,
+    44,
+    53,
+    54
+  ],
+  "reasons": [
+    "Runa discovers Lasse's secret email about a 'homecoming' and the word written on a piece of paper, revealing his hidden plans and setting the entire story in motion.",
+    "Runa actively begins her search for Lasse by looking up the puppet's name online and finding the orphanage in Vänersborg, defining her goal and escalating the action.",
+    "Runa books a flight to Inari, Finland, arranges for her sister's care, and fully commits to leaving her life behind to find Lasse.",
+    "Runa meets Teemu and learns the devastating truth that Valkaama is a cult that rejected Ari, shattering her understanding of Lasse and his world.",
+    "In the glade, Teemu attacks in a frenzy, Magnus kills him, and the full truth is revealed as Runa sees Magnus and realizes he was in Ari's flat, bringing all storylines to their resolution."
+  ],
+  "scene_numbering": "scene_index counts scenes from 0 in the order given to the model, skipping headings with no text; script_scene is the scene's own number in the screenplay, counted from 1 over all headings",
+  "picks": [
+    {
+      "turning_point": "opportunity",
+      "scene_index": 5,
+      "script_scene": 6,
+      "heading": "INT. HALMSTAD - RUNA’S HOME – MORNING",
+      "reason": "Runa discovers Lasse's secret email about a 'homecoming' and the word written on a piece of paper, revealing his hidden plans and setting the entire story in motion."
+    },
+    {
+      "turning_point": "change_of_plans",
+      "scene_index": 13,
+      "script_scene": 14,
+      "heading": "INT. HALMSTAD - RUNA’S HOME – DAY",
+      "reason": "Runa actively begins her search for Lasse by looking up the puppet's name online and finding the orphanage in Vänersborg, defining her goal and escalating the action."
+    },
+    {
+      "turning_point": "point_of_no_return",
+      "scene_index": 44,
+      "script_scene": 45,
+      "heading": "INT. HALMSTAD - RUNA’S HOME – NIGHT",
+      "reason": "Runa books a flight to Inari, Finland, arranges for her sister's care, and fully commits to leaving her life behind to find Lasse."
+    },
+    {
+      "turning_point": "major_setback",
+      "scene_index": 53,
+      "script_scene": 54,
+      "heading": "EXT. INARI - WILDERNESS - COTTAGE – DAY",
+      "reason": "Runa meets Teemu and learns the devastating truth that Valkaama is a cult that rejected Ari, shattering her understanding of Lasse and his world."
+    },
+    {
+      "turning_point": "climax",
+      "scene_index": 54,
+      "script_scene": 55,
+      "heading": "EXT. INARI - WILDERNESS – DAY",
+      "reason": "In the glade, Teemu attacks in a frenzy, Magnus kills him, and the full truth is revealed as Runa sees Magnus and realizes he was in Ari's flat, bringing all storylines to their resolution."
+    }
+  ]
+}

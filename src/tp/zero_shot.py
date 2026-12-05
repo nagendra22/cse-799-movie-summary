@@ -20,7 +20,7 @@ import time
 import urllib.request
 
 from tp import TP_NAMES
-from tp.data import ROOT, load_gold, load_scenes
+from tp.data import ROOT, load_gold, load_scene_info, load_scenes
 from tp.metrics import evaluate, window
 
 OLLAMA_URL = "http://localhost:11434/api/chat"
@@ -121,6 +121,27 @@ def result_path(model, movie):
     return ROOT / "results" / "zero_shot" / safe(model) / f"{safe(movie)}.json"
 
 
+SCENE_NUMBERING = (
+    "scene_index counts scenes from 0 in the order given to the model, skipping "
+    "headings with no text; script_scene is the scene's own number in the screenplay, "
+    "counted from 1 over all headings"
+)
+
+
+def add_picks(record, movie):
+    """For a film outside TRIPOD, name each picked scene by its place in the screenplay,
+    so the result can be read without this repo's scene numbering."""
+    info = load_scene_info(movie)
+    if info is None or "scenes" not in record:
+        return record
+    record["scene_numbering"] = SCENE_NUMBERING
+    record["picks"] = [
+        {"turning_point": key, "scene_index": scene, **info[scene], "reason": reason}
+        for key, scene, reason in zip(KEYS, record["scenes"], record["reasons"])
+    ]
+    return record
+
+
 def run_movie(model, movie):
     scenes = load_scenes(movie)
     reply = ask(model, scenes)
@@ -138,6 +159,7 @@ def run_movie(model, movie):
         record["scenes"], record["reasons"] = parse(record["raw_content"], len(scenes))
     except (ValueError, KeyError, TypeError) as error:
         record["error"] = str(error)
+    add_picks(record, movie)
     path = result_path(model, movie)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(record, indent=2) + "\n")

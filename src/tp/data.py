@@ -6,12 +6,15 @@ The gold labels use the same numbering.
 
 import csv
 import importlib
+import json
 import os
 import pickle
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 GRAPHTP_DATASET = ROOT / "external" / "GraphTP" / "dataset"
+# Scenes for films outside TRIPOD, written by tp.screenplay.
+SCENES_DIR = ROOT / "data" / "scenes"
 
 # The pickles come from a third party, and loading a pickle can run code.
 # Only these NumPy constructors are allowed; anything else aborts the load.
@@ -74,5 +77,21 @@ def load_movie(name):
 
 
 def load_scenes(name):
-    """Return the movie's scenes as text: element i is the text of scene i."""
+    """Return the movie's scenes as text: element i is the text of scene i.
+
+    TRIPOD movies come from the feature pickles; any other film from
+    data/scenes/<name>.json.
+    """
+    own = SCENES_DIR / f"{name}.json"
+    if own.exists():
+        return [scene["text"] for scene in json.loads(own.read_text())["scenes"]]
     return [" ".join(sentences) for sentences in load_movie(name)["scenes"]]
+
+
+def load_scene_info(name):
+    """For a film from data/scenes/: each scene's script number and heading, else None."""
+    own = SCENES_DIR / f"{name}.json"
+    if not own.exists():
+        return None
+    return [{"script_scene": scene["script_scene"], "heading": scene["heading"]}
+            for scene in json.loads(own.read_text())["scenes"]]

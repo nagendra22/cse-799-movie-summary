@@ -49,6 +49,17 @@ PYTHONPATH=src python3 -m tp.report                 # results tables and gold po
 PYTHONPATH=src python3 -m tp.analysis               # breakdowns of the zero-shot results
 ```
 
+To predict for a film outside TRIPOD, convert its screenplay to scenes and run the same
+command with the name you gave it (needs `pdftotext` for a PDF):
+
+```bash
+PYTHONPATH=src python3 -m tp.screenplay data/screenplays/<film>/<file>.pdf --name <film>
+PYTHONPATH=src python3 -m tp.zero_shot --model gemma4:31b --movie <film>
+```
+
+The result file names each pick by its scene number and heading in the screenplay. There
+are no gold labels for such films, so nothing is scored.
+
 ## Layout
 
 ```
