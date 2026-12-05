@@ -1,0 +1,176 @@
+"""Summary framework: scene scores -> plan -> summary cut.
+
+1. A SCORER gives every scene a weight (0-10). Scorers are interchangeable; each writes
+   scores_<name>.json in the same format. The only scorer so far is `text_model`: an UNTRAINED
+   placeholder in which a text model rates each scene from its description. Trained scorers
+   (turning points, viewer emotion) are meant to replace or be combined with it.
+2. The BUDGET FILLER turns scores into a plan that fits the target length.
+3. The RENDERER cuts the plan's ranges from the ORIGINAL film and joins them, and a text model
+   writes a synopsis from the selected scenes only.
+
+A plan is a text file, one line per kept range, in story order:
+    s009                    whole scene
+    s009 1322.0-1410.5      part of a scene (seconds in the film)
+    # comment
+"""
+from __future__ import annotations
+
+import json
+import subprocess
+import time
+from pathlib import Path
+
+from . import scenes as scenes_io, synopsis, textmodel
+from .config import FilmPaths
+from .media import ffmpeg_exe
+from .merge_windows import model_dir
+
+SCORE_SCHEMA = {"type": "object",
+                "properties": {"scenes": {"type": "array", "items": {
+                    "type": "object",
+                    "properties": {"scene": {"type": "string"}, "score": {"type": "integer"},
+                                   "reason": {"type": "string"}},
+                    "required": ["scene", "score", "reason"]}}},
+                "required": ["scenes"]}
+
+SCORE_SYSTEM = "You judge how much each scene of a film matters to its story. Reply with JSON only."
+
+SCORE_PROMPT = """Below are descriptions of every scene of the film "{title}", in story order. Each was written by a model that watched only that scene, so the same character may be described differently from scene to scene.
+
+{scenes}
+
+A summary of the film will keep only some scenes. Rate EVERY scene from 0 to 10 for how much a viewer needs it to follow the story:
+- 9-10: a turning point; the story cannot be followed without it.
+- 6-8: an important development (a decision, a revelation, a change in a relationship or in what someone knows).
+- 3-5: supporting material; helpful but can be skipped.
+- 0-2: nothing changes; travel, atmosphere, credits.
+Give most weight to each scene's "state_change". Use the whole range; do not rate most scenes the same.
+
+Return a JSON object {{"scenes": [{{"scene": "s001", "score": <0-10>, "reason": "<one short sentence>"}}, ...]}} with one item for every scene, in order."""
+
+
+def short(scene_id: str) -> str:
+    return scene_id.rsplit("_", 1)[1]
+
+
+def summary_dir(paths: FilmPaths) -> Path:
+    return paths.outputs_dir / "summary"
+
+
+def score_scenes_text_model(film: str, paths: FilmPaths, cfg: dict, model: str) -> dict:
+    """Placeholder scorer (untrained): a text model rates each scene from its description."""
+    descriptions = [json.loads(x) for x in
+                    (model_dir(paths, model) / "descriptions.jsonl").read_text(encoding="utf-8").splitlines()]
+    scenes_by_id = {s["scene_id"]: s for s in scenes_io.read_scenes(paths.scenes_json)}
+    prompt = SCORE_PROMPT.format(title=cfg["films"][film]["title"],
+                                 scenes=synopsis.scenes_block(descriptions, scenes_by_id))
+    valid = {short(d["scene_id"]) for d in descriptions}
+    usage_total = {"seconds": 0.0, "attempts": 0}
+    for _ in range(3):
+        obj, usage = textmodel.chat_json(cfg["text_models"], model, SCORE_SYSTEM, prompt, SCORE_SCHEMA)
+        usage_total["seconds"] += usage["seconds"]
+        usage_total["attempts"] += 1
+        got = {x["scene"]: x for x in obj["scenes"] if x["scene"] in valid}
+        if set(got) == valid:
+            break
+    missing = sorted(valid - set(got))
+    scores = {sid: {"score": max(0, min(10, int(got[sid]["score"]))), "reason": got[sid]["reason"]} for sid in sorted(got)}
+    out = {"scorer": "text_model", "trained": False, "model": model, "film": film, "scale": "0-10",
+           "missing": missing, "seconds": round(usage_total["seconds"], 1), "attempts": usage_total["attempts"],
+           "scores": scores}
+    d = summary_dir(paths)
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "scores_text_model.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return out
+
+
+def fill_budget(scenes: list[dict], scores: dict[str, float], budget_s: float) -> list[dict]:
+    """Whole scenes in order of score (highest first; earlier scene on a tie) until the budget is
+    full. A scene that does not fit is skipped and smaller ones may still be taken. Credits are
+    never taken. Returns the chosen scenes in story order."""
+    candidates = [s for s in scenes if s.get("tag") != "credits" and short(s["scene_id"]) in scores]
+    order = sorted(candidates, key=lambda s: (-scores[short(s["scene_id"])], s["start"]))
+    chosen, used = [], 0.0
+    for s in order:
+        length = s["end"] - s["start"]
+        if used + length <= budget_s + 1e-6:
+            chosen.append(s)
+            used += length
+    return sorted(chosen, key=lambda s: s["start"])
+
+
+def write_plan(path: Path, ranges: list[tuple[str, float, float]], scenes_by_short: dict[str, dict],
+               header: list[str], notes: dict[str, str] | None = None) -> None:
+    lines = [f"# {h}" for h in header]
+    for sid, a, b in ranges:
+        s = scenes_by_short[sid]
+        whole = abs(a - s["start"]) < 1e-3 and abs(b - s["end"]) < 1e-3
+        entry = sid if whole else f"{sid} {a:.2f}-{b:.2f}"
+        note = f"{b - a:.0f} s" + (f"; {notes[sid]}" if notes and sid in notes else "")
+        lines.append(f"{entry:<28}# {note}")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def read_plan(path: Path, scenes_by_short: dict[str, dict]) -> list[tuple[str, float, float]]:
+    """[(scene, start, end)] in file order. Ranges must lie inside their scene and not go backwards."""
+    ranges = []
+    for n, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+        line = raw.split("#", 1)[0].strip()
+        if not line:
+            continue
+        parts = line.split()
+        if parts[0] not in scenes_by_short:
+            raise ValueError(f"{path.name} line {n}: unknown scene '{parts[0]}'")
+        s = scenes_by_short[parts[0]]
+        a, b = s["start"], s["end"]
+        if len(parts) > 1:
+            a, b = (float(x) for x in parts[1].split("-"))
+        if not (s["start"] - 1e-3 <= a < b <= s["end"] + 1e-3):
+            raise ValueError(f"{path.name} line {n}: range {a}-{b} is not inside {parts[0]} "
+                             f"({s['start']}-{s['end']})")
+        if ranges and a < ranges[-1][2] - 1e-3:
+            raise ValueError(f"{path.name} line {n}: starts before the previous range ends (story order)")
+        ranges.append((parts[0], a, b))
+    return ranges
+
+
+def render_plan(cfg: dict, video: Path, ranges: list[tuple[str, float, float]], out: Path, audio_track: int) -> dict:
+    """Cut each range from the original (re-encoded, so cuts are frame-accurate) and join them."""
+    rc = cfg["render"]
+    parts_dir = out.parent / "parts"
+    parts_dir.mkdir(parents=True, exist_ok=True)
+    ff, t0, files = ffmpeg_exe(cfg), time.time(), []
+    for i, (sid, a, b) in enumerate(ranges):
+        part = parts_dir / f"{i:03d}_{sid}.mkv"
+        cmd = [ff, "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{a:.3f}", "-i", str(video), "-t", f"{b - a:.3f}",
+               "-map", "0:v:0", "-map", f"0:a:{audio_track}", "-vf", f"scale=trunc({rc['height']}*dar/2)*2:{rc['height']},setsar=1",
+               "-c:v", "libx264", "-preset", rc["preset"], "-crf", str(rc["crf"]),
+               "-c:a", "aac", "-b:a", rc["audio_bitrate"], "-ar", "48000", str(part)]
+        subprocess.run(cmd, check=True)
+        files.append(part)
+    listing = parts_dir / "list.txt"
+    listing.write_text("".join(f"file '{f.name}'\n" for f in files), encoding="utf-8")
+    subprocess.run([ff, "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(listing),
+                    "-c", "copy", str(out)], check=True)
+    probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(out)],
+                           capture_output=True, text=True)
+    for f in files:
+        f.unlink()
+    listing.unlink()
+    parts_dir.rmdir()
+    planned = sum(b - a for _, a, b in ranges)
+    actual = float(probe.stdout.strip())
+    return {"planned_seconds": planned, "rendered_seconds": actual, "difference_seconds": actual - planned,
+            "render_wall_seconds": round(time.time() - t0, 1)}
+
+
+def summary_synopsis(film: str, paths: FilmPaths, cfg: dict, model: str, scene_ids: list[str]) -> str:
+    """A short synopsis written only from the selected scenes' descriptions."""
+    descriptions = [json.loads(x) for x in
+                    (model_dir(paths, model) / "descriptions.jsonl").read_text(encoding="utf-8").splitlines()]
+    keep = [d for d in descriptions if short(d["scene_id"]) in set(scene_ids)]
+    scenes_by_id = {s["scene_id"]: s for s in scenes_io.read_scenes(paths.scenes_json)}
+    sentences, _ = synopsis.write_synopsis(cfg, model, cfg["films"][film]["title"], keep, scenes_by_id,
+                                           whole_film=False, words=cfg["summary"]["synopsis_words"])
+    return synopsis.render_markdown(sentences)

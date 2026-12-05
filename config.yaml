@@ -96,6 +96,23 @@ text_models:
 synopsis:
   words: 400
 
+# Summary framework (scripts/summarise.py): scene scores -> plan -> summary cut.
+# `scorer` names where the scene weights come from. text_model is an UNTRAINED placeholder: a text
+# model rates each scene 0-10 from its description. Trained scorers (turning points, viewer
+# emotion) are to replace it; they only need to write the same scores file.
+summary:
+  target_share: 0.33         # summary length as a share of the film
+  scorer: text_model
+  text_model: gpt-oss:120b   # used by the placeholder scorer and for the summary synopsis
+  synopsis_words: 250
+
+# Step 8: cutting from the original film
+render:
+  height: 1080
+  crf: 18
+  preset: medium
+  audio_bitrate: 192k
+
 # Step 5, memory variant (scripts/describe.py --memory): a text model keeps the viewer's notes.
 memory:
   notes_model: qwen3.8:27b   # small enough to stay loaded next to Qwen-Omni

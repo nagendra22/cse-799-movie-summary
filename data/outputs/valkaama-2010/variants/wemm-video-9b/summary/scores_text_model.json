@@ -1,0 +1,184 @@
+{
+ "scorer": "text_model",
+ "trained": false,
+ "model": "gpt-oss:120b",
+ "film": "valkaama-2010",
+ "scale": "0-10",
+ "missing": [],
+ "seconds": 105.5,
+ "attempts": 1,
+ "scores": {
+  "s001": {
+   "score": 6,
+   "reason": "Resolves early tension and sets the pair’s relationship."
+  },
+  "s002": {
+   "score": 5,
+   "reason": "Shows volatile dynamic and brief intimacy between the leads."
+  },
+  "s003": {
+   "score": 5,
+   "reason": "Escalates conflict, leaving the man isolated."
+  },
+  "s004": {
+   "score": 7,
+   "reason": "Reveals planned reunion, shifting character motivations."
+  },
+  "s005": {
+   "score": 7,
+   "reason": "Intense confrontation and departure, introduces new character."
+  },
+  "s006": {
+   "score": 2,
+   "reason": "Atmospheric activity with no plot change."
+  },
+  "s007": {
+   "score": 5,
+   "reason": "Magnus confronts abandonment, deepening backstory."
+  },
+  "s008": {
+   "score": 6,
+   "reason": "Man leaves, giving doll, emotional turning point."
+  },
+  "s009": {
+   "score": 9,
+   "reason": "Lazarus receives keys and final care, pivotal climax."
+  },
+  "s010": {
+   "score": 4,
+   "reason": "Woman contacts orphanage, adds investigative thread."
+  },
+  "s011": {
+   "score": 6,
+   "reason": "Reveals traveler’s letter habit and solidifies connection."
+  },
+  "s012": {
+   "score": 3,
+   "reason": "One character departs, leaving the other alone."
+  },
+  "s013": {
+   "score": 4,
+   "reason": "Provides directions to orphanage, advancing plot."
+  },
+  "s014": {
+   "score": 6,
+   "reason": "Leads to Ari in Gothenburg, crucial clue."
+  },
+  "s015": {
+   "score": 3,
+   "reason": "Woman redirected upstairs, minor plot movement."
+  },
+  "s016": {
+   "score": 7,
+   "reason": "Suicide reveal and secret plan to get Ari’s info."
+  },
+  "s017": {
+   "score": 2,
+   "reason": "Atmospheric shift from solitude to couple."
+  },
+  "s018": {
+   "score": 6,
+   "reason": "Woman comforted after search, deepening relationship."
+  },
+  "s019": {
+   "score": 1,
+   "reason": "Solitary contemplation, no state change."
+  },
+  "s020": {
+   "score": 1,
+   "reason": "Visual transition, no narrative impact."
+  },
+  "s021": {
+   "score": 2,
+   "reason": "Woman leaves sleeping man, minor change."
+  },
+  "s022": {
+   "score": 7,
+   "reason": "Heated argument ends with man leaving, heightening conflict."
+  },
+  "s023": {
+   "score": 7,
+   "reason": "Meeting Lasse and agreeing to travel together sets main quest."
+  },
+  "s024": {
+   "score": 4,
+   "reason": "Confrontation resolves into calm waiting, shows alliance."
+  },
+  "s025": {
+   "score": 9,
+   "reason": "Reveals Valkaama destination, ending wandering arc."
+  },
+  "s026": {
+   "score": 1,
+   "reason": "Sleepy passenger, purely atmospheric."
+  },
+  "s027": {
+   "score": 5,
+   "reason": "Plans for Inarijärvi, establishing future travel."
+  },
+  "s028": {
+   "score": 3,
+   "reason": "Finding shelter, minor plot progression."
+  },
+  "s029": {
+   "score": 7,
+   "reason": "Mutual trust and concrete destination solidified."
+  },
+  "s030": {
+   "score": 6,
+   "reason": "Bar confrontation leads to older man’s departure."
+  },
+  "s031": {
+   "score": 2,
+   "reason": "Brief argument, little effect on story."
+  },
+  "s032": {
+   "score": 3,
+   "reason": "One man enters tent, leaving the other alone."
+  },
+  "s033": {
+   "score": 4,
+   "reason": "Man mentions names, hinting at past connections."
+  },
+  "s034": {
+   "score": 7,
+   "reason": "Runa learns Lasse’s distress and decides to rescue him."
+  },
+  "s035": {
+   "score": 4,
+   "reason": "Urgent request introduced, but unresolved."
+  },
+  "s036": {
+   "score": 8,
+   "reason": "Reunion reveals Lasse’s past and refusal to stay."
+  },
+  "s037": {
+   "score": 2,
+   "reason": "Peaceful walk, atmospheric filler."
+  },
+  "s038": {
+   "score": 8,
+   "reason": "Couple commits to go together, key relationship decision."
+  },
+  "s039": {
+   "score": 3,
+   "reason": "Decision to stay briefly at ruin, minor."
+  },
+  "s040": {
+   "score": 6,
+   "reason": "Teemu leaves, woman follows; pivotal confrontation."
+  },
+  "s041": {
+   "score": 9,
+   "reason": "Climactic accusation and neutralization of threat."
+  },
+  "s042": {
+   "score": 9,
+   "reason": "Final departure and title, concluding the narrative."
+  },
+  "s043": {
+   "score": 0,
+   "reason": "Credits, no story content."
+  }
+ }
+}

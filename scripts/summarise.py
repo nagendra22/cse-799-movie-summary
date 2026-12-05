@@ -1,0 +1,89 @@
+#!/usr/bin/env python
+"""Summary cut: score the scenes, fill the length budget, render the plan from the original film.
+
+  scripts/summarise.py valkaama-2010                 score (if not done) and write the plan
+  scripts/summarise.py valkaama-2010 --render        ... and render it with a synopsis
+  scripts/summarise.py valkaama-2010 --plan my.txt --name by_hand --render     render a given plan
+
+Scores and plan: data/outputs/<film>/.../summary/. Video: data/renders/<film>/summary/<name>/.
+"""
+import argparse
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from src import scenes as scenes_io  # noqa: E402
+from src import summarise as sm  # noqa: E402
+from src.config import film_paths, load_config, resolve_variant  # noqa: E402
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("film")
+    ap.add_argument("--share", type=float, help="summary length as a share of the film (default: config)")
+    ap.add_argument("--plan", help="use this plan file instead of scoring")
+    ap.add_argument("--name", help="name of the output folder (default: scorer and share)")
+    ap.add_argument("--render", action="store_true", help="render the plan and write its synopsis")
+    ap.add_argument("--force", action="store_true", help="score again even if scores exist")
+    ap.add_argument("--variant", help="describe model whose descriptions are used (default: config)")
+    args = ap.parse_args()
+
+    cfg = load_config()
+    sc = cfg["summary"]
+    paths = film_paths(cfg, args.film, resolve_variant(cfg, args.variant))
+    scenes = scenes_io.read_scenes(paths.scenes_json)
+    by_short = {sm.short(s["scene_id"]): s for s in scenes}
+    film_s = scenes[-1]["end"]
+
+    if args.plan:
+        plan_path, name = Path(args.plan), args.name or Path(args.plan).stem
+    else:
+        share = args.share or sc["target_share"]
+        name = args.name or f"{sc['scorer']}_{round(share * 100)}pct"
+        scores_file = sm.summary_dir(paths) / f"scores_{sc['scorer']}.json"
+        if scores_file.exists() and not args.force:
+            scored = json.loads(scores_file.read_text(encoding="utf-8"))
+        elif sc["scorer"] == "text_model":
+            scored = sm.score_scenes_text_model(args.film, paths, cfg, sc["text_model"])
+            print(f"scored {len(scored['scores'])} scenes with {scored['model']} in {scored['seconds']:.0f} s "
+                  f"(untrained placeholder); missing: {scored['missing'] or 'none'}")
+        else:
+            raise SystemExit(f"no scores file {scores_file} for scorer '{sc['scorer']}'")
+        scores = {k: v["score"] for k, v in scored["scores"].items()}
+        chosen = sm.fill_budget(scenes, scores, share * film_s)
+        plan_path = sm.summary_dir(paths) / f"plan_{name}.txt"
+        sm.write_plan(plan_path, [(sm.short(s["scene_id"]), s["start"], s["end"]) for s in chosen], by_short,
+                      [f"{args.film}: summary plan, scorer {sc['scorer']} (trained: {scored.get('trained')}), "
+                       f"target {share:.0%} of the film"],
+                      {k: f"score {v['score']}: {v['reason']}" for k, v in scored["scores"].items()})
+        dist = {}
+        for v in scores.values():
+            dist[v] = dist.get(v, 0) + 1
+        print("score distribution (score: scenes):", dict(sorted(dist.items(), reverse=True)))
+
+    ranges = sm.read_plan(plan_path, by_short)
+    total = sum(b - a for _, a, b in ranges)
+    print(f"plan {plan_path}: {len(ranges)} ranges from {len({r[0] for r in ranges})} scenes, "
+          f"{total / 60:.1f} min ({total / film_s:.0%} of the film)")
+    if not args.render:
+        return
+    out_dir = paths.data_root / "renders" / args.film / "summary" / name
+    out_dir.mkdir(parents=True, exist_ok=True)
+    report = sm.render_plan(cfg, paths.video, ranges, out_dir / "summary_cut.mp4",
+                            cfg["films"][args.film].get("audio_track", 0))
+    (out_dir / "plan.txt").write_text(plan_path.read_text(encoding="utf-8"), encoding="utf-8")
+    text = sm.summary_synopsis(args.film, paths, cfg, sc["text_model"], [r[0] for r in ranges])
+    f = cfg["films"][args.film]
+    (out_dir / "summary_synopsis.md").write_text(
+        f"# {f['title']}: summary synopsis\n\n{text}\n\n---\n\nWritten by `{sc['text_model']}` from the descriptions of "
+        f"the selected scenes only. Source film licence: {f['licence']}; {f['attribution']}.\n", encoding="utf-8")
+    (out_dir / "render_report.json").write_text(json.dumps(report, indent=1) + "\n")
+    print(f"rendered {report['rendered_seconds'] / 60:.1f} min in {report['render_wall_seconds'] / 60:.1f} min; "
+          f"difference from the plan {report['difference_seconds']:+.2f} s")
+    print("written:", out_dir / "summary_cut.mp4", "and summary_synopsis.md")
+
+
+if __name__ == "__main__":
+    main()
