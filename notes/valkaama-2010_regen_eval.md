@@ -39,3 +39,20 @@ Each of these took 3.5 to 4 minutes for 2 seconds of film.
 Scene 8 last frame to scene 23 first frame, wan21-flf2v-14b, 20 steps, 2 s: starts and ends on the
 real frames; in between a fast camera move and an invented person crossing the foreground (the
 prompt mentioned a man with a backpack walking up).
+
+## Hybrid reconstruction of a whole scene (scripts/hybrid.py)
+
+Inside every shot one real frame is kept every 2 s; the frames between are generated; the original
+audio is laid over the result. Model: wan21-flf2v-14b-4step-480p (832x480, 16 fps, 4 steps).
+
+| Stretch | Film time | Pieces | Frames generated | Generation time | Peak memory | SSIM | PSNR |
+|---|---|---|---|---|---|---|---|
+| Part of scene 16 | 21.5 s | 13 | 94% | 11.4 min | 53 GB | 0.90 | 27.5 dB |
+| Scene 16 (Erik tells Runa that Ari is dead) | 154 s | 83 | 94% | 81.6 min | not recorded | 0.89 | 26.1 dB |
+
+- About 32 s of generation per second of film; the whole film (5586 s) would take about 2 days.
+- Lowest-scoring part of scene 16: the wide shot at 42-50 s where one person walks to the table
+  and the other sits down (3 of 77 two-second stretches below SSIM 0.8).
+- Lips do not follow the speech (the model does not hear the audio).
+- Reviewed by the user on 2026-12-04: quality judged good enough at 480p for now; a higher
+  resolution is to be used for a final video. This model is the working choice.
