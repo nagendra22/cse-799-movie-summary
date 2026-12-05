@@ -3,13 +3,23 @@
 ## Objective
 
 Take a feature film, break it into scenes, understand each scene and the
-whole story, and then rebuild the film from those scenes in two forms:
+whole story, and then rebuild the film from those scenes in three forms:
 
-- **Full reconstruction**: every scene, in order, rendered back into one
-  video. This must match the original film and is the correctness check
-  for segmentation.
-- **Summary cut**: a shorter video made from a selected subset of scenes,
-  in story order, with a matching short text synopsis.
+- **Summary cut (extractive)**: a shorter video made by cutting a selected
+  subset of scenes from the original and joining them in story order, with
+  a matching short text synopsis. This is the baseline.
+- **Hybrid reconstruction**: a scene or the whole film rebuilt from sparse
+  real frames: inside every shot one real frame is kept every 2 s, a video
+  generation model produces the frames between, and the original audio is
+  laid over the result. It has a ground truth (the original), so it
+  measures how faithful the generator is.
+- **Hybrid summary cut**: a summary that combines real footage with
+  generated footage. What is generated in it is not decided yet (see open
+  questions).
+
+A full extractive reconstruction (every scene cut and rejoined) is NOT an
+output: it would be the original film. Only a short check that the cutting
+code is frame-accurate is needed.
 
 Scene selection for the summary cut will eventually be driven by
 predicted viewer emotion and narrative turning points. In the pilot,
@@ -18,9 +28,9 @@ the scene list for the summary cut is supplied by hand.
 ## Pilot scope
 
 Build the pipeline end to end on 3-5 films: per-scene description and
-embedding, movie synopsis, full reconstruction, and a summary cut from a
-hand-written scene list. The pilot does not produce model accuracy
-results. Do not add emotion models, turning-point models, scene
+embedding, movie synopsis, an extractive summary cut from a hand-written
+scene list, and the hybrid outputs. The pilot does not produce model
+accuracy results. Do not add emotion models, turning-point models, scene
 weighting or automatic scene selection unless asked.
 
 ## Pilot films
@@ -40,22 +50,23 @@ missing, stop and tell me which one.
 
 ## Hardware
 
-- Jetson AGX Thor (128 GB, CUDA, ARM, Jetson Linux): the whole pilot runs
-  here. Qwen-Omni inference uses NVIDIA's PyTorch container; plain pip
-  torch wheels may not work. Some packages may need building from source.
+- Jetson AGX Thor (128 GB unified memory, CUDA 13.2, ARM, Jetson Linux):
+  the whole pilot runs here. Plain pip torch wheels from the cu132 index
+  work (`torch==2.15.0+cu132`). There is no docker access and no sudo.
 - MacBook (M4 Pro, 48 GB): optional. The code must stay machine-agnostic:
-  the Qwen step takes `--device auto|cuda|mps|cpu`, and the data root comes
+  the model steps take `--device auto|cuda|mps|cpu`, and the data root comes
   from `config.yaml` or the `MOVIESUM_DATA` environment variable.
 
-Write scripts so the Qwen step reads clips and writes outputs from a
+Write scripts so each model step reads clips and writes outputs from a
 shared folder, with no dependence on the other steps' environment.
 If you are unsure which machine you are on, check before installing
 anything.
 
 The Thor's system ffmpeg is NVIDIA's cut-down build: no software H.264 or
 AAC decoder, no `scale` filter, no libx264 or AAC encoder. `ffprobe` works.
-Frame reading currently goes through OpenCV. Clip cutting and rendering
-need a full ffmpeg build (not chosen yet).
+Frame reading goes through OpenCV. Clip cutting and rendering use the full
+static ffmpeg build that the pip package `imageio-ffmpeg` ships
+(`ffmpeg.binary` in `config.yaml`).
 
 ## Directory layout
 
@@ -65,7 +76,8 @@ data/
   scenes/<film>/         scenes.json (boundaries and metadata)
   clips/<film>/          one clip per scene or window
   outputs/<film>/        descriptions.jsonl, embeddings/, synopsis.md
-  renders/<film>/        full_reconstruction.mp4, summary_cut.mp4, summary_synopsis.md
+  renders/<film>/        summary_cut.mp4, summary_synopsis.md, hybrid/ (hybrid
+                         reconstructions), regen/ and bridges/ (generation tests)
   annotations/<film>/    turning_points.csv (written by me, by hand)
 src/                     pipeline code, one module per step
 scripts/                 thin CLI entry points, one per step
@@ -111,18 +123,32 @@ resumable: skip work whose output already exists unless `--force`.
 8. **render** - given a film slug and an ordered list of scene ids,
    cut those scenes from the ORIGINAL video in `data/raw/` at full
    quality and join them into one file under `data/renders/<film>/`.
-   - `--all` renders every scene in order (full reconstruction).
-     Verify its duration matches the source to within 1 s and report
-     any gap or overlap between consecutive scenes.
-   - `--scenes summary.txt` renders a summary cut from a hand-written
-     list. Also write `summary_synopsis.md`: a short synopsis built
-     only from the selected scenes' descriptions.
+   - `--scenes summary.txt` renders the extractive summary cut from a
+     hand-written list. Also write `summary_synopsis.md`: a short synopsis
+     built only from the selected scenes' descriptions.
+   - `--all` exists only as a check of the cutting code, not as an output:
+     run it on a few consecutive scenes, verify the duration matches the
+     same stretch of the source to within 1 s, and report any gap or
+     overlap between consecutive scenes.
    Never render from the low-resolution analysis clips, and never use
    the overlapping windows; use scene boundaries only.
-9. **qa** - write `notes/<film>_qa.md`: scene count, length stats,
-   unmatched scenes, clips over the token budget, reconstruction
-   duration check, and a random sample of 10 scenes (times +
-   description) for me to check by eye.
+9. **hybrid reconstruction** (Thor, `scripts/hybrid.py`) - for a scene or
+   a time range: lay the stretch on the generator's frame grid, keep one
+   real frame every 2 s inside every shot, generate the frames between
+   each pair of kept frames with a first/last-frame video model, and lay
+   the original audio over the result. Pieces never span a shot change.
+   Writes the hybrid video, a side-by-side with the original, and a report
+   (share of frames generated, time, SSIM/PSNR against the original).
+   Resumable piece by piece. The model is Wan 2.1 FLF2V-14B with the
+   lightx2v 4-step LoRA at 832x480 for now (`hybrid.model` in
+   `config.yaml`; use a higher resolution only for a final video). See
+   `notes/valkaama-2010_regen_eval.md`. Generated video has no sound of
+   its own and lips do not follow the speech.
+10. **hybrid summary cut** - not designed yet (see open questions).
+11. **qa** - write `notes/<film>_qa.md`: scene count, length stats,
+   unmatched scenes, clips over the token budget, the cutting check from
+   step 8, and a random sample of 10 scenes (times + description) for me
+   to check by eye.
 
 The thresholds in steps 3-4 are starting values. Keep them in one
 config file, not hard-coded.
@@ -177,6 +203,10 @@ All times are seconds from the start of the video file, as floats.
   assume another copy of the film has the same timing.
 - Do not send video, audio or frames to any external API or cloud
   service. Text (scene descriptions, subtitles) may go to a text model.
+  This covers video generation too: only locally run models.
+- Generated video is also a derivative of the source film: same licence,
+  kept under `data/renders/`, never uploaded or shared. Label generated
+  footage as generated wherever it is shown next to the original.
 - Prefer `.py` scripts over notebooks. One notebook under `notes/` for
   exploring outputs is fine.
 - Add tests for segmentation, alignment and length normalisation.
@@ -189,8 +219,14 @@ All times are seconds from the start of the video file, as floats.
 
 ## Environment
 
-- Python 3.12 on the Thor (3.11 or later elsewhere), virtual environment in `.venv`, dependencies pinned in
-  `requirements.txt` (Mac) and `requirements-thor.txt` (Thor).
+- Python 3.12 on the Thor (3.11 or later elsewhere). Four virtual
+  environments, none of them committed to git:
+  - `.venv` - the pipeline steps (`requirements.txt`).
+  - `.venv-qwen` - Qwen omni describe models (`requirements-thor.txt`).
+  - `.venv-wemm` - WeMM-Video describe models (`requirements-wemm-thor.txt`).
+  - `.venv-wan` - video generation (`requirements-wan-thor.txt`).
+- Model weights are in the Hugging Face cache under `~/hf`. Run model
+  steps with `HF_HUB_OFFLINE=1`.
 - ffmpeg must be installed; check with `ffmpeg -version`.
 - Expected Mac packages: numpy, pandas, matplotlib, pysrt, rapidfuzz,
   scenedetect, pdfplumber, pytest.
@@ -214,8 +250,18 @@ stable so these stages can be added without re-running the pilot steps.
 
 ## Open questions to raise with me
 
-- Which model writes the merged descriptions and synopsis (not decided).
-- Whether Qwen embeddings should be mean-pooled last hidden states or
-  something else; propose an option and explain it before implementing.
+- Which text model writes the merged descriptions and synopsis
+  (`text_models.default` is not set; gpt-oss:120b, qwen3.8:27b and
+  gemma4:31b have been run).
+- Whether the describe model stays WeMM-Video-9B: to be confirmed on a
+  second film.
+- Which pooling of the describe model's hidden states is the scene
+  embedding. Five are saved per clip; `media_mean` is the working default
+  and has not been confirmed.
+- How to keep character identity across clips. Each clip is described on
+  its own, so the synopsis merges different characters into one person.
+- What is generated in the hybrid summary cut: bridges between scenes,
+  condensed versions of long scenes, or both.
+- How to score a synopsis (a fact checklist from the screenplay has been
+  proposed, not built).
 - Scene grouping method for films without a script.
-
