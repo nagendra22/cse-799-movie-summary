@@ -345,3 +345,39 @@ per fit. Checked on one held-out movie (words and VGG-ish, 8,300 x 4,096): predi
 differ from the reference by less than 2e-4 at penalties from 3,162 up and only become
 visible below 316, which are never chosen. Small cases (the GRU's ridge control, 69
 features) still use the reference code, so the GRU results do not change.
+
+## 11. Text features from an open language model (2026-12-05)
+
+Why: REELMO's feature extraction cannot be reproduced for a film outside the dataset (no
+extraction code; the GPT-3 embedding model is retired). Features we extract ourselves can.
+The subtitles ship with REELMO, so the words input can be rebuilt without any video.
+
+- `reelmo/subtitles.py`, `reelmo/text_features.py`, `scripts/build_text_windows.py`: the
+  English subtitle cues of a movie are read by Qwen2.5-Omni-7B (already in the local
+  Hugging Face cache, `HF_HOME=/home/nagendra/hf`; loads in 22 s, 18 GB) as one running
+  dialogue; each cue gets the mean hidden state of its tokens at layer 20 of 28 (3,584
+  numbers), cues are placed on the 1 Hz timeline (zeros where nobody speaks) and averaged
+  over the same 30 s windows. The output is a window file with one block, "text", that
+  `run_baselines.py` and `run_gru.py` read unchanged.
+- Settings fixed before any result: layer 20; context 64 tokens (short) and 1,536 tokens
+  (long) of earlier dialogue, at least. No other layer or context has been tried.
+- Build time for 59 movies: 15 minutes (short), under 10 minutes (long). Features in
+  `data/processed/thor/text/<setting>/`, reports in `reports/thor/text/`.
+- `scripts/compare_predictions.py` compares any saved predictions with the fixed rule.
+
+Results on the 44 working movies (`reports/thor/text/dev_44_movies_comparison.md`):
+
+| model | mean r |
+|---|---|
+| words, GPT-3 features (REELMO), ridge | +0.142 |
+| words, Qwen short context, ridge | +0.198 |
+| words, Qwen long context, ridge | +0.217 |
+| words, Qwen long context, GRU (16 components) | +0.188 |
+| words, Qwen long context, ridge + GRU average | +0.234 |
+| all REELMO inputs, ridge + GRU average (previous best) | +0.225 |
+| Qwen long ridge + all-inputs ridge + all-inputs GRU, average | +0.265 |
+| the four models above averaged (text ridge, text GRU, all-inputs ridge and GRU) | +0.272 |
+
+Long context is better than short in 37 of 44 movies. The words-only average (+0.234,
+needs only a subtitle file) shows no clear difference from the previous best (+0.225).
+Not done: the 15 test movies, any new film, sound or picture features of our own.

@@ -10,3 +10,7 @@ matplotlib==3.11.2
 numpy==2.5.5
 pandas==3.1.2
 pytest==9.2.0
+# For scripts/build_text_windows.py only (text features from an open language model);
+# the models themselves are read from the local Hugging Face cache (HF_HOME), never downloaded.
+transformers==5.26.0
+accelerate==1.16.0
