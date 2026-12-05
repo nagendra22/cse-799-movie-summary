@@ -47,7 +47,7 @@ def main() -> None:
         bc = bridge.model_config(cfg, model)
         shots = json.loads(paths.shots_json.read_text(encoding="utf-8"))["shot_changes"]
         total, pieces = regen.plan_pieces(start, end, shots, bc["fps"], cfg["hybrid"]["piece_frames"],
-                                          cfg["hybrid"]["min_piece_frames"])
+                                          cfg["hybrid"]["min_piece_frames"], bc["source_fps"])
         covered = len({g for a, b in pieces for g in range(a + 1, b)})
         print(f"{end - start:.1f} s of film = {total} frames at {bc['fps']} fps; {len(pieces)} pieces; "
               f"{covered} frames generated ({covered / total:.0%}), {total - covered} real")

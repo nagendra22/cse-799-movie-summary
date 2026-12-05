@@ -21,7 +21,7 @@ from src.media import ffmpeg_exe
 
 
 def plan_pieces(start: float, end: float, shot_changes: list[float], fps: int, piece_frames: int,
-                min_piece_frames: int = 5) -> tuple[int, list[tuple[int, int]]]:
+                min_piece_frames: int = 5, source_fps: float | None = None) -> tuple[int, list[tuple[int, int]]]:
     """Grid frames and pieces for the stretch [start, end).
 
     Returns (number of grid frames, [(first, last), ...]) with first/last as inclusive grid-frame
@@ -33,10 +33,13 @@ def plan_pieces(start: float, end: float, shot_changes: list[float], fps: int, p
     cuts = sorted(c for c in shot_changes if start < c < end)
     bounds = [start, *cuts, end]
     pieces = []
+    margin = 0.5 / source_fps if source_fps else 0.0
     for a, b in zip(bounds, bounds[1:]):
         # grid frames whose time lies in [a, b)
         g0 = -int(-((a - start) * fps - 1e-6) // 1)
-        g1 = min(total - 1, -int(-((b - start) * fps - 1e-6) // 1) - 1)
+        # A grid frame shows the NEAREST source frame, so one within half a source frame of the
+        # cut already shows the next shot: the shot's last usable grid frame lies before that.
+        g1 = min(total - 1, -int(-((b - margin - start) * fps - 1e-6) // 1) - 1)
         g = max(g0, 0)
         while g1 - g >= min_piece_frames - 1:
             span = min(piece_frames - 1, 4 * ((g1 - g) // 4))
@@ -79,7 +82,8 @@ def run(film: str, paths, cfg: dict, start: float, end: float, name: str, model:
     hc = cfg["hybrid"]
     fps, w, h = bc["fps"], bc["width"], bc["height"]
     shots = json.loads(paths.shots_json.read_text(encoding="utf-8"))["shot_changes"]
-    total, pieces = plan_pieces(start, end, shots, fps, hc["piece_frames"], hc["min_piece_frames"])
+    total, pieces = plan_pieces(start, end, shots, fps, hc["piece_frames"], hc["min_piece_frames"],
+                                bc["source_fps"])
     out_dir = paths.data_root / "renders" / film / "hybrid" / f"{name}_{bc['name']}"
     pdir = out_dir / "pieces"
     pdir.mkdir(parents=True, exist_ok=True)

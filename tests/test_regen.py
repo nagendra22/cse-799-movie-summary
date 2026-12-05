@@ -31,3 +31,15 @@ def test_very_short_shot_is_left_real():
     total, pieces = plan_pieces(0.0, 4.0, [2.0, 2.2], 16, 33, 5)
     assert all(not (32 <= a < 36) for a, _ in pieces)          # the 0.2 s shot has no piece
     assert pieces[0] == (0, 28) and pieces[-1][0] >= 36
+
+
+def test_piece_does_not_end_on_a_grid_frame_that_shows_the_next_shot():
+    # Cut at 9.99 s: grid frame 159 (9.9375 s) is fine, but with a cut at 9.95 s the nearest
+    # 25 fps source frame to 9.9375 s is 9.96 s, which belongs to the next shot.
+    _, pieces = plan_pieces(0.0, 20.0, [9.95], 16, 33, 5, source_fps=25)
+    last_in_first_shot = max(b for a, b in pieces if a < 159)
+    assert last_in_first_shot / 16 < 9.95 - 0.02
+    for a, b in pieces:
+        for g in (a, b):
+            nearest = round(g / 16 * 25) / 25
+            assert (nearest < 9.95) == (g / 16 < 9.95 - 0.02 + 1e-9) or g / 16 >= 9.95
