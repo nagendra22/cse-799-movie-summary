@@ -70,7 +70,7 @@ def mux_audio(cfg: dict, silent: Path, video: Path, start: float, seconds: float
 
 
 def run(film: str, paths, cfg: dict, start: float, end: float, name: str, model: str | None = None,
-        seed: int = 0, device: str = "cuda", max_pieces: int | None = None) -> dict:
+        seed: int = 0, device: str = "cuda", max_pieces: int | None = None, bridger=None) -> dict:
     import imageio.v3 as iio
     import numpy as np
     from PIL import Image
@@ -103,7 +103,8 @@ def run(film: str, paths, cfg: dict, start: float, end: float, name: str, model:
     todo = [p for p in pieces if not (pdir / f"p{p[0]:06d}_{p[1]:06d}.mp4").exists()]
     if max_pieces is not None:
         todo = todo[:max_pieces]
-    bridger = bridge.Bridger(bc, device) if todo else None
+    if todo and bridger is None:
+        bridger = bridge.Bridger(bc, device)
     t_run = time.time()
     for n, (a, b) in enumerate(todo, start=1):
         prompt = bridge.span_caption(scenes, desc, start + a / fps, start + b / fps)
@@ -151,3 +152,48 @@ def run(film: str, paths, cfg: dict, start: float, end: float, name: str, model:
               **bridge.similarity(cfg, silent, reference)}
     (out_dir / "report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     return {**report, "output": str(final), "comparison": str(compare)}
+
+
+def join_videos(cfg: dict, files: list[Path], out: Path) -> float:
+    """Join videos of the same size and frame rate end to end (re-encoded once). Returns the duration."""
+    listing = out.with_suffix(".txt")
+    listing.write_text("".join(f"file '{f.resolve()}'\n" for f in files), encoding="utf-8")
+    subprocess.run([ffmpeg_exe(cfg), "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0",
+                    "-i", str(listing), "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-c:a", "aac",
+                    "-b:a", "160k", str(out)], check=True)
+    listing.unlink()
+    probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(out)],
+                           capture_output=True, text=True)
+    return float(probe.stdout.strip())
+
+
+def run_plan(film: str, paths, cfg: dict, ranges: list[tuple[str, float, float]], name: str,
+             model: str | None = None, seed: int = 0, device: str = "cuda") -> dict:
+    """Hybrid version of a summary plan: every range is reconstructed (sparse real frames, the rest
+    generated, original audio) and the results are joined in plan order."""
+    bc = bridge.model_config(cfg, model)
+    bridger, reports, t0 = None, [], time.time()
+    for i, (sid, a, b) in enumerate(ranges):
+        sub = f"{name}/{i:02d}_{sid}"
+        done_dir = paths.data_root / "renders" / film / "hybrid" / f"{sub}_{bc['name']}"
+        if bridger is None and not (done_dir / "report.json").exists():
+            bridger = bridge.Bridger(bc, device)
+        r = run(film, paths, cfg, a, b, sub, model=model, seed=seed, device=device, bridger=bridger)
+        reports.append({"scene": sid, **r})
+        print(f"range {i + 1}/{len(ranges)} {sid} ({b - a:.0f} s) done: SSIM {r['ssim']}; "
+              f"elapsed {(time.time() - t0) / 3600:.2f} h", flush=True)
+    out_dir = paths.data_root / "renders" / film / "summary" / f"{name}_hybrid"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    seconds = join_videos(cfg, [Path(r["output"]) for r in reports], out_dir / "hybrid_summary.mp4")
+    join_videos(cfg, [Path(r["comparison"]) for r in reports], out_dir / "hybrid_summary_vs_original.mp4")
+    frames = sum(r["grid_frames"] for r in reports)
+    gen = sum(r["frames_generated"] for r in reports)
+    summary = {"film": film, "model": bc["name"], "width": bc["width"], "height": bc["height"], "fps": bc["fps"],
+               "ranges": len(reports), "seconds": seconds, "planned_seconds": sum(b - a for _, a, b in ranges),
+               "frames": frames, "frames_generated": gen, "share_generated": gen / frames,
+               "generation_seconds": sum(r["generation_seconds"] for r in reports),
+               "ssim_by_range": {f"{i:02d}_{r['scene']}": r["ssim"] for i, r in enumerate(reports)},
+               "ssim_mean_weighted": sum(r["ssim"] * r["grid_frames"] for r in reports) / frames}
+    (out_dir / "report.json").write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
+    return {**summary, "output": str(out_dir / "hybrid_summary.mp4"),
+            "comparison": str(out_dir / "hybrid_summary_vs_original.mp4")}

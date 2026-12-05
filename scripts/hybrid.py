@@ -21,19 +21,36 @@ from src.config import film_paths, load_config  # noqa: E402
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("film")
+    ap.add_argument("--plan", help="a summary plan file: reconstruct every range in it and join them "
+                                   "(output under renders/<film>/summary/<name>_hybrid/)")
     ap.add_argument("--scene", help="scene id, e.g. s016")
     ap.add_argument("--start", type=float, help="start time in the film (s), instead of --scene")
     ap.add_argument("--end", type=float)
     ap.add_argument("--name", help="output folder name (default: the scene id)")
     ap.add_argument("--model", help="entry of bridge_models (default: hybrid.model in config.yaml)")
     ap.add_argument("--max-pieces", type=int, help="generate at most this many new pieces in this run")
-    ap.add_argument("--plan", action="store_true", help="only print the plan, generate nothing")
+    ap.add_argument("--dry-run", dest="plan_only", action="store_true", help="only print the piece plan, generate nothing")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--device", default="cuda")
     args = ap.parse_args()
 
     cfg = load_config()
     paths = film_paths(cfg, args.film)
+    if args.plan:
+        from src import summarise as sm
+        by_short = {sm.short(x["scene_id"]): x for x in scenes_io.read_scenes(paths.scenes_json)}
+        ranges = sm.read_plan(Path(args.plan), by_short)
+        name = args.name or Path(args.plan).stem.removeprefix("plan_")
+        total = sum(b - a for _, a, b in ranges)
+        print(f"{len(ranges)} ranges, {total / 60:.1f} min of film", flush=True)
+        if args.plan_only:
+            return
+        r = regen.run_plan(args.film, paths, cfg, ranges, name, model=args.model or cfg["hybrid"]["model"],
+                           seed=args.seed, device=args.device)
+        print(f"hybrid summary: {r['seconds'] / 60:.1f} min, {r['share_generated']:.0%} of frames generated, "
+              f"generation {r['generation_seconds'] / 3600:.1f} h, mean SSIM {r['ssim_mean_weighted']:.3f}")
+        print("written:", r["output"], "and", r["comparison"])
+        return
     if args.scene:
         s = bridge.scene_by_suffix(scenes_io.read_scenes(paths.scenes_json), args.scene)
         start, end, name = s["start"], s["end"], args.name or s["scene_id"].rsplit("_", 1)[1]
@@ -42,7 +59,7 @@ def main() -> None:
     else:
         ap.error("give --scene, or --start and --end")
     model = args.model or cfg["hybrid"]["model"]
-    if args.plan:
+    if args.plan_only:
         import json
         bc = bridge.model_config(cfg, model)
         shots = json.loads(paths.shots_json.read_text(encoding="utf-8"))["shot_changes"]
