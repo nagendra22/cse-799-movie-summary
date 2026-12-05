@@ -308,3 +308,40 @@ Open points:
   `reelmo/agreement.py`) and ridge on picture, sound or words alone
   (`scripts/run_ridge_by_input.py`, which takes the same `--backend`, `--precision` and
   `--device` options as `run_baselines.py`).
+
+## 10. Test set and working set (2026-12-05)
+
+The user decided to set aside a final test set before any tuning, and to work on emotion
+only in this repository (turning points live in a separate one).
+
+- `splits/test_movies.txt`: 15 movies drawn at random by `scripts/make_split.py` (fixed
+  seed, no result consulted). **Do not score anything on them** until the user asks for
+  the final test; models for that test are trained on the working set only.
+- `splits/dev_movies.txt`: the other 44, the working set. Every choice of model, input or
+  setting is made here, still leave-one-movie-out. Pass them with `--movies`.
+- The 59-movie results had already been seen, so the 15 are not perfectly untouched; the
+  split protects every choice made from this date on.
+
+Reference results on the 44 working movies, GPU 32-bit, in
+`reports/thor/gpu32/dev_44_movies/` (predictions in `data/processed/thor/gpu32/dev_44_movies/`):
+
+| model | mean r on the 44 | on all 59, for comparison |
+|---|---|---|
+| ridge, all inputs | +0.203 | +0.222 |
+| GRU | +0.208 | +0.237 |
+| ridge + GRU average | +0.225 | +0.252 |
+| ridge, sound only | +0.168 | +0.185 |
+| ridge, words only (GPT-3) | +0.142 | +0.151 |
+| ridge, picture only | +0.096 | +0.111 |
+
+Times: ridge 1,060 s (2 workers x 7 threads), GRU 978 s (14 workers), ridge by input 726 s.
+
+Ridge with more rows than features (one kind of input on its own: about 4,100 columns,
+8,300 rows) used to fall back to the numpy 64-bit SVD on the CPU even with `--device cuda`:
+75 s per fit, and the by-input run had not finished its first input after 35 minutes.
+`solvers.ridge_path_columns` now computes this case with PyTorch from the
+features-by-features matrix when there are at least `MANY_FEATURES` (512) features: 1.1 s
+per fit. Checked on one held-out movie (words and VGG-ish, 8,300 x 4,096): predictions
+differ from the reference by less than 2e-4 at penalties from 3,162 up and only become
+visible below 316, which are never chosen. Small cases (the GRU's ridge control, 69
+features) still use the reference code, so the GRU results do not change.

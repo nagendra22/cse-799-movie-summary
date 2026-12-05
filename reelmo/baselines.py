@@ -18,7 +18,7 @@ from dataclasses import dataclass
 import numpy as np
 
 from .parallel import map_folds
-from .solvers import REFERENCE, ridge_path_rows
+from .solvers import MANY_FEATURES, REFERENCE, ridge_path_columns, ridge_path_rows
 
 ALPHAS = tuple(np.logspace(1, 7, 13))
 
@@ -47,11 +47,16 @@ def ridge_path(X_train, Y_train, X_test, alphas, solver=REFERENCE):
     an SVD when there are more rows than features, otherwise the (much smaller)
     rows-by-rows matrix A A' is decomposed, which gives the same predictions.
 
-    `solver` (see reelmo.solvers) chooses how the rows-by-rows case is computed. The
-    default is numpy in 64-bit, the code below. The SVD case is small and always uses it.
+    `solver` (see reelmo.solvers) chooses how the large cases are computed. The default is
+    numpy in 64-bit, the code below. With more rows than features and only a few features
+    (fewer than MANY_FEATURES) the SVD is small, and the code below is always used.
     """
-    if not solver.is_reference and np.shape(X_train)[0] <= np.shape(X_train)[1]:
-        return ridge_path_rows(X_train, Y_train, X_test, alphas, solver)
+    if not solver.is_reference:
+        n, p = np.shape(X_train)
+        if n <= p:
+            return ridge_path_rows(X_train, Y_train, X_test, alphas, solver)
+        if p >= MANY_FEATURES:
+            return ridge_path_columns(X_train, Y_train, X_test, alphas, solver)
     X_train, X_test = np.asarray(X_train, np.float64), np.asarray(X_test, np.float64)
     Y_train = np.asarray(Y_train, np.float64)
     mu, sd = X_train.mean(axis=0), X_train.std(axis=0)

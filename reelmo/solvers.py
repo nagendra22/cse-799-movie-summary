@@ -67,6 +67,9 @@ def choose(backend=None, precision=None, device=None):
     return Solver(backend, f"float{precision or '32'}", device)
 
 
+MANY_FEATURES = 512       # with more rows than features: from this many features on, use PyTorch
+
+
 def ridge_path_rows(X_train, Y_train, X_test, alphas, solver):
     """The rows-by-rows branch of `baselines.ridge_path`, computed with PyTorch.
 
@@ -99,6 +102,41 @@ def ridge_path_rows(X_train, Y_train, X_test, alphas, solver):
         del gram
         left = (cross @ Q).double().cpu().numpy()
         mid = (Q.T @ torch.from_numpy((Y_train - y_mean).astype(f)).to(solver.device)).double().cpu().numpy()
+        lam = np.clip(lam.double().cpu().numpy(), 0.0, None)
+    return np.stack([left @ ((1.0 / (lam + a))[:, None] * mid) + y_mean for a in alphas])
+
+
+def ridge_path_columns(X_train, Y_train, X_test, alphas, solver):
+    """Ridge with more rows than features, computed with PyTorch: for inputs with many features.
+
+    Same predictions and return value as the SVD branch of `baselines.ridge_path`, from the
+    features-by-features matrix A'A (its eigenvalues are the squared singular values of A).
+    Precision and device are used as in `ridge_path_rows`. The inputs are not modified.
+    """
+    import torch
+
+    f = np.dtype(solver.precision)
+    X_train, X_test = np.asarray(X_train), np.asarray(X_test)
+    Y_train = np.asarray(Y_train, np.float64)
+    mu, sd = X_train.mean(axis=0, dtype=np.float64), X_train.std(axis=0, dtype=np.float64)
+    sd[sd < 1e-12] = 1.0
+    y_mean = Y_train.mean(axis=0)
+
+    def standardise(X):
+        Z = X.astype(f)                           # always a copy
+        Z -= mu.astype(f)
+        Z /= sd.astype(f)
+        return torch.from_numpy(Z).to(solver.device)
+
+    with torch.no_grad():
+        A, B = standardise(X_train), standardise(X_test)
+        gram = A.T @ A
+        xty = A.T @ torch.from_numpy((Y_train - y_mean).astype(f)).to(solver.device)
+        del A
+        lam, V = torch.linalg.eigh(gram)
+        del gram
+        left = (B @ V).double().cpu().numpy()
+        mid = (V.T @ xty).double().cpu().numpy()
         lam = np.clip(lam.double().cpu().numpy(), 0.0, None)
     return np.stack([left @ ((1.0 / (lam + a))[:, None] * mid) + y_mean for a in alphas])
 

@@ -70,7 +70,41 @@ def test_torch_route_does_not_modify_its_inputs_and_handles_constant_features():
     assert np.array_equal(X, X0) and np.array_equal(Y, Y0) and np.array_equal(Xte, Xte0)
 
 
-def test_more_rows_than_features_always_uses_the_reference_code():
+def tall(n=700, p=600, k=3, n_test=9, seed=1):
+    """More rows than features, with many features, as with one kind of input on its own."""
+    rng = np.random.default_rng(seed)
+    scale = 10.0 ** rng.uniform(-2, 2, size=p)
+    X, Xte = rng.normal(size=(n, p)) * scale + scale, rng.normal(size=(n_test, p)) * scale + scale
+    Y = (X / scale)[:, :5] @ rng.normal(size=(5, k)) + 0.1 * rng.normal(size=(n, k))
+    return X, Y, Xte
+
+
+@pytest.mark.parametrize("device", DEVICES)
+def test_many_features_and_more_rows_torch_64_bit_matches_the_reference(device):
+    X, Y, Xte = tall()
+    alphas = [0.5, 10.0, 1e4]
+    want = ridge_path(X, Y, Xte, alphas)
+    got = ridge_path(X, Y, Xte, alphas, Solver("torch", "float64", device))
+    assert got.dtype == np.float64 and got.shape == want.shape == (3, 9, 3)
+    assert np.allclose(got, want, rtol=1e-7, atol=1e-9)
+    assert not np.array_equal(got, want)                    # it really did take the other route
+
+
+@pytest.mark.parametrize("device", DEVICES)
+def test_many_features_and_more_rows_torch_32_bit_is_close_to_the_reference(device):
+    X, Y, Xte = tall()
+    X, Xte = np.hstack([X, np.ones((len(X), 1))]), np.hstack([Xte, np.ones((len(Xte), 1))])   # a constant feature
+    alphas = [10.0, 1e4]
+    want = ridge_path(X, Y, Xte, alphas)
+    X32, Xte32 = X.astype(np.float32), Xte.astype(np.float32)
+    X0 = X32.copy()
+    X32.flags.writeable = False
+    got = ridge_path(X32, Y, Xte32, alphas, Solver("torch", "float32", device))
+    assert np.isfinite(got).all() and np.array_equal(X32, X0)
+    assert np.abs(got - want).max() < 1e-3 * np.abs(want).max()
+
+
+def test_more_rows_than_features_and_few_features_uses_the_reference_code():
     rng = np.random.default_rng(2)
     X, Y, Xte = rng.normal(size=(50, 6)), rng.normal(size=(50, 2)), rng.normal(size=(7, 6))
     assert np.array_equal(ridge_path(X, Y, Xte, [1.0, 100.0], Solver("torch", "float32")),
