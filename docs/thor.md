@@ -417,3 +417,22 @@ the start of the film (186 windows cover 5,580 of its 5,586 s):
   decoded once with GStreamer (`decode_film`) into raw files in
   `data/processed/thor/new_movies/valkaama-2010/` (5 GB).
 - Not tried: asking without the subtitle text, the 30B model, a film with video and ratings.
+
+## 13. Export of emotion curves for the movie summariser (2026-12-05)
+
+This project exports the curves; the summariser (`~/ub/movie-summarization`, its own
+repository and sessions) decides how to turn them into scene scores. Nothing of the
+summariser is built or changed from here.
+
+- `scripts/export_emotion_curves.py` writes one JSON file per film and method
+  (`reelmo/export.py`) to `data/processed/thor/exports/emotion/<method>/<film>.json`.
+  The folder is ignored by git: the files are generated and exist only on this machine.
+- Methods: `omni_all_inputs_asked` (rating 0 to 9) and `omni_words_trained` (fraction of
+  viewers reporting the emotion; a few values are slightly below zero). See section 12.
+- Decided with the user: all 20 curves, raw values (the consumer scales within the film),
+  30 s windows, curves only, JSON.
+- Format: `format_version` (1), `film`, `film_seconds`, `method`, `model`, `scale`,
+  `window_seconds`, `emotions` (20 names, fixed order), `windows` (a list of
+  `{"start", "end", "values"}`; seconds from the start of the film, back to back from 0,
+  `values` in the order of `emotions`). The last seconds of a film that do not fill a
+  window have no values (Valkaama: 5,580 to 5,585.96).
