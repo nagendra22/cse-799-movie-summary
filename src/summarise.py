@@ -227,6 +227,31 @@ def snap(t: float, cuts: list[float], lo: float, hi: float, within_s: float = 3.
     return min(near, key=lambda c: abs(c - t)) if near else t
 
 
+PEAK_S = 60.0     # a scene's emotional peak is its most emotional stretch of this length
+
+
+def rank_share(values: dict[str, float]) -> dict[str, float]:
+    """Each value's rank within the set as a share from 0 (lowest) to 1 (highest); ties share the mean rank."""
+    order = sorted(values, key=values.get)
+    out, i = {}, 0
+    while i < len(order):
+        j = i
+        while j + 1 < len(order) and values[order[j + 1]] == values[order[i]]:
+            j += 1
+        for k in order[i:j + 1]:
+            out[k] = ((i + j) / 2) / (len(order) - 1) if len(order) > 1 else 1.0
+        i = j + 1
+    return out
+
+
+def mix_scores(story: dict[str, float], emotion: dict[str, float], story_weight: float) -> dict[str, float]:
+    """story_weight x story rank + (1 - story_weight) x emotion rank, over the scenes that have both.
+    Ranks (not raw values) are mixed, so curves with different scales get the same say."""
+    both = sorted(set(story) & set(emotion))
+    rs, re_ = rank_share({k: story[k] for k in both}), rank_share({k: emotion[k] for k in both})
+    return {k: round(story_weight * rs[k] + (1 - story_weight) * re_[k], 4) for k in both}
+
+
 def emotion_scores(film: str, paths: FilmPaths, cfg: dict, method: str, limit_s: float | None) -> dict:
     """Scene scores from a predicted viewer-emotion curve of the separate emotion project.
 
@@ -259,7 +284,10 @@ def emotion_scores(film: str, paths: FilmPaths, cfg: dict, method: str, limit_s:
             continue
         rel = [(mean_level(windows, [w["values"][i] for w in windows], a, b) - film_mean[i], n) for i, n in enumerate(names)]
         top = ", ".join(n for _, n in sorted(rel, reverse=True)[:3])
-        scores[sid] = {"score": round(level, 3), "reason": f"emotion level {level:+.2f} sd; most above the film's average: {top}"}
+        pa, pb = best_stretch(windows, levels, s["start"], s["end"], PEAK_S)
+        peak = mean_level(windows, levels, pa, pb)
+        scores[sid] = {"score": round(level, 3), "peak": round(peak, 3), "peak_start": pa,
+                       "reason": f"emotion level {level:+.2f} sd; most above the film's average: {top}"}
     out = {"scorer": f"emotion_{method}", "trained": method.endswith("trained"), "source": "emotion project curve",
            "model": data.get("model"), "film": film, "source_file": str(src), "curve_scale": data.get("scale"),
            "window_seconds": data.get("window_seconds"), "limit_s": limit_s, "trims": trims, "scores": scores}

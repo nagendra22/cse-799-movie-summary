@@ -1,0 +1,11 @@
+# valkaama-2010: summary plan, target 17% of the film
+# STORY + EMOTION (omni_all_inputs_asked): turning points (from the SCREENPLAY) kept first; rest by 0.67 x story rank (text model, untrained) + 0.33 x rank of the scene's most emotional minute; long scenes cut to their most emotional 180 s
+s004                        # 80 s; TURNING POINT. turning point (opportunity): Runa discovers a mysterious letter mentioning a homecoming, which triggers her curiosity and disrupts the status quo. | mixed 0.63 = story 7 + emotion peak -0.23 sd
+s009 1530.00-1710.00        # 180 s; TRIMMED from 612 s to its most emotional stretch | mixed 0.90 = story 9 + emotion peak +0.76 sd
+s012                        # 12 s; mixed 0.34 = story 3 + emotion peak +0.14 sd
+s023 2942.76-3122.76        # 180 s; TURNING POINT. turning point (change of plans): Magnus and Lasse meet and decide to travel together toward the poetic community of Valkaama, establishing the main journey of the story. | TRIMMED from 200 s to its most emotional stretch | mixed 0.72 = story 7 + emotion peak +0.35 sd
+s025 3238.32-3420.00        # 182 s; TRIMMED from 254 s to its most emotional stretch | mixed 0.96 = story 9 + emotion peak +2.19 sd
+s026                        # 13 s; mixed 0.21 = story 1 + emotion peak +0.31 sd
+s027                        # 42 s; mixed 0.61 = story 5 + emotion peak +1.12 sd
+s035                        # 109 s; TURNING POINT. turning point (point of no return): Runa books an expensive and immediate flight to Finland, fully committing herself to finding Lasse regardless of the cost. | mixed 0.28 = story 4 + emotion peak -0.74 sd
+s041                        # 158 s; TURNING POINT. turning point (climax): The violent confrontation between Lasse, Magnus, and the delusional Teemu reveals that Valkaama is a myth and ends in Teemu's death. | mixed 0.80 = story 9 + emotion peak +0.11 sd

@@ -1,5 +1,6 @@
 import random
 
+from src import regen
 from src.regen import plan_pieces
 
 
@@ -43,3 +44,23 @@ def test_piece_does_not_end_on_a_grid_frame_that_shows_the_next_shot():
         for g in (a, b):
             nearest = round(g / 16 * 25) / 25
             assert (nearest < 9.95) == (g / 16 < 9.95 - 0.02 + 1e-9) or g / 16 >= 9.95
+
+
+def test_reuse_copies_only_pieces_of_a_run_with_the_same_start_model_and_seed(tmp_path):
+    import json
+    def earlier(name, start, model, seed, stems):
+        d = tmp_path / name
+        (d / "pieces").mkdir(parents=True)
+        (d / "report.json").write_text(json.dumps({"model": model, "start": start}))
+        for s in stems:
+            (d / "pieces" / f"{s}.mp4").write_bytes(b"video")
+            (d / "pieces" / f"{s}.json").write_text(json.dumps({"seed": seed}))
+    earlier("same", 100.0, "m", 0, ["p000000_000032", "p000032_000064"])
+    earlier("other_start", 101.0, "m", 0, ["p000064_000096"])
+    earlier("other_model", 100.0, "x", 0, ["p000064_000096"])
+    earlier("other_seed", 100.0, "m", 7, ["p000064_000096"])
+    out = tmp_path / "plan" / "new"
+    (out / "pieces").mkdir(parents=True)
+    n = regen.reuse_pieces(tmp_path, out, [(0, 32), (32, 64), (64, 96)], 100.0, "m", 0)
+    assert n == 2
+    assert sorted(f.name for f in (out / "pieces").glob("*.mp4")) == ["p000000_000032.mp4", "p000032_000064.mp4"]

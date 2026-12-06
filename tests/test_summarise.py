@@ -89,3 +89,16 @@ def test_snap_moves_only_to_a_shot_change_nearby():
     assert sm.snap(100.0, [98.5, 110.0], 0, 200) == 98.5
     assert sm.snap(100.0, [90.0, 110.0], 0, 200) == 100.0
     assert sm.snap(100.0, [98.5], 99, 200) == 100.0
+
+
+def test_rank_share_runs_from_0_to_1_and_ties_share_a_rank():
+    assert sm.rank_share({"a": 5, "b": 9, "c": 5, "d": 1}) == {"d": 0.0, "a": 0.5, "c": 0.5, "b": 1.0}
+
+
+def test_mix_uses_ranks_so_the_scale_of_the_emotion_values_does_not_matter():
+    story = {"a": 9, "b": 5, "c": 1}
+    small, large = {"a": 0.2, "b": 0.3, "c": 0.1}, {"a": 20, "b": 300, "c": 1}
+    assert sm.mix_scores(story, small, 2 / 3) == sm.mix_scores(story, large, 2 / 3)
+    m = sm.mix_scores(story, small, 2 / 3)
+    assert m["a"] > m["b"] > m["c"]                      # story leads
+    assert sm.mix_scores(story, small, 0.0)["b"] == 1.0   # emotion only

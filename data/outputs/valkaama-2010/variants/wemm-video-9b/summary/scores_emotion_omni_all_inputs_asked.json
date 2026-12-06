@@ -78,174 +78,260 @@
  "scores": {
   "s001": {
    "score": -0.059,
+   "peak": 0.68,
+   "peak_start": 120,
    "reason": "emotion level -0.06 sd; most above the film's average: amusement, contentment, disappointment"
   },
   "s002": {
    "score": 0.265,
+   "peak": 1.483,
+   "peak_start": 300,
    "reason": "emotion level +0.26 sd; most above the film's average: amusement, excitation, contentment"
   },
   "s003": {
    "score": -0.35,
+   "peak": -0.021,
+   "peak_start": 410.04,
    "reason": "emotion level -0.35 sd; most above the film's average: anger, disgust, agitation"
   },
   "s004": {
    "score": -0.399,
+   "peak": -0.226,
+   "peak_start": 480,
    "reason": "emotion level -0.40 sd; most above the film's average: tenderness, contentment, sadness"
   },
   "s005": {
    "score": -0.618,
+   "peak": -0.16,
+   "peak_start": 600,
    "reason": "emotion level -0.62 sd; most above the film's average: sadness, confusion, anger"
   },
   "s006": {
    "score": -1.183,
+   "peak": -1.177,
+   "peak_start": 764.24,
    "reason": "emotion level -1.18 sd; most above the film's average: disgust, embarrassment, fear"
   },
   "s007": {
    "score": -0.711,
+   "peak": -0.512,
+   "peak_start": 899.6,
    "reason": "emotion level -0.71 sd; most above the film's average: sadness, anger, anguish"
   },
   "s008": {
    "score": 0.093,
+   "peak": 0.836,
+   "peak_start": 1080,
    "reason": "emotion level +0.09 sd; most above the film's average: sadness, tenderness, compassion"
   },
   "s009": {
    "score": 0.346,
+   "peak": 0.758,
+   "peak_start": 1650,
    "reason": "emotion level +0.35 sd; most above the film's average: compassion, sadness, tenderness"
   },
   "s010": {
    "score": -0.147,
+   "peak": -0.147,
+   "peak_start": 1751.92,
    "reason": "emotion level -0.15 sd; most above the film's average: disgust, fear, embarrassment"
   },
   "s011": {
    "score": 1.372,
+   "peak": 2.339,
+   "peak_start": 1950,
    "reason": "emotion level +1.37 sd; most above the film's average: compassion, tenderness, amusement"
   },
   "s012": {
    "score": 0.141,
+   "peak": 0.141,
+   "peak_start": 2043.2,
    "reason": "emotion level +0.14 sd; most above the film's average: disgust, fear, embarrassment"
   },
   "s013": {
    "score": 0.115,
+   "peak": 0.115,
+   "peak_start": 2055.04,
    "reason": "emotion level +0.11 sd; most above the film's average: admiration, disgust, embarrassment"
   },
   "s014": {
    "score": -0.191,
+   "peak": -0.242,
+   "peak_start": 2130,
    "reason": "emotion level -0.19 sd; most above the film's average: admiration, disappointment, embarrassment"
   },
   "s015": {
    "score": -0.621,
+   "peak": -0.621,
+   "peak_start": 2196.64,
    "reason": "emotion level -0.62 sd; most above the film's average: surprise, disgust, embarrassment"
   },
   "s016": {
    "score": -0.162,
+   "peak": 0.062,
+   "peak_start": 2231.08,
    "reason": "emotion level -0.16 sd; most above the film's average: surprise, amazement, confusion"
   },
   "s017": {
    "score": -0.792,
+   "peak": -0.792,
+   "peak_start": 2385.12,
    "reason": "emotion level -0.79 sd; most above the film's average: tenderness, admiration, amusement"
   },
   "s018": {
    "score": 0.301,
+   "peak": 0.677,
+   "peak_start": 2520,
    "reason": "emotion level +0.30 sd; most above the film's average: surprise, amazement, disappointment"
   },
   "s019": {
    "score": -0.713,
+   "peak": -0.713,
+   "peak_start": 2667.08,
    "reason": "emotion level -0.71 sd; most above the film's average: contentment, sadness, amazement"
   },
   "s020": {
    "score": -0.651,
+   "peak": -0.651,
+   "peak_start": 2706.48,
    "reason": "emotion level -0.65 sd; most above the film's average: amazement, sadness, contentment"
   },
   "s021": {
    "score": -0.94,
+   "peak": -0.94,
+   "peak_start": 2739.24,
    "reason": "emotion level -0.94 sd; most above the film's average: tenderness, sadness, disgust"
   },
   "s022": {
    "score": -0.59,
+   "peak": -0.329,
+   "peak_start": 2850,
    "reason": "emotion level -0.59 sd; most above the film's average: sadness, anger, anguish"
   },
   "s023": {
    "score": -0.165,
+   "peak": 0.348,
+   "peak_start": 3030,
    "reason": "emotion level -0.17 sd; most above the film's average: excitation, confusion, embarrassment"
   },
   "s024": {
    "score": -0.883,
+   "peak": -0.855,
+   "peak_start": 3150,
    "reason": "emotion level -0.88 sd; most above the film's average: anger, confusion, disgust"
   },
   "s025": {
    "score": 1.39,
+   "peak": 2.188,
+   "peak_start": 3240,
    "reason": "emotion level +1.39 sd; most above the film's average: admiration, contentment, compassion"
   },
   "s026": {
    "score": 0.31,
+   "peak": 0.31,
+   "peak_start": 3471.72,
    "reason": "emotion level +0.31 sd; most above the film's average: contentment, contempt, excitation"
   },
   "s027": {
    "score": 1.118,
+   "peak": 1.118,
+   "peak_start": 3485.16,
    "reason": "emotion level +1.12 sd; most above the film's average: contentment, admiration, excitation"
   },
   "s028": {
    "score": 0.839,
+   "peak": 0.839,
+   "peak_start": 3526.72,
    "reason": "emotion level +0.84 sd; most above the film's average: contentment, admiration, excitation"
   },
   "s029": {
    "score": 2.156,
+   "peak": 3.183,
+   "peak_start": 3630,
    "reason": "emotion level +2.16 sd; most above the film's average: contentment, tenderness, amazement"
   },
   "s030": {
    "score": 0.249,
+   "peak": 0.407,
+   "peak_start": 3900,
    "reason": "emotion level +0.25 sd; most above the film's average: amusement, admiration, joy"
   },
   "s031": {
    "score": 0.44,
+   "peak": 0.44,
+   "peak_start": 4006.72,
    "reason": "emotion level +0.44 sd; most above the film's average: amusement, embarrassment, contempt"
   },
   "s032": {
    "score": -0.839,
+   "peak": -0.615,
+   "peak_start": 4100.12,
    "reason": "emotion level -0.84 sd; most above the film's average: contentment, disgust, embarrassment"
   },
   "s033": {
    "score": 0.126,
+   "peak": 0.126,
+   "peak_start": 4160.12,
    "reason": "emotion level +0.13 sd; most above the film's average: disgust, embarrassment, fear"
   },
   "s034": {
    "score": -0.423,
+   "peak": -0.076,
+   "peak_start": 4260,
    "reason": "emotion level -0.42 sd; most above the film's average: surprise, anguish, sadness"
   },
   "s035": {
    "score": -0.835,
+   "peak": -0.736,
+   "peak_start": 4387.6,
    "reason": "emotion level -0.83 sd; most above the film's average: surprise, excitation, disgust"
   },
   "s036": {
    "score": 0.382,
+   "peak": 1.033,
+   "peak_start": 4447.6,
    "reason": "emotion level +0.38 sd; most above the film's average: tenderness, compassion, sadness"
   },
   "s037": {
    "score": 0.294,
+   "peak": 0.294,
+   "peak_start": 4673.44,
    "reason": "emotion level +0.29 sd; most above the film's average: admiration, excitation, fear"
   },
   "s038": {
    "score": 0.817,
+   "peak": 1.886,
+   "peak_start": 4754.92,
    "reason": "emotion level +0.82 sd; most above the film's average: tenderness, compassion, contentment"
   },
   "s039": {
    "score": 0.359,
+   "peak": 0.446,
+   "peak_start": 4814.92,
    "reason": "emotion level +0.36 sd; most above the film's average: admiration, amazement, confusion"
   },
   "s040": {
    "score": 0.047,
+   "peak": 0.544,
+   "peak_start": 4980,
    "reason": "emotion level +0.05 sd; most above the film's average: amazement, confusion, admiration"
   },
   "s041": {
    "score": -0.138,
+   "peak": 0.109,
+   "peak_start": 5190,
    "reason": "emotion level -0.14 sd; most above the film's average: sadness, anguish, confusion"
   },
   "s042": {
    "score": -0.766,
+   "peak": -0.305,
+   "peak_start": 5265.32,
    "reason": "emotion level -0.77 sd; most above the film's average: sadness, agitation, anguish"
   },
   "s043": {
    "score": -1.081,
+   "peak": -1.081,
+   "peak_start": 5564.04,
    "reason": "emotion level -1.08 sd; most above the film's average: amazement, disgust, fear"
   }
  }

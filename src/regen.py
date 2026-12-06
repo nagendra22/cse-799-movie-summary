@@ -69,6 +69,35 @@ def mux_audio(cfg: dict, silent: Path, video: Path, start: float, seconds: float
     subprocess.run(cmd, check=True)
 
 
+def reuse_pieces(hybrid_root: Path, out_dir: Path, pieces: list[tuple[int, int]], start: float, model: str, seed: int) -> int:
+    """Copy pieces that an earlier run already generated for the same stretch into this run.
+
+    A piece is the same if the earlier run used the same model and seed and started at the same
+    time (so the frame grid, the kept frames and the caption are the same) and covers the same
+    grid frames. Returns the number of pieces copied.
+    """
+    import shutil
+    missing = {f"p{a:06d}_{b:06d}" for a, b in pieces if not (out_dir / "pieces" / f"p{a:06d}_{b:06d}.mp4").exists()}
+    copied = 0
+    for report in sorted(hybrid_root.rglob("report.json")):
+        if not missing:
+            break
+        if report.parent == out_dir:
+            continue
+        r = json.loads(report.read_text(encoding="utf-8"))
+        if r.get("model") != model or abs(r.get("start", -1.0) - start) > 1e-6:
+            continue
+        for stem in sorted(missing):
+            src = report.parent / "pieces" / f"{stem}.mp4"
+            meta = src.with_suffix(".json")
+            if src.exists() and meta.exists() and json.loads(meta.read_text(encoding="utf-8")).get("seed") == seed:
+                shutil.copy2(meta, out_dir / "pieces" / meta.name)
+                shutil.copy2(src, out_dir / "pieces" / src.name)
+                missing.discard(stem)
+                copied += 1
+    return copied
+
+
 def run(film: str, paths, cfg: dict, start: float, end: float, name: str, model: str | None = None,
         seed: int = 0, device: str = "cuda", max_pieces: int | None = None, bridger=None) -> dict:
     import imageio.v3 as iio
@@ -100,6 +129,9 @@ def run(film: str, paths, cfg: dict, start: float, end: float, name: str, model:
     desc = bridge.window_descriptions((base / "variants" / variant if variant else base) / "windows" / "descriptions.jsonl")
     scenes = scenes_io.read_scenes(paths.scenes_json)
 
+    reused = reuse_pieces(paths.data_root / "renders" / film / "hybrid", out_dir, pieces, start, bc["name"], seed)
+    if reused:
+        print(f"reused {reused} of {len(pieces)} pieces from earlier runs", flush=True)
     todo = [p for p in pieces if not (pdir / f"p{p[0]:06d}_{p[1]:06d}.mp4").exists()]
     if max_pieces is not None:
         todo = todo[:max_pieces]

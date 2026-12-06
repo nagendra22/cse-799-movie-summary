@@ -29,6 +29,9 @@ def main() -> None:
     ap.add_argument("--force", action="store_true", help="score and trim again even if results exist")
     ap.add_argument("--emotion", metavar="METHOD", help="emotion-only plan from a curve of the emotion project "
                     "(e.g. omni_words_trained): no turning points, no text-model scores")
+    ap.add_argument("--story-weight", type=float, default=0.0, help="with --emotion: mix the story score (text model) "
+                    "into the scene score with this weight (0-1), mix by rank, and keep the turning points first; "
+                    "a scene's emotion is then its most emotional minute")
     ap.add_argument("--variant", help="describe model whose descriptions are used (default: config)")
     args = ap.parse_args()
 
@@ -53,6 +56,19 @@ def main() -> None:
             for sid, t in trims.items():
                 notes[sid] = f"TRIMMED from {t['scene_seconds']:.0f} s to its most emotional stretch | " + notes.get(sid, "")
             name = args.name or f"emotion_{args.emotion}_{round(share * 100)}pct"
+            if args.story_weight:
+                story = json.loads((sm.summary_dir(paths) / f"scores_{sc['scorer']}.json").read_text(encoding="utf-8"))
+                credits = {sm.short(s["scene_id"]) for s in scenes if s.get("tag") == "credits"}
+                st = {k: v["score"] for k, v in story["scores"].items() if k not in credits}
+                peaks = {k: v["peak"] for k, v in scored["scores"].items() if k not in credits}
+                scores = sm.mix_scores(st, peaks, args.story_weight)
+                notes = {k: f"mixed {scores[k]:.2f} = story {st[k]} + emotion peak {peaks[k]:+.2f} sd" for k in scores}
+                for sid, t in trims.items():
+                    notes[sid] = f"TRIMMED from {t['scene_seconds']:.0f} s to its most emotional stretch | " + notes.get(sid, "")
+                tp = sm.turning_point_scores(args.film, paths, cfg)
+                must = sorted(tp["scores"])
+                for k, v in tp["scores"].items():
+                    notes[k] = f"TURNING POINT. {v['reason']} | " + notes.get(k, "")
         else:
             scores_file = sm.summary_dir(paths) / f"scores_{sc['scorer']}.json"
             if scores_file.exists() and not args.force:
@@ -94,8 +110,12 @@ def main() -> None:
             ranges_out.append((sm.short(s["scene_id"]), t["start"] if t else s["start"], t["end"] if t else s["end"]))
         sm.write_plan(plan_path, ranges_out, by_short,
                       [f"{args.film}: summary plan, target {share:.0%} of the film",
-                       f"EMOTION ONLY ({args.emotion}): scenes ranked by mean predicted emotion level; no turning "
-                       f"points, no story scores; long scenes cut to their most emotional {sc.get('max_scene_s')} s"] if args.emotion else
+                       (f"STORY + EMOTION ({args.emotion}): turning points (from the SCREENPLAY) kept first; rest by "
+                        f"{args.story_weight:.2f} x story rank (text model, untrained) + {1 - args.story_weight:.2f} x rank of "
+                        f"the scene's most emotional minute; long scenes cut to their most emotional {sc.get('max_scene_s')} s"
+                        if args.story_weight else
+                        f"EMOTION ONLY ({args.emotion}): scenes ranked by mean predicted emotion level; no turning "
+                        f"points, no story scores; long scenes cut to their most emotional {sc.get('max_scene_s')} s")] if args.emotion else
                       [f"{args.film}: summary plan, target {share:.0%} of the film",
                        f"kept first: {sc.get('must_keep') or 'nothing'}"
                        + (" (zero-shot, from the SCREENPLAY, by the turning-point project)" if must else ""),

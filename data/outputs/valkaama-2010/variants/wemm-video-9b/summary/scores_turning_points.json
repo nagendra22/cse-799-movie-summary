@@ -5,8 +5,8 @@
  "model": "gemma4:31b",
  "film": "valkaama-2010",
  "source_file": "/home/nagendra/ub/graphtp-tripod/results/zero_shot/gemma4_31b/valkaama-2010.json",
- "source_repo_commit": "5f796bf",
- "source_file_committed": false,
+ "source_repo_commit": "ba170fb",
+ "source_file_committed": true,
  "unmapped": [
   "major_setback"
  ],
