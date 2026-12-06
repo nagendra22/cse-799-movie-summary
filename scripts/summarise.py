@@ -27,6 +27,8 @@ def main() -> None:
     ap.add_argument("--name", help="name of the output folder (default: scorer and share)")
     ap.add_argument("--render", action="store_true", help="render the plan and write its synopsis")
     ap.add_argument("--force", action="store_true", help="score and trim again even if results exist")
+    ap.add_argument("--emotion", metavar="METHOD", help="emotion-only plan from a curve of the emotion project "
+                    "(e.g. omni_words_trained): no turning points, no text-model scores")
     ap.add_argument("--variant", help="describe model whose descriptions are used (default: config)")
     args = ap.parse_args()
 
@@ -42,37 +44,47 @@ def main() -> None:
     else:
         share = args.share or sc["target_share"]
         name = args.name or f"{sc['scorer']}_{round(share * 100)}pct"
-        scores_file = sm.summary_dir(paths) / f"scores_{sc['scorer']}.json"
-        if scores_file.exists() and not args.force:
-            scored = json.loads(scores_file.read_text(encoding="utf-8"))
-        elif sc["scorer"] == "text_model":
-            scored = sm.score_scenes_text_model(args.film, paths, cfg, sc["text_model"])
-            print(f"scored {len(scored['scores'])} scenes with {scored['model']} in {scored['seconds']:.0f} s "
-                  f"(untrained placeholder); missing: {scored['missing'] or 'none'}")
-        else:
-            raise SystemExit(f"no scores file {scores_file} for scorer '{sc['scorer']}'")
-        scores = {k: v["score"] for k, v in scored["scores"].items()}
-        notes = {k: f"score {v['score']}: {v['reason']}" for k, v in scored["scores"].items()}
-        must = []
-        if sc.get("must_keep") == "turning_points":
-            tp = sm.turning_point_scores(args.film, paths, cfg)
-            must = sorted(tp["scores"])
-            for p in tp["picks"]:
-                print(f"turning point {p['turning_point']:<19} script scene {p['script_scene']:>2} -> {p['scene'] or 'NOT FOUND IN THE FILM'}")
-            notes.update({k: f"TURNING POINT. {v['reason']}" for k, v in tp["scores"].items()})
-            if not args.name:
-                name = f"tp_{name}"
-        elif sc.get("must_keep"):
-            raise SystemExit(f"unknown summary.must_keep '{sc['must_keep']}'")
-        trims = {}
-        if sc.get("max_scene_s"):
-            tr = sm.trim_long_scenes(args.film, paths, cfg, sc["text_model"], float(sc["max_scene_s"]), args.force)
-            trims = tr["trims"]
+        must, trims, notes = [], {}, {}
+        if args.emotion:
+            scored = sm.emotion_scores(args.film, paths, cfg, args.emotion, float(sc["max_scene_s"]) if sc.get("max_scene_s") else None)
+            scores = {k: v["score"] for k, v in scored["scores"].items()}
+            notes = {k: v["reason"] for k, v in scored["scores"].items()}
+            trims = scored["trims"]
             for sid, t in trims.items():
-                notes[sid] = (f"TRIMMED from {t['scene_seconds']:.0f} s to parts {t['kept_parts'][0]}-{t['kept_parts'][1]} "
-                              f"of {t['parts']}: {t['reason']} | " + notes.get(sid, ""))
-            if not args.name:
-                name = f"{name}_trim"
+                notes[sid] = f"TRIMMED from {t['scene_seconds']:.0f} s to its most emotional stretch | " + notes.get(sid, "")
+            name = args.name or f"emotion_{args.emotion}_{round(share * 100)}pct"
+        else:
+            scores_file = sm.summary_dir(paths) / f"scores_{sc['scorer']}.json"
+            if scores_file.exists() and not args.force:
+                scored = json.loads(scores_file.read_text(encoding="utf-8"))
+            elif sc["scorer"] == "text_model":
+                scored = sm.score_scenes_text_model(args.film, paths, cfg, sc["text_model"])
+                print(f"scored {len(scored['scores'])} scenes with {scored['model']} in {scored['seconds']:.0f} s "
+                      f"(untrained placeholder); missing: {scored['missing'] or 'none'}")
+            else:
+                raise SystemExit(f"no scores file {scores_file} for scorer '{sc['scorer']}'")
+            scores = {k: v["score"] for k, v in scored["scores"].items()}
+            notes = {k: f"score {v['score']}: {v['reason']}" for k, v in scored["scores"].items()}
+            must = []
+            if sc.get("must_keep") == "turning_points":
+                tp = sm.turning_point_scores(args.film, paths, cfg)
+                must = sorted(tp["scores"])
+                for p in tp["picks"]:
+                    print(f"turning point {p['turning_point']:<19} script scene {p['script_scene']:>2} -> {p['scene'] or 'NOT FOUND IN THE FILM'}")
+                notes.update({k: f"TURNING POINT. {v['reason']}" for k, v in tp["scores"].items()})
+                if not args.name:
+                    name = f"tp_{name}"
+            elif sc.get("must_keep"):
+                raise SystemExit(f"unknown summary.must_keep '{sc['must_keep']}'")
+            trims = {}
+            if sc.get("max_scene_s"):
+                tr = sm.trim_long_scenes(args.film, paths, cfg, sc["text_model"], float(sc["max_scene_s"]), args.force)
+                trims = tr["trims"]
+                for sid, t in trims.items():
+                    notes[sid] = (f"TRIMMED from {t['scene_seconds']:.0f} s to parts {t['kept_parts'][0]}-{t['kept_parts'][1]} "
+                                  f"of {t['parts']}: {t['reason']} | " + notes.get(sid, ""))
+                if not args.name:
+                    name = f"{name}_trim"
         lengths = {sid: t["end"] - t["start"] for sid, t in trims.items()}
         chosen = sm.fill_budget(scenes, scores, share * film_s, must, lengths)
         plan_path = sm.summary_dir(paths) / f"plan_{name}.txt"
@@ -82,16 +94,20 @@ def main() -> None:
             ranges_out.append((sm.short(s["scene_id"]), t["start"] if t else s["start"], t["end"] if t else s["end"]))
         sm.write_plan(plan_path, ranges_out, by_short,
                       [f"{args.film}: summary plan, target {share:.0%} of the film",
+                       f"EMOTION ONLY ({args.emotion}): scenes ranked by mean predicted emotion level; no turning "
+                       f"points, no story scores; long scenes cut to their most emotional {sc.get('max_scene_s')} s"] if args.emotion else
+                      [f"{args.film}: summary plan, target {share:.0%} of the film",
                        f"kept first: {sc.get('must_keep') or 'nothing'}"
                        + (" (zero-shot, from the SCREENPLAY, by the turning-point project)" if must else ""),
                        f"rest filled by scorer {sc['scorer']} (trained: {scored.get('trained')})",
                        f"scenes over {sc.get('max_scene_s')} s trimmed to their key stretch by a text model (untrained)"
                        if trims else "no trimming"],
                       notes)
-        dist = {}
-        for v in scores.values():
-            dist[v] = dist.get(v, 0) + 1
-        print("score distribution (score: scenes):", dict(sorted(dist.items(), reverse=True)))
+        if not args.emotion:
+            dist = {}
+            for v in scores.values():
+                dist[v] = dist.get(v, 0) + 1
+            print("score distribution (score: scenes):", dict(sorted(dist.items(), reverse=True)))
 
     ranges = sm.read_plan(plan_path, by_short)
     total = sum(b - a for _, a, b in ranges)

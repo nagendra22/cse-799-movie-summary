@@ -200,6 +200,75 @@ def trim_long_scenes(film: str, paths: FilmPaths, cfg: dict, model: str, limit_s
     return out
 
 
+def mean_level(windows: list[dict], levels: list[float], a: float, b: float) -> float | None:
+    """Time-weighted mean of the per-window levels over [a, b); None where no window overlaps."""
+    total = weight = 0.0
+    for w, x in zip(windows, levels):
+        o = min(b, w["end"]) - max(a, w["start"])
+        if o > 0:
+            total += o * x
+            weight += o
+    return total / weight if weight else None
+
+
+def best_stretch(windows: list[dict], levels: list[float], start: float, end: float, limit_s: float) -> tuple[float, float]:
+    """The stretch of exactly `limit_s` inside [start, end) with the highest mean level. Candidates
+    start at the scene start, at every curve-window start inside the scene, or end at the scene end."""
+    if end - start <= limit_s:
+        return start, end
+    starts = {start, end - limit_s} | {w["start"] for w in windows if start < w["start"] <= end - limit_s}
+    a = max(sorted(starts), key=lambda s: mean_level(windows, levels, s, s + limit_s) or float("-inf"))
+    return a, a + limit_s
+
+
+def snap(t: float, cuts: list[float], lo: float, hi: float, within_s: float = 3.0) -> float:
+    """t moved to the nearest shot change inside [lo, hi] if one lies within `within_s`."""
+    near = [c for c in cuts if lo <= c <= hi and abs(c - t) <= within_s]
+    return min(near, key=lambda c: abs(c - t)) if near else t
+
+
+def emotion_scores(film: str, paths: FilmPaths, cfg: dict, method: str, limit_s: float | None) -> dict:
+    """Scene scores from a predicted viewer-emotion curve of the separate emotion project.
+
+    The level of a curve window is the sum of its 20 emotion values, in standard deviations from
+    the film's mean (so the curve's constant offsets drop out). A scene's score is its mean level;
+    a scene longer than `limit_s` is cut to the stretch of that length with the highest mean level
+    (ends moved to a shot change within 3 s) and scored on that stretch. No judgement of story
+    importance is involved. Writes scores_emotion_<method>.json.
+    """
+    src = Path(cfg["emotion"]["curves_dir"]).expanduser() / method / f"{film}.json"
+    if not src.exists():
+        raise SystemExit(f"no emotion curve for {film}: {src} is missing (exported by the emotion project)")
+    data = json.loads(src.read_text(encoding="utf-8"))
+    windows, names = data["windows"], data["emotions"]
+    sums = [sum(w["values"]) for w in windows]
+    mean = sum(sums) / len(sums)
+    sd = (sum((x - mean) ** 2 for x in sums) / len(sums)) ** 0.5
+    levels = [(x - mean) / sd for x in sums]
+    film_mean = [sum(w["values"][i] for w in windows) / len(windows) for i in range(len(names))]
+    cuts = json.loads(paths.shots_json.read_text(encoding="utf-8"))["shot_changes"]
+    scores, trims = {}, {}
+    for s in scenes_io.read_scenes(paths.scenes_json):
+        sid, a, b = short(s["scene_id"]), s["start"], s["end"]
+        if limit_s and b - a > limit_s and s.get("tag") != "credits":
+            a, b = best_stretch(windows, levels, a, b, limit_s)
+            a, b = snap(a, cuts, s["start"], b - 1.0), snap(b, cuts, a + 1.0, s["end"])
+            trims[sid] = {"start": a, "end": b, "scene_seconds": s["end"] - s["start"]}
+        level = mean_level(windows, levels, a, b)
+        if level is None:
+            continue
+        rel = [(mean_level(windows, [w["values"][i] for w in windows], a, b) - film_mean[i], n) for i, n in enumerate(names)]
+        top = ", ".join(n for _, n in sorted(rel, reverse=True)[:3])
+        scores[sid] = {"score": round(level, 3), "reason": f"emotion level {level:+.2f} sd; most above the film's average: {top}"}
+    out = {"scorer": f"emotion_{method}", "trained": method.endswith("trained"), "source": "emotion project curve",
+           "model": data.get("model"), "film": film, "source_file": str(src), "curve_scale": data.get("scale"),
+           "window_seconds": data.get("window_seconds"), "limit_s": limit_s, "trims": trims, "scores": scores}
+    d = summary_dir(paths)
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"scores_emotion_{method}.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return out
+
+
 def fill_budget(scenes: list[dict], scores: dict[str, float], budget_s: float,
                 must_keep: list[str] | None = None, lengths: dict[str, float] | None = None) -> list[dict]:
     """`must_keep` scenes are taken first, whatever their score (and even if together they exceed

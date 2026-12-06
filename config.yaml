@@ -117,6 +117,11 @@ turning_points:
   results_dir: ~/ub/graphtp-tripod/results/zero_shot
   model: gemma4:31b
 
+# Predicted viewer-emotion curves come from a separate project (~/ub/reelmo-emotion). It writes
+# <curves_dir>/<method>/<film>.json (20 emotions per 30 s window); this pipeline only reads them.
+emotion:
+  curves_dir: ~/ub/reelmo-emotion/data/processed/thor/exports/emotion
+
 # Step 8: cutting from the original film
 render:
   height: 1080

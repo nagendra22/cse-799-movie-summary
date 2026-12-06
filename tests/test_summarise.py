@@ -65,3 +65,27 @@ def test_trimmed_lengths_are_used_when_filling_the_budget():
     sc = scenes([600, 100, 100])
     chosen = sm.fill_budget(sc, {"s001": 9, "s002": 5, "s003": 4}, 250, lengths={"s001": 120})
     assert [sm.short(s["scene_id"]) for s in chosen] == ["s001", "s002"]
+
+
+def curve(levels, step=30):
+    return [{"start": i * step, "end": (i + 1) * step} for i in range(len(levels))], levels
+
+
+def test_mean_level_weights_windows_by_overlap():
+    w, x = curve([0.0, 2.0, 4.0])
+    assert sm.mean_level(w, x, 15, 60) == pytest.approx((15 * 0 + 30 * 2) / 45)
+    assert sm.mean_level(w, x, 200, 300) is None
+
+
+def test_best_stretch_has_the_limit_length_and_the_highest_level():
+    w, x = curve([0, 0, 5, 5, 0, 1, 1, 1])
+    assert sm.best_stretch(w, x, 0, 240, 60) == (60, 120)
+    assert sm.best_stretch(w, x, 10, 50, 60) == (10, 50)          # shorter than the limit: whole
+    a, b = sm.best_stretch(w, x, 130, 240, 90)
+    assert b - a == 90 and 130 <= a and b <= 240
+
+
+def test_snap_moves_only_to_a_shot_change_nearby():
+    assert sm.snap(100.0, [98.5, 110.0], 0, 200) == 98.5
+    assert sm.snap(100.0, [90.0, 110.0], 0, 200) == 100.0
+    assert sm.snap(100.0, [98.5], 99, 200) == 100.0
