@@ -381,3 +381,39 @@ Results on the 44 working movies (`reports/thor/text/dev_44_movies_comparison.md
 Long context is better than short in 37 of 44 movies. The words-only average (+0.234,
 needs only a subtitle file) shows no clear difference from the previous best (+0.225).
 Not done: the 15 test movies, any new film, sound or picture features of our own.
+
+## 12. A film that is not in REELMO: Valkaama (2026-12-05)
+
+The film (video, English subtitles, screenplay) is in `data/new_movies/valkaama-2010/`
+(not in git). It has no viewer ratings, so nothing below can be scored on it.
+
+Two ways of getting emotion curves for it, both with Qwen2.5-Omni-7B, 30 s windows from
+the start of the film (186 windows cover 5,580 of its 5,586 s):
+
+| | words only, trained | all inputs, asked directly |
+|---|---|---|
+| script | `scripts/predict_new_movie.py` | `scripts/ask_ratings_new_movie.py` |
+| the model gets | subtitle text | picture (2 frames/s, 504x280), sound, subtitle text |
+| how | section 11 features, ridge + GRU trained on the 44 working movies | each emotion rated 0 to 9 from the probability of each digit (`reelmo/zero_shot.py`); nothing trained |
+| checked against viewers | yes on REELMO: +0.23 | no |
+| time for the 93-minute film | a few minutes | 5 minutes to decode once, then 28 minutes (asked twice per window: watching, and dialogue only) |
+
+- **Decision by the user (2026-12-05): the working result for new films is the second way
+  (all inputs, asked directly).** It has not been checked against viewers; that evaluation
+  is to come later and needs a film that has both video and ratings (one REELMO film would do).
+- Sanity check of asking on REELMO, dialogue only, 5 working movies, 1,031 windows
+  (`scripts/ask_ratings_reelmo.py`, `reports/thor/zero_shot/qwen25omni7b_text/sanity_check.md`):
+  asking +0.089, trained words-only ridge +0.236 on the same windows. This does not test
+  asking with picture and sound.
+- On Valkaama the two ways agree at +0.11 on average over the emotions (sadness +0.58,
+  agitation -0.21); asking while watching and asking with dialogue only agree at +0.39.
+  In the 32 windows without speech the asked ratings fall towards their lowest value.
+  Reports and pictures: `reports/thor/new_movies/valkaama-2010/` (`two_curves.png` from `scripts/plot_two_curves.py`,
+  `asking_vs_trained.md`, `peaks.md`).
+- No library was installed. The model's Hugging Face processor needs torchvision, so the
+  clip preparation is written out in `reelmo/clips.py` (checked: the model describes the
+  picture correctly and transcribes the speech; with the sound blanked it hears no words).
+  The Thor's ffmpeg is NVIDIA's cut-down build (no scaler, no AAC decoder); the film is
+  decoded once with GStreamer (`decode_film`) into raw files in
+  `data/processed/thor/new_movies/valkaama-2010/` (5 GB).
+- Not tried: asking without the subtitle text, the 30B model, a film with video and ratings.

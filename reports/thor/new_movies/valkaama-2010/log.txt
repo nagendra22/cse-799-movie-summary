@@ -1,0 +1,13 @@
+[transformers] Model config: tts_text_start_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151860. This may result in unexpected behavior.
+[transformers] Model config: tts_text_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151861. This may result in unexpected behavior.
+[transformers] Model config: tts_text_pad_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151859. This may result in unexpected behavior.
+[transformers] Model config: vision_start_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151652. This may result in unexpected behavior.
+[transformers] Model config: vision_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151653. This may result in unexpected behavior.
+[transformers] Model config: audio_start_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151647. This may result in unexpected behavior.
+[transformers] Model config: audio_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151648. This may result in unexpected behavior.
+Could not refresh your Hugging Face access token: Cannot reach https://huggingface.co/oauth/token: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.. Will retry later.
+Loading weights:   0%|          | 0/1346 [00:00<?, ?it/s]Loading weights:  14%|█▎        | 183/1346 [00:00<00:00, 1802.23it/s]Loading weights:  27%|██▋       | 364/1346 [00:00<00:00, 1602.73it/s]Loading weights:  60%|██████    | 810/1346 [00:00<00:00, 2816.74it/s]Loading weights: 100%|██████████| 1346/1346 [00:00<00:00, 3266.64it/s]
+valkaama-2010: 705 cues, 186 windows of 30 s, 32 without speech
+ridge: penalty 31622.8
+GRU: epochs 50, 5 networks
+wrote reports/thor/new_movies/valkaama-2010/predictions.csv, peaks.md, curves.png
