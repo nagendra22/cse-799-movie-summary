@@ -55,8 +55,9 @@ def build_report(film: str, paths: FilmPaths, cfg: dict) -> str:
         out += [f"| {hms(a)} | {hms(b)} | {b - a:.0f} |" for a, b in cov["long_gaps"]]
         out.append("")
 
-    scripts = sorted(paths.raw.glob("*.pdf"))
-    out += ["## Script", "", f"- File: `{scripts[0].name}`" if scripts else "- No screenplay supplied.", ""]
+    named = paths.raw / fc["script_file"] if fc.get("script_file") else None
+    scripts = [named] if named and named.exists() else sorted(paths.raw.glob("*.pdf"))
+    out += ["## Script", "", f"- File: `{scripts[0].relative_to(paths.raw)}`" if scripts else "- No screenplay supplied.", ""]
     return "\n".join(out)
 
 

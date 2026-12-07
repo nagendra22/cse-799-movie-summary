@@ -34,6 +34,20 @@ films:
         max_window_s: 15
         window_overlap_s: 0
         window_snap_s: 5
+  sintel-2010:
+    title: Sintel (2010)
+    licence: CC BY 3.0
+    attribution: "(CC) Blender Foundation | durian.blender.org"
+    segmentation: manual       # the screenplay's dialogue was reworded in the film, so alignment is weak
+    audio_track: 0
+    # The screenplay among the PDFs in data/raw/sintel-2010/script/ (the others are beat sheets and notes).
+    script_file: script/sintel_final_script_polished.pdf
+    overrides:
+      normalise:               # same short-film windows as Tears of Steel
+        max_scene_s: 20
+        max_window_s: 15
+        window_overlap_s: 0
+        window_snap_s: 5
 
 shot_detection:
   detector: content          # content | adaptive
