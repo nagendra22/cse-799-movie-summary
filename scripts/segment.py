@@ -17,7 +17,7 @@ def main() -> None:
     ap.add_argument("--redo-shots", action="store_true", help="also redo shot detection (slow)")
     args = ap.parse_args()
 
-    cfg = load_config()
+    cfg = load_config(film=args.film)
     paths = film_paths(cfg, args.film)
     report = seg.segment(args.film, paths, cfg, force=args.force, redo_shots=args.redo_shots)
     if report is None:

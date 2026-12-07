@@ -12,6 +12,19 @@ films:
     segmentation: script_alignment
     # Index among the AUDIO streams (0 = first). Track 0 is "music by Michael Georgi".
     audio_track: 0
+  tears-of-steel-2012:
+    title: Tears of Steel (2012)
+    licence: CC BY 3.0
+    attribution: "(CC) Blender Foundation | mango.blender.org"
+    segmentation: script_alignment
+    audio_track: 0
+    # The screenplay PDF is a third-party one written from the finished film (2015), not the
+    # production script. Licence unknown: it stays in data/raw/.
+    # Settings under `overrides` replace the shared ones below for this film only.
+    overrides:
+      script_parsing:
+        heading_regex: '^\s*(\d+)\.\s*((?:INT|EXT)[./].+)$'   # "2. EXT. STREET. DAY."
+        indent_heading: 108      # headings share the action text's indent
 
 shot_detection:
   detector: content          # content | adaptive
@@ -21,6 +34,7 @@ shot_detection:
 script_parsing:
   # Scene heading: a numbered line such as "12) INT. HOTEL - ROOM - NIGHT".
   heading_regex: '^\s*(\d+)\)\s*(.+)$'
+  indent_heading: null       # null = headings sit left of the action text; else their left edge
   credits_regex: 'CREDITS'
   # Left edge (PDF points) of each kind of line, with a tolerance.
   indent_tolerance: 6

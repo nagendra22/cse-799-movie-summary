@@ -18,7 +18,7 @@ def main() -> None:
     ap.add_argument("--limit", type=int, help="only the first N clips (timing test; clips.json is not written)")
     args = ap.parse_args()
 
-    cfg = load_config()
+    cfg = load_config(film=args.film)
     paths = film_paths(cfg, args.film)
     t = time.time()
     r = clips.cut_clips(args.film, paths, cfg, force=args.force, limit=args.limit)

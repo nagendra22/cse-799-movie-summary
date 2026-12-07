@@ -11,10 +11,21 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 VIDEO_EXTS = (".mkv", ".mp4", ".avi", ".mov", ".webm", ".m4v", ".mpg", ".mpeg")
 
 
-def load_config(path: Path | None = None) -> dict:
+def _merge(base: dict, over: dict) -> dict:
+    out = dict(base)
+    for key, value in over.items():
+        out[key] = _merge(out[key], value) if isinstance(value, dict) and isinstance(out.get(key), dict) else value
+    return out
+
+
+def load_config(path: Path | None = None, film: str | None = None) -> dict:
+    """The config; with `film`, that film's `overrides:` block is laid over the shared settings."""
     path = path or REPO_ROOT / "config.yaml"
     with open(path, encoding="utf-8") as fh:
-        return yaml.safe_load(fh)
+        cfg = yaml.safe_load(fh)
+    if film is not None:
+        cfg = _merge(cfg, (cfg.get("films", {}).get(film) or {}).get("overrides") or {})
+    return cfg
 
 
 def film_config(cfg: dict, film: str) -> dict:
