@@ -102,8 +102,10 @@ def turning_point_scores(film: str, paths: FilmPaths, cfg: dict) -> dict:
     by_script = {}
     for s in scenes_io.read_scenes(paths.scenes_json):
         for part in s.get("parts") or [s]:
-            if part.get("script_scene_number") is not None:
-                by_script[part["script_scene_number"]] = s
+            numbers = part.get("script_scene_numbers") or (
+                [part["script_scene_number"]] if part.get("script_scene_number") is not None else [])
+            for number in numbers:
+                by_script[number] = s
     picks, scores = [], {}
     for p in data["picks"]:
         s = by_script.get(p["script_scene"])

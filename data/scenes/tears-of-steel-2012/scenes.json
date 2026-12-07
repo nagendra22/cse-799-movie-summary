@@ -1,0 +1,609 @@
+[
+  {
+    "scene_id": "tears-of-steel-2012_s001",
+    "start": 0.0,
+    "end": 25.0,
+    "source": "manual",
+    "script_heading": "Opening titles and rocket launch",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s001_w0",
+        "start": 0.0,
+        "end": 13.458
+      },
+      {
+        "window_id": "tears-of-steel-2012_s001_w1",
+        "start": 13.458,
+        "end": 25.0
+      }
+    ],
+    "tag": null,
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s001",
+        "start": 0.0,
+        "end": 25.0,
+        "script_heading": "Opening titles and rocket launch",
+        "script_scene_number": 1,
+        "script_scene_numbers": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "scene_id": "tears-of-steel-2012_s002",
+    "start": 25.0,
+    "end": 45.625,
+    "source": "manual",
+    "script_heading": "Break-up on the bridge: Celia and young Thom argue (ends on the \"40 years later\" card)",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s002_w0",
+        "start": 25.0,
+        "end": 35.312
+      },
+      {
+        "window_id": "tears-of-steel-2012_s002_w1",
+        "start": 35.312,
+        "end": 45.625
+      }
+    ],
+    "tag": null,
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s002",
+        "start": 25.0,
+        "end": 45.625,
+        "script_heading": "Break-up on the bridge: Celia and young Thom argue (ends on the \"40 years later\" card)",
+        "script_scene_number": 2,
+        "script_scene_numbers": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "scene_id": "tears-of-steel-2012_s003",
+    "start": 45.625,
+    "end": 64.458,
+    "source": "manual",
+    "script_heading": "Bunker: the argument replayed as a hologram; memory synced; the brain",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s003_w0",
+        "start": 45.625,
+        "end": 64.458
+      }
+    ],
+    "tag": null,
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s003",
+        "start": 45.625,
+        "end": 64.458,
+        "script_heading": "Bunker: the argument replayed as a hologram; memory synced; the brain",
+        "script_scene_number": 3,
+        "script_scene_numbers": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "scene_id": "tears-of-steel-2012_s004",
+    "start": 64.458,
+    "end": 152.875,
+    "source": "manual",
+    "script_heading": "Church tower: Barley brings down a ship; old Thom wakes; \"It's not my fault\"",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s004_w0",
+        "start": 64.458,
+        "end": 79.375
+      },
+      {
+        "window_id": "tears-of-steel-2012_s004_w1",
+        "start": 79.375,
+        "end": 94.075
+      },
+      {
+        "window_id": "tears-of-steel-2012_s004_w2",
+        "start": 94.075,
+        "end": 108.775
+      },
+      {
+        "window_id": "tears-of-steel-2012_s004_w3",
+        "start": 108.775,
+        "end": 123.475
+      },
+      {
+        "window_id": "tears-of-steel-2012_s004_w4",
+        "start": 123.475,
+        "end": 138.175
+      },
+      {
+        "window_id": "tears-of-steel-2012_s004_w5",
+        "start": 138.175,
+        "end": 152.875
+      }
+    ],
+    "tag": null,
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s004",
+        "start": 64.458,
+        "end": 152.875,
+        "script_heading": "Church tower: Barley brings down a ship; old Thom wakes; \"It's not my fault\"",
+        "script_scene_number": 4,
+        "script_scene_numbers": [
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "scene_id": "tears-of-steel-2012_s005",
+    "start": 152.875,
+    "end": 257.917,
+    "source": "manual",
+    "script_heading": "Thom climbs down into the bunker; the Director briefs him; \"Remind her what love is\"",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s005_w0",
+        "start": 152.875,
+        "end": 166.005
+      },
+      {
+        "window_id": "tears-of-steel-2012_s005_w1",
+        "start": 166.005,
+        "end": 179.135
+      },
+      {
+        "window_id": "tears-of-steel-2012_s005_w2",
+        "start": 179.135,
+        "end": 193.083
+      },
+      {
+        "window_id": "tears-of-steel-2012_s005_w3",
+        "start": 193.083,
+        "end": 206.667
+      },
+      {
+        "window_id": "tears-of-steel-2012_s005_w4",
+        "start": 206.667,
+        "end": 215.542
+      },
+      {
+        "window_id": "tears-of-steel-2012_s005_w5",
+        "start": 215.542,
+        "end": 229.667
+      },
+      {
+        "window_id": "tears-of-steel-2012_s005_w6",
+        "start": 229.667,
+        "end": 243.792
+      },
+      {
+        "window_id": "tears-of-steel-2012_s005_w7",
+        "start": 243.792,
+        "end": 257.917
+      }
+    ],
+    "tag": null,
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s005",
+        "start": 152.875,
+        "end": 257.917,
+        "script_heading": "Thom climbs down into the bunker; the Director briefs him; \"Remind her what love is\"",
+        "script_scene_number": null,
+        "script_scene_numbers": [
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "scene_id": "tears-of-steel-2012_s006",
+    "start": 257.917,
+    "end": 310.583,
+    "source": "manual",
+    "script_heading": "Thom walks onto the bridge as his younger self; \"Action!\"; the robot speaks Celia's first line",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s006_w0",
+        "start": 257.917,
+        "end": 271.083
+      },
+      {
+        "window_id": "tears-of-steel-2012_s006_w1",
+        "start": 271.083,
+        "end": 284.25
+      },
+      {
+        "window_id": "tears-of-steel-2012_s006_w2",
+        "start": 284.25,
+        "end": 297.5
+      },
+      {
+        "window_id": "tears-of-steel-2012_s006_w3",
+        "start": 297.5,
+        "end": 310.583
+      }
+    ],
+    "tag": null,
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s006",
+        "start": 257.917,
+        "end": 310.583,
+        "script_heading": "Thom walks onto the bridge as his younger self; \"Action!\"; the robot speaks Celia's first line",
+        "script_scene_number": null,
+        "script_scene_numbers": [
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "scene_id": "tears-of-steel-2012_s007",
+    "start": 310.583,
+    "end": 346.458,
+    "source": "manual",
+    "script_heading": "Re-enactment: Thom reads his lines to Celia; Barley warns two minutes; \"Speed it up\"",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s007_w0",
+        "start": 310.583,
+        "end": 322.208
+      },
+      {
+        "window_id": "tears-of-steel-2012_s007_w1",
+        "start": 322.208,
+        "end": 334.333
+      },
+      {
+        "window_id": "tears-of-steel-2012_s007_w2",
+        "start": 334.333,
+        "end": 346.458
+      }
+    ],
+    "tag": null,
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s007",
+        "start": 310.583,
+        "end": 346.458,
+        "script_heading": "Re-enactment: Thom reads his lines to Celia; Barley warns two minutes; \"Speed it up\"",
+        "script_scene_number": null,
+        "script_scene_numbers": [
+          12,
+          13,
+          14
+        ]
+      }
+    ]
+  },
+  {
+    "scene_id": "tears-of-steel-2012_s008",
+    "start": 346.458,
+    "end": 383.125,
+    "source": "manual",
+    "script_heading": "Thom goes off script; Celia grabs his face; \"Abort! Cut!\"",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s008_w0",
+        "start": 346.458,
+        "end": 356.333
+      },
+      {
+        "window_id": "tears-of-steel-2012_s008_w1",
+        "start": 356.333,
+        "end": 369.583
+      },
+      {
+        "window_id": "tears-of-steel-2012_s008_w2",
+        "start": 369.583,
+        "end": 383.125
+      }
+    ],
+    "tag": null,
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s008",
+        "start": 346.458,
+        "end": 383.125,
+        "script_heading": "Thom goes off script; Celia grabs his face; \"Abort! Cut!\"",
+        "script_scene_number": null,
+        "script_scene_numbers": [
+          15,
+          16,
+          17,
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "scene_id": "tears-of-steel-2012_s009",
+    "start": 383.125,
+    "end": 418.792,
+    "source": "manual",
+    "script_heading": "\"You broke my heart\"; Thom says sorry; \"Good ad-lib\"; Celia turns back into the robot",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s009_w0",
+        "start": 383.125,
+        "end": 392.5
+      },
+      {
+        "window_id": "tears-of-steel-2012_s009_w1",
+        "start": 392.5,
+        "end": 404.042
+      },
+      {
+        "window_id": "tears-of-steel-2012_s009_w2",
+        "start": 404.042,
+        "end": 418.792
+      }
+    ],
+    "tag": null,
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s009",
+        "start": 383.125,
+        "end": 418.792,
+        "script_heading": "\"You broke my heart\"; Thom says sorry; \"Good ad-lib\"; Celia turns back into the robot",
+        "script_scene_number": null,
+        "script_scene_numbers": [
+          19,
+          20,
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "scene_id": "tears-of-steel-2012_s010",
+    "start": 418.792,
+    "end": 509.958,
+    "source": "manual",
+    "script_heading": "Robots attack: the tower falls and the bunker is overrun; overwrite at 90%",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s010_w0",
+        "start": 418.792,
+        "end": 431.458
+      },
+      {
+        "window_id": "tears-of-steel-2012_s010_w1",
+        "start": 431.458,
+        "end": 444.875
+      },
+      {
+        "window_id": "tears-of-steel-2012_s010_w2",
+        "start": 444.875,
+        "end": 457.892
+      },
+      {
+        "window_id": "tears-of-steel-2012_s010_w3",
+        "start": 457.892,
+        "end": 470.909
+      },
+      {
+        "window_id": "tears-of-steel-2012_s010_w4",
+        "start": 470.909,
+        "end": 483.417
+      },
+      {
+        "window_id": "tears-of-steel-2012_s010_w5",
+        "start": 483.417,
+        "end": 497.75
+      },
+      {
+        "window_id": "tears-of-steel-2012_s010_w6",
+        "start": 497.75,
+        "end": 509.958
+      }
+    ],
+    "tag": null,
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s010",
+        "start": 418.792,
+        "end": 509.958,
+        "script_heading": "Robots attack: the tower falls and the bunker is overrun; overwrite at 90%",
+        "script_scene_number": null,
+        "script_scene_numbers": [
+          22,
+          23,
+          24,
+          25,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "scene_id": "tears-of-steel-2012_s011",
+    "start": 509.958,
+    "end": 588.0,
+    "source": "manual",
+    "script_heading": "\"The world's changed, Celia... maybe we can too\"; overwrite complete; the embrace; robots close in",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s011_w0",
+        "start": 509.958,
+        "end": 521.0
+      },
+      {
+        "window_id": "tears-of-steel-2012_s011_w1",
+        "start": 521.0,
+        "end": 531.208
+      },
+      {
+        "window_id": "tears-of-steel-2012_s011_w2",
+        "start": 531.208,
+        "end": 543.167
+      },
+      {
+        "window_id": "tears-of-steel-2012_s011_w3",
+        "start": 543.167,
+        "end": 558.111
+      },
+      {
+        "window_id": "tears-of-steel-2012_s011_w4",
+        "start": 558.111,
+        "end": 573.055
+      },
+      {
+        "window_id": "tears-of-steel-2012_s011_w5",
+        "start": 573.055,
+        "end": 588.0
+      }
+    ],
+    "tag": null,
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s011",
+        "start": 509.958,
+        "end": 588.0,
+        "script_heading": "\"The world's changed, Celia... maybe we can too\"; overwrite complete; the embrace; robots close in",
+        "script_scene_number": null,
+        "script_scene_numbers": [
+          27,
+          28
+        ]
+      }
+    ]
+  },
+  {
+    "scene_id": "tears-of-steel-2012_s012",
+    "start": 588.0,
+    "end": 709.5,
+    "source": "manual",
+    "script_heading": "End credits",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s012_w0",
+        "start": 588.0,
+        "end": 601.542
+      },
+      {
+        "window_id": "tears-of-steel-2012_s012_w1",
+        "start": 601.542,
+        "end": 610.958
+      },
+      {
+        "window_id": "tears-of-steel-2012_s012_w2",
+        "start": 610.958,
+        "end": 620.792
+      },
+      {
+        "window_id": "tears-of-steel-2012_s012_w3",
+        "start": 620.792,
+        "end": 635.577
+      },
+      {
+        "window_id": "tears-of-steel-2012_s012_w4",
+        "start": 635.577,
+        "end": 650.362
+      },
+      {
+        "window_id": "tears-of-steel-2012_s012_w5",
+        "start": 650.362,
+        "end": 665.146
+      },
+      {
+        "window_id": "tears-of-steel-2012_s012_w6",
+        "start": 665.146,
+        "end": 679.931
+      },
+      {
+        "window_id": "tears-of-steel-2012_s012_w7",
+        "start": 679.931,
+        "end": 694.716
+      },
+      {
+        "window_id": "tears-of-steel-2012_s012_w8",
+        "start": 694.716,
+        "end": 709.5
+      }
+    ],
+    "tag": "credits",
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s012",
+        "start": 588.0,
+        "end": 709.5,
+        "script_heading": "End credits",
+        "script_scene_number": null,
+        "script_scene_numbers": []
+      }
+    ]
+  },
+  {
+    "scene_id": "tears-of-steel-2012_s013",
+    "start": 709.5,
+    "end": 734.167,
+    "source": "manual",
+    "script_heading": "After the credits: Barley on the heap of dead robots (last 4 s are black)",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "tears-of-steel-2012_s013_w0",
+        "start": 709.5,
+        "end": 721.833
+      },
+      {
+        "window_id": "tears-of-steel-2012_s013_w1",
+        "start": 721.833,
+        "end": 734.167
+      }
+    ],
+    "tag": null,
+    "interpolated": false,
+    "parts": [
+      {
+        "segmented_id": "tears-of-steel-2012_s013",
+        "start": 709.5,
+        "end": 734.167,
+        "script_heading": "After the credits: Barley on the heap of dead robots (last 4 s are black)",
+        "script_scene_number": 29,
+        "script_scene_numbers": [
+          29
+        ]
+      }
+    ]
+  }
+]

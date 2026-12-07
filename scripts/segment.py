@@ -24,6 +24,9 @@ def main() -> None:
         print(f"{paths.segmented_json} exists; use --force to redo.")
         return
     print(f"{report['scenes_placed']} scenes written to {paths.segmented_json}")
+    if report.get("method") == "manual":
+        print(f"from the hand-written list {paths.manual_scenes}")
+        return
     print(f"subtitle cues matched: {report['subtitle_cues_matched']} of {report['subtitle_cues']}")
     print(f"script scenes dropped: {len(report['dropped_scenes'])}")
 

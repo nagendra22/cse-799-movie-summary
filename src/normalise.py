@@ -96,7 +96,8 @@ def build_scenes(film: str, segmented: list[dict], shot_changes: list[float], nc
             "interpolated": main.get("interpolated"),
             "parts": [{"segmented_id": p["scene_id"], "start": p["start"], "end": p["end"],
                        "script_heading": p.get("script_heading"),
-                       "script_scene_number": p.get("script_scene_number")} for p in group],
+                       "script_scene_number": p.get("script_scene_number"),
+                       "script_scene_numbers": p.get("script_scene_numbers")} for p in group],
         })
     return out
 

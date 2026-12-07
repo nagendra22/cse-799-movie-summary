@@ -74,6 +74,11 @@ class FilmPaths:
         return base / "variants" / self.variant if self.variant else base
 
     @property
+    def manual_scenes(self) -> Path:
+        """Hand-written scene list, read when the film's segmentation is `manual`."""
+        return self.data_root / "annotations" / self.film / "scenes.csv"
+
+    @property
     def shots_json(self) -> Path:
         return self.scenes_dir / "shots.json"
 
