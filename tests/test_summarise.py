@@ -102,3 +102,13 @@ def test_mix_uses_ranks_so_the_scale_of_the_emotion_values_does_not_matter():
     m = sm.mix_scores(story, small, 2 / 3)
     assert m["a"] > m["b"] > m["c"]                      # story leads
     assert sm.mix_scores(story, small, 0.0)["b"] == 1.0   # emotion only
+
+
+def test_script_scene_split_over_several_scenes_maps_to_all_of_them():
+    from src.summarise import scenes_by_script_number
+    scenes = [{"scene_id": "f_s001", "parts": [{"script_scene_number": 1, "script_scene_numbers": [1]}]},
+              {"scene_id": "f_s002", "parts": [{"script_scene_number": None, "script_scene_numbers": [2, 3]}]},
+              {"scene_id": "f_s003", "parts": [{"script_scene_number": 3, "script_scene_numbers": [3]}]},
+              {"scene_id": "f_s004", "parts": [{"script_scene_number": 4}]}]      # older scenes.json
+    got = {n: [s["scene_id"] for s in ss] for n, ss in scenes_by_script_number(scenes).items()}
+    assert got == {1: ["f_s001"], 2: ["f_s002"], 3: ["f_s002", "f_s003"], 4: ["f_s004"]}
