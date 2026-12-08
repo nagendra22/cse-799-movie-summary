@@ -19,7 +19,8 @@ from tp.data import ROOT, SCENES_DIR
 # "12) INT. HOUSE - DAY" or "12) * VARIOUS SCENES": scripts that number their scenes.
 NUMBERED = re.compile(r"^\s*(\d+)\)\s+(\S.*)$")
 # "INT. HOUSE - DAY", optionally with a leading scene number.
-SLUGLINE = re.compile(r"^\s*(?:\d+[A-Z]?\.?\s+)?((?:INT|EXT|INT\./EXT|I/E)[. ].*)$")
+# Also "INT/EXT. LAUNCH PAD" and "EXT/INT. TOWER", with or without a dot before the slash.
+SLUGLINE = re.compile(r"^\s*(?:\d+[A-Z]?\.?\s+)?((?:(?:INT|EXT)\.?/(?:INT|EXT)|INT|EXT|I/E)[. ].*)$")
 
 
 def read_text(path):
