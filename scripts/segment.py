@@ -17,16 +17,13 @@ def main() -> None:
     ap.add_argument("--redo-shots", action="store_true", help="also redo shot detection (slow)")
     args = ap.parse_args()
 
-    cfg = load_config(film=args.film)
+    cfg = load_config()
     paths = film_paths(cfg, args.film)
     report = seg.segment(args.film, paths, cfg, force=args.force, redo_shots=args.redo_shots)
     if report is None:
         print(f"{paths.segmented_json} exists; use --force to redo.")
         return
     print(f"{report['scenes_placed']} scenes written to {paths.segmented_json}")
-    if report.get("method") == "manual":
-        print(f"from the hand-written list {paths.manual_scenes}")
-        return
     print(f"subtitle cues matched: {report['subtitle_cues_matched']} of {report['subtitle_cues']}")
     print(f"script scenes dropped: {len(report['dropped_scenes'])}")
 

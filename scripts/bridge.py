@@ -32,7 +32,7 @@ def main() -> None:
     ap.add_argument("--device", default="cuda")
     args = ap.parse_args()
 
-    cfg = load_config(film=args.film)
+    cfg = load_config()
     if args.regen_at is not None:
         r = bridge.run_span(args.film, film_paths(cfg, args.film), cfg, args.regen_at, steps=args.steps,
                             frames=args.frames, prompt=args.prompt, seed=args.seed, device=args.device,

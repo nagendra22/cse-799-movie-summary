@@ -11,21 +11,10 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 VIDEO_EXTS = (".mkv", ".mp4", ".avi", ".mov", ".webm", ".m4v", ".mpg", ".mpeg")
 
 
-def _merge(base: dict, over: dict) -> dict:
-    out = dict(base)
-    for key, value in over.items():
-        out[key] = _merge(out[key], value) if isinstance(value, dict) and isinstance(out.get(key), dict) else value
-    return out
-
-
-def load_config(path: Path | None = None, film: str | None = None) -> dict:
-    """The config; with `film`, that film's `overrides:` block is laid over the shared settings."""
+def load_config(path: Path | None = None) -> dict:
     path = path or REPO_ROOT / "config.yaml"
     with open(path, encoding="utf-8") as fh:
-        cfg = yaml.safe_load(fh)
-    if film is not None:
-        cfg = _merge(cfg, (cfg.get("films", {}).get(film) or {}).get("overrides") or {})
-    return cfg
+        return yaml.safe_load(fh)
 
 
 def film_config(cfg: dict, film: str) -> dict:
@@ -72,11 +61,6 @@ class FilmPaths:
     def outputs_dir(self) -> Path:
         base = self.data_root / "outputs" / self.film
         return base / "variants" / self.variant if self.variant else base
-
-    @property
-    def manual_scenes(self) -> Path:
-        """Hand-written scene list, read when the film's segmentation is `manual`."""
-        return self.data_root / "annotations" / self.film / "scenes.csv"
 
     @property
     def shots_json(self) -> Path:

@@ -16,7 +16,7 @@ def main() -> None:
     ap.add_argument("--no-contact-sheet", action="store_true")
     args = ap.parse_args()
 
-    cfg = load_config(film=args.film)
+    cfg = load_config()
     paths = film_paths(cfg, args.film)
     print("wrote", segment_report.write_table(args.film, paths, cfg))
     print("wrote", segment_report.write_histogram(args.film, paths, cfg))

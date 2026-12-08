@@ -265,3 +265,8 @@ stable so these stages can be added without re-running the pilot steps.
 - How to score a synopsis (a fact checklist from the screenplay has been
   proposed, not built).
 - Scene grouping method for films without a script.
+- How a scene's or window's 20 emotion ratings become one number: the sum of
+  all 20 (used for Valkaama so far), the strongest single emotion, or a mix.
+  On Tears of Steel and Sintel the sum favoured lively, positive moments and
+  put the sad and frightening ones (the embrace, the kill) below average.
+  Applies to Valkaama as well. Until decided, build plans both ways.

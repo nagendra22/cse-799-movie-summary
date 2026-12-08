@@ -35,7 +35,7 @@ def main() -> None:
     ap.add_argument("--variant", help="describe model whose descriptions are used (default: config)")
     args = ap.parse_args()
 
-    cfg = load_config(film=args.film)
+    cfg = load_config()
     sc = cfg["summary"]
     paths = film_paths(cfg, args.film, resolve_variant(cfg, args.variant))
     scenes = scenes_io.read_scenes(paths.scenes_json)

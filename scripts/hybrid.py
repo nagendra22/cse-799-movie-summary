@@ -34,7 +34,7 @@ def main() -> None:
     ap.add_argument("--device", default="cuda")
     args = ap.parse_args()
 
-    cfg = load_config(film=args.film)
+    cfg = load_config()
     paths = film_paths(cfg, args.film)
     if args.plan:
         from src import summarise as sm

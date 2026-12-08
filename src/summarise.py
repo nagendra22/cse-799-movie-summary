@@ -84,19 +84,6 @@ def score_scenes_text_model(film: str, paths: FilmPaths, cfg: dict, model: str) 
     return out
 
 
-def scenes_by_script_number(scenes: list[dict]) -> dict[int, list[dict]]:
-    """Screenplay scene number -> our scenes that contain it (more than one if it was split)."""
-    out: dict[int, list[dict]] = {}
-    for s in scenes:
-        for part in s.get("parts") or [s]:
-            numbers = part.get("script_scene_numbers") or (
-                [part["script_scene_number"]] if part.get("script_scene_number") is not None else [])
-            for number in numbers:
-                if s not in out.setdefault(number, []):
-                    out[number].append(s)
-    return out
-
-
 def turning_point_scores(film: str, paths: FilmPaths, cfg: dict) -> dict:
     """Turning points predicted by the separate turning-point project FROM THE SCREENPLAY.
 
@@ -112,30 +99,26 @@ def turning_point_scores(film: str, paths: FilmPaths, cfg: dict) -> dict:
         raise SystemExit(f"no turning-point result for {film}: {src} is missing. Run the turning-point project "
                          f"on this film's screenplay first, or set summary.must_keep to null.")
     data = json.loads(src.read_text(encoding="utf-8"))
-    by_script = scenes_by_script_number(scenes_io.read_scenes(paths.scenes_json))
+    by_script = {}
+    for s in scenes_io.read_scenes(paths.scenes_json):
+        for part in s.get("parts") or [s]:
+            if part.get("script_scene_number") is not None:
+                by_script[part["script_scene_number"]] = s
     picks, scores = [], {}
     for p in data["picks"]:
-        sids = [short(s["scene_id"]) for s in by_script.get(p["script_scene"], [])]
-        # A screenplay scene that was split over several of our scenes does not say which one
-        # holds the turning point: all are recorded as candidates and none is scored.
-        sid = sids[0] if len(sids) == 1 else None
+        s = by_script.get(p["script_scene"])
+        sid = short(s["scene_id"]) if s else None
         picks.append({"turning_point": p["turning_point"], "script_scene": p["script_scene"],
-                      "heading": p.get("heading"), "scene": sid, "candidate_scenes": sids,
-                      "reason": p.get("reason")})
+                      "heading": p.get("heading"), "scene": sid, "reason": p.get("reason")})
         if sid:
             label = p["turning_point"].replace("_", " ")
-            reason = f"turning point ({label}): {p.get('reason')}"
-            if sid in scores:                      # two turning points in one of our scenes
-                reason = scores[sid]["reason"] + " | " + reason
-            scores[sid] = {"score": 10, "reason": reason}
+            scores[sid] = {"score": 10, "reason": f"turning point ({label}): {p.get('reason')}"}
     repo = root.parent.parent
     commit = subprocess.run(["git", "-C", str(repo), "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
     tracked = subprocess.run(["git", "-C", str(repo), "ls-files", "--error-unmatch", str(src)], capture_output=True).returncode == 0
     out = {"scorer": "turning_points", "trained": False, "source": "screenplay", "model": data.get("model"),
            "film": film, "source_file": str(src), "source_repo_commit": commit, "source_file_committed": tracked,
-           "unmapped": [p["turning_point"] for p in picks if not p["candidate_scenes"]],
-           "ambiguous": [p["turning_point"] for p in picks if len(p["candidate_scenes"]) > 1],
-           "picks": picks, "scores": scores}
+           "unmapped": [p["turning_point"] for p in picks if not p["scene"]], "picks": picks, "scores": scores}
     d = summary_dir(paths)
     d.mkdir(parents=True, exist_ok=True)
     (d / "scores_turning_points.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

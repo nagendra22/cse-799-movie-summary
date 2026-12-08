@@ -60,11 +60,7 @@ def parse_lines(lines: list[Line], cfg: dict) -> list[ScriptScene]:
     speaker: str | None = None
     open_utt: Utterance | None = None
     for line in lines:
-        if sp.get("indent_heading") is not None:      # headings sit at a known indent
-            is_heading_indent = at(line, "indent_heading")
-        else:                                         # headings sit left of the action text
-            is_heading_indent = line.x0 < sp["indent_action"] - tol
-        m = heading_re.match(line.text) if is_heading_indent else None
+        m = heading_re.match(line.text) if line.x0 < sp["indent_action"] - tol else None
         if m:
             heading = m.group(2).strip()
             scenes.append(ScriptScene(number=int(m.group(1)), heading=heading,
@@ -74,11 +70,11 @@ def parse_lines(lines: list[Line], cfg: dict) -> list[ScriptScene]:
         if not scenes:
             continue                      # title page
         scene = scenes[-1]
-        if line.text.rstrip(".").isdigit() and line.x0 > sp["indent_character"] + 10 * tol:
+        if line.text.isdigit() and line.x0 > sp["indent_character"] + 10 * tol:
             continue                      # page number in the top-right corner
         scene.n_lines += 1
         if at(line, "indent_character"):
-            speaker = re.sub(r"\s*\(.*?\)\s*$", "", line.text).strip().rstrip(":")   # drop (V.O.), (CONT'D)
+            speaker = re.sub(r"\s*\(.*?\)\s*$", "", line.text).strip()   # drop (V.O.), (CONT'D)
             open_utt = None
         elif at(line, "indent_parenthetical"):
             pass                          # acting direction: keeps the current speaker

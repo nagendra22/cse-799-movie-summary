@@ -18,7 +18,7 @@ def main() -> None:
     ap.add_argument("--variant", help='describe model: default is describe.default_variant in config.yaml; "base" = Qwen2.5-Omni-7B; or any key under describe_variants')
     args = ap.parse_args()
 
-    cfg = load_config(film=args.film)
+    cfg = load_config()
     variant = resolve_variant(cfg, args.variant)
     paths = film_paths(cfg, args.film, variant)
     print(f"describe model: {variant or 'base (Qwen2.5-Omni-7B)'}")

@@ -1,7 +1,6 @@
 """Step 2: scene boundaries for one film."""
 from __future__ import annotations
 
-import csv
 import json
 
 from . import alignment, boundaries, media, scenes as scenes_io, script_parser, shots, subtitles
@@ -73,68 +72,6 @@ def segment_with_script(film: str, paths: FilmPaths, cfg: dict, redo_shots: bool
     return report
 
 
-def read_manual_rows(path) -> list[dict]:
-    """Rows of a hand-written scene list (lines starting with # are comments)."""
-    with open(path, encoding="utf-8", newline="") as fh:
-        rows = list(csv.DictReader(line for line in fh if not line.lstrip().startswith("#")))
-    return [{"start": float(r["start"]), "label": (r.get("label") or "").strip(),
-             "tag": (r.get("tag") or "").strip() or None,
-             "script_scenes": [int(n) for n in (r.get("script_scenes") or "").split()]} for r in rows]
-
-
-def manual_entries(film: str, rows: list[dict], duration: float) -> list[dict]:
-    """Scenes from a hand-written list: each runs from its start to the next one's start."""
-    if not rows:
-        raise ValueError("the manual scene list is empty")
-    starts = [r["start"] for r in rows]
-    if abs(starts[0]) > 1e-3:
-        raise ValueError(f"the first scene must start at 0, not {starts[0]}")
-    if any(b <= a for a, b in zip(starts, starts[1:])) or starts[-1] >= duration:
-        raise ValueError("scene starts must increase and lie inside the film")
-    entries = []
-    for n, (row, end) in enumerate(zip(rows, starts[1:] + [round(duration, 3)]), start=1):
-        sid = scenes_io.scene_id(film, n)
-        entries.append({
-            "scene_id": sid, "start": row["start"], "end": end, "source": "manual",
-            "script_heading": row["label"], "match_confidence": None,
-            "windows": [{"window_id": f"{sid}_w0", "start": row["start"], "end": end}],
-            "script_scene_number": row["script_scenes"][0] if len(row["script_scenes"]) == 1 else None,
-            "script_scene_numbers": row["script_scenes"],
-            "tag": row["tag"], "interpolated": False,
-        })
-    return entries
-
-
-def segment_manual(film: str, paths: FilmPaths, cfg: dict, redo_shots: bool = False) -> dict:
-    if not paths.manual_scenes.exists():
-        raise SystemExit(f"Missing {paths.manual_scenes}: the hand-written scene list for '{film}'.")
-    info = media.probe(paths.video)
-    duration, fps = info["duration"], info["video"][0]["fps"]
-    shot_changes = shots.load_or_detect(paths.video, paths.shots_json, cfg, force=redo_shots)
-    entries = manual_entries(film, read_manual_rows(paths.manual_scenes), duration)
-    problems = scenes_io.tiling_problems(entries, duration)
-    cues = subtitles.load_cues(paths.subtitles)
-    frame = 1.0 / fps
-    report = {
-        "film": film, "method": "manual", "scene_list": str(paths.manual_scenes.name),
-        "video": paths.video.name, "duration": duration, "fps": fps,
-        "subtitle_cues": len(cues), "shot_changes": len(shot_changes),
-        "scenes_placed": len(entries), "tiling_problems": problems,
-        "scenes": [
-            {"scene_id": e["scene_id"],
-             "cues": sum(e["start"] <= c.start < e["end"] for c in cues),
-             "shots": 1 + sum(e["start"] + frame < t < e["end"] - frame for t in shot_changes),
-             "start_on_shot_change": e["start"] < frame or any(abs(t - e["start"]) <= frame for t in shot_changes)}
-            for e in entries
-        ],
-    }
-    if problems:
-        raise RuntimeError("Scenes do not tile the film: " + "; ".join(problems))
-    scenes_io.write_scenes(paths.segmented_json, entries)
-    paths.alignment_report.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    return report
-
-
 def segment(film: str, paths: FilmPaths, cfg: dict, force: bool = False,
             redo_shots: bool = False) -> dict | None:
     """Returns the report, or None if scenes_segmented.json already exists and force is off."""
@@ -143,6 +80,4 @@ def segment(film: str, paths: FilmPaths, cfg: dict, force: bool = False,
     method = film_config(cfg, film)["segmentation"]
     if method == "script_alignment":
         return segment_with_script(film, paths, cfg, redo_shots=redo_shots)
-    if method == "manual":
-        return segment_manual(film, paths, cfg, redo_shots=redo_shots)
-    raise SystemExit(f"Segmentation method '{method}' is not built yet (only script_alignment and manual).")
+    raise SystemExit(f"Segmentation method '{method}' is not built yet (only script_alignment).")

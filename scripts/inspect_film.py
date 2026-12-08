@@ -16,7 +16,7 @@ def main() -> None:
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
 
-    cfg = load_config(film=args.film)
+    cfg = load_config()
     target = inspect_film.run(args.film, film_paths(cfg, args.film), cfg, force=args.force)
     print(f"wrote {target}" if target else "inspect notes exist; use --force to redo.")
 

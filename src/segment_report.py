@@ -37,8 +37,6 @@ def write_table(film: str, paths: FilmPaths, cfg: dict) -> Path:
     detail = {d["scene_id"]: d for d in report["scenes"]}
     st = length_stats(scenes, cfg)
     nc = cfg["normalise"]
-    if report.get("method") == "manual":
-        return _write_manual_table(film, paths, scenes, report, st, nc)
 
     out = [f"# {film}: segmentation", "",
            f"- Scenes: {st['count']} (from {report['script_scenes']} script scenes; "
@@ -75,32 +73,6 @@ def write_table(film: str, paths: FilmPaths, cfg: dict) -> Path:
                        f"{d['reason']} | {where} |")
     else:
         out.append("None.")
-    target = paths.notes / f"{film}_segmentation.md"
-    target.write_text("\n".join(out) + "\n", encoding="utf-8")
-    return target
-
-
-def _write_manual_table(film: str, paths: FilmPaths, scenes: list[dict], report: dict, st: dict, nc: dict) -> Path:
-    detail = {d["scene_id"]: d for d in report["scenes"]}
-    out = [f"# {film}: segmentation", "",
-           f"- Method: MANUAL. Scene starts are read from `data/annotations/{film}/{report['scene_list']}`, "
-           "written by hand; nothing here is detected by the pipeline except the shot changes.",
-           f"- Scenes: {st['count']}",
-           f"- Length: mean {st['mean']:.0f} s, median {st['median']:.0f} s, "
-           f"shortest {st['min']:.0f} s, longest {st['max']:.0f} s",
-           f"- Under {nc['min_scene_s']} s: {st['under_min']}. Over {nc['max_scene_s']} s: {st['over_max']}",
-           f"- Shot changes detected: {report['shot_changes']}",
-           f"- Tiling check: {'PASS' if not report['tiling_problems'] else 'FAIL'}", "",
-           "## Scenes", "",
-           "| Scene | Start | End | Start (s) | Length (s) | What happens | Script scenes | Shots | Subtitle cues | On shot change |",
-           "|---|---|---|---|---|---|---|---|---|---|"]
-    for s in scenes:
-        d = detail[s["scene_id"]]
-        label = s["script_heading"] + (" [credits]" if s["tag"] == "credits" else "")
-        nums = " ".join(str(n) for n in s.get("script_scene_numbers") or []) or "-"
-        out.append(f"| {s['scene_id'].rsplit('_', 1)[1]} | {hms(s['start'])} | {hms(s['end'])} | {s['start']:.3f} | "
-                   f"{s['end'] - s['start']:.0f} | {label} | {nums} | {d['shots']} | {d['cues']} | "
-                   f"{'yes' if d['start_on_shot_change'] else 'NO'} |")
     target = paths.notes / f"{film}_segmentation.md"
     target.write_text("\n".join(out) + "\n", encoding="utf-8")
     return target
