@@ -1,0 +1,113 @@
+{
+ "step": "pin_turning_points",
+ "trained": false,
+ "model": "gpt-oss:120b",
+ "film": "sintel-2010",
+ "turning_points_from": "/home/nagendra/ub/graphtp-tripod/results/zero_shot/gemma4_31b/sintel-2010.json",
+ "seconds": 104.3,
+ "pins": [
+  {
+   "turning_point": "opportunity",
+   "script_scene": 7,
+   "candidate_scenes": [
+    "s007"
+   ],
+   "tp_reason": "A giant dragon kidnaps Pup, creating the catalyst for Sintel's journey.",
+   "pinned": true,
+   "scene": "s007",
+   "windows": [
+    "s007_w2"
+   ],
+   "key_window": "sintel-2010_s007_w2",
+   "start": 311.125,
+   "end": 322.875,
+   "extend": "none",
+   "reason": "large dragon swoops down aggressively, matching the moment the dragon kidnaps Pup",
+   "candidates": 5,
+   "seconds": 14.0
+  },
+  {
+   "turning_point": "change_of_plans",
+   "script_scene": 8,
+   "candidate_scenes": [
+    "s007"
+   ],
+   "tp_reason": "Sintel resolves to pursue the dragon into the desolate landscape to rescue her pet.",
+   "pinned": true,
+   "scene": "s007",
+   "windows": [
+    "s007_w4"
+   ],
+   "key_window": "sintel-2010_s007_w4",
+   "start": 335.292,
+   "end": 349.75,
+   "extend": "none",
+   "reason": "Sintel displays a determined expression and shouts 'Scales!', indicating her grim resolve to pursue the dragon",
+   "candidates": 5,
+   "seconds": 15.7
+  },
+  {
+   "turning_point": "point_of_no_return",
+   "script_scene": 9,
+   "candidate_scenes": [
+    "s008"
+   ],
+   "tp_reason": "Sintel commits herself fully to the quest, enduring a grueling and perilous journey across various terrains.",
+   "pinned": true,
+   "scene": "s008",
+   "windows": [
+    "s008_w2"
+   ],
+   "key_window": "sintel-2010_s008_w2",
+   "start": 378.152,
+   "end": 392.792,
+   "extend": "none",
+   "reason": "She is attacked by a large aggressive creature after moving from a bamboo forest to a harsh desert, marking a perilous, point‑of‑no‑return moment.",
+   "candidates": 6,
+   "seconds": 31.4
+  },
+  {
+   "turning_point": "major_setback",
+   "script_scene": 10,
+   "candidate_scenes": [
+    "s009"
+   ],
+   "tp_reason": "Sintel reaches a breaking point where she is exhausted and lost, admitting that she has failed.",
+   "pinned": true,
+   "scene": "s009",
+   "windows": [
+    "s009_w0"
+   ],
+   "key_window": "sintel-2010_s009_w0",
+   "start": 434.958,
+   "end": 447.5,
+   "extend": "none",
+   "reason": "Sintel directly admits \"I have failed,\" matching the described breaking point.",
+   "candidates": 3,
+   "seconds": 8.1
+  },
+  {
+   "turning_point": "climax",
+   "script_scene": 13,
+   "candidate_scenes": [
+    "s010",
+    "s011",
+    "s012"
+   ],
+   "tp_reason": "Sintel kills the dragon only to discover the tragic revelation that the creature was actually her grown-up pet Pup.",
+   "pinned": true,
+   "scene": "s012",
+   "windows": [
+    "s011_w4",
+    "s012_w0"
+   ],
+   "key_window": "sintel-2010_s012_w0",
+   "start": 595.333,
+   "end": 621.75,
+   "extend": "before",
+   "reason": "Sintel examines a motionless dragon's scales, shifting from fear to curiosity, matching the discovery of the scar and realization that it is her pet.",
+   "candidates": 15,
+   "seconds": 35.1
+  }
+ ]
+}

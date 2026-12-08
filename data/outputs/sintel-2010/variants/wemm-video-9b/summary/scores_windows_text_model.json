@@ -1,0 +1,219 @@
+{
+ "scorer": "text_model_windows",
+ "trained": false,
+ "model": "gpt-oss:120b",
+ "film": "sintel-2010",
+ "scale": "0-10",
+ "seconds": 113.8,
+ "missing": [],
+ "scores": {
+  "s002_w0": {
+   "score": 2,
+   "reason": "early sword fight, not essential to main plot"
+  },
+  "s002_w1": {
+   "score": 2,
+   "reason": "pinning scene adds tension but no plot impact"
+  },
+  "s002_w2": {
+   "score": 1,
+   "reason": "visual focus on sword, purely atmospheric"
+  },
+  "s002_w3": {
+   "score": 1,
+   "reason": "title sequence and collapse, no story change"
+  },
+  "s003_w0": {
+   "score": 3,
+   "reason": "lore about sword, minor world‑building"
+  },
+  "s003_w1": {
+   "score": 4,
+   "reason": "interaction shows care, builds relationship"
+  },
+  "s003_w2": {
+   "score": 7,
+   "reason": "Sintel states she is searching, defines motivation"
+  },
+  "s003_w3": {
+   "score": 8,
+   "reason": "reveals the dragon as the ‘kindred spirit’, key revelation"
+  },
+  "s004_w0": {
+   "score": 3,
+   "reason": "establishes ruined city setting"
+  },
+  "s004_w1": {
+   "score": 1,
+   "reason": "picking up an odd object, no narrative effect"
+  },
+  "s004_w2": {
+   "score": 9,
+   "reason": "first encounter with injured dragon, inciting incident"
+  },
+  "s004_w3": {
+   "score": 6,
+   "reason": "dragon’s screech shows its volatility"
+  },
+  "s005_w0": {
+   "score": 7,
+   "reason": "Sintel tends to dragon, deepening bond"
+  },
+  "s005_w1": {
+   "score": 6,
+   "reason": "tucking Scales in, reinforces care"
+  },
+  "s005_w2": {
+   "score": 7,
+   "reason": "peaceful sleep together, emotional core"
+  },
+  "s006_w0": {
+   "score": 3,
+   "reason": "chasing chicken, light‑hearted but not plot‑critical"
+  },
+  "s006_w1": {
+   "score": 2,
+   "reason": "question about ‘Scales’, minor dialogue"
+  },
+  "s006_w2": {
+   "score": 2,
+   "reason": "creature lands, atmospheric moment"
+  },
+  "s007_w0": {
+   "score": 2,
+   "reason": "climbing stairs, visual set‑up"
+  },
+  "s007_w1": {
+   "score": 4,
+   "reason": "celebration of flying creatures, shows joy"
+  },
+  "s007_w2": {
+   "score": 8,
+   "reason": "large dragon attack introduces major danger"
+  },
+  "s007_w3": {
+   "score": 6,
+   "reason": "failed grab leads to fall, escalates conflict"
+  },
+  "s007_w4": {
+   "score": 7,
+   "reason": "shouts ‘Scales!’, shift to determination"
+  },
+  "s008_w0": {
+   "score": 5,
+   "reason": "running uphill, hints at pursuers"
+  },
+  "s008_w1": {
+   "score": 3,
+   "reason": "night‑to‑day transition, atmospheric"
+  },
+  "s008_w2": {
+   "score": 9,
+   "reason": "captured by predator, major setback"
+  },
+  "s008_w3": {
+   "score": 5,
+   "reason": "exhausted climb, shows perseverance"
+  },
+  "s008_w4": {
+   "score": 5,
+   "reason": "icy slope ascent, continues journey"
+  },
+  "s008_w5": {
+   "score": 1,
+   "reason": "squirrel‑like figure, filler travel"
+  },
+  "s009_w0": {
+   "score": 7,
+   "reason": "Sintel admits failure, emotional turning point"
+  },
+  "s009_w1": {
+   "score": 6,
+   "reason": "explanation of ‘dragon lands’, important info"
+  },
+  "s009_w2": {
+   "score": 7,
+   "reason": "activating emblem reveals giant tree, key reveal"
+  },
+  "s010_w0": {
+   "score": 5,
+   "reason": "weapon and isolation, builds tension"
+  },
+  "s010_w1": {
+   "score": 5,
+   "reason": "torch lights crystal chamber, new setting"
+  },
+  "s010_w2": {
+   "score": 6,
+   "reason": "approaching monstrous creature, heightens danger"
+  },
+  "s010_w3": {
+   "score": 6,
+   "reason": "high ledge navigation, approaching threat"
+  },
+  "s010_w4": {
+   "score": 8,
+   "reason": "dragon awakens and bursts into flame, climax moment"
+  },
+  "s011_w0": {
+   "score": 7,
+   "reason": "hiding then creature attacks, escalation"
+  },
+  "s011_w1": {
+   "score": 8,
+   "reason": "battle cry and sword draw, active confrontation"
+  },
+  "s011_w2": {
+   "score": 6,
+   "reason": "fleeing from dragon, chase sequence"
+  },
+  "s011_w3": {
+   "score": 6,
+   "reason": "large monster looms over exhausted Sintel"
+  },
+  "s011_w4": {
+   "score": 7,
+   "reason": "rising to fight, defensive stance"
+  },
+  "s012_w0": {
+   "score": 5,
+   "reason": "cautious investigation of creature"
+  },
+  "s012_w1": {
+   "score": 5,
+   "reason": "emerges from red liquid, mystery deepens"
+  },
+  "s012_w2": {
+   "score": 4,
+   "reason": "confused fear, emotional state"
+  },
+  "s012_w3": {
+   "score": 6,
+   "reason": "falls into darkness, perilous turn"
+  },
+  "s012_w4": {
+   "score": 7,
+   "reason": "cave collapse, sudden danger"
+  },
+  "s013_w0": {
+   "score": 3,
+   "reason": "isolated girl on ridge, symbolic"
+  },
+  "s013_w1": {
+   "score": 3,
+   "reason": "woman on cliff, emotional pause"
+  },
+  "s013_w2": {
+   "score": 5,
+   "reason": "fatigue and broken armor, loss symbolism"
+  },
+  "s013_w3": {
+   "score": 8,
+   "reason": "walk away into distance, closing image"
+  },
+  "s013_w4": {
+   "score": 9,
+   "reason": "final approach to resting dragon, resolution"
+  }
+ }
+}
