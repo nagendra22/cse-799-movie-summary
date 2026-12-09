@@ -1,4 +1,4 @@
-# Movie summarization from viewer emotion and turning points
+# A Hybrid Extractive-Generative Framework for Affective Movie Summarization
 
 CSE 799 project, University at Buffalo. This repository is a checkpoint of work in progress.
 
