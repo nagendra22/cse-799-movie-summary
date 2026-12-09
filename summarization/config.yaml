@@ -129,13 +129,6 @@ render:
   preset: medium
   audio_bitrate: 192k
 
-# Step 5, memory variant (scripts/describe.py --memory): a text model keeps the viewer's notes.
-memory:
-  notes_model: qwen3.8:27b   # small enough to stay loaded next to Qwen-Omni
-  notes_think: false         # hidden reasoning off: the notes update is a simple rewrite
-  max_cast: 12
-  story_words: 250
-
 # Other models for step 5, for comparison: scripts/describe.py <film> --variant <name>
 describe_variants:
   wemm-video-9b:

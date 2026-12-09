@@ -130,7 +130,7 @@ class Describer:
 
     def describe(self, clip_path: Path, title: str, subtitles: list[dict], fps: float, audio_rate: int,
                  prompt: str | None = None) -> dict:
-        """Describe one clip. `prompt` replaces the standard prompt (used by the memory variant)."""
+        """Describe one clip. `prompt`, if given, replaces the standard prompt."""
         torch = self.torch
         t0 = time.time()
         frames, audio = read_clip(clip_path, audio_rate)

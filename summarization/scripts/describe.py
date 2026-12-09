@@ -28,9 +28,6 @@ def main() -> None:
     ap.add_argument('--variant', help='describe model: default is describe.default_variant in config.yaml; "base" = Qwen2.5-Omni-7B; or any key under describe_variants '
                                       '(run it in that model\'s environment)')
     ap.add_argument("--first", type=int, help="restrict the run to the first N clips of the film")
-    ap.add_argument("--memory", action="store_true",
-                    help="memory variant: clips in film order, each with the model's notes so far "
-                         "(output under variants/memory/; --limit then means the first N clips of the film)")
     args = ap.parse_args()
 
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
@@ -41,23 +38,9 @@ def main() -> None:
         lines = Path(args.clips_file).read_text(encoding="utf-8").splitlines()
         args.only = (args.only or []) + [x.strip() for x in lines if x.strip() and not x.startswith("#")]
     from src.config import resolve_variant
-    variant = None if args.memory else resolve_variant(cfg, args.variant)
+    variant = resolve_variant(cfg, args.variant)
     print(f"describe model: {variant or 'base (Qwen2.5-Omni-7B)'}")
     t = time.time()
-    if args.memory:
-        from src import describe_memory
-        r = describe_memory.run(args.film, data_root / "clips" / args.film, data_root / "outputs" / args.film, cfg,
-                                device=args.device, force=args.force, limit=args.limit)
-        if not r["described_now"]:
-            print(f"all {r['total']} clips are already described; use --force to redo.")
-            return
-        recs = r["records"]
-        qwen = sum(x["seconds_prepare"] + x["seconds_model"] for x in recs) / len(recs)
-        notes = sum(x["seconds_notes"] for x in recs) / len(recs)
-        print(f"described {len(recs)} of {r['total']} clips with memory in {time.time() - t:.0f} s "
-              f"(per clip: Qwen {qwen:.1f} s, notes {notes:.1f} s); "
-              f"invalid JSON replies: {sum(x['characters'] is None for x in recs)}")
-        return
     r = describe.run(args.film, data_root / "clips" / args.film, data_root / "outputs" / args.film, cfg,
                      device=args.device, force=args.force, limit=args.limit, only=args.only,
                      variant=variant, first=args.first)
