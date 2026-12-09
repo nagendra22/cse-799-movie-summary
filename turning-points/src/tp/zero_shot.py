@@ -18,6 +18,7 @@ import random
 import re
 import time
 import urllib.request
+from pathlib import Path
 
 from tp import TP_NAMES
 from tp.data import ROOT, load_gold, load_scene_info, load_scenes
@@ -152,7 +153,8 @@ def add_picks(record, movie):
     return record
 
 
-def run_movie(model, movie):
+def run_movie(model, movie, out=None):
+    """Ask the model about one movie and save the result (to `out`, or to results/zero_shot/)."""
     scenes = load_scenes(movie)
     reply = ask(model, scenes)
     record = {
@@ -170,7 +172,7 @@ def run_movie(model, movie):
     except (ValueError, KeyError, TypeError) as error:
         record["error"] = str(error)
     add_picks(record, movie)
-    path = result_path(model, movie)
+    path = Path(out) if out else result_path(model, movie)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(record, indent=2) + "\n")
     return record, scenes
@@ -305,8 +307,8 @@ def run_all(model, movies, gold):
     return summarise(model, movies, gold)
 
 
-def show_movie(model, movie):
-    record, scenes = run_movie(model, movie)
+def show_movie(model, movie, out=None):
+    record, scenes = run_movie(model, movie, out)
     print(
         f"{movie} | {model} | {record['n_scenes']} scenes | "
         f"{record['prompt_tokens']} prompt tokens | {record['wall_seconds']}s"

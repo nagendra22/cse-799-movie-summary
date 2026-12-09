@@ -1,0 +1,6 @@
+# Python packages. Also needed, outside Python:
+#   - Ollama (https://ollama.com) serving the model locally, with a context window of at least
+#     131072 tokens, for the zero-shot and title-only runs;
+#   - pdftotext (poppler-utils), to read a screenplay PDF.
+numpy
+matplotlib
