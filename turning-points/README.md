@@ -71,17 +71,9 @@ src/tp/      loader (data.py), scorer (metrics.py), baselines, zero-shot runner,
 tests/       scorer tests
 results/     scores, tables and figures
 scripts/     data download
-docs/        reference material
 external/    third-party repos (git-ignored)
 data/        downloaded features and screenplays (git-ignored)
 ```
-
-## REELMO screenplay coverage
-
-`docs/reelmo_screenplay_coverage.csv` lists the 60 REELMO films and whether a screenplay
-was found in MovieSum, Script Slug, IMSDb, Daily Script or TRIPOD. Matches are by title
-and year against each source's index; the scripts themselves have not been checked yet.
-35 of the 60 have a match.
 
 ## Evaluation
 
