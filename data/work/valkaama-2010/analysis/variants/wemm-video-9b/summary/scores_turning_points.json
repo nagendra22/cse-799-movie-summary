@@ -4,22 +4,16 @@
  "source": "screenplay",
  "model": "gemma4:31b",
  "film": "valkaama-2010",
- "source_file": "/home/nagendra/ub/graphtp-tripod/results/zero_shot/gemma4_31b/valkaama-2010.json",
- "source_repo_commit": "f59dbb3",
- "source_file_committed": true,
+ "source_file": "work/valkaama-2010/turning_points/gemma4_31b.json",
  "unmapped": [
   "major_setback"
  ],
- "ambiguous": [],
  "picks": [
   {
    "turning_point": "opportunity",
    "script_scene": 6,
    "heading": "INT. HALMSTAD - RUNA’S HOME – MORNING",
    "scene": "s004",
-   "candidate_scenes": [
-    "s004"
-   ],
    "reason": "Runa discovers a mysterious letter mentioning a homecoming, which triggers her curiosity and disrupts the status quo."
   },
   {
@@ -27,9 +21,6 @@
    "script_scene": 31,
    "heading": "EXT. GOTHENBURG - RIVERBANK – DAY",
    "scene": "s023",
-   "candidate_scenes": [
-    "s023"
-   ],
    "reason": "Magnus and Lasse meet and decide to travel together toward the poetic community of Valkaama, establishing the main journey of the story."
   },
   {
@@ -37,9 +28,6 @@
    "script_scene": 45,
    "heading": "INT. HALMSTAD - RUNA’S HOME – NIGHT",
    "scene": "s035",
-   "candidate_scenes": [
-    "s035"
-   ],
    "reason": "Runa books an expensive and immediate flight to Finland, fully committing herself to finding Lasse regardless of the cost."
   },
   {
@@ -47,7 +35,6 @@
    "script_scene": 43,
    "heading": "EXT. GÄLLIVARE - CAMP – NIGHT",
    "scene": null,
-   "candidate_scenes": [],
    "reason": "Lasse discovers the truth about Magnus's identity and disappears, shattering their partnership and leaving the quest in jeopardy."
   },
   {
@@ -55,9 +42,6 @@
    "script_scene": 55,
    "heading": "EXT. INARI - WILDERNESS – DAY",
    "scene": "s041",
-   "candidate_scenes": [
-    "s041"
-   ],
    "reason": "The violent confrontation between Lasse, Magnus, and the delusional Teemu reveals that Valkaama is a myth and ends in Teemu's death."
   }
  ],

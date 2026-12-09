@@ -1,10 +1,10 @@
 {
- "scorer": "emotion_omni_all_inputs_asked",
+ "scorer": "emotion_zero_shot",
  "trained": false,
- "source": "emotion project curve",
+ "source": "emotion component curve",
  "model": "Qwen/Qwen2.5-Omni-7B",
  "film": "valkaama-2010",
- "source_file": "/home/nagendra/ub/reelmo-emotion/data/processed/thor/exports/emotion/omni_all_inputs_asked/valkaama-2010.json",
+ "source_file": "work/valkaama-2010/emotion/zero_shot.json",
  "curve_scale": "rating 0-9: how strongly viewers feel the emotion",
  "window_seconds": 30,
  "limit_s": 180.0,

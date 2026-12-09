@@ -1,10 +1,10 @@
 {
- "scorer": "emotion_omni_words_trained",
+ "scorer": "emotion_trained_dialogue",
  "trained": true,
- "source": "emotion project curve",
+ "source": "emotion component curve",
  "model": "Qwen/Qwen2.5-Omni-7B",
  "film": "valkaama-2010",
- "source_file": "/home/nagendra/ub/reelmo-emotion/data/processed/thor/exports/emotion/omni_words_trained/valkaama-2010.json",
+ "source_file": "work/valkaama-2010/emotion/trained_dialogue.json",
  "curve_scale": "fraction of viewers reporting the emotion (0-1)",
  "window_seconds": 30,
  "limit_s": 180.0,
@@ -95,7 +95,7 @@
    "reason": "emotion level +0.71 sd; most above the film's average: amusement, embarrassment, disgust"
   },
   "s004": {
-   "score": -0.038,
+   "score": -0.039,
    "peak": 0.172,
    "peak_start": 470.04,
    "reason": "emotion level -0.04 sd; most above the film's average: amusement, tenderness, disgust"
@@ -180,7 +180,7 @@
   },
   "s018": {
    "score": 0.061,
-   "peak": 0.251,
+   "peak": 0.25,
    "peak_start": 2607.08,
    "reason": "emotion level +0.06 sd; most above the film's average: agitation, fear, anguish"
   },
@@ -227,8 +227,8 @@
    "reason": "emotion level -0.19 sd; most above the film's average: tenderness, amazement, joy"
   },
   "s026": {
-   "score": 0.106,
-   "peak": 0.106,
+   "score": 0.105,
+   "peak": 0.105,
    "peak_start": 3471.72,
    "reason": "emotion level +0.11 sd; most above the film's average: tenderness, amazement, joy"
   },

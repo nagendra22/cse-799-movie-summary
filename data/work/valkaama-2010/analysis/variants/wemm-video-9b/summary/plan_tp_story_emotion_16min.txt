@@ -1,6 +1,6 @@
 # valkaama-2010: summary plan, target 17% of the film
-# STORY + EMOTION (omni_words_trained): turning points (from the SCREENPLAY) kept first; rest by 0.67 x story rank (text model, untrained) + 0.33 x rank of the scene's most emotional minute; long scenes cut to their most emotional 180 s
-s004                        # 80 s; TURNING POINT. turning point (opportunity): Runa discovers a mysterious letter mentioning a homecoming, which triggers her curiosity and disrupts the status quo. | mixed 0.67 = story 7 + emotion peak +0.17 sd
+# STORY + EMOTION (trained_dialogue): turning points (from the SCREENPLAY) kept first; rest by 0.67 x story rank (text model, untrained) + 0.33 x rank of the scene's most emotional minute; long scenes cut to their most emotional 180 s
+s004                        # 80 s; TURNING POINT. turning point (opportunity): Runa discovers a mysterious letter mentioning a homecoming, which triggers her curiosity and disrupts the status quo. | mixed 0.68 = story 7 + emotion peak +0.17 sd
 s009 1560.00-1740.00        # 180 s; TRIMMED from 612 s to its most emotional stretch | mixed 0.94 = story 9 + emotion peak +1.19 sd
 s010                        # 57 s; mixed 0.52 = story 4 + emotion peak +0.96 sd
 s012                        # 12 s; mixed 0.20 = story 3 + emotion peak -0.68 sd
