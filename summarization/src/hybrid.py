@@ -6,7 +6,7 @@ generates the frames between each pair of kept frames. Pieces never span a shot 
 that no piece covers (the short tail of a shot, shots too short to generate) stay real. The
 original audio is laid back over the result.
 
-Output under data/renders/<film>/hybrid/<name>/; pieces are saved one by one, so a stopped run
+Output under data/work/<film>/hybrid/<name>/; pieces are saved one by one, so a stopped run
 continues where it left off. Runs in the Wan environment (.venv-wan).
 """
 from __future__ import annotations
@@ -16,7 +16,7 @@ import subprocess
 import time
 from pathlib import Path
 
-from src import bridge
+from src import keyframe_interp
 from src.media import ffmpeg_exe
 
 
@@ -99,7 +99,7 @@ def reuse_pieces(hybrid_root: Path, out_dir: Path, pieces: list[tuple[int, int]]
 
 
 def run(film: str, paths, cfg: dict, start: float, end: float, name: str, model: str | None = None,
-        seed: int = 0, device: str = "cuda", max_pieces: int | None = None, bridger=None) -> dict:
+        seed: int = 0, device: str = "cuda", max_pieces: int | None = None, interpolator=None) -> dict:
     import imageio.v3 as iio
     import numpy as np
     from PIL import Image
@@ -107,13 +107,13 @@ def run(film: str, paths, cfg: dict, start: float, end: float, name: str, model:
     from src import scenes as scenes_io
     from src.config import resolve_variant
 
-    bc = bridge.model_config(cfg, model)
+    bc = keyframe_interp.model_config(cfg, model)
     hc = cfg["hybrid"]
     fps, w, h = bc["fps"], bc["width"], bc["height"]
     shots = json.loads(paths.shots_json.read_text(encoding="utf-8"))["shot_changes"]
     total, pieces = plan_pieces(start, end, shots, fps, hc["piece_frames"], hc["min_piece_frames"],
                                 bc["source_fps"])
-    out_dir = paths.data_root / "renders" / film / "hybrid" / f"{name}_{bc['name']}"
+    out_dir = paths.hybrid_dir / f"{name}_{bc['name']}"
     pdir = out_dir / "pieces"
     pdir.mkdir(parents=True, exist_ok=True)
 
@@ -125,22 +125,22 @@ def run(film: str, paths, cfg: dict, start: float, end: float, name: str, model:
     total = min(total, len(ref))
 
     variant = resolve_variant(cfg, None)
-    base = paths.data_root / "outputs" / film
-    desc = bridge.window_descriptions((base / "variants" / variant if variant else base) / "windows" / "descriptions.jsonl")
+    base = paths.analysis_root
+    desc = keyframe_interp.window_descriptions((base / "variants" / variant if variant else base) / "windows" / "descriptions.jsonl")
     scenes = scenes_io.read_scenes(paths.scenes_json)
 
-    reused = reuse_pieces(paths.data_root / "renders" / film / "hybrid", out_dir, pieces, start, bc["name"], seed)
+    reused = reuse_pieces(paths.hybrid_dir, out_dir, pieces, start, bc["name"], seed)
     if reused:
         print(f"reused {reused} of {len(pieces)} pieces from earlier runs", flush=True)
     todo = [p for p in pieces if not (pdir / f"p{p[0]:06d}_{p[1]:06d}.mp4").exists()]
     if max_pieces is not None:
         todo = todo[:max_pieces]
-    if todo and bridger is None:
-        bridger = bridge.Bridger(bc, device)
+    if todo and interpolator is None:
+        interpolator = keyframe_interp.Interpolator(bc, device)
     t_run = time.time()
     for n, (a, b) in enumerate(todo, start=1):
-        prompt = bridge.span_caption(scenes, desc, start + a / fps, start + b / fps)
-        video, timing = bridger.generate(Image.fromarray(ref[a]), Image.fromarray(ref[b]), prompt,
+        prompt = keyframe_interp.span_caption(scenes, desc, start + a / fps, start + b / fps)
+        video, timing = interpolator.generate(Image.fromarray(ref[a]), Image.fromarray(ref[b]), prompt,
                                          bc["steps"], b - a + 1, seed)
         frames = (np.clip(np.asarray(video), 0, 1) * 255).round().astype("uint8")
         stem = pdir / f"p{a:06d}_{b:06d}"
@@ -170,7 +170,7 @@ def run(film: str, paths, cfg: dict, start: float, end: float, name: str, model:
     mux_audio(cfg, silent, paths.video, start, total / fps, track, final)
     font = next((f for f in bc.get("label_fonts", []) if Path(f).exists()), None)
     compare = out_dir / "hybrid_vs_original.mp4"
-    bridge.side_by_side(cfg, reference, silent, compare.with_suffix(".silent.mp4"), font)
+    keyframe_interp.side_by_side(cfg, reference, silent, compare.with_suffix(".silent.mp4"), font)
     mux_audio(cfg, compare.with_suffix(".silent.mp4"), paths.video, start, total / fps, track, compare)
     compare.with_suffix(".silent.mp4").unlink()
 
@@ -180,8 +180,8 @@ def run(film: str, paths, cfg: dict, start: float, end: float, name: str, model:
               "frames_generated": int(generated.sum()), "frames_real": int(total - generated.sum()),
               "share_generated": float(generated.mean()), "generation_seconds": sum(secs),
               "seconds_per_piece": sum(secs) / len(secs) if secs else None,
-              "model_load_s": bridger.load_s if bridger else None,
-              **bridge.similarity(cfg, silent, reference)}
+              "model_load_s": interpolator.load_s if interpolator else None,
+              **keyframe_interp.similarity(cfg, silent, reference)}
     (out_dir / "report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     return {**report, "output": str(final), "comparison": str(compare)}
 
@@ -203,18 +203,18 @@ def run_plan(film: str, paths, cfg: dict, ranges: list[tuple[str, float, float]]
              model: str | None = None, seed: int = 0, device: str = "cuda") -> dict:
     """Hybrid version of a summary plan: every range is reconstructed (sparse real frames, the rest
     generated, original audio) and the results are joined in plan order."""
-    bc = bridge.model_config(cfg, model)
-    bridger, reports, t0 = None, [], time.time()
+    bc = keyframe_interp.model_config(cfg, model)
+    interpolator, reports, t0 = None, [], time.time()
     for i, (sid, a, b) in enumerate(ranges):
         sub = f"{name}/{i:02d}_{sid}"
-        done_dir = paths.data_root / "renders" / film / "hybrid" / f"{sub}_{bc['name']}"
-        if bridger is None and not (done_dir / "report.json").exists():
-            bridger = bridge.Bridger(bc, device)
-        r = run(film, paths, cfg, a, b, sub, model=model, seed=seed, device=device, bridger=bridger)
+        done_dir = paths.hybrid_dir / f"{sub}_{bc['name']}"
+        if interpolator is None and not (done_dir / "report.json").exists():
+            interpolator = keyframe_interp.Interpolator(bc, device)
+        r = run(film, paths, cfg, a, b, sub, model=model, seed=seed, device=device, interpolator=interpolator)
         reports.append({"scene": sid, **r})
         print(f"range {i + 1}/{len(ranges)} {sid} ({b - a:.0f} s) done: SSIM {r['ssim']}; "
               f"elapsed {(time.time() - t0) / 3600:.2f} h", flush=True)
-    out_dir = paths.data_root / "renders" / film / "summary" / f"{name}_hybrid"
+    out_dir = paths.results_dir / f"{name}_hybrid"
     out_dir.mkdir(parents=True, exist_ok=True)
     seconds = join_videos(cfg, [Path(r["output"]) for r in reports], out_dir / "hybrid_summary.mp4")
     join_videos(cfg, [Path(r["comparison"]) for r in reports], out_dir / "hybrid_summary_vs_original.mp4")

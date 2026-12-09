@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Step 4: cut the analysis clips (1 fps, short side 448 px, 16 kHz mono) into data/clips/<film>/."""
+"""Step 4: cut the analysis clips (1 fps, short side 448 px, 16 kHz mono) into data/work/<film>/clips/."""
 import argparse
 import sys
 import time

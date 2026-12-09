@@ -22,7 +22,7 @@ def build_report(film: str, paths: FilmPaths, cfg: dict) -> str:
     out += ["## Licence", "", f"- Licence: {fc.get('licence', 'NOT RECORDED')}"]
     if fc.get("attribution"):
         out.append(f"- Attribution: {fc['attribution']}")
-    out += ["- Any cut or render of this film carries the same licence. Renders stay under `data/renders/`.", ""]
+    out += ["- Any cut or render of this film carries the same licence. Cuts and generated footage must carry its attribution.", ""]
 
     out += ["## Video file", "",
             f"- File: `{info['file']}` ({info['size_bytes'] / 1e9:.2f} GB, {info['container']})",
@@ -55,7 +55,7 @@ def build_report(film: str, paths: FilmPaths, cfg: dict) -> str:
         out += [f"| {hms(a)} | {hms(b)} | {b - a:.0f} |" for a, b in cov["long_gaps"]]
         out.append("")
 
-    scripts = sorted(paths.raw.glob("*.pdf"))
+    scripts = sorted(paths.inputs.glob("*.pdf"))
     out += ["## Script", "", f"- File: `{scripts[0].name}`" if scripts else "- No screenplay supplied.", ""]
     return "\n".join(out)
 

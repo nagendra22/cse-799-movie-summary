@@ -1,7 +1,7 @@
 """Step 5: describe each clip with a video-language model.
 
-Self-contained: reads only data/clips/<film>/ (clips.json and the clips) and writes to
-data/outputs/<film>/. Needs torch, transformers, av, numpy and pyyaml (requirements-thor.txt).
+Self-contained: reads only the film's clips folder (clips.json and the clips) and writes to
+its analysis folder. Needs torch, transformers, av, numpy and pyyaml (requirements-thor.txt).
 """
 from __future__ import annotations
 

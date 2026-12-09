@@ -1,5 +1,16 @@
-# Film inputs, models, working files and outputs are downloaded or generated, never committed
-/data/
+# data/ holds the downloaded inputs and model, the working files and the results.
+# Only small text files are kept in git: the checksum list, the data README, and each film's
+# scene lists, descriptions, synopses, scores, plans, emotion curves and turning points.
+/data/*
+!/data/README.txt
+!/data/SHA256SUMS.txt
+!/data/work/
+/data/work/*/clips/
+/data/work/*/hybrid/
+/data/work/*/regen_test/
+/data/work/*/scenes/*.jpg
+/data/work/*/emotion/*
+!/data/work/*/emotion/*.json
 
 # Python environments and caches
 .venv*/

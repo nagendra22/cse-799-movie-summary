@@ -85,18 +85,17 @@ def score_scenes_text_model(film: str, paths: FilmPaths, cfg: dict, model: str) 
 
 
 def turning_point_scores(film: str, paths: FilmPaths, cfg: dict) -> dict:
-    """Turning points predicted by the separate turning-point project FROM THE SCREENPLAY.
+    """Turning points predicted by the turning-points component FROM THE SCREENPLAY.
 
-    Reads that project's result file for the film (five picks, as screenplay scene numbers) and
+    Reads that component's result file for the film (five picks, as screenplay scene numbers) and
     maps each pick to this pipeline's scene through the script alignment in scenes.json. A pick
     whose screenplay scene was not found in the film maps to no scene and is reported, not guessed.
     Not derived from the video: usable only for films with a screenplay.
     """
     tc = cfg["turning_points"]
-    root = Path(tc["results_dir"]).expanduser()
-    src = root / tc["model"].replace(":", "_") / f"{film}.json"
+    src = paths.turning_points_dir / f"{tc['model'].replace(':', '_')}.json"
     if not src.exists():
-        raise SystemExit(f"no turning-point result for {film}: {src} is missing. Run the turning-point project "
+        raise SystemExit(f"no turning-point result for {film}: {src} is missing. Run the turning-points stage "
                          f"on this film's screenplay first, or set summary.must_keep to null.")
     data = json.loads(src.read_text(encoding="utf-8"))
     by_script = {}
@@ -113,11 +112,8 @@ def turning_point_scores(film: str, paths: FilmPaths, cfg: dict) -> dict:
         if sid:
             label = p["turning_point"].replace("_", " ")
             scores[sid] = {"score": 10, "reason": f"turning point ({label}): {p.get('reason')}"}
-    repo = root.parent.parent
-    commit = subprocess.run(["git", "-C", str(repo), "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
-    tracked = subprocess.run(["git", "-C", str(repo), "ls-files", "--error-unmatch", str(src)], capture_output=True).returncode == 0
     out = {"scorer": "turning_points", "trained": False, "source": "screenplay", "model": data.get("model"),
-           "film": film, "source_file": str(src), "source_repo_commit": commit, "source_file_committed": tracked,
+           "film": film, "source_file": str(src.relative_to(paths.data_root)),
            "unmapped": [p["turning_point"] for p in picks if not p["scene"]], "picks": picks, "scores": scores}
     d = summary_dir(paths)
     d.mkdir(parents=True, exist_ok=True)
@@ -253,7 +249,7 @@ def mix_scores(story: dict[str, float], emotion: dict[str, float], story_weight:
 
 
 def emotion_scores(film: str, paths: FilmPaths, cfg: dict, method: str, limit_s: float | None) -> dict:
-    """Scene scores from a predicted viewer-emotion curve of the separate emotion project.
+    """Scene scores from a predicted viewer-emotion curve of the emotion component.
 
     The level of a curve window is the sum of its 20 emotion values, in standard deviations from
     the film's mean (so the curve's constant offsets drop out). A scene's score is its mean level;
@@ -261,9 +257,9 @@ def emotion_scores(film: str, paths: FilmPaths, cfg: dict, method: str, limit_s:
     (ends moved to a shot change within 3 s) and scored on that stretch. No judgement of story
     importance is involved. Writes scores_emotion_<method>.json.
     """
-    src = Path(cfg["emotion"]["curves_dir"]).expanduser() / method / f"{film}.json"
+    src = paths.emotion_dir / f"{method}.json"
     if not src.exists():
-        raise SystemExit(f"no emotion curve for {film}: {src} is missing (exported by the emotion project)")
+        raise SystemExit(f"no emotion curve for {film}: {src} is missing (run the emotion stage first)")
     data = json.loads(src.read_text(encoding="utf-8"))
     windows, names = data["windows"], data["emotions"]
     sums = [sum(w["values"]) for w in windows]
@@ -288,8 +284,9 @@ def emotion_scores(film: str, paths: FilmPaths, cfg: dict, method: str, limit_s:
         peak = mean_level(windows, levels, pa, pb)
         scores[sid] = {"score": round(level, 3), "peak": round(peak, 3), "peak_start": pa,
                        "reason": f"emotion level {level:+.2f} sd; most above the film's average: {top}"}
-    out = {"scorer": f"emotion_{method}", "trained": method.endswith("trained"), "source": "emotion project curve",
-           "model": data.get("model"), "film": film, "source_file": str(src), "curve_scale": data.get("scale"),
+    out = {"scorer": f"emotion_{method}", "trained": bool(data.get("trained")), "source": "emotion component curve",
+           "model": data.get("model"), "film": film, "source_file": str(src.relative_to(paths.data_root)),
+           "curve_scale": data.get("scale"),
            "window_seconds": data.get("window_seconds"), "limit_s": limit_s, "trims": trims, "scores": scores}
     d = summary_dir(paths)
     d.mkdir(parents=True, exist_ok=True)

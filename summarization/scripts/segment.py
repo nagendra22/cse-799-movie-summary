@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Step 2: produce data/scenes/<film>/scenes_segmented.json (step 3 turns it into scenes.json)."""
+"""Step 2: produce data/work/<film>/scenes/scenes_segmented.json (step 3 turns it into scenes.json)."""
 import argparse
 import sys
 from pathlib import Path

@@ -30,18 +30,16 @@ def main() -> None:
     ap.add_argument("--first", type=int, help="restrict the run to the first N clips of the film")
     args = ap.parse_args()
 
+    from src.config import film_paths, resolve_variant
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
-    data_root = Path(os.environ.get("MOVIESUM_DATA", cfg.get("data_root", "data")))
-    if not data_root.is_absolute():
-        data_root = ROOT / data_root
+    paths = film_paths(cfg, args.film)
     if args.clips_file:
         lines = Path(args.clips_file).read_text(encoding="utf-8").splitlines()
         args.only = (args.only or []) + [x.strip() for x in lines if x.strip() and not x.startswith("#")]
-    from src.config import resolve_variant
     variant = resolve_variant(cfg, args.variant)
     print(f"describe model: {variant or 'base (Qwen2.5-Omni-7B)'}")
     t = time.time()
-    r = describe.run(args.film, data_root / "clips" / args.film, data_root / "outputs" / args.film, cfg,
+    r = describe.run(args.film, paths.clips_dir, paths.analysis_root, cfg,
                      device=args.device, force=args.force, limit=args.limit, only=args.only,
                      variant=variant, first=args.first)
     if not r["described_now"]:

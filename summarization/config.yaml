@@ -1,8 +1,9 @@
 # All tunable values for the pipeline live here. Nothing is hard-coded in src/.
 # Thresholds are starting values (see CLAUDE.md); change them only on purpose.
 
-# Root of the data/ tree. Override with the MOVIESUM_DATA environment variable.
-data_root: data
+# Root of the data/ tree, relative to this folder: the shared data/ folder of the repository
+# (layout in src/config.py). Override with the MOVIESUM_DATA environment variable.
+data_root: ../data
 
 films:
   valkaama-2010:
@@ -70,7 +71,7 @@ clips:
 # checked on a second film. Each model runs in its own environment:
 #   base, qwen3-omni-*  .venv-qwen  (requirements-thor.txt)
 #   wemm-*              .venv-wemm  (requirements-wemm-thor.txt)
-# Outputs: base under outputs/<film>/, every variant under outputs/<film>/variants/<name>/.
+# Files: base under data/work/<film>/analysis/, every variant under analysis/variants/<name>/.
 describe:
   default_variant: wemm-video-9b
   model: Qwen/Qwen2.5-Omni-7B
@@ -82,12 +83,12 @@ describe:
   token_budget: 20000        # clips with more input tokens than this are listed in the QA note
 
 # Steps 6-7: text models (local Ollama server). Each model's output is kept separately under
-# data/outputs/<film>/text/<model>/ so they can be compared. `default` is the one later steps
-# use; it is not chosen yet.
+# analysis/.../text/<model>/. `default` is the model the merge and synopsis steps use when --model
+# is not given; `models` lists the ones that have been run (pass them with --model to compare).
 text_models:
   host: http://localhost:11434
   models: [gpt-oss:120b, qwen3.8:27b, gemma4:31b]
-  default: null
+  default: gpt-oss:120b
   temperature: 0.2
   num_ctx: 32768
   max_output_tokens: 8192    # includes the model's hidden reasoning, if it reasons
@@ -109,18 +110,17 @@ summary:
   text_model: gpt-oss:120b   # used by the placeholder scorer and for the summary synopsis
   synopsis_words: 250
 
-# Turning points come from a separate project (github: movie-turning-points). It predicts the five
-# turning points zero-shot FROM THE SCREENPLAY and writes <results_dir>/<model>/<film>.json; this
+# Turning points come from the turning-points component. It predicts the five turning points
+# zero-shot FROM THE SCREENPLAY and writes data/work/<film>/turning_points/<model>.json; this
 # pipeline only reads that file and maps the picks to its own scenes through the script alignment.
 # Works only for films with a screenplay. Not derived from the video.
 turning_points:
-  results_dir: ~/ub/graphtp-tripod/results/zero_shot
   model: gemma4:31b
 
-# Predicted viewer-emotion curves come from a separate project (~/ub/reelmo-emotion). It writes
-# <curves_dir>/<method>/<film>.json (20 emotions per 30 s window); this pipeline only reads them.
-emotion:
-  curves_dir: ~/ub/reelmo-emotion/data/processed/thor/exports/emotion
+# Predicted viewer-emotion curves come from the emotion component. It writes
+# data/work/<film>/emotion/<method>.json (20 emotions per 30 s window); this pipeline only reads
+# them. Methods: trained_dialogue (trained on viewers' ratings, from the subtitles) and zero_shot
+# (an omni model asked directly while watching; not validated against viewers).
 
 # Step 8: cutting from the original film
 render:
@@ -182,17 +182,10 @@ describe_variants:
     retry_temperature: 0.6
     token_budget: 20000
 
-# Hybrid summary trial (scripts/bridge.py): a generated bridge from the last real frame of one
-# scene to the first real frame of the next. Runs in .venv-wan (requirements-wan-thor.txt).
-bridge:
-  default_model: wan21-flf2v-14b
-  source_fps: 25             # frame rate of the film, for picking the anchor frames
-  negative_prompt: "blurry, low quality, distorted faces, extra limbs, deformed hands, subtitles, text, watermark, static image, overexposed"
-  label_fonts: [/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf, /System/Library/Fonts/Helvetica.ttc]
-
-# First/last-frame video models compared in the regeneration test (scripts/bridge.py --model NAME).
+# First/last-frame video models (generative keyframe interpolation), compared in the regeneration
+# test (scripts/regen_test.py --model NAME). Each runs in .venv-wan (requirements-wan-thor.txt).
 # num_frames must be 4k+1.
-bridge_models:
+video_models:
   wan21-flf2v-14b:           # quality reference
     pipeline: wan_flf
     model: Wan-AI/Wan2.1-FLF2V-14B-720P-diffusers
@@ -253,8 +246,11 @@ bridge_models:
     extra_args: {ar_step: 0, base_num_frames: 97, fps: 24}
 
 # Hybrid reconstruction (scripts/hybrid.py): inside every shot one real frame is kept every
-# piece_frames - 1 generated-grid frames, and a bridge model generates the frames between.
+# piece_frames - 1 generated-grid frames, and a video model generates the frames between.
 hybrid:
-  model: wan21-flf2v-14b-4step-480p
+  model: wan21-flf2v-14b-4step-480p   # entry of video_models; also the default of the regeneration test
   piece_frames: 33           # 4k+1; at 16 fps a real frame every 2 s
   min_piece_frames: 5        # shorter remainders of a shot stay real
+  source_fps: 25             # frame rate of the film, for picking the real frames
+  negative_prompt: "blurry, low quality, distorted faces, extra limbs, deformed hands, subtitles, text, watermark, static image, overexposed"
+  label_fonts: [/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf, /System/Library/Fonts/Helvetica.ttc]

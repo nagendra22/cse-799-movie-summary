@@ -1,11 +1,10 @@
-# Source films and everything cut or rendered from them stay out of git
-data/raw/
-data/clips/
-data/renders/
-data/outputs/*/embeddings/
+# Data lives in the repository's shared data/ folder (see the top-level .gitignore).
 
 # Python
 .venv/
+.venv-qwen/
+.venv-wemm/
+.venv-wan/
 __pycache__/
 *.pyc
 .pytest_cache/
@@ -18,9 +17,3 @@ __pycache__/
 
 # Local Claude Code settings
 .claude/settings.local.json
-
-# Frames from the films
-data/scenes/*/*.jpg
-.venv-qwen/
-.venv-wemm/
-.venv-wan/

@@ -5,7 +5,7 @@
   scripts/summarise.py valkaama-2010 --render        ... and render it with a synopsis
   scripts/summarise.py valkaama-2010 --plan my.txt --name by_hand --render     render a given plan
 
-Scores and plan: data/outputs/<film>/.../summary/. Video: data/renders/<film>/summary/<name>/.
+Scores and plan: data/work/<film>/analysis/.../summary/. Video: data/outputs/<film>/<name>/.
 """
 import argparse
 import json
@@ -27,7 +27,7 @@ def main() -> None:
     ap.add_argument("--name", help="name of the output folder (default: scorer and share)")
     ap.add_argument("--render", action="store_true", help="render the plan and write its synopsis")
     ap.add_argument("--force", action="store_true", help="score and trim again even if results exist")
-    ap.add_argument("--emotion", metavar="METHOD", help="emotion-only plan from a curve of the emotion project "
+    ap.add_argument("--emotion", metavar="METHOD", help="emotion-only plan from a curve of the emotion component "
                     "(e.g. omni_words_trained): no turning points, no text-model scores")
     ap.add_argument("--story-weight", type=float, default=0.0, help="with --emotion: mix the story score (text model) "
                     "into the scene score with this weight (0-1), mix by rank, and keep the turning points first; "
@@ -118,7 +118,7 @@ def main() -> None:
                         f"points, no story scores; long scenes cut to their most emotional {sc.get('max_scene_s')} s")] if args.emotion else
                       [f"{args.film}: summary plan, target {share:.0%} of the film",
                        f"kept first: {sc.get('must_keep') or 'nothing'}"
-                       + (" (zero-shot, from the SCREENPLAY, by the turning-point project)" if must else ""),
+                       + (" (zero-shot, from the SCREENPLAY, by the turning-points component)" if must else ""),
                        f"rest filled by scorer {sc['scorer']} (trained: {scored.get('trained')})",
                        f"scenes over {sc.get('max_scene_s')} s trimmed to their key stretch by a text model (untrained)"
                        if trims else "no trimming"],
@@ -135,7 +135,7 @@ def main() -> None:
           f"{total / 60:.1f} min ({total / film_s:.0%} of the film)")
     if not args.render:
         return
-    out_dir = paths.data_root / "renders" / args.film / "summary" / name
+    out_dir = paths.results_dir / name
     out_dir.mkdir(parents=True, exist_ok=True)
     report = sm.render_plan(cfg, paths.video, ranges, out_dir / "summary_cut.mp4",
                             cfg["films"][args.film].get("audio_track", 0))

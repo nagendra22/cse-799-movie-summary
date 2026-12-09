@@ -1,8 +1,9 @@
-"""Hybrid summary, trial: generate a short bridge between two real scenes.
+"""Generative keyframe interpolation: a video model generates the frames between two real frames.
 
-The bridge starts on the last real frame of scene A and ends on the first real frame of scene B
-(both taken from the ORIGINAL film); a first/last-frame video model generates the frames between.
-Everything is written under data/renders/<film>/bridges/<A>_<B>/ and stays local.
+Given a real first frame and a real last frame of the ORIGINAL film (and a short text prompt), a
+first/last-frame video model generates the frames between them. The hybrid reconstruction
+(src/hybrid.py) is built from such pieces; the regeneration test in this module recreates one
+piece of the film and compares it with the original.
 
 Runs in its own environment (.venv-wan, requirements-wan-thor.txt).
 """
@@ -24,13 +25,6 @@ def scene_by_suffix(scenes: list[dict], sid: str) -> dict:
     raise SystemExit(f"no scene '{sid}' in scenes.json")
 
 
-def anchor_times(scene_a: dict, scene_b: dict, fps: float) -> tuple[float, float]:
-    """Seek times for the last frame of A and the first frame of B. ffmpeg returns the first frame
-    at or after the seek time, so each time sits a quarter of a frame before the frame wanted."""
-    quarter = 0.25 / fps
-    return scene_a["end"] - 1.0 / fps - quarter, scene_b["start"] - quarter
-
-
 def extract_frame(cfg: dict, video: Path, t: float, out: Path, width: int, height: int) -> None:
     """One frame of the original film at time t, scaled to the generator's size (square pixels)."""
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -45,18 +39,6 @@ def first_sentences(text: str | None, n: int = 2) -> str:
     return out + ("." if out and not out.endswith(".") else "")
 
 
-def build_prompt(desc_a: dict | None, desc_b: dict | None) -> str:
-    """Text prompt from the descriptions of the last window of A and the first window of B."""
-    bits = ["A continuous, realistic live-action film shot that moves from one place to another."]
-    if desc_a:
-        bits.append(f"It begins in: {(desc_a.get('location') or 'the first place').rstrip('. ')}.")
-    if desc_b:
-        bits.append(f"It ends in: {(desc_b.get('location') or 'the second place').rstrip('. ')}. "
-                    f"{first_sentences(desc_b.get('events'), 1)}")
-    bits.append("Natural motion, consistent people and clothing, no text, no captions.")
-    return " ".join(b for b in bits if b)
-
-
 def window_descriptions(path: Path) -> dict[str, dict]:
     if not path.exists():
         return {}
@@ -64,11 +46,11 @@ def window_descriptions(path: Path) -> dict[str, dict]:
 
 
 def model_config(cfg: dict, name: str | None) -> dict:
-    """Common `bridge` settings overlaid with one entry of `bridge_models` (default: bridge.default_model)."""
-    name = name or cfg["bridge"]["default_model"]
-    if name not in cfg["bridge_models"]:
-        raise SystemExit(f"unknown bridge model '{name}'; choose from: {', '.join(cfg['bridge_models'])}")
-    return {**cfg["bridge"], **cfg["bridge_models"][name], "name": name}
+    """Common `hybrid` settings overlaid with one entry of `video_models` (default: hybrid.model)."""
+    name = name or cfg["hybrid"]["model"]
+    if name not in cfg["video_models"]:
+        raise SystemExit(f"unknown video model '{name}'; choose from: {', '.join(cfg['video_models'])}")
+    return {**cfg["hybrid"], **cfg["video_models"][name], "name": name}
 
 
 def frames_for(bc: dict, seconds: float | None, frames: int | None) -> int:
@@ -80,7 +62,7 @@ def frames_for(bc: dict, seconds: float | None, frames: int | None) -> int:
     return bc["num_frames"]
 
 
-class Bridger:
+class Interpolator:
     """A first/last-frame video model behind one interface. `pipeline` in the model's config
     selects the diffusers pipeline: wan_flf (Wan 2.1 FLF2V) or skyreels_df (SkyReels-V2 diffusion forcing)."""
 
@@ -103,7 +85,7 @@ class Bridger:
             from diffusers import SkyReelsV2DiffusionForcingImageToVideoPipeline as P
             self.pipe = P.from_pretrained(bc["model"], vae=vae, torch_dtype=dtype, **kw)
         else:
-            raise SystemExit(f"unknown bridge pipeline '{bc['pipeline']}'")
+            raise SystemExit(f"unknown video pipeline '{bc['pipeline']}'")
         if bc.get("flow_shift") is not None:
             self.pipe.scheduler = UniPCMultistepScheduler.from_config(self.pipe.scheduler.config,
                                                                       flow_shift=bc["flow_shift"])
@@ -133,42 +115,6 @@ class Bridger:
                         callback_on_step_end=on_step).frames[0]
         peak = torch.cuda.max_memory_allocated() / 2**30 if torch.cuda.is_available() else None
         return out, {"seconds_total": time.time() - t, "seconds_per_step": step_times, "peak_gpu_gb": peak}
-
-
-def run(film: str, paths, cfg: dict, scene_a: str, scene_b: str, steps: int | None = None,
-        frames: int | None = None, prompt: str | None = None, seed: int = 0, tag: str | None = None,
-        device: str = "cuda", model: str | None = None, seconds: float | None = None) -> dict:
-    from diffusers.utils import export_to_video, load_image
-
-    from src import scenes as scenes_io
-    from src.config import resolve_variant
-
-    bc = model_config(cfg, model)
-    steps, frames = steps or bc["steps"], frames_for(bc, seconds, frames)
-    scenes = scenes_io.read_scenes(paths.scenes_json)
-    a, b = scene_by_suffix(scenes, scene_a), scene_by_suffix(scenes, scene_b)
-    out_dir = paths.data_root / "renders" / film / "bridges" / f"{a['scene_id'].rsplit('_', 1)[1]}_{b['scene_id'].rsplit('_', 1)[1]}"
-    ta, tb = anchor_times(a, b, bc["source_fps"])
-    first_png, last_png = out_dir / "first.png", out_dir / "last.png"
-    extract_frame(cfg, paths.video, ta, first_png, bc["width"], bc["height"])
-    extract_frame(cfg, paths.video, tb, last_png, bc["width"], bc["height"])
-
-    if prompt is None:
-        variant = resolve_variant(cfg, None)
-        base = paths.data_root / "outputs" / film
-        d = window_descriptions((base / "variants" / variant if variant else base) / "windows" / "descriptions.jsonl")
-        prompt = build_prompt(d.get(a["windows"][-1]["window_id"]), d.get(b["windows"][0]["window_id"]))
-
-    bridger = Bridger(bc, device)
-    video, timing = bridger.generate(load_image(str(first_png)), load_image(str(last_png)), prompt, steps, frames, seed)
-    name = f"bridge_{tag or f'{bc['name']}_{steps}steps_{frames}f_seed{seed}'}"
-    export_to_video(video, str(out_dir / f"{name}.mp4"), fps=bc["fps"])
-    meta = {"film": film, "from_scene": a["scene_id"], "to_scene": b["scene_id"], "first_frame_time": ta,
-            "last_frame_time": tb, "prompt": prompt, "model_name": bc["name"], "model": bc["model"], "lora": bc.get("lora"), "revision": bc["revision"],
-            "steps": steps, "num_frames": frames, "fps": bc["fps"], "width": bc["width"], "height": bc["height"],
-            "guidance_scale": bc["guidance_scale"], "seed": seed, "model_load_s": bridger.load_s, **timing}
-    (out_dir / f"{name}.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
-    return {**meta, "output": str(out_dir / f"{name}.mp4")}
 
 
 # ---------------------------------------------------------------------------------------------
@@ -232,7 +178,7 @@ def run_span(film: str, paths, cfg: dict, start: float, steps: int | None = None
     steps, frames = steps or bc["steps"], frames_for(bc, seconds, frames)
     end = start + (frames - 1) / bc["fps"]            # time of the last generated frame
     quarter = 0.25 / bc["source_fps"]
-    out_dir = paths.data_root / "renders" / film / "regen" / f"{start:.2f}_{(frames - 1) / bc['fps']:.1f}s"
+    out_dir = paths.regen_dir / f"{start:.2f}_{(frames - 1) / bc['fps']:.1f}s"
     size = f"{bc['width']}x{bc['height']}_{bc['fps']}fps"
     first_png, last_png = out_dir / f"first_{bc['width']}x{bc['height']}.png", out_dir / f"last_{bc['width']}x{bc['height']}.png"
     extract_frame(cfg, paths.video, start - quarter, first_png, bc["width"], bc["height"])
@@ -242,12 +188,12 @@ def run_span(film: str, paths, cfg: dict, start: float, steps: int | None = None
 
     if prompt is None:
         variant = resolve_variant(cfg, None)
-        base = paths.data_root / "outputs" / film
+        base = paths.analysis_root
         d = window_descriptions((base / "variants" / variant if variant else base) / "windows" / "descriptions.jsonl")
         prompt = span_caption(scenes_io.read_scenes(paths.scenes_json), d, start, end)
 
-    bridger = Bridger(bc, device)
-    video, timing = bridger.generate(load_image(str(first_png)), load_image(str(last_png)), prompt, steps, frames, seed)
+    interpolator = Interpolator(bc, device)
+    video, timing = interpolator.generate(load_image(str(first_png)), load_image(str(last_png)), prompt, steps, frames, seed)
     name = f"{bc['name']}_{steps}steps_{frames}f_seed{seed}"
     generated = out_dir / f"{name}.mp4"
     export_to_video(video, str(generated), fps=bc["fps"])
@@ -256,6 +202,6 @@ def run_span(film: str, paths, cfg: dict, start: float, steps: int | None = None
     meta = {"film": film, "start": start, "end": end, "prompt": prompt, "model_name": bc["name"], "model": bc["model"], "lora": bc.get("lora"),
             "revision": bc["revision"], "steps": steps, "num_frames": frames, "fps": bc["fps"],
             "width": bc["width"], "height": bc["height"], "guidance_scale": bc["guidance_scale"], "seed": seed,
-            "model_load_s": bridger.load_s, **timing, **similarity(cfg, generated, original)}
+            "model_load_s": interpolator.load_s, **timing, **similarity(cfg, generated, original)}
     (out_dir / f"{name}.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
     return {**meta, "output": str(generated), "comparison": str(out_dir / f"{name}_vs_original.mp4")}

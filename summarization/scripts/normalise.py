@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Step 3: merge short scenes, split long scenes into windows, write data/scenes/<film>/scenes.json."""
+"""Step 3: merge short scenes, split long scenes into windows, write data/work/<film>/scenes/scenes.json."""
 import argparse
 import sys
 from pathlib import Path

@@ -1,7 +1,7 @@
 import random
 
-from src import regen
-from src.regen import plan_pieces
+from src import hybrid
+from src.hybrid import plan_pieces
 
 
 def test_pieces_stay_inside_shots_and_have_4k_plus_1_frames():
@@ -61,6 +61,6 @@ def test_reuse_copies_only_pieces_of_a_run_with_the_same_start_model_and_seed(tm
     earlier("other_seed", 100.0, "m", 7, ["p000064_000096"])
     out = tmp_path / "plan" / "new"
     (out / "pieces").mkdir(parents=True)
-    n = regen.reuse_pieces(tmp_path, out, [(0, 32), (32, 64), (64, 96)], 100.0, "m", 0)
+    n = hybrid.reuse_pieces(tmp_path, out, [(0, 32), (32, 64), (64, 96)], 100.0, "m", 0)
     assert n == 2
     assert sorted(f.name for f in (out / "pieces").glob("*.mp4")) == ["p000000_000032.mp4", "p000032_000064.mp4"]

@@ -1,7 +1,7 @@
 """Step 4: cut one low-resolution analysis clip per window and write clips.json.
 
 clips.json holds everything the describe step needs (clip file, times in the film, subtitle
-text), so that step only has to read data/clips/<film>/.
+text), so that step only has to read the film's clips folder.
 """
 from __future__ import annotations
 
