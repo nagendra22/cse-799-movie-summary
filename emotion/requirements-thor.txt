@@ -1,0 +1,16 @@
+# Jetson Thor (JetPack 7.2.2, CUDA 13.2, Python 3.12, aarch64). Installed 2026-12-01.
+# Same versions as requirements.txt; only the PyTorch build differs (GPU build for CUDA 13.2).
+#
+#   python3 -m venv .venv
+#   .venv/bin/python -m pip install -r requirements-thor.txt
+--extra-index-url https://download.pytorch.org/whl/cu132
+torch==2.15.0+cu132
+h5py==3.16.0
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+pytest==9.2.0
+# For scripts/build_text_windows.py only (text features from an open language model);
+# the models themselves are read from the local Hugging Face cache (HF_HOME), never downloaded.
+transformers==5.26.0
+accelerate==1.16.0

@@ -1,0 +1,138 @@
+ridge, computed with: torch, 32-bit, cuda
+44 working movies (8525 windows) train; 15 test movies (2907 windows) are predicted
+  bruce-almighty: ridge penalty 316228  [53 s]
+  carnage: ridge penalty 316228  [56 s]
+  children-of-men: ridge penalty 316228  [105 s]
+  dogman: ridge penalty 316228  [109 s]
+  ex-machina: ridge penalty 316228  [158 s]
+  extremely-loud-incredibly-close: ridge penalty 316228  [162 s]
+  hot-fuzz: ridge penalty 316228  [210 s]
+  i-tonya: ridge penalty 316228  [214 s]
+  pans-labyrinth: ridge penalty 316228  [262 s]
+  snowpiercer: ridge penalty 316228  [266 s]
+  the-dictator: ridge penalty 316228  [314 s]
+  the-lobster: ridge penalty 316228  [319 s]
+  the-platform: ridge penalty 316228  [367 s]
+  up: ridge penalty 316228  [371 s]
+  wolfwalkers: ridge penalty 316228  [395 s]
+ridge penalty [316227.7660168379] (chosen on the working movies; one value = the same for all test movies)
+wrote data/processed/thor/final_test_15_movies/all_ridge.npz in 396 s
+gru, computed with: torch, 32-bit, cuda
+44 working movies (8525 windows) train; 15 test movies (2907 windows) are predicted
+  bruce-almighty: epochs gru 57  [232 s]
+  carnage: epochs gru 57  [232 s]
+  children-of-men: epochs gru 57  [245 s]
+  ex-machina: epochs gru 57  [250 s]
+  dogman: epochs gru 57  [252 s]
+  hot-fuzz: epochs gru 57  [255 s]
+  snowpiercer: epochs gru 57  [257 s]
+  extremely-loud-incredibly-close: epochs gru 57  [258 s]
+  i-tonya: epochs gru 57  [258 s]
+  pans-labyrinth: epochs gru 57  [259 s]
+  the-dictator: epochs gru 57  [260 s]
+  up: epochs gru 57  [260 s]
+  the-lobster: epochs gru 57  [260 s]
+  the-platform: epochs gru 57  [261 s]
+  wolfwalkers: epochs gru 57  [397 s]
+GRU epochs [57] (chosen on the working movies; one value = the same for all test movies)
+wrote data/processed/thor/final_test_15_movies/all_gru.npz in 400 s
+ridge, computed with: torch, 32-bit, cuda
+44 working movies (8525 windows) train; 15 test movies (2907 windows) are predicted
+  bruce-almighty: ridge penalty 31622.8  [7 s]
+  carnage: ridge penalty 31622.8  [9 s]
+  children-of-men: ridge penalty 31622.8  [14 s]
+  dogman: ridge penalty 31622.8  [15 s]
+  ex-machina: ridge penalty 31622.8  [20 s]
+  extremely-loud-incredibly-close: ridge penalty 31622.8  [21 s]
+  hot-fuzz: ridge penalty 31622.8  [27 s]
+  i-tonya: ridge penalty 31622.8  [28 s]
+  pans-labyrinth: ridge penalty 31622.8  [34 s]
+  snowpiercer: ridge penalty 31622.8  [35 s]
+  the-dictator: ridge penalty 31622.8  [40 s]
+  the-lobster: ridge penalty 31622.8  [42 s]
+  the-platform: ridge penalty 31622.8  [47 s]
+  up: ridge penalty 31622.8  [49 s]
+  wolfwalkers: ridge penalty 31622.8  [52 s]
+ridge penalty [31622.776601683792] (chosen on the working movies; one value = the same for all test movies)
+wrote data/processed/thor/final_test_15_movies/text_ridge.npz in 52 s
+gru, computed with: torch, 32-bit, cuda
+44 working movies (8525 windows) train; 15 test movies (2907 windows) are predicted
+  carnage: epochs gru 50  [133 s]
+  bruce-almighty: epochs gru 50  [133 s]
+  ex-machina: epochs gru 50  [135 s]
+  children-of-men: epochs gru 50  [136 s]
+  extremely-loud-incredibly-close: epochs gru 50  [137 s]
+  dogman: epochs gru 50  [137 s]
+  hot-fuzz: epochs gru 50  [138 s]
+  i-tonya: epochs gru 50  [139 s]
+  pans-labyrinth: epochs gru 50  [140 s]
+  the-dictator: epochs gru 50  [143 s]
+  snowpiercer: epochs gru 50  [144 s]
+  the-lobster: epochs gru 50  [145 s]
+  the-platform: epochs gru 50  [146 s]
+  up: epochs gru 50  [150 s]
+  wolfwalkers: epochs gru 50  [246 s]
+GRU epochs [50] (chosen on the working movies; one value = the same for all test movies)
+wrote data/processed/thor/final_test_15_movies/text_gru.npz in 249 s
+15 movies, 2907 windows. Mean r: correlation per emotion and movie, averaged over emotions, then over movies. Error ratio: squared error divided by that of predict-the-mean.
+
+| model | mean r | 95% interval across movies | median error ratio | movies better than predict-the-mean | against all_ridge+gru |
+|---|---|---|---|---|---|
+| ridge_all | +0.242 | +0.210 to +0.275 | 0.85 | 14 of 15 | **no clear difference**: higher in 4 of 15 (needs 12), -0.025 (-0.045 to -0.005) |
+| gru_all | +0.235 | +0.193 to +0.275 | 0.84 | 12 of 15 | **worse**: higher in 3 of 15 (needs 12), -0.032 (-0.047 to -0.015) |
+| text_ridge | +0.244 | +0.222 to +0.265 | 0.84 | 14 of 15 | **no clear difference**: higher in 4 of 15 (needs 12), -0.023 (-0.052 to +0.009) |
+| text_gru | +0.205 | +0.178 to +0.230 | 0.84 | 15 of 15 | **worse**: higher in 3 of 15 (needs 12), -0.062 (-0.096 to -0.029) |
+| all_ridge+gru | +0.267 | +0.230 to +0.301 | 0.85 | 14 of 15 | - |
+| text_ridge+gru | +0.262 | +0.240 to +0.283 | 0.81 | 15 of 15 | **no clear difference**: higher in 7 of 15 (needs 12), -0.005 (-0.033 to +0.025) |
+| four_models | +0.309 | +0.278 to +0.338 | 0.78 | 15 of 15 | **better**: higher in 14 of 15 (needs 12), +0.042 (+0.029 to +0.055) |
+
+15 movies: bruce-almighty, carnage, children-of-men, dogman, ex-machina, extremely-loud-incredibly-close, hot-fuzz, i-tonya, pans-labyrinth, snowpiercer, the-dictator, the-lobster, the-platform, up, wolfwalkers; 2907 windows to ask
+[transformers] Model config: tts_text_start_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151860. This may result in unexpected behavior.
+[transformers] Model config: tts_text_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151861. This may result in unexpected behavior.
+[transformers] Model config: tts_text_pad_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151859. This may result in unexpected behavior.
+[transformers] Model config: vision_start_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151652. This may result in unexpected behavior.
+[transformers] Model config: vision_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151653. This may result in unexpected behavior.
+[transformers] Model config: audio_start_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151647. This may result in unexpected behavior.
+[transformers] Model config: audio_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151648. This may result in unexpected behavior.
+Could not refresh your Hugging Face access token: Cannot reach https://huggingface.co/oauth/token: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.. Will retry later.
+Loading weights:   0%|          | 0/1346 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 234/1346 [00:00<00:00, 2308.31it/s]Loading weights:  35%|███▍      | 465/1346 [00:00<00:00, 1731.24it/s]Loading weights:  48%|████▊     | 647/1346 [00:00<00:00, 1368.81it/s]Loading weights:  59%|█████▉    | 794/1346 [00:00<00:00, 1286.22it/s]Loading weights:  69%|██████▉   | 928/1346 [00:00<00:00, 1263.61it/s]Loading weights:  79%|███████▉  | 1062/1346 [00:00<00:00, 1275.28it/s]Loading weights:  89%|████████▉ | 1196/1346 [00:00<00:00, 1288.18it/s]Loading weights: 100%|██████████| 1346/1346 [00:00<00:00, 1399.20it/s]
+/home/nagendra/ub/reelmo-emotion/.venv/lib/python3.12/site-packages/transformers/utils/generic.py:1081: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2_5OmniThinkerForConditionalGeneration.forward`. Use `cache` instead.
+  output = func(self, *args, **kwargs)
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+asked in 4800 s (1.65 s per window)
+# Asking Qwen/Qwen2.5-Omni-7B directly for emotion ratings: a sanity check on REELMO
+
+15 working movies drawn at random (seed 20261205), 2907 windows of 30 s. The model gets the dialogue only (the window and up to 600 words before it) and rates each emotion from 0 to 9, one emotion at a time (reelmo.zero_shot.rate); nothing is trained. The trained models' numbers are their held-out predictions for the same windows.
+
+| model | mean r | bruce-almighty | carnage | children-of-men | dogman | ex-machina | extremely-loud-incredibly-close | hot-fuzz | i-tonya | pans-labyrinth | snowpiercer | the-dictator | the-lobster | the-platform | up | wolfwalkers |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| asking the model directly (no training) | +0.082 | +0.108 | -0.012 | +0.136 | +0.056 | +0.059 | +0.182 | -0.004 | +0.173 | +0.046 | +0.049 | +0.072 | +0.056 | +0.129 | +0.025 | +0.156 |
+| words only, trained (ridge + GRU average) | +0.262 | +0.271 | +0.209 | +0.225 | +0.288 | +0.254 | +0.259 | +0.293 | +0.321 | +0.300 | +0.179 | +0.223 | +0.213 | +0.324 | +0.265 | +0.310 |
+| four-model average, trained | +0.309 | +0.240 | +0.293 | +0.237 | +0.316 | +0.306 | +0.351 | +0.354 | +0.371 | +0.370 | +0.211 | +0.253 | +0.220 | +0.364 | +0.378 | +0.370 |
+| average of asking and words only, trained (ridge + GRU average) (each scaled within the movie) | +0.221 | +0.238 | +0.131 | +0.223 | +0.222 | +0.204 | +0.280 | +0.192 | +0.308 | +0.231 | +0.149 | +0.186 | +0.177 | +0.284 | +0.187 | +0.301 |
+
+## Asking directly, by emotion
+
+| emotion | mean r over the movies | mean rating | share of windows rated below 0.5 |
+|---|---|---|---|
+| tenderness | +0.20 | 1.3 | 53% |
+| sadness | +0.20 | 1.5 | 21% |
+| amusement | +0.19 | 2.0 | 34% |
+| anguish | +0.17 | 1.0 | 47% |
+| excitation | +0.13 | 2.1 | 31% |
+| fear | +0.11 | 1.0 | 51% |
+| anger | +0.10 | 0.7 | 60% |
+| agitation | +0.09 | 1.2 | 44% |
+| compassion | +0.09 | 1.4 | 47% |
+| joy | +0.08 | 1.1 | 58% |
+| amazement | +0.07 | 2.3 | 37% |
+| confusion | +0.07 | 1.9 | 9% |
+| admiration | +0.07 | 3.0 | 3% |
+| relief | +0.06 | 1.2 | 55% |
+| surprise | +0.05 | 2.1 | 11% |
+| disgust | +0.04 | 0.4 | 67% |
+| contempt | +0.03 | 0.5 | 69% |
+| disappointment | +0.01 | 0.7 | 69% |
+| contentment | -0.04 | 0.9 | 61% |
+| embarrassment | -0.05 | 0.6 | 66% |
+
