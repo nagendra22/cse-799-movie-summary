@@ -5,7 +5,7 @@ Each test movie is predicted by the same code as a held-out movie in the cross-v
 (reelmo.final_test), with the other test movies removed, so every model is trained on the
 working movies only. Score the saved predictions with scripts/compare_predictions.py.
 
-Usage (ridge and the GRU want different thread settings, see docs/thor.md section 9):
+Usage (ridge and the GRU want different thread settings):
     OMP_NUM_THREADS=7 OPENBLAS_NUM_THREADS=7 python -I scripts/run_final_test.py --part ridge \
         --windows data/processed/thor/windows_w30.npz --dev splits/dev_movies.txt \
         --test splits/test_movies.txt --out data/processed/thor/final_test/all_ridge.npz --workers 2
