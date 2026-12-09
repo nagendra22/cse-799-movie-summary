@@ -1,0 +1,16 @@
+# Film inputs, models, working files and outputs are downloaded or generated, never committed
+/data/
+
+# Python environments and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editor, OS and local tooling
+.vscode/
+.idea/
+.DS_Store
+.claude/settings.local.json
