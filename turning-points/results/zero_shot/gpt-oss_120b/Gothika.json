@@ -1,0 +1,24 @@
+{
+  "movie": "Gothika",
+  "model": "gpt-oss:120b",
+  "n_scenes": 158,
+  "num_ctx": 131072,
+  "prompt_tokens": 28038,
+  "output_tokens": 1754,
+  "wall_seconds": 93.4,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Miranda meets the disturbed patient Chloe, who confesses to killing her stepfather and the lights flicker, thrusting Miranda into the central mystery.\",\n    \"scene\": 6\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Miranda discovers she has been held in the forensic institute for five days and declares she must speak to her husband, establishing her goal to uncover the truth and escape.\",\n    \"scene\": 20\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Miranda steals a car and drives away from the institute, fully committing to fleeing and confronting the outside world.\",\n    \"scene\": 90\n  },\n  \"major_setback\": {\n    \"reason\": \"Police locate the barn where Miranda is hiding, forcing her to flee again and shattering her chance of a clean escape.\",\n    \"scene\": 58\n  },\n  \"climax\": {\n    \"reason\": \"Miranda confronts Sheriff Ryan, kills him, and the full truth about her husband\u2019s murder and the serial killings is revealed, delivering the story\u2019s final resolution.\",\n    \"scene\": 148\n  }\n}",
+  "scenes": [
+    6,
+    20,
+    90,
+    58,
+    148
+  ],
+  "reasons": [
+    "Miranda meets the disturbed patient Chloe, who confesses to killing her stepfather and the lights flicker, thrusting Miranda into the central mystery.",
+    "Miranda discovers she has been held in the forensic institute for five days and declares she must speak to her husband, establishing her goal to uncover the truth and escape.",
+    "Miranda steals a car and drives away from the institute, fully committing to fleeing and confronting the outside world.",
+    "Police locate the barn where Miranda is hiding, forcing her to flee again and shattering her chance of a clean escape.",
+    "Miranda confronts Sheriff Ryan, kills him, and the full truth about her husband\u2019s murder and the serial killings is revealed, delivering the story\u2019s final resolution."
+  ]
+}

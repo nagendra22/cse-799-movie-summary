@@ -1,0 +1,23 @@
+{
+  "movie": "Sleepy Hollow (film)",
+  "title_given": "Sleepy Hollow (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 202,
+  "wall_seconds": 58.1,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Ichabod Crane is commissioned by the New York magistrates to travel to Sleepy Hollow and investigate the series of decapitations.\",\n    \"scene\": 22\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After arriving and examining the bodies, Crane decides to apply his scientific methods to solve the mystery, shifting from a mere investigator to a detective hunting a specific killer.\",\n    \"scene\": 48\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Crane discovers the connection between the murders and the town's founding families, realizing he is now a target of a deep-rooted conspiracy.\",\n    \"scene\": 105\n  },\n  \"major_setback\": {\n    \"reason\": \"Crane is betrayed by Lady Van Tassel, who reveals herself as the mastermind, leaving him captured and seemingly defeated.\",\n    \"scene\": 162\n  },\n  \"climax\": {\n    \"reason\": \"Crane faces the Headless Horseman in a final physical confrontation in the graveyard to permanently destroy the undead mercenary.\",\n    \"scene\": 188\n  }\n}",
+  "scenes": [
+    22,
+    48,
+    105,
+    162,
+    188
+  ],
+  "reasons": [
+    "Ichabod Crane is commissioned by the New York magistrates to travel to Sleepy Hollow and investigate the series of decapitations.",
+    "After arriving and examining the bodies, Crane decides to apply his scientific methods to solve the mystery, shifting from a mere investigator to a detective hunting a specific killer.",
+    "Crane discovers the connection between the murders and the town's founding families, realizing he is now a target of a deep-rooted conspiracy.",
+    "Crane is betrayed by Lady Van Tassel, who reveals herself as the mastermind, leaving him captured and seemingly defeated.",
+    "Crane faces the Headless Horseman in a final physical confrontation in the graveyard to permanently destroy the undead mercenary."
+  ],
+  "knows_film": true
+}

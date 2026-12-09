@@ -1,0 +1,23 @@
+{
+  "movie": "American Beauty (film)",
+  "title_given": "American Beauty (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 162,
+  "wall_seconds": 50.9,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Lester meets Angela Hayes, whose presence acts as the catalyst for his mid-life awakening and desire for change.\",\n    \"scene\": 28\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Lester decides to reclaim his life by starting a workout regimen and openly defying his wife's control.\",\n    \"scene\": 42\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Lester quits his job in a public and definitive manner, abandoning his corporate identity and financial security.\",\n    \"scene\": 76\n  },\n  \"major_setback\": {\n    \"reason\": \"The facade of the 'perfect' suburban life completely collapses as the tension between Lester, Carolyn, and Colonel Fitts reaches a breaking point.\",\n    \"scene\": 132\n  },\n  \"climax\": {\n    \"reason\": \"Colonel Fitts kills Lester, providing a tragic resolution that allows Lester to find ultimate peace and acceptance.\",\n    \"scene\": 154\n  }\n}",
+  "scenes": [
+    28,
+    42,
+    76,
+    132,
+    154
+  ],
+  "reasons": [
+    "Lester meets Angela Hayes, whose presence acts as the catalyst for his mid-life awakening and desire for change.",
+    "Lester decides to reclaim his life by starting a workout regimen and openly defying his wife's control.",
+    "Lester quits his job in a public and definitive manner, abandoning his corporate identity and financial security.",
+    "The facade of the 'perfect' suburban life completely collapses as the tension between Lester, Carolyn, and Colonel Fitts reaches a breaking point.",
+    "Colonel Fitts kills Lester, providing a tragic resolution that allows Lester to find ultimate peace and acceptance."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "From Russia with Love (film)",
+  "title_given": "From Russia with Love (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 98,
+  "wall_seconds": 29.8,
+  "raw_content": "{\"knows_film\": true,\n \"opportunity\": {\n   \"reason\": \"M summons Bond and assigns him the mission to retrieve the Soviet micro\u2011film (the Lektor) by using Tatiana Romanova as bait.\",\n   \"scene\": 8\n },\n \"change_of_plans\": {\n   \"reason\": \"Bond learns that the operation is a trap set by SMERSH and that his true objective is to protect Romanova while still securing the Lektor.\",\n   \"scene\": 13\n },\n \"point_of_no_return\": {\n   \"reason\": \"Bond boards the Orient Express for the Istanbul leg, fully committing to the dangerous pursuit of the Lektor and the showdown with Red Grant.\",\n   \"scene\": 31\n },\n \"major_setback\": {\n   \"reason\": \"Red Grant ambushes Bond on the train, knocks him out, and steals the Lektor, leaving Bond without the prize and with his life in jeopardy.\",\n   \"scene\": 57\n },\n \"climax\": {\n   \"reason\": \"In the final fight on the moving Orient Express, Bond defeats Red Grant, recovers the Lektor, and ensures Romanova\u2019s safety, resolving the central conflict.\",\n   \"scene\": 92\n }}",
+  "scenes": [
+    8,
+    13,
+    31,
+    57,
+    92
+  ],
+  "reasons": [
+    "M summons Bond and assigns him the mission to retrieve the Soviet micro\u2011film (the Lektor) by using Tatiana Romanova as bait.",
+    "Bond learns that the operation is a trap set by SMERSH and that his true objective is to protect Romanova while still securing the Lektor.",
+    "Bond boards the Orient Express for the Istanbul leg, fully committing to the dangerous pursuit of the Lektor and the showdown with Red Grant.",
+    "Red Grant ambushes Bond on the train, knocks him out, and steals the Lektor, leaving Bond without the prize and with his life in jeopardy.",
+    "In the final fight on the moving Orient Express, Bond defeats Red Grant, recovers the Lektor, and ensures Romanova\u2019s safety, resolving the central conflict."
+  ],
+  "knows_film": true
+}

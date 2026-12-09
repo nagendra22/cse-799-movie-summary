@@ -1,0 +1,24 @@
+{
+  "movie": "Oblivion (2013 film)",
+  "model": "gemma4:31b",
+  "n_scenes": 166,
+  "num_ctx": 131072,
+  "prompt_tokens": 25310,
+  "output_tokens": 2046,
+  "wall_seconds": 207.8,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Jack discovers that a drone's fuel cell has been stolen, indicating that there are other intelligent beings on the planet.\", \"scene\": 10}, \"change_of_plans\": {\"reason\": \"Jack defies Victoria's direct orders to return to base and instead decides to investigate the crashed shuttle.\", \"scene\": 50}, \"point_of_no_return\": {\"reason\": \"Beech reveals the truth about the Tet being an alien entity and Jack being a clone, permanently altering Jack's understanding of his existence.\", \"scene\": 92}, \"major_setback\": {\"reason\": \"Victoria commits suicide by jumping from the sky tower after discovering the truth about Jack and Julia's past.\", \"scene\": 108}, \"climax\": {\"reason\": \"Jack detonates the nuclear bomb inside the Tet, destroying the artificial moon and ending its control over Earth.\", \"scene\": 161}}",
+  "scenes": [
+    10,
+    50,
+    92,
+    108,
+    161
+  ],
+  "reasons": [
+    "Jack discovers that a drone's fuel cell has been stolen, indicating that there are other intelligent beings on the planet.",
+    "Jack defies Victoria's direct orders to return to base and instead decides to investigate the crashed shuttle.",
+    "Beech reveals the truth about the Tet being an alien entity and Jack being a clone, permanently altering Jack's understanding of his existence.",
+    "Victoria commits suicide by jumping from the sky tower after discovering the truth about Jack and Julia's past.",
+    "Jack detonates the nuclear bomb inside the Tet, destroying the artificial moon and ending its control over Earth."
+  ]
+}

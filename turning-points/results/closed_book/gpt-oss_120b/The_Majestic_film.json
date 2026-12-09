@@ -1,0 +1,23 @@
+{
+  "movie": "The Majestic (film)",
+  "title_given": "The Majestic (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 127,
+  "wall_seconds": 35.2,
+  "raw_content": "{\"knows_film\":true,\"opportunity\":{\"reason\":\"Peter Appleton is served with a HUAC subpoena and, in a panic, drives away, crashing his car and losing his memory.\",\"scene\":7},\"change_of_plans\":{\"reason\":\"He awakens in the small town of Lawson and, being mistaken for the missing war\u2011hero Luke Trimble, decides to help the townspeople rebuild the Majestic theater.\",\"scene\":34},\"point_of_no_return\":{\"reason\":\"Peter signs the agreement to restore the Majestic and publicly embraces the town\u2019s cause, committing himself to the new life and goal.\",\"scene\":48},\"major_setback\":{\"reason\":\"A studio lawyer arrives, Peter\u2019s true identity and black\u2011listing past are exposed, and he is forced to leave the town just as the theater\u2019s future looks doomed.\",\"scene\":84},\"climax\":{\"reason\":\"The Majestic reopens in a triumphant community celebration, Peter\u2019s name is cleared, and he reunites with his wife, resolving the story\u2019s central conflict.\",\"scene\":122}}",
+  "scenes": [
+    7,
+    34,
+    48,
+    84,
+    122
+  ],
+  "reasons": [
+    "Peter Appleton is served with a HUAC subpoena and, in a panic, drives away, crashing his car and losing his memory.",
+    "He awakens in the small town of Lawson and, being mistaken for the missing war\u2011hero Luke Trimble, decides to help the townspeople rebuild the Majestic theater.",
+    "Peter signs the agreement to restore the Majestic and publicly embraces the town\u2019s cause, committing himself to the new life and goal.",
+    "A studio lawyer arrives, Peter\u2019s true identity and black\u2011listing past are exposed, and he is forced to leave the town just as the theater\u2019s future looks doomed.",
+    "The Majestic reopens in a triumphant community celebration, Peter\u2019s name is cleared, and he reunites with his wife, resolving the story\u2019s central conflict."
+  ],
+  "knows_film": true
+}

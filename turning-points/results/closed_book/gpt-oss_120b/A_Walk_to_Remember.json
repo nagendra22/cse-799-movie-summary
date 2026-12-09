@@ -1,0 +1,23 @@
+{
+  "movie": "A Walk to Remember",
+  "title_given": "A Walk to Remember",
+  "model": "gpt-oss:120b",
+  "n_scenes": 223,
+  "wall_seconds": 39.0,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Landon\u2019s fire\u2011cracker prank lands him in detention and forces him to do community service, where he first meets the shy, devout Jamie.\", \"scene\": 12}, \"change_of_plans\": {\"reason\": \"After a few awkward encounters, Landon asks Jamie to the school dance, turning his casual curiosity into a deliberate goal of winning her heart.\", \"scene\": 38}, \"point_of_no_return\": {\"reason\": \"Jamie confides that she has leukemia, and Landon vows to stay by her side and help her complete her bucket\u2011list wishes.\", \"scene\": 85}, \"major_setback\": {\"reason\": \"Jamie's condition suddenly worsens; she is hospitalized and the prospect of a cure fades, leaving Landon feeling powerless.\", \"scene\": 150}, \"climax\": {\"reason\": \"Jamie passes away and Landon delivers his graduation speech, honoring her memory and showing how she has irrevocably changed his life.\", \"scene\": 210}}",
+  "scenes": [
+    12,
+    38,
+    85,
+    150,
+    210
+  ],
+  "reasons": [
+    "Landon\u2019s fire\u2011cracker prank lands him in detention and forces him to do community service, where he first meets the shy, devout Jamie.",
+    "After a few awkward encounters, Landon asks Jamie to the school dance, turning his casual curiosity into a deliberate goal of winning her heart.",
+    "Jamie confides that she has leukemia, and Landon vows to stay by her side and help her complete her bucket\u2011list wishes.",
+    "Jamie's condition suddenly worsens; she is hospitalized and the prospect of a cure fades, leaving Landon feeling powerless.",
+    "Jamie passes away and Landon delivers his graduation speech, honoring her memory and showing how she has irrevocably changed his life."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "The Wedding Date",
+  "title_given": "The Wedding Date",
+  "model": "gpt-oss:120b",
+  "n_scenes": 134,
+  "wall_seconds": 29.2,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Kat receives her ex\u2011boyfriend\u2019s wedding invitation and decides she wants to go, even though she has no date.\", \"scene\": 4}, \"change_of_plans\": {\"reason\": \"She places an ad (and later calls a service) to hire a handsome escort, defining her goal of securing a \u2018date\u2019 for the wedding.\", \"scene\": 12}, \"point_of_no_return\": {\"reason\": \"Kat signs the contract, pays the fee and boards the plane to Los\u202fAngeles, fully committing to the plan of bringing John to the wedding.\", \"scene\": 28}, \"major_setback\": {\"reason\": \"At the wedding the truth that John is a professional escort is revealed, shattering Kat\u2019s trust and leaving her feeling humiliated.\", \"scene\": 85}, \"climax\": {\"reason\": \"Kat confronts John, they admit their genuine feelings for each other, and decide to pursue a real relationship, resolving the story.\", \"scene\": 124}}",
+  "scenes": [
+    4,
+    12,
+    28,
+    85,
+    124
+  ],
+  "reasons": [
+    "Kat receives her ex\u2011boyfriend\u2019s wedding invitation and decides she wants to go, even though she has no date.",
+    "She places an ad (and later calls a service) to hire a handsome escort, defining her goal of securing a \u2018date\u2019 for the wedding.",
+    "Kat signs the contract, pays the fee and boards the plane to Los\u202fAngeles, fully committing to the plan of bringing John to the wedding.",
+    "At the wedding the truth that John is a professional escort is revealed, shattering Kat\u2019s trust and leaving her feeling humiliated.",
+    "Kat confronts John, they admit their genuine feelings for each other, and decide to pursue a real relationship, resolving the story."
+  ],
+  "knows_film": true
+}

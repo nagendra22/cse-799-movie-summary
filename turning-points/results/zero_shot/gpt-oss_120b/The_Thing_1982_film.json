@@ -1,0 +1,24 @@
+{
+  "movie": "The Thing (1982 film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 177,
+  "num_ctx": 131072,
+  "prompt_tokens": 25287,
+  "output_tokens": 1168,
+  "wall_seconds": 68.3,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The low\u2011flying copter crashes into the snow\u2011bound outpost while a crazed Norwegian gunman attacks, thrusting the isolated crew into a violent, unknown threat.\",\n    \"scene\": 4\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The survivors emerge from the wreckage to discover a smoldering Norwegian compound and a massive funeral pyre, prompting them to set out for the mysterious site to uncover what happened.\",\n    \"scene\": 22\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Macready and Dr. Copper force open the sealed underground communications room, find the portable video unit and disturbing evidence, committing them to a deeper investigation of the alien phenomenon.\",\n    \"scene\": 25\n  },\n  \"major_setback\": {\n    \"reason\": \"The monstrous, arachnid\u2011like creature bursts into the kennel, killing dogs and men and leaving the camp in chaos, shattering any hope of a simple resolution.\",\n    \"scene\": 63\n  },\n  \"climax\": {\n    \"reason\": \"Macready rigs the tractor with hydrogen tanks and detonates a massive explosive, obliterating the creature in a fiery blast that ends the horror.\",\n    \"scene\": 173\n  }\n}",
+  "scenes": [
+    4,
+    22,
+    25,
+    63,
+    173
+  ],
+  "reasons": [
+    "The low\u2011flying copter crashes into the snow\u2011bound outpost while a crazed Norwegian gunman attacks, thrusting the isolated crew into a violent, unknown threat.",
+    "The survivors emerge from the wreckage to discover a smoldering Norwegian compound and a massive funeral pyre, prompting them to set out for the mysterious site to uncover what happened.",
+    "Macready and Dr. Copper force open the sealed underground communications room, find the portable video unit and disturbing evidence, committing them to a deeper investigation of the alien phenomenon.",
+    "The monstrous, arachnid\u2011like creature bursts into the kennel, killing dogs and men and leaving the camp in chaos, shattering any hope of a simple resolution.",
+    "Macready rigs the tractor with hydrogen tanks and detonates a massive explosive, obliterating the creature in a fiery blast that ends the horror."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "Juno (film)",
+  "title_given": "Juno (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 115,
+  "wall_seconds": 27.7,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Juno discovers she is pregnant after a one\u2011night stand with Paulie, setting the story in motion.\", \"scene\": 7}, \"change_of_plans\": {\"reason\": \"She decides to keep the baby and begins looking for adoptive parents, defining her main goal.\", \"scene\": 18}, \"point_of_no_return\": {\"reason\": \"Juno tells Paulie the truth and they both commit to carrying the pregnancy through together.\", \"scene\": 32}, \"major_setback\": {\"reason\": \"Mark backs out of the adoption after learning the baby will be born to Juno, threatening the plan she has built.\", \"scene\": 72}, \"climax\": {\"reason\": \"Juno gives birth and hands the newborn over to Mark and Vanessa, resolving the central conflict.\", \"scene\": 108}}",
+  "scenes": [
+    7,
+    18,
+    32,
+    72,
+    108
+  ],
+  "reasons": [
+    "Juno discovers she is pregnant after a one\u2011night stand with Paulie, setting the story in motion.",
+    "She decides to keep the baby and begins looking for adoptive parents, defining her main goal.",
+    "Juno tells Paulie the truth and they both commit to carrying the pregnancy through together.",
+    "Mark backs out of the adoption after learning the baby will be born to Juno, threatening the plan she has built.",
+    "Juno gives birth and hands the newborn over to Mark and Vanessa, resolving the central conflict."
+  ],
+  "knows_film": true
+}

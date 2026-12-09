@@ -1,0 +1,24 @@
+{
+  "movie": "Black Swan (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 112,
+  "num_ctx": 131072,
+  "prompt_tokens": 19135,
+  "output_tokens": 1354,
+  "wall_seconds": 66.7,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The company\u2019s director Thomas\u202fLeroy announces that the new production of Swan\u202fLake needs a fresh \u201cswan queen,\u201d giving Nina the chance to claim the coveted role.\",\n    \"scene\": 7\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After being ignored in the audition, Nina confronts Leroy and explicitly asks him to give her the part, turning her vague hope into a concrete, personal goal to become the swan queen.\",\n    \"scene\": 18\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"At the gala fundraiser the audience is told that Nina is the new swan queen, publicly cementing her commitment to the role and making it impossible to back out.\",\n    \"scene\": 30\n  },\n  \"major_setback\": {\n    \"reason\": \"When Nina enters Beth\u2019s hospital room she discovers Beth\u2019s body riddled with maggots and severe injuries, a gruesome revelation that shatters Nina\u2019s confidence and threatens to derail her pursuit.\",\n    \"scene\": 43\n  },\n  \"climax\": {\n    \"reason\": \"Nina takes the stage as the Black Swan, delivering a ferocious, flawless coda that earns a stunned standing\u2011ovation and resolves her transformation.\",\n    \"scene\": 107\n  }\n}",
+  "scenes": [
+    7,
+    18,
+    30,
+    43,
+    107
+  ],
+  "reasons": [
+    "The company\u2019s director Thomas\u202fLeroy announces that the new production of Swan\u202fLake needs a fresh \u201cswan queen,\u201d giving Nina the chance to claim the coveted role.",
+    "After being ignored in the audition, Nina confronts Leroy and explicitly asks him to give her the part, turning her vague hope into a concrete, personal goal to become the swan queen.",
+    "At the gala fundraiser the audience is told that Nina is the new swan queen, publicly cementing her commitment to the role and making it impossible to back out.",
+    "When Nina enters Beth\u2019s hospital room she discovers Beth\u2019s body riddled with maggots and severe injuries, a gruesome revelation that shatters Nina\u2019s confidence and threatens to derail her pursuit.",
+    "Nina takes the stage as the Black Swan, delivering a ferocious, flawless coda that earns a stunned standing\u2011ovation and resolves her transformation."
+  ]
+}

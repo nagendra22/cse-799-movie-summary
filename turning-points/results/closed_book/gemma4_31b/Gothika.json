@@ -1,0 +1,23 @@
+{
+  "movie": "Gothika",
+  "title_given": "Gothika",
+  "model": "gemma4:31b",
+  "n_scenes": 158,
+  "wall_seconds": 56.1,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Dr. Knaars encounters the mysterious new patient and experiences the first supernatural manifestation of the ghost.\",\n    \"scene\": 22\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Knaars shifts from treating the patient to actively investigating the identity of the spirit and the anomalies within the asylum.\",\n    \"scene\": 42\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Knaars discovers the psychic link between herself and the patient, committing to uncover the truth regardless of the professional risks.\",\n    \"scene\": 78\n  },\n  \"major_setback\": {\n    \"reason\": \"Knaars is betrayed by the hospital administration and discovers the shocking truth about the patient's identity and the conspiracy.\",\n    \"scene\": 125\n  },\n  \"climax\": {\n    \"reason\": \"Knaars confronts the antagonist in a final struggle to expose the crime and bring peace to the restless spirit.\",\n    \"scene\": 148\n  }\n}",
+  "scenes": [
+    22,
+    42,
+    78,
+    125,
+    148
+  ],
+  "reasons": [
+    "Dr. Knaars encounters the mysterious new patient and experiences the first supernatural manifestation of the ghost.",
+    "Knaars shifts from treating the patient to actively investigating the identity of the spirit and the anomalies within the asylum.",
+    "Knaars discovers the psychic link between herself and the patient, committing to uncover the truth regardless of the professional risks.",
+    "Knaars is betrayed by the hospital administration and discovers the shocking truth about the patient's identity and the conspiracy.",
+    "Knaars confronts the antagonist in a final struggle to expose the crime and bring peace to the restless spirit."
+  ],
+  "knows_film": true
+}

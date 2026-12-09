@@ -1,0 +1,23 @@
+{
+  "movie": "2012 (film)",
+  "title_given": "2012 (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 254,
+  "wall_seconds": 56.3,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Jackson Curtis learns about the impending global apocalypse and the secret government plan to build Arks from the conspiracy theorist and government sources.\",\n    \"scene\": 35\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The first massive earthquakes strike Los Angeles, shifting Jackson's goal from skepticism to an urgent mission to get his family to safety.\",\n    \"scene\": 60\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jackson and his family commit to the journey to China by boarding the plane, leaving their home and country behind forever.\",\n    \"scene\": 120\n  },\n  \"major_setback\": {\n    \"reason\": \"The group faces a desperate struggle to reach the Ark gates as the floodwaters arrive and they are nearly left behind due to the closing doors.\",\n    \"scene\": 210\n  },\n  \"climax\": {\n    \"reason\": \"The family successfully enters the Ark just as the world is completely submerged, resolving the primary conflict of survival.\",\n    \"scene\": 235\n  }\n}",
+  "scenes": [
+    35,
+    60,
+    120,
+    210,
+    235
+  ],
+  "reasons": [
+    "Jackson Curtis learns about the impending global apocalypse and the secret government plan to build Arks from the conspiracy theorist and government sources.",
+    "The first massive earthquakes strike Los Angeles, shifting Jackson's goal from skepticism to an urgent mission to get his family to safety.",
+    "Jackson and his family commit to the journey to China by boarding the plane, leaving their home and country behind forever.",
+    "The group faces a desperate struggle to reach the Ark gates as the floodwaters arrive and they are nearly left behind due to the closing doors.",
+    "The family successfully enters the Ark just as the world is completely submerged, resolving the primary conflict of survival."
+  ],
+  "knows_film": true
+}

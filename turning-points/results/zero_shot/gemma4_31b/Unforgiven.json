@@ -1,0 +1,24 @@
+{
+  "movie": "Unforgiven",
+  "model": "gemma4:31b",
+  "n_scenes": 106,
+  "num_ctx": 131072,
+  "prompt_tokens": 29262,
+  "output_tokens": 1568,
+  "wall_seconds": 212.1,
+  "raw_content": "{\"opportunity\": {\"reason\": \"The Schofield Kid offers Bill Munny a partnership to kill the cowboys for a thousand-dollar reward.\", \"scene\": 7}, \"change_of_plans\": {\"reason\": \"Bill Munny decides to return to his life as a killer by retrieving his old pistol from a trunk.\", \"scene\": 13}, \"point_of_no_return\": {\"reason\": \"Bill Munny kills Davey Bunting, fully committing himself to the violent path he had tried to leave behind.\", \"scene\": 75}, \"major_setback\": {\"reason\": \"Bill Munny discovers that Little Bill has beaten and killed his old friend Ned Logan.\", \"scene\": 96}, \"climax\": {\"reason\": \"Bill Munny enters the saloon and kills Little Bill and his deputies in a final, bloody showdown.\", \"scene\": 99}}",
+  "scenes": [
+    7,
+    13,
+    75,
+    96,
+    99
+  ],
+  "reasons": [
+    "The Schofield Kid offers Bill Munny a partnership to kill the cowboys for a thousand-dollar reward.",
+    "Bill Munny decides to return to his life as a killer by retrieving his old pistol from a trunk.",
+    "Bill Munny kills Davey Bunting, fully committing himself to the violent path he had tried to leave behind.",
+    "Bill Munny discovers that Little Bill has beaten and killed his old friend Ned Logan.",
+    "Bill Munny enters the saloon and kills Little Bill and his deputies in a final, bloody showdown."
+  ]
+}

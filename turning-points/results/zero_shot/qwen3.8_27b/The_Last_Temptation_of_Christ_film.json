@@ -1,0 +1,24 @@
+{
+  "movie": "The Last Temptation of Christ (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 78,
+  "num_ctx": 131072,
+  "prompt_tokens": 24339,
+  "output_tokens": 4152,
+  "wall_seconds": 223.7,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"After his life as a suffering cross-maker and his painful conversation with his mother are established, Jesus resolves to journey to the monastery in the desert to find God, setting the entire story in motion.\",\n    \"scene\": 6\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jesus publicly preaches his message of love and the Beatitudes to a skeptical crowd, defining his mission as a preacher and shifting the story from solitary seeking to active ministry with increasing action.\",\n    \"scene\": 24\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jesus returns to his disciples carrying the ax, declares he is inviting them to a war, and commands them to give away all their possessions, fully committing to his revolutionary religious mission with no way back.\",\n    \"scene\": 39\n  },\n  \"major_setback\": {\n    \"reason\": \"The planned takeover of the temple collapses when Roman soldiers appear on the walls, the crowd scatters in panic, and Jesus and his disciples are swept away in humiliation and defeat.\",\n    \"scene\": 51\n  },\n  \"climax\": {\n    \"reason\": \"The guardian angel removes the nails from Jesus's body on the cross, revealing that he was saved and did not actually die\u2014the film's biggest spoiler and the resolution of the central conflict.\",\n    \"scene\": 64\n  }\n}",
+  "scenes": [
+    6,
+    24,
+    39,
+    51,
+    64
+  ],
+  "reasons": [
+    "After his life as a suffering cross-maker and his painful conversation with his mother are established, Jesus resolves to journey to the monastery in the desert to find God, setting the entire story in motion.",
+    "Jesus publicly preaches his message of love and the Beatitudes to a skeptical crowd, defining his mission as a preacher and shifting the story from solitary seeking to active ministry with increasing action.",
+    "Jesus returns to his disciples carrying the ax, declares he is inviting them to a war, and commands them to give away all their possessions, fully committing to his revolutionary religious mission with no way back.",
+    "The planned takeover of the temple collapses when Roman soldiers appear on the walls, the crowd scatters in panic, and Jesus and his disciples are swept away in humiliation and defeat.",
+    "The guardian angel removes the nails from Jesus's body on the cross, revealing that he was saved and did not actually die\u2014the film's biggest spoiler and the resolution of the central conflict."
+  ]
+}

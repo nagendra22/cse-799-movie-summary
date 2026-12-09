@@ -1,0 +1,23 @@
+{
+  "movie": "The Shining (film)",
+  "title_given": "The Shining (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 230,
+  "wall_seconds": 44.0,
+  "raw_content": "{ \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Jack Torrance is interviewed by Stuart Ullman and is offered the winter caretaker job at the Overlook Hotel, setting the story in motion.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The Torrance family drives to the isolated hotel, the snow cuts them off, and Jack\u2019s declared goal \u2013 to write his novel while keeping the family safe in the empty hotel \u2013 becomes the central drive of the plot.\",\n    \"scene\": 45\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jack murders the bartender in the kitchen, a decisive act that shows he has fully embraced the hotel\u2019s malevolent influence and can no longer turn back.\",\n    \"scene\": 108\n  },\n  \"major_setback\": {\n    \"reason\": \"Wendy is locked in the pantry while Jack, axe in hand, hunts Danny, plunging the protagonists into a desperate, seemingly hopeless fight for survival.\",\n    \"scene\": 158\n  },\n  \"climax\": {\n    \"reason\": \"Jack is lost and freezes to death in the hedge maze while Wendy and Danny escape, delivering the final resolution of the horror.\",\n    \"scene\": 215\n  }\n}",
+  "scenes": [
+    12,
+    45,
+    108,
+    158,
+    215
+  ],
+  "reasons": [
+    "Jack Torrance is interviewed by Stuart Ullman and is offered the winter caretaker job at the Overlook Hotel, setting the story in motion.",
+    "The Torrance family drives to the isolated hotel, the snow cuts them off, and Jack\u2019s declared goal \u2013 to write his novel while keeping the family safe in the empty hotel \u2013 becomes the central drive of the plot.",
+    "Jack murders the bartender in the kitchen, a decisive act that shows he has fully embraced the hotel\u2019s malevolent influence and can no longer turn back.",
+    "Wendy is locked in the pantry while Jack, axe in hand, hunts Danny, plunging the protagonists into a desperate, seemingly hopeless fight for survival.",
+    "Jack is lost and freezes to death in the hedge maze while Wendy and Danny escape, delivering the final resolution of the horror."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "The Shining (film)",
+  "title_given": "The Shining (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 230,
+  "wall_seconds": 94.8,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Jack Torrance is offered the position of winter caretaker at the Overlook Hotel, the event that sets the entire story in motion after his background as a troubled, violent writer has been established.\",\n    \"scene\": 15\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Danny's Shining fully manifests (the twins, Room 237, Delbert Grady) and the hotel's malevolent history becomes an active, inescapable threat, shifting the family's goal from a simple winter stay to survival.\",\n    \"scene\": 55\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jack dons the Grady suit and begins typing 'All work and no play makes Jack a dull boy,' fully embracing the hotel's violent identity and committing irrevocably to his murderous path.\",\n    \"scene\": 120\n  },\n  \"major_setback\": {\n    \"reason\": \"Jack attacks Wendy with an axe ('Here's Johnny!'), the family is violently torn apart, and Danny is forced to flee alone into the maze with no hope of rescue.\",\n    \"scene\": 155\n  },\n  \"climax\": {\n    \"reason\": \"Danny escapes through the maze while Jack is trapped and perishes in the snow, and the final 1921 photograph reveals Jack was always part of the Overlook's cycle of violence.\",\n    \"scene\": 220\n  }\n}",
+  "scenes": [
+    15,
+    55,
+    120,
+    155,
+    220
+  ],
+  "reasons": [
+    "Jack Torrance is offered the position of winter caretaker at the Overlook Hotel, the event that sets the entire story in motion after his background as a troubled, violent writer has been established.",
+    "Danny's Shining fully manifests (the twins, Room 237, Delbert Grady) and the hotel's malevolent history becomes an active, inescapable threat, shifting the family's goal from a simple winter stay to survival.",
+    "Jack dons the Grady suit and begins typing 'All work and no play makes Jack a dull boy,' fully embracing the hotel's violent identity and committing irrevocably to his murderous path.",
+    "Jack attacks Wendy with an axe ('Here's Johnny!'), the family is violently torn apart, and Danny is forced to flee alone into the maze with no hope of rescue.",
+    "Danny escapes through the maze while Jack is trapped and perishes in the snow, and the final 1921 photograph reveals Jack was always part of the Overlook's cycle of violence."
+  ],
+  "knows_film": true
+}

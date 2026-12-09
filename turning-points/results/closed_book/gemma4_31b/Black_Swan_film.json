@@ -1,0 +1,23 @@
+{
+  "movie": "Black Swan (film)",
+  "title_given": "Black Swan (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 112,
+  "wall_seconds": 58.1,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Thomas announces that he is casting a new lead for the upcoming production of Swan Lake.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Nina is officially selected as the Swan Queen, shifting her goal toward mastering the dual nature of the White and Black Swan.\",\n    \"scene\": 24\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Nina begins to embrace her darker impulses and succumb to hallucinations, fully committing to the psychological transformation required for the Black Swan.\",\n    \"scene\": 58\n  },\n  \"major_setback\": {\n    \"reason\": \"The tension between Nina and Lily reaches a breaking point, coinciding with a total collapse of Nina's relationship with her mother and her grip on reality.\",\n    \"scene\": 92\n  },\n  \"climax\": {\n    \"reason\": \"Nina delivers a flawless final performance, achieving artistic perfection only to reveal she has fatally wounded herself.\",\n    \"scene\": 108\n  }\n}",
+  "scenes": [
+    12,
+    24,
+    58,
+    92,
+    108
+  ],
+  "reasons": [
+    "Thomas announces that he is casting a new lead for the upcoming production of Swan Lake.",
+    "Nina is officially selected as the Swan Queen, shifting her goal toward mastering the dual nature of the White and Black Swan.",
+    "Nina begins to embrace her darker impulses and succumb to hallucinations, fully committing to the psychological transformation required for the Black Swan.",
+    "The tension between Nina and Lily reaches a breaking point, coinciding with a total collapse of Nina's relationship with her mother and her grip on reality.",
+    "Nina delivers a flawless final performance, achieving artistic perfection only to reveal she has fatally wounded herself."
+  ],
+  "knows_film": true
+}

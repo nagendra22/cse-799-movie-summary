@@ -1,0 +1,23 @@
+{
+  "movie": "Black Swan (film)",
+  "title_given": "Black Swan (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 112,
+  "wall_seconds": 32.2,
+  "raw_content": "{ \"knows_film\": true, \"opportunity\": { \"reason\": \"Thomas tells Nina that the company\u2019s new production of *Swan Lake* will require a dancer who can embody both the White Swan and the Black Swan, giving her the chance to become the lead.\", \"scene\": 5 }, \"change_of_plans\": { \"reason\": \"After meeting Lily and seeing a glimpse of the sensual, uninhibited side she lacks, Nina decides she must tap into that darkness to win the Black Swan role.\", \"scene\": 14 }, \"point_of_no_return\": { \"reason\": \"Nina deliberately chooses to have sex with Thomas and fully embraces the Black Swan persona, crossing the line from disciplined perfectionist to a woman willing to sacrifice everything for the part.\", \"scene\": 44 }, \"major_setback\": { \"reason\": \"During rehearsal Nina\u2019s ankle is badly injured (and she later believes Lily has died), causing Thomas to threaten to replace her and shattering her confidence.\", \"scene\": 71 }, \"climax\": { \"reason\": \"In the final performance Nina flawlessly executes both the White and Black Swan, \u201ckilling\u201d the Black Swan onstage, winning the role but collapsing in a psychotic break as the curtain falls.\", \"scene\": 106 } }",
+  "scenes": [
+    5,
+    14,
+    44,
+    71,
+    106
+  ],
+  "reasons": [
+    "Thomas tells Nina that the company\u2019s new production of *Swan Lake* will require a dancer who can embody both the White Swan and the Black Swan, giving her the chance to become the lead.",
+    "After meeting Lily and seeing a glimpse of the sensual, uninhibited side she lacks, Nina decides she must tap into that darkness to win the Black Swan role.",
+    "Nina deliberately chooses to have sex with Thomas and fully embraces the Black Swan persona, crossing the line from disciplined perfectionist to a woman willing to sacrifice everything for the part.",
+    "During rehearsal Nina\u2019s ankle is badly injured (and she later believes Lily has died), causing Thomas to threaten to replace her and shattering her confidence.",
+    "In the final performance Nina flawlessly executes both the White and Black Swan, \u201ckilling\u201d the Black Swan onstage, winning the role but collapsing in a psychotic break as the curtain falls."
+  ],
+  "knows_film": true
+}

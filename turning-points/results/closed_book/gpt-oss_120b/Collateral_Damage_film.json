@@ -1,0 +1,23 @@
+{
+  "movie": "Collateral Damage (film)",
+  "title_given": "Collateral Damage (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 191,
+  "wall_seconds": 30.3,
+  "raw_content": "{ \"knows_film\": true, \"opportunity\": { \"reason\": \"The terrorist bombing at the shopping mall that kills Gordon Brewer\u2019s wife and daughter provides the inciting event that thrusts the story into motion.\", \"scene\": 7 }, \"change_of_plans\": { \"reason\": \"After the funeral, Gordon decides he will hunt down the perpetrators himself rather than rely on the authorities, establishing his revenge\u2011driven goal.\", \"scene\": 34 }, \"point_of_no_return\": { \"reason\": \"Gordon infiltrates the terrorist network in Mexico and kills a gun\u2011runner, crossing the line from grieving father to active vigilante.\", \"scene\": 71 }, \"major_setback\": { \"reason\": \"The FBI arrests Gordon and his partner is killed, leaving him isolated, framed, and with the terrorist\u2019s master plan seemingly unstoppable.\", \"scene\": 122 }, \"climax\": { \"reason\": \"Gordon storms the terrorist\u2019s weapons cache, stops the bomb, and kills the mastermind, delivering the final resolution of his quest.\", \"scene\": 186 } }",
+  "scenes": [
+    7,
+    34,
+    71,
+    122,
+    186
+  ],
+  "reasons": [
+    "The terrorist bombing at the shopping mall that kills Gordon Brewer\u2019s wife and daughter provides the inciting event that thrusts the story into motion.",
+    "After the funeral, Gordon decides he will hunt down the perpetrators himself rather than rely on the authorities, establishing his revenge\u2011driven goal.",
+    "Gordon infiltrates the terrorist network in Mexico and kills a gun\u2011runner, crossing the line from grieving father to active vigilante.",
+    "The FBI arrests Gordon and his partner is killed, leaving him isolated, framed, and with the terrorist\u2019s master plan seemingly unstoppable.",
+    "Gordon storms the terrorist\u2019s weapons cache, stops the bomb, and kills the mastermind, delivering the final resolution of his quest."
+  ],
+  "knows_film": true
+}

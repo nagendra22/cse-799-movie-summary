@@ -1,0 +1,23 @@
+{
+  "movie": "The Talented Mr",
+  "title_given": "The Talented Mr. Ripley",
+  "model": "gpt-oss:120b",
+  "n_scenes": 128,
+  "wall_seconds": 41.4,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Tom\u202fRipley is approached by Herbert\u202fGreenleaf, who offers him a paid trip to Italy to retrieve Greenleaf\u2019s wayward son Dickie.\", \"scene\": 6}, \"change_of_plans\": {\"reason\": \"Tom accepts the assignment and sets his goal of going to Italy and inserting himself into Dickie\u2019s glamorous world.\", \"scene\": 12}, \"point_of_no_return\": {\"reason\": \"On the boat to Italy Tom murders Dickie Graham, fully committing to assuming Dickie\u2019s identity.\", \"scene\": 68}, \"major_setback\": {\"reason\": \"Freddie\u202fMiles discovers Tom\u2019s deception and Tom is forced to kill him, causing his elaborate lie to start collapsing.\", \"scene\": 92}, \"climax\": {\"reason\": \"In the final boat scene with Meredith, Tom narrowly evades capture and secures his future, confirming that he has survived and will continue his imposture.\", \"scene\": 124}}",
+  "scenes": [
+    6,
+    12,
+    68,
+    92,
+    124
+  ],
+  "reasons": [
+    "Tom\u202fRipley is approached by Herbert\u202fGreenleaf, who offers him a paid trip to Italy to retrieve Greenleaf\u2019s wayward son Dickie.",
+    "Tom accepts the assignment and sets his goal of going to Italy and inserting himself into Dickie\u2019s glamorous world.",
+    "On the boat to Italy Tom murders Dickie Graham, fully committing to assuming Dickie\u2019s identity.",
+    "Freddie\u202fMiles discovers Tom\u2019s deception and Tom is forced to kill him, causing his elaborate lie to start collapsing.",
+    "In the final boat scene with Meredith, Tom narrowly evades capture and secures his future, confirming that he has survived and will continue his imposture."
+  ],
+  "knows_film": true
+}

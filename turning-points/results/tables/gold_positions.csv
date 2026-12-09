@@ -1,0 +1,191 @@
+movie,turning_point,n_scenes,relative_position
+2012 (film),Opportunity,254,0.1265
+2012 (film),Change of Plans,254,0.1996
+2012 (film),Point of No Return,254,0.5771
+2012 (film),Major Setback,254,0.8076
+2012 (film),Climax,254,0.9157
+500 Days of Summer,Opportunity,143,0.1549
+500 Days of Summer,Change of Plans,143,0.3333
+500 Days of Summer,Point of No Return,143,0.4718
+500 Days of Summer,Major Setback,143,0.8944
+500 Days of Summer,Climax,143,1.0000
+A Walk to Remember,Opportunity,223,0.2477
+A Walk to Remember,Change of Plans,223,0.2815
+A Walk to Remember,Point of No Return,223,0.4144
+A Walk to Remember,Major Setback,223,0.6847
+A Walk to Remember,Climax,223,1.0000
+American Beauty (film),Opportunity,162,0.4488
+American Beauty (film),Change of Plans,162,0.5010
+American Beauty (film),Point of No Return,162,0.6677
+American Beauty (film),Major Setback,162,0.8323
+American Beauty (film),Climax,162,0.9130
+American Gangster (film),Opportunity,299,0.0134
+American Gangster (film),Change of Plans,299,0.2248
+American Gangster (film),Point of No Return,299,0.7517
+American Gangster (film),Major Setback,299,0.8733
+American Gangster (film),Climax,299,0.9832
+Arbitrage (film),Opportunity,110,0.3303
+Arbitrage (film),Change of Plans,110,0.5459
+Arbitrage (film),Point of No Return,110,0.7401
+Arbitrage (film),Major Setback,110,0.9633
+Arbitrage (film),Climax,110,1.0000
+Black Swan (film),Opportunity,112,0.0901
+Black Swan (film),Change of Plans,112,0.2523
+Black Swan (film),Point of No Return,112,0.6577
+Black Swan (film),Major Setback,112,0.9459
+Black Swan (film),Climax,112,1.0000
+Collateral Damage (film),Opportunity,191,0.1158
+Collateral Damage (film),Change of Plans,191,0.3237
+Collateral Damage (film),Point of No Return,191,0.5947
+Collateral Damage (film),Major Setback,191,0.8737
+Collateral Damage (film),Climax,191,0.9947
+"Crazy, Stupid, Love",Opportunity,86,0.0412
+"Crazy, Stupid, Love",Change of Plans,86,0.2118
+"Crazy, Stupid, Love",Point of No Return,86,0.7647
+"Crazy, Stupid, Love",Major Setback,86,0.9471
+"Crazy, Stupid, Love",Climax,86,1.0000
+Die Hard,Opportunity,118,0.0983
+Die Hard,Change of Plans,118,0.2393
+Die Hard,Point of No Return,118,0.8504
+Die Hard,Major Setback,118,0.9786
+Die Hard,Climax,118,0.9957
+Easy A,Opportunity,106,0.1381
+Easy A,Change of Plans,106,0.3959
+Easy A,Point of No Return,106,0.8571
+Easy A,Major Setback,106,0.9048
+Easy A,Climax,106,0.9762
+From Russia with Love (film),Opportunity,98,0.1753
+From Russia with Love (film),Change of Plans,98,0.5464
+From Russia with Love (film),Point of No Return,98,0.9072
+From Russia with Love (film),Major Setback,98,1.0000
+From Russia with Love (film),Climax,98,1.0000
+Gothika,Opportunity,158,0.0828
+Gothika,Change of Plans,158,0.1656
+Gothika,Point of No Return,158,0.7197
+Gothika,Major Setback,158,0.8726
+Gothika,Climax,158,0.9554
+Heat (1995 film),Opportunity,245,0.0943
+Heat (1995 film),Change of Plans,245,0.3299
+Heat (1995 film),Point of No Return,245,0.7439
+Heat (1995 film),Major Setback,245,0.8238
+Heat (1995 film),Climax,245,0.9959
+House of 1000 Corpses,Opportunity,128,0.1457
+House of 1000 Corpses,Change of Plans,128,0.5079
+House of 1000 Corpses,Point of No Return,128,0.8399
+House of 1000 Corpses,Major Setback,128,0.9370
+House of 1000 Corpses,Climax,128,0.9961
+Jane Eyre (2011 film),Opportunity,138,0.4088
+Jane Eyre (2011 film),Change of Plans,138,0.4380
+Jane Eyre (2011 film),Point of No Return,138,0.7737
+Jane Eyre (2011 film),Major Setback,138,0.9124
+Jane Eyre (2011 film),Climax,138,0.9927
+Juno (film),Opportunity,115,0.0263
+Juno (film),Change of Plans,115,0.2763
+Juno (film),Point of No Return,115,0.3509
+Juno (film),Major Setback,115,0.7661
+Juno (film),Climax,115,0.9386
+Marley & Me (film),Opportunity,218,0.0783
+Marley & Me (film),Change of Plans,218,0.2565
+Marley & Me (film),Point of No Return,218,0.6728
+Marley & Me (film),Major Setback,218,0.9355
+Marley & Me (film),Climax,218,0.9689
+Moon (film),Opportunity,145,0.3090
+Moon (film),Change of Plans,145,0.4757
+Moon (film),Point of No Return,145,0.5799
+Moon (film),Major Setback,145,0.6528
+Moon (film),Climax,145,0.9965
+No Strings Attached (film),Opportunity,118,0.1453
+No Strings Attached (film),Change of Plans,118,0.2009
+No Strings Attached (film),Point of No Return,118,0.6880
+No Strings Attached (film),Major Setback,118,0.9145
+No Strings Attached (film),Climax,118,0.9786
+Oblivion (2013 film),Opportunity,166,0.3333
+Oblivion (2013 film),Change of Plans,166,0.5485
+Oblivion (2013 film),Point of No Return,166,0.8545
+Oblivion (2013 film),Major Setback,166,0.8667
+Oblivion (2013 film),Climax,166,0.9727
+One Eight Seven,Opportunity,149,0.2061
+One Eight Seven,Change of Plans,149,0.2635
+One Eight Seven,Point of No Return,149,0.5912
+One Eight Seven,Major Setback,149,0.9595
+One Eight Seven,Climax,149,0.9595
+Panic Room,Opportunity,167,0.1104
+Panic Room,Change of Plans,167,0.3434
+Panic Room,Point of No Return,167,0.8133
+Panic Room,Major Setback,167,0.8916
+Panic Room,Climax,167,0.9608
+Sleepy Hollow (film),Opportunity,202,0.0846
+Sleepy Hollow (film),Change of Plans,202,0.3234
+Sleepy Hollow (film),Point of No Return,202,0.5224
+Sleepy Hollow (film),Major Setback,202,0.8209
+Sleepy Hollow (film),Climax,202,0.9851
+Slumdog Millionaire,Opportunity,196,0.1641
+Slumdog Millionaire,Change of Plans,196,0.5538
+Slumdog Millionaire,Point of No Return,196,0.7128
+Slumdog Millionaire,Major Setback,196,0.7872
+Slumdog Millionaire,Climax,196,0.9718
+Soldier (1998 American film),Opportunity,229,0.1535
+Soldier (1998 American film),Change of Plans,229,0.2237
+Soldier (1998 American film),Point of No Return,229,0.4781
+Soldier (1998 American film),Major Setback,229,0.9211
+Soldier (1998 American film),Climax,229,0.9781
+The Back-up Plan,Opportunity,132,0.0725
+The Back-up Plan,Change of Plans,132,0.3092
+The Back-up Plan,Point of No Return,132,0.6260
+The Back-up Plan,Major Setback,132,0.8244
+The Back-up Plan,Climax,132,1.0000
+The Breakfast Club,Opportunity,42,0.1220
+The Breakfast Club,Change of Plans,42,0.4878
+The Breakfast Club,Point of No Return,42,0.7561
+The Breakfast Club,Major Setback,42,0.7561
+The Breakfast Club,Climax,42,0.8902
+The Crying Game,Opportunity,103,0.2206
+The Crying Game,Change of Plans,103,0.3431
+The Crying Game,Point of No Return,103,0.6422
+The Crying Game,Major Setback,103,1.0000
+The Crying Game,Climax,103,1.0000
+The Last Temptation of Christ (film),Opportunity,78,0.2727
+The Last Temptation of Christ (film),Change of Plans,78,0.6429
+The Last Temptation of Christ (film),Point of No Return,78,0.8377
+The Last Temptation of Christ (film),Major Setback,78,0.9610
+The Last Temptation of Christ (film),Climax,78,0.9935
+The Majestic (film),Opportunity,127,0.0397
+The Majestic (film),Change of Plans,127,0.1587
+The Majestic (film),Point of No Return,127,0.6786
+The Majestic (film),Major Setback,127,0.7698
+The Majestic (film),Climax,127,0.9683
+The Shining (film),Opportunity,230,0.0262
+The Shining (film),Change of Plans,230,0.1659
+The Shining (film),Point of No Return,230,0.3319
+The Shining (film),Major Setback,230,0.7751
+The Shining (film),Climax,230,0.9886
+The Talented Mr,Opportunity,128,0.0630
+The Talented Mr,Change of Plans,128,0.4409
+The Talented Mr,Point of No Return,128,0.4646
+The Talented Mr,Major Setback,128,0.9843
+The Talented Mr,Climax,128,0.9921
+The Thing (1982 film),Opportunity,177,0.2386
+The Thing (1982 film),Change of Plans,177,0.4602
+The Thing (1982 film),Point of No Return,177,0.5824
+The Thing (1982 film),Major Setback,177,0.8636
+The Thing (1982 film),Climax,177,0.9830
+The Tourist (2010 film),Opportunity,134,0.0301
+The Tourist (2010 film),Change of Plans,134,0.2932
+The Tourist (2010 film),Point of No Return,134,0.6203
+The Tourist (2010 film),Major Setback,134,0.9474
+The Tourist (2010 film),Climax,134,0.9850
+The Wedding Date,Opportunity,134,0.1128
+The Wedding Date,Change of Plans,134,0.2531
+The Wedding Date,Point of No Return,134,0.5664
+The Wedding Date,Major Setback,134,0.7744
+The Wedding Date,Climax,134,0.9624
+Total Recall (1990 film),Opportunity,163,0.0988
+Total Recall (1990 film),Change of Plans,163,0.3272
+Total Recall (1990 film),Point of No Return,163,0.4444
+Total Recall (1990 film),Major Setback,163,0.6914
+Total Recall (1990 film),Climax,163,0.9228
+Unforgiven,Opportunity,106,0.0619
+Unforgiven,Change of Plans,106,0.5048
+Unforgiven,Point of No Return,106,0.8524
+Unforgiven,Major Setback,106,0.9048
+Unforgiven,Climax,106,0.9333

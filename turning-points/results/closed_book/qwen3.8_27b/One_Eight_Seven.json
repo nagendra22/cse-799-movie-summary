@@ -1,0 +1,23 @@
+{
+  "movie": "One Eight Seven",
+  "title_given": "One Eight Seven",
+  "model": "qwen3.8:27b",
+  "n_scenes": 149,
+  "wall_seconds": 62.4,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Jack Crawford, a somewhat disengaged police officer, is assigned to protect a 17-year-old girl who witnessed a murder, setting the central conflict in motion.\",\n    \"scene\": 18\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After discovering that a corrupt officer within the department is trying to silence the teenage witness, Jack decides he must protect her on his own terms rather than relying on the compromised system.\",\n    \"scene\": 48\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jack takes the girl on the run to a safe location, fully committing to shielding her outside the law and making it impossible for him to simply hand the case back to the department.\",\n    \"scene\": 72\n  },\n  \"major_setback\": {\n    \"reason\": \"The corrupt officer and his accomplice manage to reach the girl and kill her, shattering Jack's mission and leaving him with nothing but vengeance.\",\n    \"scene\": 108\n  },\n  \"climax\": {\n    \"reason\": \"Jack confronts the corrupt officer in a final, violent showdown, bringing the story to its resolution.\",\n    \"scene\": 143\n  }\n}",
+  "scenes": [
+    18,
+    48,
+    72,
+    108,
+    143
+  ],
+  "reasons": [
+    "Jack Crawford, a somewhat disengaged police officer, is assigned to protect a 17-year-old girl who witnessed a murder, setting the central conflict in motion.",
+    "After discovering that a corrupt officer within the department is trying to silence the teenage witness, Jack decides he must protect her on his own terms rather than relying on the compromised system.",
+    "Jack takes the girl on the run to a safe location, fully committing to shielding her outside the law and making it impossible for him to simply hand the case back to the department.",
+    "The corrupt officer and his accomplice manage to reach the girl and kill her, shattering Jack's mission and leaving him with nothing but vengeance.",
+    "Jack confronts the corrupt officer in a final, violent showdown, bringing the story to its resolution."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "2012 (film)",
+  "title_given": "2012 (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 254,
+  "wall_seconds": 91.9,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"After Jack Hall's background as a struggling writer and family man is established at his mountain retreat, he visits a geothermal plant in Nevada where he witnesses the first ominous signs of the coming catastrophe, serving as the inciting event that pulls him into the story.\",\n    \"scene\": 20\n  },\n  \"change_of_plans\": {\n    \"reason\": \"In China, the government reveals the full truth that the Sun is heating the Earth's core and that massive Arks are being built in the South Pacific, redefining Jack's goal from simply finding his family to getting them aboard an Ark before the world ends.\",\n    \"scene\": 70\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"As the first catastrophic tsunamis and earthquakes begin destroying the United States and Jack's family is trapped in the chaos, he fully commits to the desperate journey to the Arks with no possibility of turning back or returning to normal life.\",\n    \"scene\": 115\n  },\n  \"major_setback\": {\n    \"reason\": \"The Ark is attacked by a hostile military force and Jack's family is separated in the ensuing chaos, causing the rescue plan to collapse and leaving them seemingly stranded as the world continues to disintegrate around them.\",\n    \"scene\": 175\n  },\n  \"climax\": {\n    \"reason\": \"In the final moments as the Earth's crust shatters and the oceans boil, Jack and his family make the last desperate run to the Ark, achieving the story's resolution as the old world is destroyed and the survivors look out over a new, reborn Earth.\",\n    \"scene\": 240\n  }\n}",
+  "scenes": [
+    20,
+    70,
+    115,
+    175,
+    240
+  ],
+  "reasons": [
+    "After Jack Hall's background as a struggling writer and family man is established at his mountain retreat, he visits a geothermal plant in Nevada where he witnesses the first ominous signs of the coming catastrophe, serving as the inciting event that pulls him into the story.",
+    "In China, the government reveals the full truth that the Sun is heating the Earth's core and that massive Arks are being built in the South Pacific, redefining Jack's goal from simply finding his family to getting them aboard an Ark before the world ends.",
+    "As the first catastrophic tsunamis and earthquakes begin destroying the United States and Jack's family is trapped in the chaos, he fully commits to the desperate journey to the Arks with no possibility of turning back or returning to normal life.",
+    "The Ark is attacked by a hostile military force and Jack's family is separated in the ensuing chaos, causing the rescue plan to collapse and leaving them seemingly stranded as the world continues to disintegrate around them.",
+    "In the final moments as the Earth's crust shatters and the oceans boil, Jack and his family make the last desperate run to the Ark, achieving the story's resolution as the old world is destroyed and the survivors look out over a new, reborn Earth."
+  ],
+  "knows_film": true
+}

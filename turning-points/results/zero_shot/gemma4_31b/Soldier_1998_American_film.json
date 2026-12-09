@@ -1,0 +1,24 @@
+{
+  "movie": "Soldier (1998 American film)",
+  "model": "gemma4:31b",
+  "n_scenes": 229,
+  "num_ctx": 131072,
+  "prompt_tokens": 35525,
+  "output_tokens": 5042,
+  "wall_seconds": 418.0,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Todd is dumped on a junk planet, which introduces the new setting and the possibility of a new life away from the military.\", \"scene\": 43}, \"change_of_plans\": {\"reason\": \"The military crawler attacks and maims Mace, shifting Todd's goal from simple survival to protecting the colony.\", \"scene\": 113}, \"point_of_no_return\": {\"reason\": \"Todd kills the super-soldier Melton and takes his gear, fully committing himself to the war against the military to save the pioneers.\", \"scene\": 129}, \"major_setback\": {\"reason\": \"Caine 607 brutally defeats Todd and attacks Sandra and the children, leaving the colony's fate in doubt.\", \"scene\": 210}, \"climax\": {\"reason\": \"Todd overcomes and kills Caine 607, resolving the primary conflict and ending the threat to the colony.\", \"scene\": 211}}",
+  "scenes": [
+    43,
+    113,
+    129,
+    210,
+    211
+  ],
+  "reasons": [
+    "Todd is dumped on a junk planet, which introduces the new setting and the possibility of a new life away from the military.",
+    "The military crawler attacks and maims Mace, shifting Todd's goal from simple survival to protecting the colony.",
+    "Todd kills the super-soldier Melton and takes his gear, fully committing himself to the war against the military to save the pioneers.",
+    "Caine 607 brutally defeats Todd and attacks Sandra and the children, leaving the colony's fate in doubt.",
+    "Todd overcomes and kills Caine 607, resolving the primary conflict and ending the threat to the colony."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "Sleepy Hollow (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 202,
+  "num_ctx": 131072,
+  "prompt_tokens": 30208,
+  "output_tokens": 3019,
+  "wall_seconds": 213.8,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Ichabod Crane is assigned by the High Constable to travel to Sleepy Hollow to investigate the decapitation murders, giving him the chance to prove his scientific deductive methods.\",\n    \"scene\": 4\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The real Headless Horseman appears on the road and beheads Magistrate Philipse, transforming the story from a murder investigation into a fight against a supernatural killer and dramatically escalating the stakes.\",\n    \"scene\": 46\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Ichabod rallies the men and declares his intention to ride into the western woods to find the horseman's grave and put an end to the killing, fully committing the group to the dangerous quest.\",\n    \"scene\": 52\n  },\n  \"major_setback\": {\n    \"reason\": \"Baltus Van Tassel is impaled and beheaded by the horseman during the church siege, and Ichabod discovers the evil-eye chalk drawing and the mystic bauble on Katrina's neck, revealing that the woman he loves is the true mastermind behind the murders.\",\n    \"scene\": 138\n  },\n  \"climax\": {\n    \"reason\": \"Ichabod throws the horseman's skull to the restored Hessian, who reclaims his head, takes Lady Van Tassel across Daredevil's back, and rides into the Tree of the Dead, resolving the central conflict as Ichabod and Katrina embrace.\",\n    \"scene\": 198\n  }\n}",
+  "scenes": [
+    4,
+    46,
+    52,
+    138,
+    198
+  ],
+  "reasons": [
+    "Ichabod Crane is assigned by the High Constable to travel to Sleepy Hollow to investigate the decapitation murders, giving him the chance to prove his scientific deductive methods.",
+    "The real Headless Horseman appears on the road and beheads Magistrate Philipse, transforming the story from a murder investigation into a fight against a supernatural killer and dramatically escalating the stakes.",
+    "Ichabod rallies the men and declares his intention to ride into the western woods to find the horseman's grave and put an end to the killing, fully committing the group to the dangerous quest.",
+    "Baltus Van Tassel is impaled and beheaded by the horseman during the church siege, and Ichabod discovers the evil-eye chalk drawing and the mystic bauble on Katrina's neck, revealing that the woman he loves is the true mastermind behind the murders.",
+    "Ichabod throws the horseman's skull to the restored Hessian, who reclaims his head, takes Lady Van Tassel across Daredevil's back, and rides into the Tree of the Dead, resolving the central conflict as Ichabod and Katrina embrace."
+  ]
+}

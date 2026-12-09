@@ -1,0 +1,23 @@
+{
+  "movie": "Die Hard",
+  "title_given": "Die Hard",
+  "model": "gpt-oss:120b",
+  "n_scenes": 118,
+  "wall_seconds": 31.9,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"The terrorists burst into the Nakatomi Plaza lobby and take the party guests hostage, turning a corporate Christmas party into a heist.\", \"scene\": 12}, \"change_of_plans\": {\"reason\": \"McClane radios the police and decides to intervene, establishing his goal of stopping the terrorists and rescuing the hostages.\", \"scene\": 18}, \"point_of_no_return\": {\"reason\": \"The terrorists discover McClane\u2019s presence and begin hunting him, forcing him to fully commit to the fight.\", \"scene\": 30}, \"major_setback\": {\"reason\": \"McClane is captured, taken to the roof, and the FBI cuts the building\u2019s power, leaving him isolated and without his weapon.\", \"scene\": 70}, \"climax\": {\"reason\": \"McClane confronts Hans Gruber in the final showdown on the roof, resulting in Gruber\u2019s death and the resolution of the crisis.\", \"scene\": 112}}",
+  "scenes": [
+    12,
+    18,
+    30,
+    70,
+    112
+  ],
+  "reasons": [
+    "The terrorists burst into the Nakatomi Plaza lobby and take the party guests hostage, turning a corporate Christmas party into a heist.",
+    "McClane radios the police and decides to intervene, establishing his goal of stopping the terrorists and rescuing the hostages.",
+    "The terrorists discover McClane\u2019s presence and begin hunting him, forcing him to fully commit to the fight.",
+    "McClane is captured, taken to the roof, and the FBI cuts the building\u2019s power, leaving him isolated and without his weapon.",
+    "McClane confronts Hans Gruber in the final showdown on the roof, resulting in Gruber\u2019s death and the resolution of the crisis."
+  ],
+  "knows_film": true
+}

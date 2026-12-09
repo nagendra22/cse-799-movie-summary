@@ -1,0 +1,24 @@
+{
+  "movie": "Moon (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 145,
+  "num_ctx": 131072,
+  "prompt_tokens": 22129,
+  "output_tokens": 1446,
+  "wall_seconds": 73.9,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Sam records a log entry announcing he has only two weeks left before he must climb into the return vehicle, establishing the central goal of getting home.\",\n    \"scene\": 4\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Defying protocol, Sam pries open a vent, repairs a leak and forces the exit doors open, committing himself to leave the base and pursue the mystery beyond the scheduled routine.\",\n    \"scene\": 66\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"After the rover\u2011harvester collision Sam awakens in the infirmary with severe injuries and memory loss, making it impossible to return to his previous life on the base.\",\n    \"scene\": 46\n  },\n  \"major_setback\": {\n    \"reason\": \"While digging through old logs Sam discovers that the \u201creturn vehicle\u201d is actually an incinerator that has been used to destroy previous clones, crushing his hope of a safe return.\",\n    \"scene\": 99\n  },\n  \"climax\": {\n    \"reason\": \"Sam\u202f2 launches himself home inside a helium\u20113 cargo container, escaping the lunar base as Sam\u202f1 dies, delivering the story\u2019s final, decisive resolution.\",\n    \"scene\": 144\n  }\n}",
+  "scenes": [
+    4,
+    66,
+    46,
+    99,
+    144
+  ],
+  "reasons": [
+    "Sam records a log entry announcing he has only two weeks left before he must climb into the return vehicle, establishing the central goal of getting home.",
+    "Defying protocol, Sam pries open a vent, repairs a leak and forces the exit doors open, committing himself to leave the base and pursue the mystery beyond the scheduled routine.",
+    "After the rover\u2011harvester collision Sam awakens in the infirmary with severe injuries and memory loss, making it impossible to return to his previous life on the base.",
+    "While digging through old logs Sam discovers that the \u201creturn vehicle\u201d is actually an incinerator that has been used to destroy previous clones, crushing his hope of a safe return.",
+    "Sam\u202f2 launches himself home inside a helium\u20113 cargo container, escaping the lunar base as Sam\u202f1 dies, delivering the story\u2019s final, decisive resolution."
+  ]
+}

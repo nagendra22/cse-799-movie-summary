@@ -1,0 +1,24 @@
+{
+  "movie": "Arbitrage (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 110,
+  "num_ctx": 131072,
+  "prompt_tokens": 19591,
+  "output_tokens": 13552,
+  "wall_seconds": 501.5,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The failed meeting with Mayfield at the Four Seasons, where the deal to sell his company stalls and Robert is forced to confront the urgency of closing it, sets the main plot in motion.\",\n    \"scene\": 23\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Robert consults with his lawyer Syd Felder, who lays out the dire legal consequences if the deal doesn't close, clearly defining his main goal and raising the stakes for the rest of the story.\",\n    \"scene\": 50\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Robert negotiates directly with Mayfield and closes the deal on the spot, fully committing to his goal of protecting his empire and family with no way to back out.\",\n    \"scene\": 92\n  },\n  \"major_setback\": {\n    \"reason\": \"Ellen confronts Robert with the truth about his affair and demands he sign over the company to Brooke, threatening to expose his crimes and destroying his marriage and empire in one blow.\",\n    \"scene\": 106\n  },\n  \"climax\": {\n    \"reason\": \"The gala at the hospital where Robert stands at the apparent pinnacle of his world, but the audience knows his empire is crumbling after Mayfield's discovery of the fraud, delivering the final resolution and biggest spoiler.\",\n    \"scene\": 109\n  }\n}",
+  "scenes": [
+    23,
+    50,
+    92,
+    106,
+    109
+  ],
+  "reasons": [
+    "The failed meeting with Mayfield at the Four Seasons, where the deal to sell his company stalls and Robert is forced to confront the urgency of closing it, sets the main plot in motion.",
+    "Robert consults with his lawyer Syd Felder, who lays out the dire legal consequences if the deal doesn't close, clearly defining his main goal and raising the stakes for the rest of the story.",
+    "Robert negotiates directly with Mayfield and closes the deal on the spot, fully committing to his goal of protecting his empire and family with no way to back out.",
+    "Ellen confronts Robert with the truth about his affair and demands he sign over the company to Brooke, threatening to expose his crimes and destroying his marriage and empire in one blow.",
+    "The gala at the hospital where Robert stands at the apparent pinnacle of his world, but the audience knows his empire is crumbling after Mayfield's discovery of the fraud, delivering the final resolution and biggest spoiler."
+  ]
+}

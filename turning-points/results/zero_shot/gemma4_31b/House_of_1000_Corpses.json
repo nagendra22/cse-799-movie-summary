@@ -1,0 +1,24 @@
+{
+  "movie": "House of 1000 Corpses",
+  "model": "gemma4:31b",
+  "n_scenes": 128,
+  "num_ctx": 131072,
+  "prompt_tokens": 22688,
+  "output_tokens": 1643,
+  "wall_seconds": 168.9,
+  "raw_content": "{\"opportunity\": {\"reason\": \"The group learns about the legend of Dr. Satan during the museum tour, sparking the curiosity that drives the plot.\", \"scene\": 19}, \"change_of_plans\": {\"reason\": \"Jerry convinces the group to deviate from their road trip to search for the hanging tree.\", \"scene\": 31}, \"point_of_no_return\": {\"reason\": \"The group becomes stranded in the mud and agrees to follow Baby to her family home for help.\", \"scene\": 45}, \"major_setback\": {\"reason\": \"The group's attempt to flee the Firefly house ends in a violent ambush, the destruction of their car, and their capture.\", \"scene\": 65}, \"climax\": {\"reason\": \"Denise's desperate escape from the pit ends with the final twist of her being recaptured by Captain Spaulding.\", \"scene\": 127}}",
+  "scenes": [
+    19,
+    31,
+    45,
+    65,
+    127
+  ],
+  "reasons": [
+    "The group learns about the legend of Dr. Satan during the museum tour, sparking the curiosity that drives the plot.",
+    "Jerry convinces the group to deviate from their road trip to search for the hanging tree.",
+    "The group becomes stranded in the mud and agrees to follow Baby to her family home for help.",
+    "The group's attempt to flee the Firefly house ends in a violent ambush, the destruction of their car, and their capture.",
+    "Denise's desperate escape from the pit ends with the final twist of her being recaptured by Captain Spaulding."
+  ]
+}

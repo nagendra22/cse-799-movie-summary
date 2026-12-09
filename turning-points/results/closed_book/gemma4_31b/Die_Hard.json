@@ -1,0 +1,23 @@
+{
+  "movie": "Die Hard",
+  "title_given": "Die Hard",
+  "model": "gemma4:31b",
+  "n_scenes": 118,
+  "wall_seconds": 50.3,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"John McClane arrives at Nakatomi Plaza to reconcile with his estranged wife, Holly.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Hans Gruber and his mercenaries seize the building, transforming a family visit into a hostage crisis.\",\n    \"scene\": 28\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"After evading the initial takeover, McClane commits to fighting the terrorists from the shadows as the only person capable of stopping them.\",\n    \"scene\": 45\n  },\n  \"major_setback\": {\n    \"reason\": \"The police's botched attempt to storm the building results in disaster, leaving McClane isolated and the hostages in greater peril.\",\n    \"scene\": 88\n  },\n  \"climax\": {\n    \"reason\": \"McClane confronts Hans Gruber in the penthouse and defeats him using the C4 explosives taped to his back.\",\n    \"scene\": 112\n  }\n}",
+  "scenes": [
+    12,
+    28,
+    45,
+    88,
+    112
+  ],
+  "reasons": [
+    "John McClane arrives at Nakatomi Plaza to reconcile with his estranged wife, Holly.",
+    "Hans Gruber and his mercenaries seize the building, transforming a family visit into a hostage crisis.",
+    "After evading the initial takeover, McClane commits to fighting the terrorists from the shadows as the only person capable of stopping them.",
+    "The police's botched attempt to storm the building results in disaster, leaving McClane isolated and the hostages in greater peril.",
+    "McClane confronts Hans Gruber in the penthouse and defeats him using the C4 explosives taped to his back."
+  ],
+  "knows_film": true
+}

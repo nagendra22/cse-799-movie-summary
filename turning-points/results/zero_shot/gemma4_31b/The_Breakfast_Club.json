@@ -1,0 +1,24 @@
+{
+  "movie": "The Breakfast Club",
+  "model": "gemma4:31b",
+  "n_scenes": 42,
+  "num_ctx": 131072,
+  "prompt_tokens": 14122,
+  "output_tokens": 1884,
+  "wall_seconds": 147.7,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Mr. Vernon assigns the students a thousand-word essay describing who they think they are, initiating the central conflict.\", \"scene\": 5}, \"change_of_plans\": {\"reason\": \"The students shift from passive endurance to active rebellion when they decide to sneak out to Bender's locker to retrieve marijuana.\", \"scene\": 20}, \"point_of_no_return\": {\"reason\": \"The group fully commits to their shared bond and defiance of authority by smoking marijuana together in the school.\", \"scene\": 27}, \"major_setback\": {\"reason\": \"The group's unity is nearly destroyed during a heated emotional confrontation regarding social hierarchies and the reality of their home lives.\", \"scene\": 31}, \"climax\": {\"reason\": \"The story resolves with the reading of a single collective essay that rejects the labels imposed on them by the school.\", \"scene\": 41}}",
+  "scenes": [
+    5,
+    20,
+    27,
+    31,
+    41
+  ],
+  "reasons": [
+    "Mr. Vernon assigns the students a thousand-word essay describing who they think they are, initiating the central conflict.",
+    "The students shift from passive endurance to active rebellion when they decide to sneak out to Bender's locker to retrieve marijuana.",
+    "The group fully commits to their shared bond and defiance of authority by smoking marijuana together in the school.",
+    "The group's unity is nearly destroyed during a heated emotional confrontation regarding social hierarchies and the reality of their home lives.",
+    "The story resolves with the reading of a single collective essay that rejects the labels imposed on them by the school."
+  ]
+}

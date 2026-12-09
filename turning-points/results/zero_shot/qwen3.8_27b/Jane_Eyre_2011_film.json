@@ -1,0 +1,24 @@
+{
+  "movie": "Jane Eyre (2011 film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 138,
+  "num_ctx": 131072,
+  "prompt_tokens": 30464,
+  "output_tokens": 3702,
+  "wall_seconds": 240.6,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"After her background at Gateshead, Lowood, and Moor House has been fully established, Jane hears about the governess position at Thornfield Hall, the introductory event that launches the main plot.\",\n    \"scene\": 44\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jane meets Rochester for the first time when his horse falls on the frozen brook, defining the central romantic goal of the story and setting the action into full acceleration.\",\n    \"scene\": 56\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Rochester declares his love and proposes marriage, and Jane accepts, fully committing both of them to a life together and making their union irreversible.\",\n    \"scene\": 93\n  },\n  \"major_setback\": {\n    \"reason\": \"The wedding ceremony is violently interrupted when Richard Mason and Briggs reveal that Rochester already has a living wife, shattering everything Jane has built and forcing her to flee.\",\n    \"scene\": 106\n  },\n  \"climax\": {\n    \"reason\": \"Jane arrives at the ruined, fire-scarred estate and finds Rochester standing blind and maimed on the threshold, the moment of final reunion and resolution that closes the story's central conflict.\",\n    \"scene\": 136\n  }\n}",
+  "scenes": [
+    44,
+    56,
+    93,
+    106,
+    136
+  ],
+  "reasons": [
+    "After her background at Gateshead, Lowood, and Moor House has been fully established, Jane hears about the governess position at Thornfield Hall, the introductory event that launches the main plot.",
+    "Jane meets Rochester for the first time when his horse falls on the frozen brook, defining the central romantic goal of the story and setting the action into full acceleration.",
+    "Rochester declares his love and proposes marriage, and Jane accepts, fully committing both of them to a life together and making their union irreversible.",
+    "The wedding ceremony is violently interrupted when Richard Mason and Briggs reveal that Rochester already has a living wife, shattering everything Jane has built and forcing her to flee.",
+    "Jane arrives at the ruined, fire-scarred estate and finds Rochester standing blind and maimed on the threshold, the moment of final reunion and resolution that closes the story's central conflict."
+  ]
+}

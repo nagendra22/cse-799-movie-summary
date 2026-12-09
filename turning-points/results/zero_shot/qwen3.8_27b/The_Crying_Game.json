@@ -1,0 +1,24 @@
+{
+  "movie": "The Crying Game",
+  "model": "qwen3.8:27b",
+  "n_scenes": 103,
+  "num_ctx": 131072,
+  "prompt_tokens": 16595,
+  "output_tokens": 3205,
+  "wall_seconds": 161.8,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Jody and Fergus share their first real conversation, with Jody revealing his personal story and showing Fergus the photographs of Dil, creating the human connection and introducing the subplot that will drive the rest of the narrative.\",\n    \"scene\": 9\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jody explicitly asks Fergus to travel to London, find Dil at Millie's hair salon, and tell her he was thinking of her, thereby defining Fergus's new personal goal and setting the action in motion toward the London storyline.\",\n    \"scene\": 22\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jude hands Fergus the wrapped gun, committing him irrevocably to carrying out the IRA's assassination mission and making it impossible for him to simply walk away.\",\n    \"scene\": 80\n  },\n  \"major_setback\": {\n    \"reason\": \"Fergus discovers that Dil is a transvestite, shattering his entire understanding of the relationship and his own identity, causing him to vomit, flee, and collapse emotionally.\",\n    \"scene\": 57\n  },\n  \"climax\": {\n    \"reason\": \"In the final confrontation, Dil shoots and kills Jude, then turns the gun on Fergus before placing it in her own mouth, after which Fergus leads her out and watches her flee as police sirens close in, resolving all the story's tensions.\",\n    \"scene\": 102\n  }\n}",
+  "scenes": [
+    9,
+    22,
+    80,
+    57,
+    102
+  ],
+  "reasons": [
+    "Jody and Fergus share their first real conversation, with Jody revealing his personal story and showing Fergus the photographs of Dil, creating the human connection and introducing the subplot that will drive the rest of the narrative.",
+    "Jody explicitly asks Fergus to travel to London, find Dil at Millie's hair salon, and tell her he was thinking of her, thereby defining Fergus's new personal goal and setting the action in motion toward the London storyline.",
+    "Jude hands Fergus the wrapped gun, committing him irrevocably to carrying out the IRA's assassination mission and making it impossible for him to simply walk away.",
+    "Fergus discovers that Dil is a transvestite, shattering his entire understanding of the relationship and his own identity, causing him to vomit, flee, and collapse emotionally.",
+    "In the final confrontation, Dil shoots and kills Jude, then turns the gun on Fergus before placing it in her own mouth, after which Fergus leads her out and watches her flee as police sirens close in, resolving all the story's tensions."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "American Beauty (film)",
+  "title_given": "American Beauty (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 162,
+  "wall_seconds": 30.3,
+  "raw_content": "{\"knows_film\": true,\n \"opportunity\": {\n   \"reason\": \"Lester first sees his teenage neighbor Angela in the pool and becomes suddenly obsessed, giving him a glimpse of a life he\u2019s missing.\",\n   \"scene\": 7\n },\n \"change_of_plans\": {\n   \"reason\": \"He decides he will quit his soul\u2011draining job, start working out, and buy a red Porsche \u2013 a concrete plan to reclaim his freedom.\",\n   \"scene\": 32\n },\n \"point_of_no_return\": {\n   \"reason\": \"Lester tells his boss Frank that he\u2019s resigning (and later tells his wife he\u2019s leaving the family), sealing his commitment to the new, reckless path.\",\n   \"scene\": 38\n },\n \"major_setback\": {\n   \"reason\": \"Carolyn discovers Lester\u2019s affair with Angela (and his secret porn stash), confronts him, and threatens divorce, shattering his illusion of control.\",\n   \"scene\": 84\n },\n \"climax\": {\n   \"reason\": \"Lester is shot dead by Colonel Frank Fitts while watching the sunrise, the ultimate resolution of all the story\u2019s tensions.\",\n   \"scene\": 152\n }}",
+  "scenes": [
+    7,
+    32,
+    38,
+    84,
+    152
+  ],
+  "reasons": [
+    "Lester first sees his teenage neighbor Angela in the pool and becomes suddenly obsessed, giving him a glimpse of a life he\u2019s missing.",
+    "He decides he will quit his soul\u2011draining job, start working out, and buy a red Porsche \u2013 a concrete plan to reclaim his freedom.",
+    "Lester tells his boss Frank that he\u2019s resigning (and later tells his wife he\u2019s leaving the family), sealing his commitment to the new, reckless path.",
+    "Carolyn discovers Lester\u2019s affair with Angela (and his secret porn stash), confronts him, and threatens divorce, shattering his illusion of control.",
+    "Lester is shot dead by Colonel Frank Fitts while watching the sunrise, the ultimate resolution of all the story\u2019s tensions."
+  ],
+  "knows_film": true
+}

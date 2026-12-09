@@ -1,0 +1,24 @@
+{
+  "movie": "Collateral Damage (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 191,
+  "num_ctx": 131072,
+  "prompt_tokens": 34361,
+  "output_tokens": 2356,
+  "wall_seconds": 274.4,
+  "raw_content": "{\"opportunity\": {\"reason\": \"A terrorist bombing kills Gordy's wife and son, providing the tragic catalyst for the story.\", \"scene\": 21}, \"change_of_plans\": {\"reason\": \"After seeing a video of The Wolf threatening more attacks, Gordy's goal shifts from passive grief to an active mission of revenge.\", \"scene\": 36}, \"point_of_no_return\": {\"reason\": \"Gordy steps over the line into Colombia, fully committing himself to a dangerous and illegal journey to find the bomber.\", \"scene\": 45}, \"major_setback\": {\"reason\": \"Gordy discovers that Selena, the woman he trusted and bonded with, is actually a terrorist and a partner to The Wolf.\", \"scene\": 166}, \"climax\": {\"reason\": \"Gordy confronts Selena in a final fight and chooses mercy over revenge just before she is killed by an FBI agent.\", \"scene\": 189}}",
+  "scenes": [
+    21,
+    36,
+    45,
+    166,
+    189
+  ],
+  "reasons": [
+    "A terrorist bombing kills Gordy's wife and son, providing the tragic catalyst for the story.",
+    "After seeing a video of The Wolf threatening more attacks, Gordy's goal shifts from passive grief to an active mission of revenge.",
+    "Gordy steps over the line into Colombia, fully committing himself to a dangerous and illegal journey to find the bomber.",
+    "Gordy discovers that Selena, the woman he trusted and bonded with, is actually a terrorist and a partner to The Wolf.",
+    "Gordy confronts Selena in a final fight and chooses mercy over revenge just before she is killed by an FBI agent."
+  ]
+}

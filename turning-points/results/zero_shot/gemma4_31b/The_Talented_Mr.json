@@ -1,0 +1,24 @@
+{
+  "movie": "The Talented Mr",
+  "model": "gemma4:31b",
+  "n_scenes": 128,
+  "num_ctx": 131072,
+  "prompt_tokens": 22883,
+  "output_tokens": 2276,
+  "wall_seconds": 207.0,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Herbert Greenleaf offers Tom a thousand dollars to travel to Italy and persuade his son, Dickie, to return home.\", \"scene\": 8}, \"change_of_plans\": {\"reason\": \"Tom begins to obsessively mimic Dickie's voice and mannerisms, shifting his goal from completing the mission to stealing Dickie's identity.\", \"scene\": 29}, \"point_of_no_return\": {\"reason\": \"Tom kills Dickie during a violent struggle on a boat, fully committing himself to a life of crime and impersonation.\", \"scene\": 56}, \"major_setback\": {\"reason\": \"Marge discovers Dickie's rings in Tom's possession, providing concrete evidence that exposes his deception.\", \"scene\": 116}, \"climax\": {\"reason\": \"The private investigator Maccaron reveals he knows the truth but proposes a secret deal that allows Tom to keep the money and his freedom.\", \"scene\": 121}}",
+  "scenes": [
+    8,
+    29,
+    56,
+    116,
+    121
+  ],
+  "reasons": [
+    "Herbert Greenleaf offers Tom a thousand dollars to travel to Italy and persuade his son, Dickie, to return home.",
+    "Tom begins to obsessively mimic Dickie's voice and mannerisms, shifting his goal from completing the mission to stealing Dickie's identity.",
+    "Tom kills Dickie during a violent struggle on a boat, fully committing himself to a life of crime and impersonation.",
+    "Marge discovers Dickie's rings in Tom's possession, providing concrete evidence that exposes his deception.",
+    "The private investigator Maccaron reveals he knows the truth but proposes a secret deal that allows Tom to keep the money and his freedom."
+  ]
+}

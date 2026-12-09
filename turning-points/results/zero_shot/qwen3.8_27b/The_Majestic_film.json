@@ -1,0 +1,24 @@
+{
+  "movie": "The Majestic (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 127,
+  "num_ctx": 131072,
+  "prompt_tokens": 31739,
+  "output_tokens": 5143,
+  "wall_seconds": 280.6,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Harry Trumbo recognizes Pete as his long-lost son Luke and embraces him, presenting the opportunity of a new identity and life in the small town of Lawson.\",\n    \"scene\": 28\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Pete addresses the Lawson city council and asks for the town's help to restore the Bijou, defining his main goal and setting the action in full motion.\",\n    \"scene\": 66\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The grand reopening of the Bijou with Pete as drum major fully commits him to his new life as Luke Trumbo, making it impossible to walk away from the community and its expectations.\",\n    \"scene\": 78\n  },\n  \"major_setback\": {\n    \"reason\": \"Pete sees the 'Sand Pirates of the Sahara' poster and his memory returns, revealing he is Peter Appleton the blacklisted screenwriter, shattering his new identity and the life he has built.\",\n    \"scene\": 86\n  },\n  \"climax\": {\n    \"reason\": \"Pete invokes the First Amendment before the HUAC committee, refuses to name names, asserts his constitutional rights, and walks out of the hearing in defiance.\",\n    \"scene\": 120\n  }\n}",
+  "scenes": [
+    28,
+    66,
+    78,
+    86,
+    120
+  ],
+  "reasons": [
+    "Harry Trumbo recognizes Pete as his long-lost son Luke and embraces him, presenting the opportunity of a new identity and life in the small town of Lawson.",
+    "Pete addresses the Lawson city council and asks for the town's help to restore the Bijou, defining his main goal and setting the action in full motion.",
+    "The grand reopening of the Bijou with Pete as drum major fully commits him to his new life as Luke Trumbo, making it impossible to walk away from the community and its expectations.",
+    "Pete sees the 'Sand Pirates of the Sahara' poster and his memory returns, revealing he is Peter Appleton the blacklisted screenwriter, shattering his new identity and the life he has built.",
+    "Pete invokes the First Amendment before the HUAC committee, refuses to name names, asserts his constitutional rights, and walks out of the hearing in defiance."
+  ]
+}

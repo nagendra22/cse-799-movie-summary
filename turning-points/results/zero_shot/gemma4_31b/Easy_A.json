@@ -1,0 +1,24 @@
+{
+  "movie": "Easy A",
+  "model": "gemma4:31b",
+  "n_scenes": 106,
+  "num_ctx": 131072,
+  "prompt_tokens": 22491,
+  "output_tokens": 1688,
+  "wall_seconds": 177.9,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Olive creates the fictional character George Glass to avoid a camping trip, sparking the central rumor of the film.\", \"scene\": 9}, \"change_of_plans\": {\"reason\": \"Olive and Brandon form a pact to fake a relationship to protect his sexuality and maintain her new social status.\", \"scene\": 38}, \"point_of_no_return\": {\"reason\": \"Olive and Brandon fake a sexual encounter at a party, cementing her reputation as the school's 'slut' in the eyes of her peers.\", \"scene\": 43}, \"major_setback\": {\"reason\": \"Olive tells Mr. Griffin the truth about his wife's affair with Micah, causing the marriage to collapse and leaving her consumed by guilt.\", \"scene\": 96}, \"climax\": {\"reason\": \"Olive crashes the school pep rally and uses a live webcast to reveal the truth about the rumors and her feelings for Todd.\", \"scene\": 102}}",
+  "scenes": [
+    9,
+    38,
+    43,
+    96,
+    102
+  ],
+  "reasons": [
+    "Olive creates the fictional character George Glass to avoid a camping trip, sparking the central rumor of the film.",
+    "Olive and Brandon form a pact to fake a relationship to protect his sexuality and maintain her new social status.",
+    "Olive and Brandon fake a sexual encounter at a party, cementing her reputation as the school's 'slut' in the eyes of her peers.",
+    "Olive tells Mr. Griffin the truth about his wife's affair with Micah, causing the marriage to collapse and leaving her consumed by guilt.",
+    "Olive crashes the school pep rally and uses a live webcast to reveal the truth about the rumors and her feelings for Todd."
+  ]
+}

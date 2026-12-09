@@ -1,0 +1,24 @@
+{
+  "movie": "American Gangster (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 299,
+  "num_ctx": 131072,
+  "prompt_tokens": 32607,
+  "output_tokens": 1341,
+  "wall_seconds": 206.4,
+  "raw_content": "{\"opportunity\":\n  {\"reason\": \"Frank realizes he can cut out the middlemen and go directly to the source of the heroin to maximize profit and purity.\", \"scene\": 37},\n \"change_of_plans\":\n  {\"reason\": \"Frank successfully negotiates a deal with a Chinese general to purchase 100 kilos of pure heroin.\", \"scene\": 49},\n \"point_of_no_return\":\n  {\"reason\": \"Frank kills Tango in broad daylight and puts the money in the jar, publicly asserting his dominance as the new kingpin of Harlem.\", \"scene\": 72},\n \"major_setback\":\n  {\"reason\": \"An assassination attempt leaves Frank wounded and forces him to realize that his success has made him a target, prompting him to consider fleeing the country.\", \"scene\": 211},\n \"climax\":\n  {\"reason\": \"Frank agrees to name every corrupt cop on his payroll in exchange for a deal, leading to the systemic purge of the police force.\", \"scene\": 291}}",
+  "scenes": [
+    37,
+    49,
+    72,
+    211,
+    291
+  ],
+  "reasons": [
+    "Frank realizes he can cut out the middlemen and go directly to the source of the heroin to maximize profit and purity.",
+    "Frank successfully negotiates a deal with a Chinese general to purchase 100 kilos of pure heroin.",
+    "Frank kills Tango in broad daylight and puts the money in the jar, publicly asserting his dominance as the new kingpin of Harlem.",
+    "An assassination attempt leaves Frank wounded and forces him to realize that his success has made him a target, prompting him to consider fleeing the country.",
+    "Frank agrees to name every corrupt cop on his payroll in exchange for a deal, leading to the systemic purge of the police force."
+  ]
+}

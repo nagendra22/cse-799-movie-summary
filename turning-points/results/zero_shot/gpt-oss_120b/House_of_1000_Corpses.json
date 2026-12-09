@@ -1,0 +1,24 @@
+{
+  "movie": "House of 1000 Corpses",
+  "model": "gpt-oss:120b",
+  "n_scenes": 128,
+  "num_ctx": 131072,
+  "prompt_tokens": 22904,
+  "output_tokens": 1466,
+  "wall_seconds": 76.4,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The radio announcer\u2019s invitation to the Halloween monster weekend and the rundown gas\u2011station set\u2011up lures the characters toward the spooky destination that will drive the plot.\",\n    \"scene\": 1\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The group decides to buy tickets and enter the \u201cmuseum of murder and mayhem,\u201d establishing their concrete goal of exploring the haunted attraction.\",\n    \"scene\": 18\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"They step onto the museum\u2019s dark tour platform and the doors close behind them, committing the characters to the horror they can no longer escape.\",\n    \"scene\": 19\n  },\n  \"major_setback\": {\n    \"reason\": \"The car is wrecked, Bill is brutally killed by animated scarecrows, and the survivors are trapped with their escape route destroyed, plunging the story into chaos.\",\n    \"scene\": 65\n  },\n  \"climax\": {\n    \"reason\": \"In the final twist, Captain Spaulding is revealed as the driver of the truck that pulls Denise back into the nightmare, delivering the story\u2019s biggest spoiler and ultimate resolution.\",\n    \"scene\": 127\n  }\n}",
+  "scenes": [
+    1,
+    18,
+    19,
+    65,
+    127
+  ],
+  "reasons": [
+    "The radio announcer\u2019s invitation to the Halloween monster weekend and the rundown gas\u2011station set\u2011up lures the characters toward the spooky destination that will drive the plot.",
+    "The group decides to buy tickets and enter the \u201cmuseum of murder and mayhem,\u201d establishing their concrete goal of exploring the haunted attraction.",
+    "They step onto the museum\u2019s dark tour platform and the doors close behind them, committing the characters to the horror they can no longer escape.",
+    "The car is wrecked, Bill is brutally killed by animated scarecrows, and the survivors are trapped with their escape route destroyed, plunging the story into chaos.",
+    "In the final twist, Captain Spaulding is revealed as the driver of the truck that pulls Denise back into the nightmare, delivering the story\u2019s biggest spoiler and ultimate resolution."
+  ]
+}

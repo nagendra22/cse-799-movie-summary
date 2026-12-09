@@ -1,0 +1,24 @@
+{
+  "movie": "Crazy, Stupid, Love",
+  "model": "gemma4:31b",
+  "n_scenes": 86,
+  "num_ctx": 131072,
+  "prompt_tokens": 20933,
+  "output_tokens": 2694,
+  "wall_seconds": 222.9,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Jacob Palmer offers to help Cal rediscover his manhood and make his wife regret leaving him.\", \"scene\": 18}, \"change_of_plans\": {\"reason\": \"Cal begins his physical transformation by allowing Jacob to overhaul his wardrobe and style.\", \"scene\": 24}, \"point_of_no_return\": {\"reason\": \"Following a pep talk from his son Robbie, Cal commits to fighting for his marriage rather than just playing the field.\", \"scene\": 41}, \"major_setback\": {\"reason\": \"Kate publicly exposes Cal's womanizing and infidelity in front of Tracy at the school, destroying his attempt at reconciliation.\", \"scene\": 44}, \"climax\": {\"reason\": \"A chaotic confrontation at the miniature golf course results in a massive brawl and the revelation of several shocking secrets.\", \"scene\": 80}}",
+  "scenes": [
+    18,
+    24,
+    41,
+    44,
+    80
+  ],
+  "reasons": [
+    "Jacob Palmer offers to help Cal rediscover his manhood and make his wife regret leaving him.",
+    "Cal begins his physical transformation by allowing Jacob to overhaul his wardrobe and style.",
+    "Following a pep talk from his son Robbie, Cal commits to fighting for his marriage rather than just playing the field.",
+    "Kate publicly exposes Cal's womanizing and infidelity in front of Tracy at the school, destroying his attempt at reconciliation.",
+    "A chaotic confrontation at the miniature golf course results in a massive brawl and the revelation of several shocking secrets."
+  ]
+}

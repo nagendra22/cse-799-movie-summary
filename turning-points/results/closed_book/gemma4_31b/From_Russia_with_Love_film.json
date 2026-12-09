@@ -1,0 +1,23 @@
+{
+  "movie": "From Russia with Love (film)",
+  "title_given": "From Russia with Love (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 98,
+  "wall_seconds": 59.5,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"M briefs James Bond on the mission to retrieve the Lektor decoding machine and the defection of Tatiana Romanova.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Bond initiates the operation to extract Tatiana, shifting the goal from intelligence gathering to an active retrieval mission.\",\n    \"scene\": 24\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Bond and Tatiana flee together toward Istanbul, fully committing to the dangerous journey to deliver the machine to MI6.\",\n    \"scene\": 48\n  },\n  \"major_setback\": {\n    \"reason\": \"Bond is captured and interrogated by SMERSH, leaving him vulnerable and the machine's security compromised.\",\n    \"scene\": 76\n  },\n  \"climax\": {\n    \"reason\": \"Bond engages in a final confrontation with Grant on the Orient Express to secure the Lektor machine and ensure Tatiana's safety.\",\n    \"scene\": 93\n  }\n}",
+  "scenes": [
+    12,
+    24,
+    48,
+    76,
+    93
+  ],
+  "reasons": [
+    "M briefs James Bond on the mission to retrieve the Lektor decoding machine and the defection of Tatiana Romanova.",
+    "Bond initiates the operation to extract Tatiana, shifting the goal from intelligence gathering to an active retrieval mission.",
+    "Bond and Tatiana flee together toward Istanbul, fully committing to the dangerous journey to deliver the machine to MI6.",
+    "Bond is captured and interrogated by SMERSH, leaving him vulnerable and the machine's security compromised.",
+    "Bond engages in a final confrontation with Grant on the Orient Express to secure the Lektor machine and ensure Tatiana's safety."
+  ],
+  "knows_film": true
+}

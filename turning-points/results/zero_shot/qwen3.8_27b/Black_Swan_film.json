@@ -1,0 +1,24 @@
+{
+  "movie": "Black Swan (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 112,
+  "num_ctx": 131072,
+  "prompt_tokens": 20153,
+  "output_tokens": 3775,
+  "wall_seconds": 203.0,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Director Leroy announces the company's new production of Swan Lake and calls for an audition to find a new Swan Queen who can embody both the white and black swans, presenting Nina with the central opportunity that drives the story.\",\n    \"scene\": 7\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Nina discovers on the casting bulletin board that she has been selected as the Swan Queen, defining her main goal and shifting the story from a routine career into a high-stakes performance she must now deliver.\",\n    \"scene\": 20\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Nina physically breaks free from her mother's restraint\u2014yanking the hidden doorknob from under the cushion and forcing the locked door open\u2014to rush to the theater and perform, fully committing to the role despite her deteriorating mental state.\",\n    \"scene\": 96\n  },\n  \"major_setback\": {\n    \"reason\": \"Nina stabs Lily (or the double) in the stomach with a shard of broken mirror, killing her, and must hide the body in the wardrobe before she can continue the performance, causing everything to fall apart.\",\n    \"scene\": 105\n  },\n  \"climax\": {\n    \"reason\": \"Nina performs the black swan's 32 fouett\u00e9s coda with full ferocity, black feathers bursting from her skin as she truly embodies the black swan, and the audience erupts in a stunned standing ovation as the moment of resolution.\",\n    \"scene\": 107\n  }\n}",
+  "scenes": [
+    7,
+    20,
+    96,
+    105,
+    107
+  ],
+  "reasons": [
+    "Director Leroy announces the company's new production of Swan Lake and calls for an audition to find a new Swan Queen who can embody both the white and black swans, presenting Nina with the central opportunity that drives the story.",
+    "Nina discovers on the casting bulletin board that she has been selected as the Swan Queen, defining her main goal and shifting the story from a routine career into a high-stakes performance she must now deliver.",
+    "Nina physically breaks free from her mother's restraint\u2014yanking the hidden doorknob from under the cushion and forcing the locked door open\u2014to rush to the theater and perform, fully committing to the role despite her deteriorating mental state.",
+    "Nina stabs Lily (or the double) in the stomach with a shard of broken mirror, killing her, and must hide the body in the wardrobe before she can continue the performance, causing everything to fall apart.",
+    "Nina performs the black swan's 32 fouett\u00e9s coda with full ferocity, black feathers bursting from her skin as she truly embodies the black swan, and the audience erupts in a stunned standing ovation as the moment of resolution."
+  ]
+}

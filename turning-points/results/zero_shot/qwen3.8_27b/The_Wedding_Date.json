@@ -1,0 +1,24 @@
+{
+  "movie": "The Wedding Date",
+  "model": "qwen3.8:27b",
+  "n_scenes": 134,
+  "num_ctx": 131072,
+  "prompt_tokens": 22909,
+  "output_tokens": 3571,
+  "wall_seconds": 197.7,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Kat meets Nick on the plane, the moment the possibility of a real connection enters her life after her background as an anxious airport worker heading to her sister's wedding has been fully established.\",\n    \"scene\": 17\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Kat asks Nick how he has real relationships that aren't paid, explicitly redefining her goal from merely surviving the wedding with a hired date to wanting a genuine romantic connection with him.\",\n    \"scene\": 82\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Victor gives Nick his blessing to date Kat, and Nick commits to being with her beyond the transaction, sealing their relationship as something real and irreversible.\",\n    \"scene\": 92\n  },\n  \"major_setback\": {\n    \"reason\": \"Jeffrey confesses to Kat that he slept with her sister Amy, shattering her trust in everyone and triggering the explosive fight that drives Nick away.\",\n    \"scene\": 98\n  },\n  \"climax\": {\n    \"reason\": \"Nick returns to the wedding, tells Kat he would rather fight with her than be with anyone else, and they walk down the aisle together as a committed couple, resolving the central conflict.\",\n    \"scene\": 128\n  }\n}",
+  "scenes": [
+    17,
+    82,
+    92,
+    98,
+    128
+  ],
+  "reasons": [
+    "Kat meets Nick on the plane, the moment the possibility of a real connection enters her life after her background as an anxious airport worker heading to her sister's wedding has been fully established.",
+    "Kat asks Nick how he has real relationships that aren't paid, explicitly redefining her goal from merely surviving the wedding with a hired date to wanting a genuine romantic connection with him.",
+    "Victor gives Nick his blessing to date Kat, and Nick commits to being with her beyond the transaction, sealing their relationship as something real and irreversible.",
+    "Jeffrey confesses to Kat that he slept with her sister Amy, shattering her trust in everyone and triggering the explosive fight that drives Nick away.",
+    "Nick returns to the wedding, tells Kat he would rather fight with her than be with anyone else, and they walk down the aisle together as a committed couple, resolving the central conflict."
+  ]
+}

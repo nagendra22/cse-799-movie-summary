@@ -1,0 +1,23 @@
+{
+  "movie": "A Walk to Remember",
+  "title_given": "A Walk to Remember",
+  "model": "gemma4:31b",
+  "n_scenes": 223,
+  "wall_seconds": 52.7,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Landon is forced to participate in the school play as a consequence of his behavior, which places him in Jamie's orbit.\",\n    \"scene\": 32\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Landon decides to actively pursue Jamie's friendship and affection, shifting his focus from rebellion to winning her over.\",\n    \"scene\": 58\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Landon publicly commits to his relationship with Jamie, choosing her over the social approval of his peers.\",\n    \"scene\": 105\n  },\n  \"major_setback\": {\n    \"reason\": \"Jamie reveals the devastating secret that she has leukemia and is terminally ill.\",\n    \"scene\": 152\n  },\n  \"climax\": {\n    \"reason\": \"Landon and Jamie marry in a touching ceremony, fulfilling her final wishes and cementing their love before her death.\",\n    \"scene\": 205\n  }\n}",
+  "scenes": [
+    32,
+    58,
+    105,
+    152,
+    205
+  ],
+  "reasons": [
+    "Landon is forced to participate in the school play as a consequence of his behavior, which places him in Jamie's orbit.",
+    "Landon decides to actively pursue Jamie's friendship and affection, shifting his focus from rebellion to winning her over.",
+    "Landon publicly commits to his relationship with Jamie, choosing her over the social approval of his peers.",
+    "Jamie reveals the devastating secret that she has leukemia and is terminally ill.",
+    "Landon and Jamie marry in a touching ceremony, fulfilling her final wishes and cementing their love before her death."
+  ],
+  "knows_film": true
+}

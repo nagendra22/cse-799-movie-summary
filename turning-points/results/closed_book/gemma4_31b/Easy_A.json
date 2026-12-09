@@ -1,0 +1,27 @@
+{
+  "movie": "Easy A",
+  "title_given": "Easy A",
+  "model": "gemma4:31b",
+  "n_scenes": 106,
+  "num_ctx": 8192,
+  "reasoning": "off",
+  "prompt_tokens": 290,
+  "output_tokens": 273,
+  "wall_seconds": 24.3,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Olive lies about losing her virginity to help her friend avoid a scandal, inadvertently creating a new reputation for herself.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Olive decides to lean into the rumors and consciously curate her 'bad girl' persona to gain social status and help other students.\",\n    \"scene\": 25\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Olive begins a fake romantic relationship with Costy to maintain her image, fully committing to the charade while developing real feelings.\",\n    \"scene\": 48\n  },\n  \"major_setback\": {\n    \"reason\": \"The lie spirals out of control when a student claims Olive slept with him, leading to a public confrontation and the collapse of her carefully managed reputation.\",\n    \"scene\": 82\n  },\n  \"climax\": {\n    \"reason\": \"Olive delivers a speech at the school assembly where she admits the truth about her lies and accepts her true self, finally reconciling with Costy.\",\n    \"scene\": 98\n  }\n}",
+  "scenes": [
+    12,
+    25,
+    48,
+    82,
+    98
+  ],
+  "reasons": [
+    "Olive lies about losing her virginity to help her friend avoid a scandal, inadvertently creating a new reputation for herself.",
+    "Olive decides to lean into the rumors and consciously curate her 'bad girl' persona to gain social status and help other students.",
+    "Olive begins a fake romantic relationship with Costy to maintain her image, fully committing to the charade while developing real feelings.",
+    "The lie spirals out of control when a student claims Olive slept with him, leading to a public confrontation and the collapse of her carefully managed reputation.",
+    "Olive delivers a speech at the school assembly where she admits the truth about her lies and accepts her true self, finally reconciling with Costy."
+  ],
+  "knows_film": true
+}

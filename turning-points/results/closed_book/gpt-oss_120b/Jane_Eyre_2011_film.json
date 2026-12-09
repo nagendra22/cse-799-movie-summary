@@ -1,0 +1,23 @@
+{
+  "movie": "Jane Eyre (2011 film)",
+  "title_given": "Jane Eyre (2011 film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 138,
+  "wall_seconds": 32.1,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Jane arrives at Thornfield Hall as governess and first meets Mr. Rochester, setting the central love story in motion.\", \"scene\": 35}, \"change_of_plans\": {\"reason\": \"Rochester proposes marriage (and Jane accepts), defining her primary goal of winning his love and a future together.\", \"scene\": 78}, \"point_of_no_return\": {\"reason\": \"Jane discovers the hidden madwoman, Bertha Mason, realizing she cannot stay and must choose between her morals and her love.\", \"scene\": 95}, \"major_setback\": {\"reason\": \"After fleeing Thornfield, Jane is left destitute, falls ill, learns she is pregnant, and is rescued by St.\u202fJohn Rivers \u2013 everything she thought she wanted is lost.\", \"scene\": 108}, \"climax\": {\"reason\": \"Thornfield burns, Rochester is crippled and blinded, and the two are finally reunited, resolving the central conflict.\", \"scene\": 125}}",
+  "scenes": [
+    35,
+    78,
+    95,
+    108,
+    125
+  ],
+  "reasons": [
+    "Jane arrives at Thornfield Hall as governess and first meets Mr. Rochester, setting the central love story in motion.",
+    "Rochester proposes marriage (and Jane accepts), defining her primary goal of winning his love and a future together.",
+    "Jane discovers the hidden madwoman, Bertha Mason, realizing she cannot stay and must choose between her morals and her love.",
+    "After fleeing Thornfield, Jane is left destitute, falls ill, learns she is pregnant, and is rescued by St.\u202fJohn Rivers \u2013 everything she thought she wanted is lost.",
+    "Thornfield burns, Rochester is crippled and blinded, and the two are finally reunited, resolving the central conflict."
+  ],
+  "knows_film": true
+}

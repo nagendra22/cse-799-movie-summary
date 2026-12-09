@@ -1,0 +1,24 @@
+{
+  "movie": "From Russia with Love (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 98,
+  "num_ctx": 131072,
+  "prompt_tokens": 29267,
+  "output_tokens": 1864,
+  "wall_seconds": 215.2,
+  "raw_content": "{\"opportunity\": {\"reason\": \"M briefs Bond on the mission to retrieve the Lektor decoding machine and the defector Tania Romanova.\", \"scene\": 17}, \"change_of_plans\": {\"reason\": \"Bond and Tania coordinate the specific technical details and timing for the theft of the Lektor machine.\", \"scene\": 58}, \"point_of_no_return\": {\"reason\": \"Bond enters the Russian consulate and successfully steals the Lektor machine, fully committing himself to the mission's dangerous conclusion.\", \"scene\": 64}, \"major_setback\": {\"reason\": \"Grant reveals he is a Spectre agent, overpowers Bond, and steals the Lektor machine.\", \"scene\": 88}, \"climax\": {\"reason\": \"Tania shoots and kills Colonel Kleb during the final struggle in the hotel room.\", \"scene\": 97}}",
+  "scenes": [
+    17,
+    58,
+    64,
+    88,
+    97
+  ],
+  "reasons": [
+    "M briefs Bond on the mission to retrieve the Lektor decoding machine and the defector Tania Romanova.",
+    "Bond and Tania coordinate the specific technical details and timing for the theft of the Lektor machine.",
+    "Bond enters the Russian consulate and successfully steals the Lektor machine, fully committing himself to the mission's dangerous conclusion.",
+    "Grant reveals he is a Spectre agent, overpowers Bond, and steals the Lektor machine.",
+    "Tania shoots and kills Colonel Kleb during the final struggle in the hotel room."
+  ]
+}

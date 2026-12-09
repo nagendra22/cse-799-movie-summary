@@ -1,0 +1,23 @@
+{
+  "movie": "Slumdog Millionaire",
+  "title_given": "Slumdog Millionaire",
+  "model": "gpt-oss:120b",
+  "n_scenes": 196,
+  "wall_seconds": 32.0,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Jamal is summoned to the \u2018Who Wants to Be a Millionaire?\u2019 set and is asked the first question, thrusting him into the game world.\", \"scene\": 32}, \"change_of_plans\": {\"reason\": \"After the second question triggers the memory of his mother\u2019s death, Jamal realizes the prize money could free Latika, defining his goal to win the show.\", \"scene\": 48}, \"point_of_no_return\": {\"reason\": \"When the police interrogate him and threaten to charge him with cheating, Jamal decides to keep answering rather than walk away, fully committing to the game.\", \"scene\": 81}, \"major_setback\": {\"reason\": \"Salim\u2019s betrayal \u2013 he shoots the police officer and is later killed \u2013 leaves Jamal alone and the police beat him, seemingly ending his chance to win.\", \"scene\": 124}, \"climax\": {\"reason\": \"Jamal correctly answers the final \u2018third\u2011musketeer\u2019 question, wins the grand prize, and is reunited with Latika, resolving the story.\", \"scene\": 186}}",
+  "scenes": [
+    32,
+    48,
+    81,
+    124,
+    186
+  ],
+  "reasons": [
+    "Jamal is summoned to the \u2018Who Wants to Be a Millionaire?\u2019 set and is asked the first question, thrusting him into the game world.",
+    "After the second question triggers the memory of his mother\u2019s death, Jamal realizes the prize money could free Latika, defining his goal to win the show.",
+    "When the police interrogate him and threaten to charge him with cheating, Jamal decides to keep answering rather than walk away, fully committing to the game.",
+    "Salim\u2019s betrayal \u2013 he shoots the police officer and is later killed \u2013 leaves Jamal alone and the police beat him, seemingly ending his chance to win.",
+    "Jamal correctly answers the final \u2018third\u2011musketeer\u2019 question, wins the grand prize, and is reunited with Latika, resolving the story."
+  ],
+  "knows_film": true
+}

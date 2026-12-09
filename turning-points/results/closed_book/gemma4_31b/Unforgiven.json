@@ -1,0 +1,23 @@
+{
+  "movie": "Unforgiven",
+  "title_given": "Unforgiven",
+  "model": "gemma4:31b",
+  "n_scenes": 106,
+  "wall_seconds": 55.6,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"The people of the Little Shepherd community approach William Munny with the offer of a bounty to kill two prostitutes in Big Whisky.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Munny decides to accept the bounty and travels to recruit his old partner, Ned, shifting his goal from farming to bounty hunting.\",\n    \"scene\": 24\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Munny and Ned arrive in Big Whisky and commit to the mission, entering a town governed by a corrupt and violent power structure.\",\n    \"scene\": 48\n  },\n  \"major_setback\": {\n    \"reason\": \"Ned is shot and killed by the Sheriff's men, transforming Munny's motivation from financial gain to a quest for vengeance.\",\n    \"scene\": 78\n  },\n  \"climax\": {\n    \"reason\": \"Munny returns to Big Whisky and kills Sheriff Little Days and the remaining gunmen in a final, violent confrontation.\",\n    \"scene\": 102\n  }\n}",
+  "scenes": [
+    12,
+    24,
+    48,
+    78,
+    102
+  ],
+  "reasons": [
+    "The people of the Little Shepherd community approach William Munny with the offer of a bounty to kill two prostitutes in Big Whisky.",
+    "Munny decides to accept the bounty and travels to recruit his old partner, Ned, shifting his goal from farming to bounty hunting.",
+    "Munny and Ned arrive in Big Whisky and commit to the mission, entering a town governed by a corrupt and violent power structure.",
+    "Ned is shot and killed by the Sheriff's men, transforming Munny's motivation from financial gain to a quest for vengeance.",
+    "Munny returns to Big Whisky and kills Sheriff Little Days and the remaining gunmen in a final, violent confrontation."
+  ],
+  "knows_film": true
+}

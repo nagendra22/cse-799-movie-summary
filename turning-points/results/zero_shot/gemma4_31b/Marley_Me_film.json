@@ -1,0 +1,24 @@
+{
+  "movie": "Marley & Me (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 218,
+  "num_ctx": 131072,
+  "prompt_tokens": 27317,
+  "output_tokens": 3154,
+  "wall_seconds": 279.3,
+  "raw_content": "{\"opportunity\": {\"reason\": \"John is offered a job at the Sun Sentinel, providing the opportunity for him and Jenny to move to Florida and start a new chapter of their lives.\", \"scene\": 12}, \"change_of_plans\": {\"reason\": \"John decides to buy a puppy to appease Jenny and delay the pressure of having children, shifting the story's focus to the challenges of raising Marley.\", \"scene\": 17}, \"point_of_no_return\": {\"reason\": \"Jenny reveals she is pregnant, committing the couple to the lifelong journey of parenthood and family growth alongside their unruly dog.\", \"scene\": 69}, \"major_setback\": {\"reason\": \"The tension between the family and the dog reaches a breaking point when Jenny demands that John get rid of Marley for good.\", \"scene\": 146}, \"climax\": {\"reason\": \"Marley passes away at the clinic, serving as the final emotional resolution and the most significant event of the story.\", \"scene\": 216}}",
+  "scenes": [
+    12,
+    17,
+    69,
+    146,
+    216
+  ],
+  "reasons": [
+    "John is offered a job at the Sun Sentinel, providing the opportunity for him and Jenny to move to Florida and start a new chapter of their lives.",
+    "John decides to buy a puppy to appease Jenny and delay the pressure of having children, shifting the story's focus to the challenges of raising Marley.",
+    "Jenny reveals she is pregnant, committing the couple to the lifelong journey of parenthood and family growth alongside their unruly dog.",
+    "The tension between the family and the dog reaches a breaking point when Jenny demands that John get rid of Marley for good.",
+    "Marley passes away at the clinic, serving as the final emotional resolution and the most significant event of the story."
+  ]
+}

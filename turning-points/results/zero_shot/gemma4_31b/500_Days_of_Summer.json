@@ -1,0 +1,24 @@
+{
+  "movie": "500 Days of Summer",
+  "model": "gemma4:31b",
+  "n_scenes": 143,
+  "num_ctx": 131072,
+  "prompt_tokens": 18653,
+  "output_tokens": 2326,
+  "wall_seconds": 196.5,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Tom meets Summer for the first time at his office, creating the possibility of a romantic connection.\", \"scene\": 22}, \"change_of_plans\": {\"reason\": \"Summer kisses Tom after karaoke, shifting their relationship from professional and friendly to romantic.\", \"scene\": 41}, \"point_of_no_return\": {\"reason\": \"Tom agrees to a relationship without labels or obligations, committing himself to Summer despite her warnings.\", \"scene\": 46}, \"major_setback\": {\"reason\": \"Tom discovers that Summer is getting married, which permanently shatters his hopes of reconciliation.\", \"scene\": 120}, \"climax\": {\"reason\": \"Tom and Summer have a final conversation in the park where they find closure and accept that they were not meant for each other.\", \"scene\": 142}}",
+  "scenes": [
+    22,
+    41,
+    46,
+    120,
+    142
+  ],
+  "reasons": [
+    "Tom meets Summer for the first time at his office, creating the possibility of a romantic connection.",
+    "Summer kisses Tom after karaoke, shifting their relationship from professional and friendly to romantic.",
+    "Tom agrees to a relationship without labels or obligations, committing himself to Summer despite her warnings.",
+    "Tom discovers that Summer is getting married, which permanently shatters his hopes of reconciliation.",
+    "Tom and Summer have a final conversation in the park where they find closure and accept that they were not meant for each other."
+  ]
+}

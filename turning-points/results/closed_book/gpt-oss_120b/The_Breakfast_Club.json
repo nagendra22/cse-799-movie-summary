@@ -1,0 +1,23 @@
+{
+  "movie": "The Breakfast Club",
+  "title_given": "The Breakfast Club",
+  "model": "gpt-oss:120b",
+  "n_scenes": 42,
+  "wall_seconds": 25.5,
+  "raw_content": "{\"knows_film\": true,\n \"opportunity\": {\n   \"reason\": \"Principal Vernon summons the five students to Saturday detention, thrusting them together for the first time.\",\n   \"scene\": 1\n },\n \"change_of_plans\": {\n   \"reason\": \"Bender proposes that they write one collective essay instead of five separate ones, turning the detention into a collaborative project.\",\n   \"scene\": 5\n },\n \"point_of_no_return\": {\n   \"reason\": \"After the group\u2019s first honest round of confessions (the \u201cI\u2019m a \u2026\u201d monologues), the students commit to staying together and sharing their true selves.\",\n   \"scene\": 9\n },\n \"major_setback\": {\n   \"reason\": \"Principal Vernon returns early, threatens to give them all failing grades, and forces them to finish the essay under pressure, shaking their newfound unity.\",\n   \"scene\": 20\n },\n \"climax\": {\n   \"reason\": \"The students hand in the single, heartfelt essay, and as they leave the school together they realize they\u2019ve changed each other forever \u2013 the iconic \u201cDon\u2019t you forget about me\u201d moment.\",\n   \"scene\": 38\n }}",
+  "scenes": [
+    1,
+    5,
+    9,
+    20,
+    38
+  ],
+  "reasons": [
+    "Principal Vernon summons the five students to Saturday detention, thrusting them together for the first time.",
+    "Bender proposes that they write one collective essay instead of five separate ones, turning the detention into a collaborative project.",
+    "After the group\u2019s first honest round of confessions (the \u201cI\u2019m a \u2026\u201d monologues), the students commit to staying together and sharing their true selves.",
+    "Principal Vernon returns early, threatens to give them all failing grades, and forces them to finish the essay under pressure, shaking their newfound unity.",
+    "The students hand in the single, heartfelt essay, and as they leave the school together they realize they\u2019ve changed each other forever \u2013 the iconic \u201cDon\u2019t you forget about me\u201d moment."
+  ],
+  "knows_film": true
+}

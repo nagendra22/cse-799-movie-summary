@@ -1,0 +1,24 @@
+{
+  "movie": "Heat (1995 film)",
+  "model": "gemma4:31b",
+  "n_scenes": 245,
+  "num_ctx": 131072,
+  "prompt_tokens": 32839,
+  "output_tokens": 2207,
+  "wall_seconds": 262.0,
+  "raw_content": "{\"opportunity\": {\"reason\": \"The crew executes a professional armored truck robbery, establishing their skills and the high stakes of their criminal lifestyle.\", \"scene\": 17}, \"change_of_plans\": {\"reason\": \"Neil is pitched a massive bank heist by Cezar Kelso, shifting the story's objective toward a high-reward, high-risk target.\", \"scene\": 49}, \"point_of_no_return\": {\"reason\": \"The crew arrives at the bank and prepares their weapons, fully committing to the heist despite the intense police heat.\", \"scene\": 143}, \"major_setback\": {\"reason\": \"The bank heist turns into a disaster, resulting in the death of Michael Cerrito and the wounding of Chris.\", \"scene\": 163}, \"climax\": {\"reason\": \"Neil narrowly escapes to the airport and boards the plane just as it takes off, successfully evading Hanna.\", \"scene\": 244}}",
+  "scenes": [
+    17,
+    49,
+    143,
+    163,
+    244
+  ],
+  "reasons": [
+    "The crew executes a professional armored truck robbery, establishing their skills and the high stakes of their criminal lifestyle.",
+    "Neil is pitched a massive bank heist by Cezar Kelso, shifting the story's objective toward a high-reward, high-risk target.",
+    "The crew arrives at the bank and prepares their weapons, fully committing to the heist despite the intense police heat.",
+    "The bank heist turns into a disaster, resulting in the death of Michael Cerrito and the wounding of Chris.",
+    "Neil narrowly escapes to the airport and boards the plane just as it takes off, successfully evading Hanna."
+  ]
+}

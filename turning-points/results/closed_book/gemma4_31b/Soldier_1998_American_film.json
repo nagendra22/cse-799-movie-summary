@@ -1,0 +1,23 @@
+{
+  "movie": "Soldier (1998 American film)",
+  "title_given": "Soldier (1998 American film)",
+  "model": "gemma4:31b",
+  "n_scenes": 229,
+  "wall_seconds": 52.2,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Todd is discarded and left on a waste planet after being deemed obsolete by the military.\",\n    \"scene\": 25\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Todd encounters a group of civilian scavengers and decides to protect them, shifting his goal from mere survival to guardianship.\",\n    \"scene\": 65\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The arrival of the new generation of soldiers on the waste planet forces Todd to fully commit to a guerrilla war to save the settlers.\",\n    \"scene\": 115\n  },\n  \"major_setback\": {\n    \"reason\": \"The new soldiers launch a coordinated attack on the settlement, resulting in civilian casualties and leaving Todd in a desperate position.\",\n    \"scene\": 175\n  },\n  \"climax\": {\n    \"reason\": \"Todd engages in a final, brutal one-on-one confrontation with the lead new soldier to secure the safety of the community.\",\n    \"scene\": 215\n  }\n}",
+  "scenes": [
+    25,
+    65,
+    115,
+    175,
+    215
+  ],
+  "reasons": [
+    "Todd is discarded and left on a waste planet after being deemed obsolete by the military.",
+    "Todd encounters a group of civilian scavengers and decides to protect them, shifting his goal from mere survival to guardianship.",
+    "The arrival of the new generation of soldiers on the waste planet forces Todd to fully commit to a guerrilla war to save the settlers.",
+    "The new soldiers launch a coordinated attack on the settlement, resulting in civilian casualties and leaving Todd in a desperate position.",
+    "Todd engages in a final, brutal one-on-one confrontation with the lead new soldier to secure the safety of the community."
+  ],
+  "knows_film": true
+}

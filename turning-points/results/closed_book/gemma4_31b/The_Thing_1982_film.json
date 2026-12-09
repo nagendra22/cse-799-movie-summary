@@ -1,0 +1,23 @@
+{
+  "movie": "The Thing (1982 film)",
+  "title_given": "The Thing (1982 film)",
+  "model": "gemma4:31b",
+  "n_scenes": 177,
+  "wall_seconds": 47.4,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"The arrival of the Norwegian helicopter and the husky introduces an external element that disrupts the isolation of the American base.\",\n    \"scene\": 15\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The discovery that the dog is an alien organism shifts the objective from general curiosity to survival and the containment of the creature.\",\n    \"scene\": 38\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The realization that the creature can perfectly imitate humans forces the crew to commit to a paranoid struggle to identify and eliminate the imposters.\",\n    \"scene\": 82\n  },\n  \"major_setback\": {\n    \"reason\": \"The destruction of the radio and communications equipment leaves the survivors completely isolated with no way to call for help or warn others.\",\n    \"scene\": 135\n  },\n  \"climax\": {\n    \"reason\": \"The final confrontation between MacReady and Childs in the ruins of the base to determine who is human before the facility is destroyed.\",\n    \"scene\": 172\n  }\n}",
+  "scenes": [
+    15,
+    38,
+    82,
+    135,
+    172
+  ],
+  "reasons": [
+    "The arrival of the Norwegian helicopter and the husky introduces an external element that disrupts the isolation of the American base.",
+    "The discovery that the dog is an alien organism shifts the objective from general curiosity to survival and the containment of the creature.",
+    "The realization that the creature can perfectly imitate humans forces the crew to commit to a paranoid struggle to identify and eliminate the imposters.",
+    "The destruction of the radio and communications equipment leaves the survivors completely isolated with no way to call for help or warn others.",
+    "The final confrontation between MacReady and Childs in the ruins of the base to determine who is human before the facility is destroyed."
+  ],
+  "knows_film": true
+}

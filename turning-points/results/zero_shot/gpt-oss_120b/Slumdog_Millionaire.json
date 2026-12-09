@@ -1,0 +1,24 @@
+{
+  "movie": "Slumdog Millionaire",
+  "model": "gpt-oss:120b",
+  "n_scenes": 196,
+  "num_ctx": 131072,
+  "prompt_tokens": 28722,
+  "output_tokens": 1225,
+  "wall_seconds": 75.0,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Jamal is dragged onto the \u2018Who Wants to Be a Millionaire\u2019 stage, giving him the first real chance to win a fortune.\",\n    \"scene\": 3\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The host asks Jamal his first quiz question, formally defining his goal of answering correctly and climbing the prize ladder.\",\n    \"scene\": 16\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jamal decides to risk everything by playing for the ultimate \u20b920\u202fmillion prize, committing fully to the high\u2011stakes gamble.\",\n    \"scene\": 150\n  },\n  \"major_setback\": {\n    \"reason\": \"Jamal witnesses his mother being brutally murdered, a traumatic event that shatters his world and stalls his progress.\",\n    \"scene\": 33\n  },\n  \"climax\": {\n    \"reason\": \"The final showdown \u2013 Jamal is asked the last question for \u20b920\u202fmillion and gives his answer, determining his ultimate fate.\",\n    \"scene\": 190\n  }\n}",
+  "scenes": [
+    3,
+    16,
+    150,
+    33,
+    190
+  ],
+  "reasons": [
+    "Jamal is dragged onto the \u2018Who Wants to Be a Millionaire\u2019 stage, giving him the first real chance to win a fortune.",
+    "The host asks Jamal his first quiz question, formally defining his goal of answering correctly and climbing the prize ladder.",
+    "Jamal decides to risk everything by playing for the ultimate \u20b920\u202fmillion prize, committing fully to the high\u2011stakes gamble.",
+    "Jamal witnesses his mother being brutally murdered, a traumatic event that shatters his world and stalls his progress.",
+    "The final showdown \u2013 Jamal is asked the last question for \u20b920\u202fmillion and gives his answer, determining his ultimate fate."
+  ]
+}

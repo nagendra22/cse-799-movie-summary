@@ -1,0 +1,23 @@
+{
+  "movie": "No Strings Attached (film)",
+  "title_given": "No Strings Attached (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 118,
+  "wall_seconds": 33.7,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Emma and Adam first run into each other at the coffee shop and, after a flirtatious conversation, agree to try a purely physical \u2018no\u2011strings\u2011attached\u2019 arrangement.\", \"scene\": 4}, \"change_of_plans\": {\"reason\": \"They formalize the arrangement with a tongue\u2011in\u2011cheek contract, establishing the story\u2019s central goal of keeping things casual while battling growing attraction.\", \"scene\": 12}, \"point_of_no_return\": {\"reason\": \"Adam lands a record\u2011deal that will move him to Los Angeles, forcing him to confront how much Emma really means to him and committing him to a choice.\", \"scene\": 45}, \"major_setback\": {\"reason\": \"Emma discovers Adam has left for LA and they have a heated argument, causing their casual relationship to collapse and leaving both heart\u2011broken.\", \"scene\": 78}, \"climax\": {\"reason\": \"Emma flies to Los Angeles, they finally admit their love, and decide to abandon the \u2018no\u2011strings\u2019 rule in favor of a real relationship.\", \"scene\": 112}}",
+  "scenes": [
+    4,
+    12,
+    45,
+    78,
+    112
+  ],
+  "reasons": [
+    "Emma and Adam first run into each other at the coffee shop and, after a flirtatious conversation, agree to try a purely physical \u2018no\u2011strings\u2011attached\u2019 arrangement.",
+    "They formalize the arrangement with a tongue\u2011in\u2011cheek contract, establishing the story\u2019s central goal of keeping things casual while battling growing attraction.",
+    "Adam lands a record\u2011deal that will move him to Los Angeles, forcing him to confront how much Emma really means to him and committing him to a choice.",
+    "Emma discovers Adam has left for LA and they have a heated argument, causing their casual relationship to collapse and leaving both heart\u2011broken.",
+    "Emma flies to Los Angeles, they finally admit their love, and decide to abandon the \u2018no\u2011strings\u2019 rule in favor of a real relationship."
+  ],
+  "knows_film": true
+}

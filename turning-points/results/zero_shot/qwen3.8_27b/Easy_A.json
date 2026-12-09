@@ -1,0 +1,24 @@
+{
+  "movie": "Easy A",
+  "model": "qwen3.8:27b",
+  "n_scenes": 106,
+  "num_ctx": 131072,
+  "prompt_tokens": 22963,
+  "output_tokens": 3068,
+  "wall_seconds": 192.0,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Olive fabricates the lie about a college guy named George Glass to get Rhiannon to stop pressuring her about camping, creating the inciting incident that sets the entire story in motion.\",\n    \"scene\": 9\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Olive agrees to help Brandon by staging a fake sex scene at Melanie's party, shifting from passively maintaining a single lie to actively orchestrating new deceptions and escalating the action.\",\n    \"scene\": 38\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Olive sews a red 'A' onto her clothes and struts through the school halls in full slut persona, making a deliberate public commitment to the identity she can no longer walk back.\",\n    \"scene\": 53\n  },\n  \"major_setback\": {\n    \"reason\": \"Olive goes to everyone she previously helped and begs them to deny the rumors, but they all refuse, leaving her completely alone with no allies to protect her.\",\n    \"scene\": 94\n  },\n  \"climax\": {\n    \"reason\": \"Olive emerges from a dumpster in a red dress at the pep rally and performs 'Nobody Does It Better' in front of the entire school, publicly reclaiming her narrative and resolving the central conflict.\",\n    \"scene\": 102\n  }\n}",
+  "scenes": [
+    9,
+    38,
+    53,
+    94,
+    102
+  ],
+  "reasons": [
+    "Olive fabricates the lie about a college guy named George Glass to get Rhiannon to stop pressuring her about camping, creating the inciting incident that sets the entire story in motion.",
+    "Olive agrees to help Brandon by staging a fake sex scene at Melanie's party, shifting from passively maintaining a single lie to actively orchestrating new deceptions and escalating the action.",
+    "Olive sews a red 'A' onto her clothes and struts through the school halls in full slut persona, making a deliberate public commitment to the identity she can no longer walk back.",
+    "Olive goes to everyone she previously helped and begs them to deny the rumors, but they all refuse, leaving her completely alone with no allies to protect her.",
+    "Olive emerges from a dumpster in a red dress at the pep rally and performs 'Nobody Does It Better' in front of the entire school, publicly reclaiming her narrative and resolving the central conflict."
+  ]
+}

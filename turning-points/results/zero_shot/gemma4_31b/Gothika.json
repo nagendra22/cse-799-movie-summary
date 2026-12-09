@@ -1,0 +1,24 @@
+{
+  "movie": "Gothika",
+  "model": "gemma4:31b",
+  "n_scenes": 158,
+  "num_ctx": 131072,
+  "prompt_tokens": 28073,
+  "output_tokens": 1824,
+  "wall_seconds": 213.8,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Miranda encounters a bleeding teenage girl on a deserted road, which serves as the catalyst for the entire plot.\", \"scene\": 13}, \"change_of_plans\": {\"reason\": \"Miranda is told by Pete that she murdered her husband, shifting the story's focus to her struggle with memory and guilt.\", \"scene\": 26}, \"point_of_no_return\": {\"reason\": \"Miranda defends herself against Simon and escapes the institute, committing herself to finding the truth outside the facility.\", \"scene\": 86}, \"major_setback\": {\"reason\": \"Miranda is recaptured by the police and returned to the institute in handcuffs to face criminal charges.\", \"scene\": 110}, \"climax\": {\"reason\": \"Miranda kills Sheriff Ryan after he reveals his role as a serial killer and accomplice to her husband.\", \"scene\": 148}}",
+  "scenes": [
+    13,
+    26,
+    86,
+    110,
+    148
+  ],
+  "reasons": [
+    "Miranda encounters a bleeding teenage girl on a deserted road, which serves as the catalyst for the entire plot.",
+    "Miranda is told by Pete that she murdered her husband, shifting the story's focus to her struggle with memory and guilt.",
+    "Miranda defends herself against Simon and escapes the institute, committing herself to finding the truth outside the facility.",
+    "Miranda is recaptured by the police and returned to the institute in handcuffs to face criminal charges.",
+    "Miranda kills Sheriff Ryan after he reveals his role as a serial killer and accomplice to her husband."
+  ]
+}

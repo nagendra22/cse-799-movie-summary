@@ -1,0 +1,24 @@
+{
+  "movie": "Soldier (1998 American film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 229,
+  "num_ctx": 131072,
+  "prompt_tokens": 35612,
+  "output_tokens": 1430,
+  "wall_seconds": 94.0,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The anonymous military men mark the most active newborns for selection, launching the program that will shape Todd\u2019s entire life.\",\n    \"scene\": 0\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Todd is shown in the heat of the Bolivian war, establishing his concrete goal to fight and survive as a soldier.\",\n    \"scene\": 11\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Todd receives the permanent facial tattoo that brands him as a weapon\u2011grade soldier, making any return to a normal life impossible.\",\n    \"scene\": 10\n  },\n  \"major_setback\": {\n    \"reason\": \"The sudden arrival of the hostile crawler and the death of Hawkins plunge the settlement into chaos, destroying the fragile safety the pioneers had built.\",\n    \"scene\": 122\n  },\n  \"climax\": {\n    \"reason\": \"The battered ship finally ignites and lifts off, delivering the final, decisive escape for Todd and the remaining survivors.\",\n    \"scene\": 224\n  }\n}",
+  "scenes": [
+    0,
+    11,
+    10,
+    122,
+    224
+  ],
+  "reasons": [
+    "The anonymous military men mark the most active newborns for selection, launching the program that will shape Todd\u2019s entire life.",
+    "Todd is shown in the heat of the Bolivian war, establishing his concrete goal to fight and survive as a soldier.",
+    "Todd receives the permanent facial tattoo that brands him as a weapon\u2011grade soldier, making any return to a normal life impossible.",
+    "The sudden arrival of the hostile crawler and the death of Hawkins plunge the settlement into chaos, destroying the fragile safety the pioneers had built.",
+    "The battered ship finally ignites and lifts off, delivering the final, decisive escape for Todd and the remaining survivors."
+  ]
+}

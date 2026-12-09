@@ -1,0 +1,24 @@
+{
+  "movie": "Slumdog Millionaire",
+  "model": "gemma4:31b",
+  "n_scenes": 196,
+  "num_ctx": 131072,
+  "prompt_tokens": 28931,
+  "output_tokens": 1840,
+  "wall_seconds": 215.1,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Jamal meets Latika and falls in love with her after she puts on a dress and is transformed into a beautiful girl.\", \"scene\": 47}, \"change_of_plans\": {\"reason\": \"Jamal returns to Mumbai as an adult and finds a graffiti clue that suggests Latika is still in the city, initiating his active search.\", \"scene\": 87}, \"point_of_no_return\": {\"reason\": \"Jamal uses his access to the call center's computer system to search for Latika's phone number, fully committing to finding her.\", \"scene\": 120}, \"major_setback\": {\"reason\": \"Jamal is devastated when Salim betrays him by bundling Latika into Javed's car and driving away.\", \"scene\": 149}, \"climax\": {\"reason\": \"Jamal correctly answers the final question of the game show to win twenty million rupees.\", \"scene\": 190}}",
+  "scenes": [
+    47,
+    87,
+    120,
+    149,
+    190
+  ],
+  "reasons": [
+    "Jamal meets Latika and falls in love with her after she puts on a dress and is transformed into a beautiful girl.",
+    "Jamal returns to Mumbai as an adult and finds a graffiti clue that suggests Latika is still in the city, initiating his active search.",
+    "Jamal uses his access to the call center's computer system to search for Latika's phone number, fully committing to finding her.",
+    "Jamal is devastated when Salim betrays him by bundling Latika into Javed's car and driving away.",
+    "Jamal correctly answers the final question of the game show to win twenty million rupees."
+  ]
+}

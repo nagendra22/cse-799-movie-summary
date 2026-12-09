@@ -1,0 +1,23 @@
+{
+  "movie": "House of 1000 Corpses",
+  "title_given": "House of 1000 Corpses",
+  "model": "gpt-oss:120b",
+  "n_scenes": 128,
+  "wall_seconds": 35.0,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"The teenage road\u2011trip gang decides to take the shortcut toward the promised \u2018Murderfest\u2019 music festival, setting them on the road that will lead to the Firefly house.\", \"scene\": 12}, \"change_of_plans\": {\"reason\": \"They pull into the eerie roadside motel and are greeted by Captain Spaulding, instantly shifting their goal from partying to trying to survive the bizarre family\u2019s hospitality.\", \"scene\": 34}, \"point_of_no_return\": {\"reason\": \"Denise and Baby are forced into the basement and locked in the torture chamber, making any retreat impossible.\", \"scene\": 58}, \"major_setback\": {\"reason\": \"The sheriff\u2019s patrol arrives, only to be massacred by Dr.\u202fSatan\u2019s crew, leaving the teens with no external rescue and a growing body count around them.\", \"scene\": 84}, \"climax\": {\"reason\": \"In a final showdown, Dr.\u202fSatan and the Firefly family set the house ablaze while the remaining teens are captured and killed, delivering the film\u2019s ultimate, gruesome resolution.\", \"scene\": 122}}",
+  "scenes": [
+    12,
+    34,
+    58,
+    84,
+    122
+  ],
+  "reasons": [
+    "The teenage road\u2011trip gang decides to take the shortcut toward the promised \u2018Murderfest\u2019 music festival, setting them on the road that will lead to the Firefly house.",
+    "They pull into the eerie roadside motel and are greeted by Captain Spaulding, instantly shifting their goal from partying to trying to survive the bizarre family\u2019s hospitality.",
+    "Denise and Baby are forced into the basement and locked in the torture chamber, making any retreat impossible.",
+    "The sheriff\u2019s patrol arrives, only to be massacred by Dr.\u202fSatan\u2019s crew, leaving the teens with no external rescue and a growing body count around them.",
+    "In a final showdown, Dr.\u202fSatan and the Firefly family set the house ablaze while the remaining teens are captured and killed, delivering the film\u2019s ultimate, gruesome resolution."
+  ],
+  "knows_film": true
+}

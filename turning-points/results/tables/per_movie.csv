@@ -1,0 +1,191 @@
+movie,n_scenes,method,TA,PA,D
+2012 (film),254,gemma4:31b,14.29,40.0,7.64
+2012 (film),254,qwen3.8:27b,7.14,20.0,9.21
+2012 (film),254,gpt-oss:120b,0.0,0.0,23.94
+2012 (film),254,theory positions,0.0,0.0,3.7
+2012 (film),254,mean gold position (leave-one-out),0.0,0.0,6.22
+500 Days of Summer,143,gemma4:31b,25.0,40.0,4.06
+500 Days of Summer,143,qwen3.8:27b,25.0,40.0,12.03
+500 Days of Summer,143,gpt-oss:120b,0.0,0.0,14.13
+500 Days of Summer,143,theory positions,0.0,0.0,6.29
+500 Days of Summer,143,mean gold position (leave-one-out),25.0,40.0,4.34
+A Walk to Remember,223,gemma4:31b,37.5,60.0,5.2
+A Walk to Remember,223,qwen3.8:27b,12.5,20.0,4.22
+A Walk to Remember,223,gpt-oss:120b,12.5,20.0,13.45
+A Walk to Remember,223,theory positions,0.0,0.0,6.55
+A Walk to Remember,223,mean gold position (leave-one-out),0.0,0.0,11.66
+American Beauty (film),162,gemma4:31b,0.0,0.0,11.36
+American Beauty (film),162,qwen3.8:27b,0.0,0.0,11.23
+American Beauty (film),162,gpt-oss:120b,9.09,20.0,18.89
+American Beauty (film),162,theory positions,0.0,0.0,15.93
+American Beauty (film),162,mean gold position (leave-one-out),9.09,20.0,9.63
+American Gangster (film),299,gemma4:31b,0.0,0.0,15.79
+American Gangster (film),299,qwen3.8:27b,0.0,0.0,16.86
+American Gangster (film),299,gpt-oss:120b,16.67,40.0,13.51
+American Gangster (film),299,theory positions,0.0,0.0,9.16
+American Gangster (film),299,mean gold position (leave-one-out),0.0,0.0,7.29
+Arbitrage (film),110,gemma4:31b,0.0,0.0,16.0
+Arbitrage (film),110,qwen3.8:27b,20.0,40.0,3.64
+Arbitrage (film),110,gpt-oss:120b,0.0,0.0,29.64
+Arbitrage (film),110,theory positions,0.0,0.0,16.55
+Arbitrage (film),110,mean gold position (leave-one-out),0.0,0.0,9.27
+Black Swan (film),112,gemma4:31b,40.0,40.0,6.07
+Black Swan (film),112,qwen3.8:27b,20.0,20.0,6.07
+Black Swan (film),112,gpt-oss:120b,0.0,0.0,20.89
+Black Swan (film),112,theory positions,40.0,40.0,7.5
+Black Swan (film),112,mean gold position (leave-one-out),20.0,20.0,4.64
+Collateral Damage (film),191,gemma4:31b,42.86,60.0,9.42
+Collateral Damage (film),191,qwen3.8:27b,28.57,40.0,14.45
+Collateral Damage (film),191,gpt-oss:120b,0.0,0.0,31.52
+Collateral Damage (film),191,theory positions,0.0,0.0,6.28
+Collateral Damage (film),191,mean gold position (leave-one-out),14.29,20.0,2.3
+"Crazy, Stupid, Love",86,gemma4:31b,0.0,0.0,17.91
+"Crazy, Stupid, Love",86,qwen3.8:27b,57.14,60.0,3.49
+"Crazy, Stupid, Love",86,gpt-oss:120b,28.57,40.0,17.67
+"Crazy, Stupid, Love",86,theory positions,14.29,20.0,10.0
+"Crazy, Stupid, Love",86,mean gold position (leave-one-out),0.0,0.0,6.98
+Die Hard,118,gemma4:31b,9.09,20.0,14.24
+Die Hard,118,qwen3.8:27b,18.18,40.0,12.03
+Die Hard,118,gpt-oss:120b,36.36,40.0,5.76
+Die Hard,118,theory positions,36.36,40.0,11.69
+Die Hard,118,mean gold position (leave-one-out),0.0,0.0,8.47
+Easy A,106,gemma4:31b,30.77,60.0,9.43
+Easy A,106,qwen3.8:27b,30.77,60.0,7.55
+Easy A,106,gpt-oss:120b,7.69,20.0,21.89
+Easy A,106,theory positions,0.0,0.0,12.83
+Easy A,106,mean gold position (leave-one-out),30.77,60.0,4.34
+From Russia with Love (film),98,gemma4:31b,40.0,40.0,7.14
+From Russia with Love (film),98,qwen3.8:27b,40.0,40.0,9.59
+From Russia with Love (film),98,gpt-oss:120b,20.0,20.0,23.06
+From Russia with Love (film),98,theory positions,0.0,0.0,20.41
+From Russia with Love (film),98,mean gold position (leave-one-out),0.0,0.0,11.63
+Gothika,158,gemma4:31b,28.57,40.0,5.57
+Gothika,158,qwen3.8:27b,42.86,60.0,0.25
+Gothika,158,gpt-oss:120b,0.0,0.0,13.04
+Gothika,158,theory positions,0.0,0.0,7.34
+Gothika,158,mean gold position (leave-one-out),28.57,40.0,5.19
+Heat (1995 film),245,gemma4:31b,5.88,20.0,8.49
+Heat (1995 film),245,qwen3.8:27b,5.88,20.0,10.69
+Heat (1995 film),245,gpt-oss:120b,0.0,0.0,33.06
+Heat (1995 film),245,theory positions,5.88,20.0,8.08
+Heat (1995 film),245,mean gold position (leave-one-out),5.88,20.0,3.76
+House of 1000 Corpses,128,gemma4:31b,30.77,40.0,21.88
+House of 1000 Corpses,128,qwen3.8:27b,15.38,20.0,11.88
+House of 1000 Corpses,128,gpt-oss:120b,15.38,20.0,30.47
+House of 1000 Corpses,128,theory positions,0.0,0.0,15.47
+House of 1000 Corpses,128,mean gold position (leave-one-out),15.38,20.0,7.03
+Jane Eyre (2011 film),138,gemma4:31b,14.29,20.0,11.01
+Jane Eyre (2011 film),138,qwen3.8:27b,14.29,20.0,6.23
+Jane Eyre (2011 film),138,gpt-oss:120b,0.0,0.0,27.25
+Jane Eyre (2011 film),138,theory positions,0.0,0.0,18.7
+Jane Eyre (2011 film),138,mean gold position (leave-one-out),0.0,0.0,9.57
+Juno (film),115,gemma4:31b,70.0,80.0,0.35
+Juno (film),115,qwen3.8:27b,40.0,40.0,0.87
+Juno (film),115,gpt-oss:120b,30.0,40.0,5.74
+Juno (film),115,theory positions,30.0,40.0,4.17
+Juno (film),115,mean gold position (leave-one-out),0.0,0.0,11.48
+Marley & Me (film),218,gemma4:31b,10.0,20.0,15.41
+Marley & Me (film),218,qwen3.8:27b,10.0,20.0,4.86
+Marley & Me (film),218,gpt-oss:120b,10.0,20.0,28.26
+Marley & Me (film),218,theory positions,10.0,20.0,7.61
+Marley & Me (film),218,mean gold position (leave-one-out),10.0,20.0,4.4
+Moon (film),145,gemma4:31b,0.0,0.0,14.07
+Moon (film),145,qwen3.8:27b,22.22,20.0,8.28
+Moon (film),145,gpt-oss:120b,22.22,20.0,11.03
+Moon (film),145,theory positions,0.0,0.0,12.28
+Moon (film),145,mean gold position (leave-one-out),0.0,0.0,11.31
+No Strings Attached (film),118,gemma4:31b,40.0,40.0,7.46
+No Strings Attached (film),118,qwen3.8:27b,40.0,40.0,7.12
+No Strings Attached (film),118,gpt-oss:120b,10.0,20.0,31.36
+No Strings Attached (film),118,theory positions,0.0,0.0,8.14
+No Strings Attached (film),118,mean gold position (leave-one-out),30.0,40.0,3.73
+Oblivion (2013 film),166,gemma4:31b,25.0,20.0,19.64
+Oblivion (2013 film),166,qwen3.8:27b,25.0,20.0,15.78
+Oblivion (2013 film),166,gpt-oss:120b,25.0,20.0,18.92
+Oblivion (2013 film),166,theory positions,0.0,0.0,19.64
+Oblivion (2013 film),166,mean gold position (leave-one-out),37.5,40.0,11.08
+One Eight Seven,149,gemma4:31b,44.44,40.0,6.98
+One Eight Seven,149,qwen3.8:27b,11.11,20.0,8.86
+One Eight Seven,149,gpt-oss:120b,11.11,20.0,18.39
+One Eight Seven,149,theory positions,0.0,0.0,7.65
+One Eight Seven,149,mean gold position (leave-one-out),0.0,0.0,5.5
+Panic Room,167,gemma4:31b,0.0,0.0,14.97
+Panic Room,167,qwen3.8:27b,33.33,40.0,7.66
+Panic Room,167,gpt-oss:120b,0.0,0.0,24.43
+Panic Room,167,theory positions,22.22,20.0,10.54
+Panic Room,167,mean gold position (leave-one-out),11.11,20.0,3.95
+Sleepy Hollow (film),202,gemma4:31b,14.29,20.0,8.91
+Sleepy Hollow (film),202,qwen3.8:27b,14.29,20.0,10.59
+Sleepy Hollow (film),202,gpt-oss:120b,0.0,0.0,17.62
+Sleepy Hollow (film),202,theory positions,0.0,0.0,3.86
+Sleepy Hollow (film),202,mean gold position (leave-one-out),0.0,0.0,5.25
+Slumdog Millionaire,196,gemma4:31b,28.57,40.0,5.31
+Slumdog Millionaire,196,qwen3.8:27b,28.57,40.0,8.06
+Slumdog Millionaire,196,gpt-oss:120b,14.29,20.0,25.0
+Slumdog Millionaire,196,theory positions,0.0,0.0,11.73
+Slumdog Millionaire,196,mean gold position (leave-one-out),14.29,20.0,6.53
+Soldier (1998 American film),229,gemma4:31b,20.0,20.0,8.56
+Soldier (1998 American film),229,qwen3.8:27b,20.0,20.0,10.04
+Soldier (1998 American film),229,gpt-oss:120b,20.0,20.0,22.45
+Soldier (1998 American film),229,theory positions,0.0,0.0,5.68
+Soldier (1998 American film),229,mean gold position (leave-one-out),40.0,40.0,7.07
+The Back-up Plan,132,gemma4:31b,44.44,40.0,3.94
+The Back-up Plan,132,qwen3.8:27b,44.44,40.0,3.94
+The Back-up Plan,132,gpt-oss:120b,0.0,0.0,24.24
+The Back-up Plan,132,theory positions,0.0,0.0,5.45
+The Back-up Plan,132,mean gold position (leave-one-out),0.0,0.0,3.03
+The Breakfast Club,42,gemma4:31b,66.67,80.0,1.43
+The Breakfast Club,42,qwen3.8:27b,33.33,40.0,4.76
+The Breakfast Club,42,gpt-oss:120b,33.33,40.0,14.29
+The Breakfast Club,42,theory positions,50.0,60.0,9.05
+The Breakfast Club,42,mean gold position (leave-one-out),33.33,40.0,5.71
+The Crying Game,103,gemma4:31b,55.56,80.0,2.52
+The Crying Game,103,qwen3.8:27b,11.11,20.0,15.53
+The Crying Game,103,gpt-oss:120b,0.0,0.0,30.87
+The Crying Game,103,theory positions,0.0,0.0,11.84
+The Crying Game,103,mean gold position (leave-one-out),33.33,40.0,4.08
+The Last Temptation of Christ (film),78,gemma4:31b,25.0,20.0,15.9
+The Last Temptation of Christ (film),78,qwen3.8:27b,0.0,0.0,24.36
+The Last Temptation of Christ (film),78,gpt-oss:120b,0.0,0.0,41.79
+The Last Temptation of Christ (film),78,theory positions,0.0,0.0,21.28
+The Last Temptation of Christ (film),78,mean gold position (leave-one-out),12.5,20.0,12.82
+The Majestic (film),127,gemma4:31b,37.5,40.0,5.83
+The Majestic (film),127,qwen3.8:27b,0.0,0.0,13.07
+The Majestic (film),127,gpt-oss:120b,0.0,0.0,19.69
+The Majestic (film),127,theory positions,0.0,0.0,6.61
+The Majestic (film),127,mean gold position (leave-one-out),12.5,20.0,7.72
+The Shining (film),230,gemma4:31b,40.0,40.0,6.61
+The Shining (film),230,qwen3.8:27b,40.0,40.0,8.96
+The Shining (film),230,gpt-oss:120b,40.0,40.0,7.22
+The Shining (film),230,theory positions,0.0,0.0,7.04
+The Shining (film),230,mean gold position (leave-one-out),10.0,20.0,14.61
+The Talented Mr,128,gemma4:31b,20.0,20.0,6.25
+The Talented Mr,128,qwen3.8:27b,60.0,60.0,6.25
+The Talented Mr,128,gpt-oss:120b,0.0,0.0,32.19
+The Talented Mr,128,theory positions,0.0,0.0,10.16
+The Talented Mr,128,mean gold position (leave-one-out),0.0,0.0,9.38
+The Thing (1982 film),177,gemma4:31b,66.67,60.0,4.86
+The Thing (1982 film),177,qwen3.8:27b,33.33,40.0,7.68
+The Thing (1982 film),177,gpt-oss:120b,16.67,20.0,29.27
+The Thing (1982 film),177,theory positions,0.0,0.0,10.96
+The Thing (1982 film),177,mean gold position (leave-one-out),33.33,40.0,5.2
+The Tourist (2010 film),134,gemma4:31b,42.86,60.0,0.75
+The Tourist (2010 film),134,qwen3.8:27b,28.57,40.0,0.9
+The Tourist (2010 film),134,gpt-oss:120b,14.29,20.0,33.43
+The Tourist (2010 film),134,theory positions,0.0,0.0,8.36
+The Tourist (2010 film),134,mean gold position (leave-one-out),14.29,20.0,5.22
+The Wedding Date,134,gemma4:31b,20.0,40.0,3.28
+The Wedding Date,134,qwen3.8:27b,10.0,20.0,7.61
+The Wedding Date,134,gpt-oss:120b,10.0,20.0,15.52
+The Wedding Date,134,theory positions,0.0,0.0,1.64
+The Wedding Date,134,mean gold position (leave-one-out),0.0,0.0,3.58
+Total Recall (1990 film),163,gemma4:31b,6.25,20.0,8.1
+Total Recall (1990 film),163,qwen3.8:27b,6.25,20.0,8.34
+Total Recall (1990 film),163,gpt-oss:120b,12.5,20.0,23.07
+Total Recall (1990 film),163,theory positions,25.0,40.0,3.31
+Total Recall (1990 film),163,mean gold position (leave-one-out),0.0,0.0,9.2
+Unforgiven,106,gemma4:31b,57.14,60.0,9.62
+Unforgiven,106,qwen3.8:27b,57.14,60.0,8.3
+Unforgiven,106,gpt-oss:120b,14.29,20.0,34.15
+Unforgiven,106,theory positions,14.29,20.0,14.72
+Unforgiven,106,mean gold position (leave-one-out),0.0,0.0,9.06

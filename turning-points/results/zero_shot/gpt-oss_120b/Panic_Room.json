@@ -1,0 +1,24 @@
+{
+  "movie": "Panic Room",
+  "model": "gpt-oss:120b",
+  "n_scenes": 167,
+  "num_ctx": 131072,
+  "prompt_tokens": 24845,
+  "output_tokens": 907,
+  "wall_seconds": 58.5,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The family\u2019s frantic house\u2011hunting arrives at the brownstone, introducing Lydia, Meg and nine\u2011year\u2011old Sarah and establishing the urgent need for a new home.\",\n    \"scene\": 3\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Meg discovers the hidden panic\u2011room and the group decides to use it as their refuge, turning the story from a simple move\u2011in to a survival plan.\",\n    \"scene\": 8\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Meg slams the red button, sealing the steel door of the panic\u2011room and committing everyone inside to a life\u2011or\u2011death stand\u2011off with the intruders.\",\n    \"scene\": 58\n  },\n  \"major_setback\": {\n    \"reason\": \"The intruders release propane into the panic\u2011room, causing a massive fire that engulfs the room and threatens to kill Meg and Sarah.\",\n    \"scene\": 83\n  },\n  \"climax\": {\n    \"reason\": \"The final showdown ends with Raoul crushed by the closing steel door and Burnham gunned down by police, resolving the deadly conflict.\",\n    \"scene\": 166\n  }\n}",
+  "scenes": [
+    3,
+    8,
+    58,
+    83,
+    166
+  ],
+  "reasons": [
+    "The family\u2019s frantic house\u2011hunting arrives at the brownstone, introducing Lydia, Meg and nine\u2011year\u2011old Sarah and establishing the urgent need for a new home.",
+    "Meg discovers the hidden panic\u2011room and the group decides to use it as their refuge, turning the story from a simple move\u2011in to a survival plan.",
+    "Meg slams the red button, sealing the steel door of the panic\u2011room and committing everyone inside to a life\u2011or\u2011death stand\u2011off with the intruders.",
+    "The intruders release propane into the panic\u2011room, causing a massive fire that engulfs the room and threatens to kill Meg and Sarah.",
+    "The final showdown ends with Raoul crushed by the closing steel door and Burnham gunned down by police, resolving the deadly conflict."
+  ]
+}

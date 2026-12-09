@@ -1,0 +1,23 @@
+{
+  "movie": "The Thing (1982 film)",
+  "title_given": "The Thing (1982 film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 177,
+  "wall_seconds": 89.4,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"The American team discovers the destroyed Norwegian camp and finds the alien organism frozen in the ice, which is the inciting event that sets the entire story in motion.\",\n    \"scene\": 22\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After the Thing thaws, attacks, and is shot with a flamethrower, the team realizes they are under active threat and their goal shifts from Antarctic research to hunting and killing the creature.\",\n    \"scene\": 48\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The blood test and the Thing's full physical reveal (the splitting scene) force the remaining survivors to fully commit to identifying and destroying the alien, as there is no longer any possibility of returning to normal operations.\",\n    \"scene\": 82\n  },\n  \"major_setback\": {\n    \"reason\": \"The Thing has assimilated the majority of the team and the base is in ruins, leaving only a handful of survivors who are losing the battle against the creature.\",\n    \"scene\": 132\n  },\n  \"climax\": {\n    \"reason\": \"MacReady and Childs sit alone in the destroyed base, each uncertain whether the other is human or the Thing, delivering the film's final moment of unresolved dread.\",\n    \"scene\": 168\n  }\n}",
+  "scenes": [
+    22,
+    48,
+    82,
+    132,
+    168
+  ],
+  "reasons": [
+    "The American team discovers the destroyed Norwegian camp and finds the alien organism frozen in the ice, which is the inciting event that sets the entire story in motion.",
+    "After the Thing thaws, attacks, and is shot with a flamethrower, the team realizes they are under active threat and their goal shifts from Antarctic research to hunting and killing the creature.",
+    "The blood test and the Thing's full physical reveal (the splitting scene) force the remaining survivors to fully commit to identifying and destroying the alien, as there is no longer any possibility of returning to normal operations.",
+    "The Thing has assimilated the majority of the team and the base is in ruins, leaving only a handful of survivors who are losing the battle against the creature.",
+    "MacReady and Childs sit alone in the destroyed base, each uncertain whether the other is human or the Thing, delivering the film's final moment of unresolved dread."
+  ],
+  "knows_film": true
+}

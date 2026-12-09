@@ -1,0 +1,24 @@
+{
+  "movie": "Crazy, Stupid, Love",
+  "model": "qwen3.8:27b",
+  "n_scenes": 86,
+  "num_ctx": 131072,
+  "prompt_tokens": 21266,
+  "output_tokens": 5288,
+  "wall_seconds": 265.3,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Jacob Palmer, the smooth bar regular, offers to help Cal 'rediscover his manhood' and promises that Tracy will 'rue the day she decided to give up on you too early,' introducing the possibility of transformation after the divorce and family dynamics have been fully established.\",\n    \"scene\": 18\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jacob takes Cal to the mall food court and begins the concrete makeover\u2014stripping off his sneakers, dictating a full wardrobe overhaul\u2014defining the goal of turning Cal into a new man and setting the action in full motion.\",\n    \"scene\": 24\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Cal sneaks into his old backyard at night to tend the garden, then watches his wife and children through the window while pretending to help Tracy with the water heater on the phone, fully and irreversibly committing himself to winning his family back.\",\n    \"scene\": 65\n  },\n  \"major_setback\": {\n    \"reason\": \"The miniature golf course surprise collapses into chaos when every secret is exposed\u2014Jacob is revealed as Hannah's father, Jessica's feelings for Jacob come to light, Bernie attacks Cal, and a full-blown brawl destroys the yard and shatters every relationship.\",\n    \"scene\": 80\n  },\n  \"climax\": {\n    \"reason\": \"Cal interrupts Robbie's graduation speech to deliver his own about meeting his soulmate at fifteen and promising to 'never stop trying,' reuniting with his son in front of the entire school and resolving the central story of love, loss, and commitment.\",\n    \"scene\": 85\n  }\n}",
+  "scenes": [
+    18,
+    24,
+    65,
+    80,
+    85
+  ],
+  "reasons": [
+    "Jacob Palmer, the smooth bar regular, offers to help Cal 'rediscover his manhood' and promises that Tracy will 'rue the day she decided to give up on you too early,' introducing the possibility of transformation after the divorce and family dynamics have been fully established.",
+    "Jacob takes Cal to the mall food court and begins the concrete makeover\u2014stripping off his sneakers, dictating a full wardrobe overhaul\u2014defining the goal of turning Cal into a new man and setting the action in full motion.",
+    "Cal sneaks into his old backyard at night to tend the garden, then watches his wife and children through the window while pretending to help Tracy with the water heater on the phone, fully and irreversibly committing himself to winning his family back.",
+    "The miniature golf course surprise collapses into chaos when every secret is exposed\u2014Jacob is revealed as Hannah's father, Jessica's feelings for Jacob come to light, Bernie attacks Cal, and a full-blown brawl destroys the yard and shatters every relationship.",
+    "Cal interrupts Robbie's graduation speech to deliver his own about meeting his soulmate at fifteen and promising to 'never stop trying,' reuniting with his son in front of the entire school and resolving the central story of love, loss, and commitment."
+  ]
+}

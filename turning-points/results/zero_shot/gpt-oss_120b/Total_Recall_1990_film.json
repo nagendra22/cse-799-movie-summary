@@ -1,0 +1,24 @@
+{
+  "movie": "Total Recall (1990 film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 163,
+  "num_ctx": 131072,
+  "prompt_tokens": 25908,
+  "output_tokens": 1071,
+  "wall_seconds": 65.8,
+  "raw_content": "{ \"opportunity\": { \"reason\": \"Quaid watches a Rekall commercial and becomes fascinated, presenting the inciting chance to change his reality.\", \"scene\": 8 }, \"change_of_plans\": { \"reason\": \"He fills out the Rekall questionnaire and selects the Mars memory package, defining his concrete goal.\", \"scene\": 13 }, \"point_of_no_return\": { \"reason\": \"Quaid is strapped into the implant chair and the memory\u2011implant procedure begins, fully committing him to the plan.\", \"scene\": 14 }, \"major_setback\": { \"reason\": \"Lori attacks him and reveals his life is a fabricated implant, forcing Quaid into a violent struggle that shatters his expectations.\", \"scene\": 24 }, \"climax\": { \"reason\": \"Quaid and Melina trigger the alien reactor, the dome explodes and a breathable blue sky appears, resolving the central conflict.\", \"scene\": 154 } }",
+  "scenes": [
+    8,
+    13,
+    14,
+    24,
+    154
+  ],
+  "reasons": [
+    "Quaid watches a Rekall commercial and becomes fascinated, presenting the inciting chance to change his reality.",
+    "He fills out the Rekall questionnaire and selects the Mars memory package, defining his concrete goal.",
+    "Quaid is strapped into the implant chair and the memory\u2011implant procedure begins, fully committing him to the plan.",
+    "Lori attacks him and reveals his life is a fabricated implant, forcing Quaid into a violent struggle that shatters his expectations.",
+    "Quaid and Melina trigger the alien reactor, the dome explodes and a breathable blue sky appears, resolving the central conflict."
+  ]
+}

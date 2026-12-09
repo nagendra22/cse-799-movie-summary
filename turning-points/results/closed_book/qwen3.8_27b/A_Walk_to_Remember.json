@@ -1,0 +1,23 @@
+{
+  "movie": "A Walk to Remember",
+  "title_given": "A Walk to Remember",
+  "model": "qwen3.8:27b",
+  "n_scenes": 223,
+  "wall_seconds": 52.1,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Landon's father, a judge, assigns him community service with a church group, which is how he first encounters Jamie Sullivan.\",\n    \"scene\": 18\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jamie asks Landon to go on a series of dates with her, and he agrees, shifting from reluctant community service to an active romantic pursuit.\",\n    \"scene\": 36\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Landon fully commits to Jamie, declaring his love and choosing to be with her despite their vastly different worlds, making the relationship irreversible.\",\n    \"scene\": 92\n  },\n  \"major_setback\": {\n    \"reason\": \"Landon discovers that Jamie is secretly dying of leukemia, shattering everything they had built and changing the entire trajectory of their story.\",\n    \"scene\": 138\n  },\n  \"climax\": {\n    \"reason\": \"Jamie passes away in Landon's arms, the ultimate and irreversible loss that resolves the central conflict of the film.\",\n    \"scene\": 210\n  }\n}",
+  "scenes": [
+    18,
+    36,
+    92,
+    138,
+    210
+  ],
+  "reasons": [
+    "Landon's father, a judge, assigns him community service with a church group, which is how he first encounters Jamie Sullivan.",
+    "Jamie asks Landon to go on a series of dates with her, and he agrees, shifting from reluctant community service to an active romantic pursuit.",
+    "Landon fully commits to Jamie, declaring his love and choosing to be with her despite their vastly different worlds, making the relationship irreversible.",
+    "Landon discovers that Jamie is secretly dying of leukemia, shattering everything they had built and changing the entire trajectory of their story.",
+    "Jamie passes away in Landon's arms, the ultimate and irreversible loss that resolves the central conflict of the film."
+  ],
+  "knows_film": true
+}

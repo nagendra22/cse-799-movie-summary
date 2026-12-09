@@ -1,0 +1,24 @@
+{
+  "movie": "The Shining (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 230,
+  "num_ctx": 131072,
+  "prompt_tokens": 24433,
+  "output_tokens": 815,
+  "wall_seconds": 54.3,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Jack meets Mr. Ullman and is offered the winter caretaker job at the Overlook Hotel, introducing the central conflict.\",\n    \"scene\": 6\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jack receives the phone call confirming he got the job, solidifying the decision to move his family to the hotel and begin the winter season.\",\n    \"scene\": 10\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jack sits at the typewriter and begins typing the endless line \u201cAll work and no play makes Jack a dull boy,\u201d marking his full commitment to the hotel\u2019s dark influence.\",\n    \"scene\": 108\n  },\n  \"major_setback\": {\n    \"reason\": \"Jack murders Halloran with an axe, shattering any remaining hope of rescue and plunging the family into violent chaos.\",\n    \"scene\": 204\n  },\n  \"climax\": {\n    \"reason\": \"Jack, mortally wounded and delirious, collapses in the snow outside the hotel, his death sealing the tragedy of the Overlook.\",\n    \"scene\": 229\n  }\n}",
+  "scenes": [
+    6,
+    10,
+    108,
+    204,
+    229
+  ],
+  "reasons": [
+    "Jack meets Mr. Ullman and is offered the winter caretaker job at the Overlook Hotel, introducing the central conflict.",
+    "Jack receives the phone call confirming he got the job, solidifying the decision to move his family to the hotel and begin the winter season.",
+    "Jack sits at the typewriter and begins typing the endless line \u201cAll work and no play makes Jack a dull boy,\u201d marking his full commitment to the hotel\u2019s dark influence.",
+    "Jack murders Halloran with an axe, shattering any remaining hope of rescue and plunging the family into violent chaos.",
+    "Jack, mortally wounded and delirious, collapses in the snow outside the hotel, his death sealing the tragedy of the Overlook."
+  ]
+}

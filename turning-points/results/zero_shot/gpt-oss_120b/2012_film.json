@@ -1,0 +1,24 @@
+{
+  "movie": "2012 (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 254,
+  "num_ctx": 131072,
+  "prompt_tokens": 27969,
+  "output_tokens": 1673,
+  "wall_seconds": 111.0,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The solar storm\u2019s anomalous neutrino surge causes a water tank to boil, revealing a world\u2011changing catastrophe and thrusting the scientists into crisis.\",\n    \"scene\": 2\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Adrian alerts the president that the readings are far worse than expected and the team scrambles onto a chopper, establishing the goal of evacuating humanity to the arks.\",\n    \"scene\": 30\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jackson and his children are intercepted at the drilling tower, meet Adrian and Prof\u202fWest, and are told they must leave the unsafe zone \u2013 a decision that commits them irreversibly to the survival mission.\",\n    \"scene\": 26\n  },\n  \"major_setback\": {\n    \"reason\": \"Yellowstone erupts, creating a massive crater and ash cloud that destroys the landscape and shatters the characters\u2019 hopes of a safe passage.\",\n    \"scene\": 73\n  },\n  \"climax\": {\n    \"reason\": \"The massive launch\u2011gates finally open, the arks sail out and the hatches unseal, letting survivors step into daylight \u2013 the ultimate resolution of the global disaster.\",\n    \"scene\": 253\n  }\n}",
+  "scenes": [
+    2,
+    30,
+    26,
+    73,
+    253
+  ],
+  "reasons": [
+    "The solar storm\u2019s anomalous neutrino surge causes a water tank to boil, revealing a world\u2011changing catastrophe and thrusting the scientists into crisis.",
+    "Adrian alerts the president that the readings are far worse than expected and the team scrambles onto a chopper, establishing the goal of evacuating humanity to the arks.",
+    "Jackson and his children are intercepted at the drilling tower, meet Adrian and Prof\u202fWest, and are told they must leave the unsafe zone \u2013 a decision that commits them irreversibly to the survival mission.",
+    "Yellowstone erupts, creating a massive crater and ash cloud that destroys the landscape and shatters the characters\u2019 hopes of a safe passage.",
+    "The massive launch\u2011gates finally open, the arks sail out and the hatches unseal, letting survivors step into daylight \u2013 the ultimate resolution of the global disaster."
+  ]
+}

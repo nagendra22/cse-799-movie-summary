@@ -1,0 +1,23 @@
+{
+  "movie": "The Majestic (film)",
+  "title_given": "The Majestic (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 127,
+  "wall_seconds": 52.4,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"After a car accident, Peter is mistaken for the town's long-lost son, providing him a chance to escape his current troubles and start over.\",\n    \"scene\": 22\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Peter decides to embrace the false identity of the missing son to help the town and lead the effort to save the Majestic cinema from demolition.\",\n    \"scene\": 42\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Peter fully commits to the deception by deepening his romantic relationship with Adele and becoming the public face of the cinema's restoration.\",\n    \"scene\": 68\n  },\n  \"major_setback\": {\n    \"reason\": \"Peter's true identity is revealed to the town, leading to a loss of trust and his temporary exile from the community and Adele.\",\n    \"scene\": 98\n  },\n  \"climax\": {\n    \"reason\": \"Peter successfully saves the Majestic cinema and is finally accepted by the town and Adele for his true self rather than the persona he adopted.\",\n    \"scene\": 122\n  }\n}",
+  "scenes": [
+    22,
+    42,
+    68,
+    98,
+    122
+  ],
+  "reasons": [
+    "After a car accident, Peter is mistaken for the town's long-lost son, providing him a chance to escape his current troubles and start over.",
+    "Peter decides to embrace the false identity of the missing son to help the town and lead the effort to save the Majestic cinema from demolition.",
+    "Peter fully commits to the deception by deepening his romantic relationship with Adele and becoming the public face of the cinema's restoration.",
+    "Peter's true identity is revealed to the town, leading to a loss of trust and his temporary exile from the community and Adele.",
+    "Peter successfully saves the Majestic cinema and is finally accepted by the town and Adele for his true self rather than the persona he adopted."
+  ],
+  "knows_film": true
+}

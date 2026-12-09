@@ -1,0 +1,23 @@
+{
+  "movie": "Heat (1995 film)",
+  "title_given": "Heat (1995 film)",
+  "model": "gemma4:31b",
+  "n_scenes": 245,
+  "wall_seconds": 57.8,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Neil McCauley assembles his professional crew and identifies the target for the high-stakes bank heist.\",\n    \"scene\": 35\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The heist plan is finalized and the operation begins, shifting the narrative from character introductions to an active pursuit between Neil and Vincent.\",\n    \"scene\": 65\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The crew executes the bank heist, committing a massive crime that ensures the LAPD will not stop until they are captured or killed.\",\n    \"scene\": 125\n  },\n  \"major_setback\": {\n    \"reason\": \"The betrayal by the fence and the subsequent deaths of crew members leave Neil isolated and his cover compromised.\",\n    \"scene\": 190\n  },\n  \"climax\": {\n    \"reason\": \"The final urban shootout in the streets of Los Angeles where Neil and Vincent finally face each other in a definitive confrontation.\",\n    \"scene\": 235\n  }\n}",
+  "scenes": [
+    35,
+    65,
+    125,
+    190,
+    235
+  ],
+  "reasons": [
+    "Neil McCauley assembles his professional crew and identifies the target for the high-stakes bank heist.",
+    "The heist plan is finalized and the operation begins, shifting the narrative from character introductions to an active pursuit between Neil and Vincent.",
+    "The crew executes the bank heist, committing a massive crime that ensures the LAPD will not stop until they are captured or killed.",
+    "The betrayal by the fence and the subsequent deaths of crew members leave Neil isolated and his cover compromised.",
+    "The final urban shootout in the streets of Los Angeles where Neil and Vincent finally face each other in a definitive confrontation."
+  ],
+  "knows_film": true
+}

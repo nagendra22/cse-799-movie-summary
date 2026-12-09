@@ -1,0 +1,24 @@
+{
+  "movie": "Arbitrage (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 110,
+  "num_ctx": 131072,
+  "prompt_tokens": 19237,
+  "output_tokens": 2144,
+  "wall_seconds": 187.0,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Robert is confronted by Jeffrey Greenberg regarding a massive loan, establishing the financial desperation and pressure that drives his subsequent actions.\", \"scene\": 16}, \"change_of_plans\": {\"reason\": \"A devastating car accident kills Julie, shifting the main goal of the story from closing a business deal to surviving a criminal catastrophe.\", \"scene\": 37}, \"point_of_no_return\": {\"reason\": \"Robert decides not to call emergency services and leaves the scene of the accident, fully committing himself to a dangerous cover-up.\", \"scene\": 38}, \"major_setback\": {\"reason\": \"Brooke confronts Robert with evidence of his financial fraud, stripping away his professional shield and creating a crisis within his family.\", \"scene\": 82}, \"climax\": {\"reason\": \"James Mayfield discovers the missing 412 million dollars in the audit, the final spoiler that reveals Robert's ultimate failure despite his manipulations.\", \"scene\": 107}}",
+  "scenes": [
+    16,
+    37,
+    38,
+    82,
+    107
+  ],
+  "reasons": [
+    "Robert is confronted by Jeffrey Greenberg regarding a massive loan, establishing the financial desperation and pressure that drives his subsequent actions.",
+    "A devastating car accident kills Julie, shifting the main goal of the story from closing a business deal to surviving a criminal catastrophe.",
+    "Robert decides not to call emergency services and leaves the scene of the accident, fully committing himself to a dangerous cover-up.",
+    "Brooke confronts Robert with evidence of his financial fraud, stripping away his professional shield and creating a crisis within his family.",
+    "James Mayfield discovers the missing 412 million dollars in the audit, the final spoiler that reveals Robert's ultimate failure despite his manipulations."
+  ]
+}

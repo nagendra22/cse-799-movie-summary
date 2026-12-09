@@ -1,0 +1,23 @@
+{
+  "movie": "500 Days of Summer",
+  "title_given": "500 Days of Summer",
+  "model": "gemma4:31b",
+  "n_scenes": 143,
+  "wall_seconds": 61.5,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Tom meets Summer for the first time when she is hired as an assistant at the greeting card company.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Tom decides to pursue a romantic relationship with Summer, despite her explicitly stating she does not want a boyfriend.\",\n    \"scene\": 28\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Tom and Summer's bond deepens during their IKEA trip, leading Tom to fully commit his emotions and believe they are meant for each other.\",\n    \"scene\": 52\n  },\n  \"major_setback\": {\n    \"reason\": \"Summer abruptly breaks up with Tom, leaving him devastated and questioning the validity of everything they shared.\",\n    \"scene\": 98\n  },\n  \"climax\": {\n    \"reason\": \"Tom has a final conversation with Summer on a park bench where he accepts the reality of their relationship, leading him to meet Autumn.\",\n    \"scene\": 138\n  }\n}",
+  "scenes": [
+    12,
+    28,
+    52,
+    98,
+    138
+  ],
+  "reasons": [
+    "Tom meets Summer for the first time when she is hired as an assistant at the greeting card company.",
+    "Tom decides to pursue a romantic relationship with Summer, despite her explicitly stating she does not want a boyfriend.",
+    "Tom and Summer's bond deepens during their IKEA trip, leading Tom to fully commit his emotions and believe they are meant for each other.",
+    "Summer abruptly breaks up with Tom, leaving him devastated and questioning the validity of everything they shared.",
+    "Tom has a final conversation with Summer on a park bench where he accepts the reality of their relationship, leading him to meet Autumn."
+  ],
+  "knows_film": true
+}

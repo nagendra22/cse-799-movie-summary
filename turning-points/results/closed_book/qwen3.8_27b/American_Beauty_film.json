@@ -1,0 +1,23 @@
+{
+  "movie": "American Beauty (film)",
+  "title_given": "American Beauty (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 162,
+  "wall_seconds": 76.2,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Lester Burnham, a disaffected suburban husband, spots his neighbor's teenage daughter Angela in Ricky Fitts' house and becomes fixated on her, igniting the desire to escape his stagnant life.\",\n    \"scene\": 18\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Lester quits his advertising job and begins an intense workout regimen, formally committing to reinventing himself and pursuing a new life centered on Angela.\",\n    \"scene\": 45\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Lester and Angela consummate their affair, making the deception toward his wife and the irreversible break from his former identity a reality he can no longer walk back.\",\n    \"scene\": 75\n  },\n  \"major_setback\": {\n    \"reason\": \"The truth unravels when Jane reveals her relationship with Ricky and Ricky confronts Lester, shattering the fragile web of lies and exposing the danger in Ricky's volatile, repressed state.\",\n    \"scene\": 128\n  },\n  \"climax\": {\n    \"reason\": \"Ricky Fitts kills Lester in the Burnham house and then turns the gun on himself, delivering the film's final, devastating resolution.\",\n    \"scene\": 148\n  }\n}",
+  "scenes": [
+    18,
+    45,
+    75,
+    128,
+    148
+  ],
+  "reasons": [
+    "Lester Burnham, a disaffected suburban husband, spots his neighbor's teenage daughter Angela in Ricky Fitts' house and becomes fixated on her, igniting the desire to escape his stagnant life.",
+    "Lester quits his advertising job and begins an intense workout regimen, formally committing to reinventing himself and pursuing a new life centered on Angela.",
+    "Lester and Angela consummate their affair, making the deception toward his wife and the irreversible break from his former identity a reality he can no longer walk back.",
+    "The truth unravels when Jane reveals her relationship with Ricky and Ricky confronts Lester, shattering the fragile web of lies and exposing the danger in Ricky's volatile, repressed state.",
+    "Ricky Fitts kills Lester in the Burnham house and then turns the gun on himself, delivering the film's final, devastating resolution."
+  ],
+  "knows_film": true
+}

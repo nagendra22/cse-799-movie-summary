@@ -1,0 +1,23 @@
+{
+  "movie": "Collateral Damage (film)",
+  "title_given": "Collateral Damage (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 191,
+  "wall_seconds": 60.4,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"The U.S. military airstrike on the Buenos Aires building kills Charlie's wife Julia and daughter, the inciting tragedy that shatters his ordinary life as a structural engineer.\",\n    \"scene\": 30\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Charlie rejects the official explanation that the building was a terrorist weapons depot and resolves to investigate the airstrike, shifting from grief into active pursuit of the truth.\",\n    \"scene\": 55\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"After uncovering that the intelligence behind the strike was fabricated and that a senior military official orchestrated the cover-up, Charlie fully commits to exposing the conspiracy despite threats to his life.\",\n    \"scene\": 95\n  },\n  \"major_setback\": {\n    \"reason\": \"Charlie's investigation is nearly destroyed when his evidence is compromised, he is framed or nearly killed by the conspirators, and it appears the cover-up will succeed.\",\n    \"scene\": 135\n  },\n  \"climax\": {\n    \"reason\": \"Charlie confronts the mastermind behind the fabricated intelligence and the airstrike, forcing the truth of the cover-up to be publicly revealed in the film's final act of resolution.\",\n    \"scene\": 175\n  }\n}",
+  "scenes": [
+    30,
+    55,
+    95,
+    135,
+    175
+  ],
+  "reasons": [
+    "The U.S. military airstrike on the Buenos Aires building kills Charlie's wife Julia and daughter, the inciting tragedy that shatters his ordinary life as a structural engineer.",
+    "Charlie rejects the official explanation that the building was a terrorist weapons depot and resolves to investigate the airstrike, shifting from grief into active pursuit of the truth.",
+    "After uncovering that the intelligence behind the strike was fabricated and that a senior military official orchestrated the cover-up, Charlie fully commits to exposing the conspiracy despite threats to his life.",
+    "Charlie's investigation is nearly destroyed when his evidence is compromised, he is framed or nearly killed by the conspirators, and it appears the cover-up will succeed.",
+    "Charlie confronts the mastermind behind the fabricated intelligence and the airstrike, forcing the truth of the cover-up to be publicly revealed in the film's final act of resolution."
+  ],
+  "knows_film": true
+}

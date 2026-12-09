@@ -1,0 +1,24 @@
+{
+  "movie": "Sleepy Hollow (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 202,
+  "num_ctx": 131072,
+  "prompt_tokens": 29391,
+  "output_tokens": 1234,
+  "wall_seconds": 76.7,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Ichabod Crane pulls a bloated corpse from the Hudson River, exposing a fresh murder that thrusts him into the central mystery.\",\n    \"scene\": 1\n  },\n  \"change_of_plans\": {\n    \"reason\": \"During the city officials\u2019 audition, Ichabod is officially tasked to travel to Sleepy\u202fHollow and solve the string of decapitations, defining his main goal.\",\n    \"scene\": 4\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"While intercepting Philipse, the headless horseman bursts onto the scene, attacks Ichabod and knocks him down, forcing him to commit fully to the hunt.\",\n    \"scene\": 46\n  },\n  \"major_setback\": {\n    \"reason\": \"The horseman storms the church, killing and scattering the townsfolk, shattering Ichabod\u2019s investigative plan and leaving the case in chaos.\",\n    \"scene\": 127\n  },\n  \"climax\": {\n    \"reason\": \"Ichabod drops his lantern into the windmill\u2019s gears, igniting a massive fire that engulfs the horseman and ends the supernatural threat.\",\n    \"scene\": 188\n  }\n}",
+  "scenes": [
+    1,
+    4,
+    46,
+    127,
+    188
+  ],
+  "reasons": [
+    "Ichabod Crane pulls a bloated corpse from the Hudson River, exposing a fresh murder that thrusts him into the central mystery.",
+    "During the city officials\u2019 audition, Ichabod is officially tasked to travel to Sleepy\u202fHollow and solve the string of decapitations, defining his main goal.",
+    "While intercepting Philipse, the headless horseman bursts onto the scene, attacks Ichabod and knocks him down, forcing him to commit fully to the hunt.",
+    "The horseman storms the church, killing and scattering the townsfolk, shattering Ichabod\u2019s investigative plan and leaving the case in chaos.",
+    "Ichabod drops his lantern into the windmill\u2019s gears, igniting a massive fire that engulfs the horseman and ends the supernatural threat."
+  ]
+}

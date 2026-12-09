@@ -1,0 +1,24 @@
+{
+  "movie": "500 Days of Summer",
+  "model": "gpt-oss:120b",
+  "n_scenes": 143,
+  "num_ctx": 131072,
+  "prompt_tokens": 18380,
+  "output_tokens": 1925,
+  "wall_seconds": 68.5,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Tom first sees Summer in the office and instantly knows she is the one, launching the love\u2011obsession that drives the plot.\",\n    \"scene\": 5\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Tom openly declares his love for Summer, turning his vague infatuation into a concrete goal of winning her affection.\",\n    \"scene\": 20\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"After defending Summer in the bar fight, she unexpectedly kisses Tom, cementing his total emotional commitment to her.\",\n    \"scene\": 38\n  },\n  \"major_setback\": {\n    \"reason\": \"Tom learns that Summer is engaged to be married, shattering his hopes and sending his life into chaos.\",\n    \"scene\": 120\n  },\n  \"climax\": {\n    \"reason\": \"In the final park scene Summer appears one last time, shares a brief, bittersweet goodbye and then walks away, leaving Tom alone and the story resolved.\",\n    \"scene\": 114\n  }\n}",
+  "scenes": [
+    5,
+    20,
+    38,
+    120,
+    114
+  ],
+  "reasons": [
+    "Tom first sees Summer in the office and instantly knows she is the one, launching the love\u2011obsession that drives the plot.",
+    "Tom openly declares his love for Summer, turning his vague infatuation into a concrete goal of winning her affection.",
+    "After defending Summer in the bar fight, she unexpectedly kisses Tom, cementing his total emotional commitment to her.",
+    "Tom learns that Summer is engaged to be married, shattering his hopes and sending his life into chaos.",
+    "In the final park scene Summer appears one last time, shares a brief, bittersweet goodbye and then walks away, leaving Tom alone and the story resolved."
+  ]
+}

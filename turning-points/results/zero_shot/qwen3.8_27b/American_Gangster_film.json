@@ -1,0 +1,24 @@
+{
+  "movie": "American Gangster (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 299,
+  "num_ctx": 131072,
+  "prompt_tokens": 33431,
+  "output_tokens": 4522,
+  "wall_seconds": 282.4,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Tango demands a 20% cut of Frank's entire operation, presenting the opportunity for Frank to break from the old system and find a new, more profitable source of heroin.\",\n    \"scene\": 28\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Frank decides to travel to the source in Vietnam to purchase heroin directly, defining the main goal of the story and setting the action in motion.\",\n    \"scene\": 44\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Frank hands over all his remaining money to Nate for the Vietnam deal, fully committing his life savings and his future to the operation with no way to back out.\",\n    \"scene\": 52\n  },\n  \"major_setback\": {\n    \"reason\": \"Frank and Ana are ambushed by gunfire at a takeout restaurant, Frank is shot in the shoulder, and Charlie is killed, causing the operation to collapse and forcing Frank to consider fleeing the country.\",\n    \"scene\": 211\n  },\n  \"climax\": {\n    \"reason\": \"Frank and Richie confront each other in the prison visiting room, where Frank offers to name every corrupt cop and criminal he has ever dealt with in exchange for leniency, resolving the central conflict of the story.\",\n    \"scene\": 291\n  }\n}",
+  "scenes": [
+    28,
+    44,
+    52,
+    211,
+    291
+  ],
+  "reasons": [
+    "Tango demands a 20% cut of Frank's entire operation, presenting the opportunity for Frank to break from the old system and find a new, more profitable source of heroin.",
+    "Frank decides to travel to the source in Vietnam to purchase heroin directly, defining the main goal of the story and setting the action in motion.",
+    "Frank hands over all his remaining money to Nate for the Vietnam deal, fully committing his life savings and his future to the operation with no way to back out.",
+    "Frank and Ana are ambushed by gunfire at a takeout restaurant, Frank is shot in the shoulder, and Charlie is killed, causing the operation to collapse and forcing Frank to consider fleeing the country.",
+    "Frank and Richie confront each other in the prison visiting room, where Frank offers to name every corrupt cop and criminal he has ever dealt with in exchange for leniency, resolving the central conflict of the story."
+  ]
+}

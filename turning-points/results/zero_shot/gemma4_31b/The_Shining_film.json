@@ -1,0 +1,24 @@
+{
+  "movie": "The Shining (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 230,
+  "num_ctx": 131072,
+  "prompt_tokens": 24890,
+  "output_tokens": 2056,
+  "wall_seconds": 206.7,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Jack is hired as the winter caretaker of the Overlook Hotel, which brings the family to the isolated setting.\", \"scene\": 6}, \"change_of_plans\": {\"reason\": \"The family realizes they are completely cut off from the outside world due to the severe winter storm and failed phone lines.\", \"scene\": 67}, \"point_of_no_return\": {\"reason\": \"Jack fully commits to the hotel's malevolent influence after his conversation with the ghost of Grady about 'correcting' his family.\", \"scene\": 108}, \"major_setback\": {\"reason\": \"Wendy discovers that the snowcat has been sabotaged, meaning they have no way to escape the hotel.\", \"scene\": 159}, \"climax\": {\"reason\": \"Jack freezes to death in the hedge maze after failing to capture Wendy and Danny.\", \"scene\": 229}}",
+  "scenes": [
+    6,
+    67,
+    108,
+    159,
+    229
+  ],
+  "reasons": [
+    "Jack is hired as the winter caretaker of the Overlook Hotel, which brings the family to the isolated setting.",
+    "The family realizes they are completely cut off from the outside world due to the severe winter storm and failed phone lines.",
+    "Jack fully commits to the hotel's malevolent influence after his conversation with the ghost of Grady about 'correcting' his family.",
+    "Wendy discovers that the snowcat has been sabotaged, meaning they have no way to escape the hotel.",
+    "Jack freezes to death in the hedge maze after failing to capture Wendy and Danny."
+  ]
+}

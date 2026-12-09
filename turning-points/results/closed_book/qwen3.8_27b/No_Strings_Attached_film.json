@@ -1,0 +1,23 @@
+{
+  "movie": "No Strings Attached (film)",
+  "title_given": "No Strings Attached (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 118,
+  "wall_seconds": 56.5,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"After establishing Adam as a TV producer and serial player and Ellie as a prude food writer, Adam suggests they have a no-strings-attached sexual relationship to scratch their respective itches.\", \"scene\": 18}, \"change_of_plans\": {\"reason\": \"Ellie reluctantly agrees to the arrangement and they set explicit rules (no feelings, no sleeping over, no telling anyone), formally defining the story's central goal of sex without emotional commitment.\", \"scene\": 26}, \"point_of_no_return\": {\"reason\": \"They sleep together for the first time and begin breaking their own rules by sleeping over and spending the night, making it impossible to return to a purely platonic friendship.\", \"scene\": 52}, \"major_setback\": {\"reason\": \"Ellie discovers Adam is seeing another woman (or Adam sees Ellie with another man), shattering the fragile trust and causing them to break up and revert to the 'no strings' wall.\", \"scene\": 88}, \"climax\": {\"reason\": \"Adam publicly confesses his genuine feelings for Ellie, breaking the 'no strings' rule for good, and they reconcile as a real couple.\", \"scene\": 114}}",
+  "scenes": [
+    18,
+    26,
+    52,
+    88,
+    114
+  ],
+  "reasons": [
+    "After establishing Adam as a TV producer and serial player and Ellie as a prude food writer, Adam suggests they have a no-strings-attached sexual relationship to scratch their respective itches.",
+    "Ellie reluctantly agrees to the arrangement and they set explicit rules (no feelings, no sleeping over, no telling anyone), formally defining the story's central goal of sex without emotional commitment.",
+    "They sleep together for the first time and begin breaking their own rules by sleeping over and spending the night, making it impossible to return to a purely platonic friendship.",
+    "Ellie discovers Adam is seeing another woman (or Adam sees Ellie with another man), shattering the fragile trust and causing them to break up and revert to the 'no strings' wall.",
+    "Adam publicly confesses his genuine feelings for Ellie, breaking the 'no strings' rule for good, and they reconcile as a real couple."
+  ],
+  "knows_film": true
+}

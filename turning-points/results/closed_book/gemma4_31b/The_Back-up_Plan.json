@@ -1,0 +1,23 @@
+{
+  "movie": "The Back-up Plan",
+  "title_given": "The Back-up Plan",
+  "model": "gemma4:31b",
+  "n_scenes": 132,
+  "wall_seconds": 46.1,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Julia decides to undergo artificial insemination to ensure she becomes a mother regardless of her relationship status.\",\n    \"scene\": 22\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Julia meets Patrick and falls deeply in love, shifting her immediate focus from solo motherhood to a romantic partnership.\",\n    \"scene\": 38\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Julia discovers that the artificial insemination was successful and she is pregnant, forcing her to balance her new relationship with an unplanned pregnancy.\",\n    \"scene\": 58\n  },\n  \"major_setback\": {\n    \"reason\": \"The truth about the pregnancy and the timing of the insemination comes out, leading to a significant conflict and emotional distance between Julia and Patrick.\",\n    \"scene\": 102\n  },\n  \"climax\": {\n    \"reason\": \"Patrick fully embraces Julia and the baby, resolving their conflict just as Julia enters labor.\",\n    \"scene\": 126\n  }\n}",
+  "scenes": [
+    22,
+    38,
+    58,
+    102,
+    126
+  ],
+  "reasons": [
+    "Julia decides to undergo artificial insemination to ensure she becomes a mother regardless of her relationship status.",
+    "Julia meets Patrick and falls deeply in love, shifting her immediate focus from solo motherhood to a romantic partnership.",
+    "Julia discovers that the artificial insemination was successful and she is pregnant, forcing her to balance her new relationship with an unplanned pregnancy.",
+    "The truth about the pregnancy and the timing of the insemination comes out, leading to a significant conflict and emotional distance between Julia and Patrick.",
+    "Patrick fully embraces Julia and the baby, resolving their conflict just as Julia enters labor."
+  ],
+  "knows_film": true
+}

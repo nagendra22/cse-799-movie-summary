@@ -1,0 +1,19 @@
+setting,model,metric,movies,spearman,p_value
+reading,gemma4:31b,TA,38,-0.108,0.515
+reading,gemma4:31b,PA,38,-0.098,0.5581
+reading,gemma4:31b,D,38,0.064,0.7054
+reading,qwen3.8:27b,TA,38,0.103,0.5337
+reading,qwen3.8:27b,PA,38,0.102,0.5415
+reading,qwen3.8:27b,D,38,0.167,0.3173
+reading,gpt-oss:120b,TA,38,0.391,0.016
+reading,gpt-oss:120b,PA,38,0.363,0.024
+reading,gpt-oss:120b,D,38,-0.183,0.2636
+closed book,gemma4:31b,TA,38,0.025,0.8827
+closed book,gemma4:31b,PA,38,0.053,0.7621
+closed book,gemma4:31b,D,38,0.164,0.3262
+closed book,qwen3.8:27b,TA,38,-0.127,0.4458
+closed book,qwen3.8:27b,PA,38,-0.107,0.5239
+closed book,qwen3.8:27b,D,38,0.192,0.2498
+closed book,gpt-oss:120b,TA,38,0.146,0.3896
+closed book,gpt-oss:120b,PA,38,0.122,0.4709
+closed book,gpt-oss:120b,D,38,0.31,0.059

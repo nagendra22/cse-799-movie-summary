@@ -1,0 +1,23 @@
+{
+  "movie": "The Breakfast Club",
+  "title_given": "The Breakfast Club",
+  "model": "qwen3.8:27b",
+  "n_scenes": 42,
+  "wall_seconds": 69.1,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"After all five students have been introduced and their social labels established, Vernon locks them in the library for five hours, forcing them into the confined space that will drive the entire story.\",\n    \"scene\": 6\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The group shifts from mutual hostility to tentative curiosity when they begin the 'get to know you' exchange and Brian starts opening up about his father's crushing expectations, redefining the goal from surviving detention to understanding one another.\",\n    \"scene\": 14\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Allison finally breaks her silence to reveal her self-harm and John shares his backstory of a violent, alcoholic father, committing the group to a level of raw honesty they cannot unsee or retreat from.\",\n    \"scene\": 22\n  },\n  \"major_setback\": {\n    \"reason\": \"The fragile bond shatters when the characters snap back into their stereotypical roles\u2014Andrew lashes out at John, Claire dismisses the others, and the group erupts into the same bickering that defined the first hour.\",\n    \"scene\": 32\n  },\n  \"climax\": {\n    \"reason\": \"In the final confrontation, the five students stand together against Vernon's authority and acknowledge that they are all the same, then walk out of the library as a unified group, having transcended their labels.\",\n    \"scene\": 39\n  }\n}",
+  "scenes": [
+    6,
+    14,
+    22,
+    32,
+    39
+  ],
+  "reasons": [
+    "After all five students have been introduced and their social labels established, Vernon locks them in the library for five hours, forcing them into the confined space that will drive the entire story.",
+    "The group shifts from mutual hostility to tentative curiosity when they begin the 'get to know you' exchange and Brian starts opening up about his father's crushing expectations, redefining the goal from surviving detention to understanding one another.",
+    "Allison finally breaks her silence to reveal her self-harm and John shares his backstory of a violent, alcoholic father, committing the group to a level of raw honesty they cannot unsee or retreat from.",
+    "The fragile bond shatters when the characters snap back into their stereotypical roles\u2014Andrew lashes out at John, Claire dismisses the others, and the group erupts into the same bickering that defined the first hour.",
+    "In the final confrontation, the five students stand together against Vernon's authority and acknowledge that they are all the same, then walk out of the library as a unified group, having transcended their labels."
+  ],
+  "knows_film": true
+}

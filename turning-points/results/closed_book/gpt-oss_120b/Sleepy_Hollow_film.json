@@ -1,0 +1,23 @@
+{
+  "movie": "Sleepy Hollow (film)",
+  "title_given": "Sleepy Hollow (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 202,
+  "wall_seconds": 33.8,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Crane receives the urgent summons from the Sleepy Hollow magistrates to investigate the mysterious beheadings, giving him the chance to leave New York and take on the case.\", \"scene\": 12}, \"change_of_plans\": {\"reason\": \"Upon arriving in Sleepy Hollow and seeing the freshly\u2011decapitated body in the churchyard, Crane\u2019s objective crystallises: uncover the identity of the Headless Horseman and stop the killings.\", \"scene\": 38}, \"point_of_no_return\": {\"reason\": \"Crane is violently pursued and nearly killed by the Headless Horseman in the woods, forcing him to commit fully to confronting the supernatural menace.\", \"scene\": 78}, \"major_setback\": {\"reason\": \"Crane is captured, Katrina is slain by the Horseman, and the frightened townsfolk turn on him, believing he is the murderer and leaving him isolated.\", \"scene\": 124}, \"climax\": {\"reason\": \"In a final showdown at the Van\u202fTassel manor, Crane destroys the cursed head, defeats the Headless Horseman and ends the terror that has plagued Sleepy Hollow.\", \"scene\": 186}}",
+  "scenes": [
+    12,
+    38,
+    78,
+    124,
+    186
+  ],
+  "reasons": [
+    "Crane receives the urgent summons from the Sleepy Hollow magistrates to investigate the mysterious beheadings, giving him the chance to leave New York and take on the case.",
+    "Upon arriving in Sleepy Hollow and seeing the freshly\u2011decapitated body in the churchyard, Crane\u2019s objective crystallises: uncover the identity of the Headless Horseman and stop the killings.",
+    "Crane is violently pursued and nearly killed by the Headless Horseman in the woods, forcing him to commit fully to confronting the supernatural menace.",
+    "Crane is captured, Katrina is slain by the Horseman, and the frightened townsfolk turn on him, believing he is the murderer and leaving him isolated.",
+    "In a final showdown at the Van\u202fTassel manor, Crane destroys the cursed head, defeats the Headless Horseman and ends the terror that has plagued Sleepy Hollow."
+  ],
+  "knows_film": true
+}

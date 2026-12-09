@@ -1,0 +1,24 @@
+{
+  "movie": "The Majestic (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 127,
+  "num_ctx": 131072,
+  "prompt_tokens": 30631,
+  "output_tokens": 3146,
+  "wall_seconds": 149.7,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Pete and Sandra watch a newsreel announcing the Hollywood Ten\u2019s imprisonment, which introduces the blacklist threat that will upend Pete\u2019s life.\",\n    \"scene\": 0\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Agent Leo tells Pete he is blacklisted and can no longer work, forcing Pete to set the goal of clearing his name and fighting the accusations.\",\n    \"scene\": 5\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"After being rescued and taken in by the townspeople, Pete embraces his new identity as \u201cLuke\u201d and commits to staying in Lawson and rebuilding the Bijou.\",\n    \"scene\": 57\n  },\n  \"major_setback\": {\n    \"reason\": \"Pete\u2019s car goes over the bridge into the raging water, leaving him injured, amnesiac, and stripped of his career.\",\n    \"scene\": 16\n  },\n  \"climax\": {\n    \"reason\": \"Pete returns by train to a jubilant Lawson, the Bijou is revived, and he reunites with Adele, delivering the story\u2019s final resolution.\",\n    \"scene\": 126\n  }\n}",
+  "scenes": [
+    0,
+    5,
+    57,
+    16,
+    126
+  ],
+  "reasons": [
+    "Pete and Sandra watch a newsreel announcing the Hollywood Ten\u2019s imprisonment, which introduces the blacklist threat that will upend Pete\u2019s life.",
+    "Agent Leo tells Pete he is blacklisted and can no longer work, forcing Pete to set the goal of clearing his name and fighting the accusations.",
+    "After being rescued and taken in by the townspeople, Pete embraces his new identity as \u201cLuke\u201d and commits to staying in Lawson and rebuilding the Bijou.",
+    "Pete\u2019s car goes over the bridge into the raging water, leaving him injured, amnesiac, and stripped of his career.",
+    "Pete returns by train to a jubilant Lawson, the Bijou is revived, and he reunites with Adele, delivering the story\u2019s final resolution."
+  ]
+}

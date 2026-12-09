@@ -1,0 +1,24 @@
+{
+  "movie": "A Walk to Remember",
+  "model": "gemma4:31b",
+  "n_scenes": 223,
+  "num_ctx": 131072,
+  "prompt_tokens": 22056,
+  "output_tokens": 1517,
+  "wall_seconds": 163.3,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Landon is given a chance to return to school on the condition that he performs community service and joins the drama club.\", \"scene\": 52}, \"change_of_plans\": {\"reason\": \"After a sincere moment and a kiss during the school play, Landon's primary goal shifts from simply returning to school to winning Jamie's heart.\", \"scene\": 88}, \"point_of_no_return\": {\"reason\": \"Landon and Jamie confess their love for one another and share a deep, committed kiss, cementing their relationship.\", \"scene\": 131}, \"major_setback\": {\"reason\": \"Jamie reveals to Landon that she has leukemia and is no longer responding to medical treatment.\", \"scene\": 152}, \"climax\": {\"reason\": \"Landon and Jamie are married in a poignant ceremony, providing a resolution to their love story and Landon's personal growth.\", \"scene\": 222}}",
+  "scenes": [
+    52,
+    88,
+    131,
+    152,
+    222
+  ],
+  "reasons": [
+    "Landon is given a chance to return to school on the condition that he performs community service and joins the drama club.",
+    "After a sincere moment and a kiss during the school play, Landon's primary goal shifts from simply returning to school to winning Jamie's heart.",
+    "Landon and Jamie confess their love for one another and share a deep, committed kiss, cementing their relationship.",
+    "Jamie reveals to Landon that she has leukemia and is no longer responding to medical treatment.",
+    "Landon and Jamie are married in a poignant ceremony, providing a resolution to their love story and Landon's personal growth."
+  ]
+}

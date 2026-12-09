@@ -1,0 +1,23 @@
+{
+  "movie": "Jane Eyre (2011 film)",
+  "title_given": "Jane Eyre (2011 film)",
+  "model": "gemma4:31b",
+  "n_scenes": 138,
+  "wall_seconds": 50.6,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Jane receives the offer to leave her current position and become a governess at Thornfield Hall.\",\n    \"scene\": 32\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Jane arrives at Thornfield and begins her intellectual and emotional courtship with Mr. Rochester, shifting her goal from professional stability to seeking love and belonging.\",\n    \"scene\": 45\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Mr. Rochester proposes to Jane, and she accepts, fully committing her heart and future to him.\",\n    \"scene\": 72\n  },\n  \"major_setback\": {\n    \"reason\": \"The wedding is interrupted by the revelation that Rochester is already married to Bertha Mason, who is hidden in the attic, forcing Jane to flee.\",\n    \"scene\": 98\n  },\n  \"climax\": {\n    \"reason\": \"Jane returns to a blinded and humbled Rochester, where they finally reunite as equals and marry.\",\n    \"scene\": 134\n  }\n}",
+  "scenes": [
+    32,
+    45,
+    72,
+    98,
+    134
+  ],
+  "reasons": [
+    "Jane receives the offer to leave her current position and become a governess at Thornfield Hall.",
+    "Jane arrives at Thornfield and begins her intellectual and emotional courtship with Mr. Rochester, shifting her goal from professional stability to seeking love and belonging.",
+    "Mr. Rochester proposes to Jane, and she accepts, fully committing her heart and future to him.",
+    "The wedding is interrupted by the revelation that Rochester is already married to Bertha Mason, who is hidden in the attic, forcing Jane to flee.",
+    "Jane returns to a blinded and humbled Rochester, where they finally reunite as equals and marry."
+  ],
+  "knows_film": true
+}

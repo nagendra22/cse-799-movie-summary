@@ -1,0 +1,23 @@
+{
+  "movie": "The Tourist (2010 film)",
+  "title_given": "The Tourist (2010 film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 134,
+  "wall_seconds": 53.3,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Frank, a recently divorced American tourist in Venice, is approached by the enigmatic Elise, who draws him into her world and sets the story in motion.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Elise reveals her true mission and asks Frank to help her steal a microchip from the Russian oligarch Viktor at the casino, defining the central goal of the story.\",\n    \"scene\": 27\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Frank is fully drawn into the heist at the casino and becomes entangled in the danger, making it impossible for him to simply walk away as a tourist.\",\n    \"scene\": 56\n  },\n  \"major_setback\": {\n    \"reason\": \"Frank is captured by Viktor's men and the carefully laid plan collapses, revealing the true deadly purpose of the chip as a list of kill targets.\",\n    \"scene\": 89\n  },\n  \"climax\": {\n    \"reason\": \"In the final confrontation, Frank makes his ultimate choice to destroy the chip and its list of names, resolving the central conflict and the fate of the people on it.\",\n    \"scene\": 124\n  }\n}",
+  "scenes": [
+    12,
+    27,
+    56,
+    89,
+    124
+  ],
+  "reasons": [
+    "Frank, a recently divorced American tourist in Venice, is approached by the enigmatic Elise, who draws him into her world and sets the story in motion.",
+    "Elise reveals her true mission and asks Frank to help her steal a microchip from the Russian oligarch Viktor at the casino, defining the central goal of the story.",
+    "Frank is fully drawn into the heist at the casino and becomes entangled in the danger, making it impossible for him to simply walk away as a tourist.",
+    "Frank is captured by Viktor's men and the carefully laid plan collapses, revealing the true deadly purpose of the chip as a list of kill targets.",
+    "In the final confrontation, Frank makes his ultimate choice to destroy the chip and its list of names, resolving the central conflict and the fate of the people on it."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "One Eight Seven",
+  "title_given": "One Eight Seven",
+  "model": "gpt-oss:120b",
+  "n_scenes": 149,
+  "wall_seconds": 42.8,
+  "raw_content": "{\"knows_film\":true,\"opportunity\":{\"reason\":\"John\u202fB. is reassigned to a new, violence\u2011riddled high school after being blamed for a student\u2019s suicide at his former school, thrusting him into a fresh, hostile environment.\",\"scene\":7},\"change_of_plans\":{\"reason\":\"He meets the charismatic but troubled gang\u2011member student Darren and decides to make it his personal mission to protect Darren and curb the school\u2019s escalating gang violence.\",\"scene\":24},\"point_of_no_return\":{\"reason\":\"Darren is shot in a hallway confrontation, and John realizes he can no longer be a passive teacher \u2013 he must directly confront the gang hierarchy to keep his students alive.\",\"scene\":58},\"major_setback\":{\"reason\":\"Darren dies in the hospital, the administration suspends John, and the gang retaliates, leaving him isolated and seemingly defeated.\",\"scene\":96},\"climax\":{\"reason\":\"John tracks down the gang leader to a deserted warehouse, engages in a tense showdown, and ultimately stops the cycle of violence, securing a fragile peace for the remaining students.\",\"scene\":138}}",
+  "scenes": [
+    7,
+    24,
+    58,
+    96,
+    138
+  ],
+  "reasons": [
+    "John\u202fB. is reassigned to a new, violence\u2011riddled high school after being blamed for a student\u2019s suicide at his former school, thrusting him into a fresh, hostile environment.",
+    "He meets the charismatic but troubled gang\u2011member student Darren and decides to make it his personal mission to protect Darren and curb the school\u2019s escalating gang violence.",
+    "Darren is shot in a hallway confrontation, and John realizes he can no longer be a passive teacher \u2013 he must directly confront the gang hierarchy to keep his students alive.",
+    "Darren dies in the hospital, the administration suspends John, and the gang retaliates, leaving him isolated and seemingly defeated.",
+    "John tracks down the gang leader to a deserted warehouse, engages in a tense showdown, and ultimately stops the cycle of violence, securing a fragile peace for the remaining students."
+  ],
+  "knows_film": true
+}

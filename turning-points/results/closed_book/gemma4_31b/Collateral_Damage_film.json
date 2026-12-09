@@ -1,0 +1,23 @@
+{
+  "movie": "Collateral Damage (film)",
+  "title_given": "Collateral Damage (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 191,
+  "wall_seconds": 49.3,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Gordon Shaw and his family are vacationing in Colombia when a terrorist bombing occurs, killing his wife and daughter.\",\n    \"scene\": 22\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After returning to the US, Gordon discovers that the terrorist, Claus Reinhardt, is operating from within the United States and decides to hunt him down.\",\n    \"scene\": 55\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Gordon ignores warnings from the authorities and fully commits to a personal vendetta, actively tracking Reinhardt's movements.\",\n    \"scene\": 95\n  },\n  \"major_setback\": {\n    \"reason\": \"Reinhardt discovers Gordon's identity and begins targeting Gordon's friends and colleagues, turning the hunter into the hunted.\",\n    \"scene\": 152\n  },\n  \"climax\": {\n    \"reason\": \"Gordon engages in a final showdown with Reinhardt to prevent the detonation of a massive bomb in a populated area.\",\n    \"scene\": 182\n  }\n}",
+  "scenes": [
+    22,
+    55,
+    95,
+    152,
+    182
+  ],
+  "reasons": [
+    "Gordon Shaw and his family are vacationing in Colombia when a terrorist bombing occurs, killing his wife and daughter.",
+    "After returning to the US, Gordon discovers that the terrorist, Claus Reinhardt, is operating from within the United States and decides to hunt him down.",
+    "Gordon ignores warnings from the authorities and fully commits to a personal vendetta, actively tracking Reinhardt's movements.",
+    "Reinhardt discovers Gordon's identity and begins targeting Gordon's friends and colleagues, turning the hunter into the hunted.",
+    "Gordon engages in a final showdown with Reinhardt to prevent the detonation of a massive bomb in a populated area."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "Heat (1995 film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 245,
+  "num_ctx": 131072,
+  "prompt_tokens": 33577,
+  "output_tokens": 2359,
+  "wall_seconds": 205.4,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The armored car robbery is executed as the crew puts on masks and approaches the truck, serving as the inciting incident that sets the entire story in motion after all main characters have been introduced.\",\n    \"scene\": 13\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Cesar Kelso pitches the bank score to Neil, defining the main goal of the story and shifting the crew's focus from the armored car heist to the far larger and more dangerous bank robbery.\",\n    \"scene\": 49\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Neil orders the crew to not go home and be on the road in thirty seconds, and Cerrito commits with 'I'm in,' fully locking them into the bank robbery with no way to back out.\",\n    \"scene\": 120\n  },\n  \"major_setback\": {\n    \"reason\": \"Cerrito is shot dead in the forehead by Hanna's bullet while shielding a little girl, decimating the crew and causing everything to fall apart permanently.\",\n    \"scene\": 163\n  },\n  \"climax\": {\n    \"reason\": \"Neil spots Hanna running toward him, abandons Eady in the Mercedes, and sprints to the plane, resolving the central conflict with his escape as the film's biggest spoiler.\",\n    \"scene\": 242\n  }\n}",
+  "scenes": [
+    13,
+    49,
+    120,
+    163,
+    242
+  ],
+  "reasons": [
+    "The armored car robbery is executed as the crew puts on masks and approaches the truck, serving as the inciting incident that sets the entire story in motion after all main characters have been introduced.",
+    "Cesar Kelso pitches the bank score to Neil, defining the main goal of the story and shifting the crew's focus from the armored car heist to the far larger and more dangerous bank robbery.",
+    "Neil orders the crew to not go home and be on the road in thirty seconds, and Cerrito commits with 'I'm in,' fully locking them into the bank robbery with no way to back out.",
+    "Cerrito is shot dead in the forehead by Hanna's bullet while shielding a little girl, decimating the crew and causing everything to fall apart permanently.",
+    "Neil spots Hanna running toward him, abandons Eady in the Mercedes, and sprints to the plane, resolving the central conflict with his escape as the film's biggest spoiler."
+  ]
+}

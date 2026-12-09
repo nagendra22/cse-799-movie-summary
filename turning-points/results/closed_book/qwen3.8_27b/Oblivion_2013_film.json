@@ -1,0 +1,23 @@
+{
+  "movie": "Oblivion (2013 film)",
+  "title_given": "Oblivion (2013 film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 166,
+  "wall_seconds": 55.9,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Jack and Victoria discover a crashed ship and Jack rescues the mysterious woman Julia, disrupting their routine and setting the story in motion.\", \"scene\": 28}, \"change_of_plans\": {\"reason\": \"Jack learns that Victoria is a clone and that the 'Tet' machines are actually human-made defense systems, redefining his mission and aligning him with Julia's goal to reach the moon.\", \"scene\": 78}, \"point_of_no_return\": {\"reason\": \"Jack kills Victoria (his clone) and fully commits to Julia and the mission to destroy the Tet machines and confront the humans on the moon.\", \"scene\": 112}, \"major_setback\": {\"reason\": \"On the moon, Julia is killed and Jack is captured by the human colonists, leaving him seemingly defeated and alone.\", \"scene\": 138}, \"climax\": {\"reason\": \"Jack destroys the Tet machines and the moon base, revealing the full truth that the 'Tet' are the last surviving humans, and Earth is finally free.\", \"scene\": 158}}",
+  "scenes": [
+    28,
+    78,
+    112,
+    138,
+    158
+  ],
+  "reasons": [
+    "Jack and Victoria discover a crashed ship and Jack rescues the mysterious woman Julia, disrupting their routine and setting the story in motion.",
+    "Jack learns that Victoria is a clone and that the 'Tet' machines are actually human-made defense systems, redefining his mission and aligning him with Julia's goal to reach the moon.",
+    "Jack kills Victoria (his clone) and fully commits to Julia and the mission to destroy the Tet machines and confront the humans on the moon.",
+    "On the moon, Julia is killed and Jack is captured by the human colonists, leaving him seemingly defeated and alone.",
+    "Jack destroys the Tet machines and the moon base, revealing the full truth that the 'Tet' are the last surviving humans, and Earth is finally free."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "Gothika",
+  "title_given": "Gothika",
+  "model": "gpt-oss:120b",
+  "n_scenes": 158,
+  "wall_seconds": 34.6,
+  "raw_content": "{ \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Rachel is called to the crime\u2011scene of a patient who has apparently drowned in a bathtub, thrusting her into the mystery that drives the story.\",\n    \"scene\": 8\n  },\n  \"change_of_plans\": {\n    \"reason\": \"After being arrested and committed to the psychiatric facility, Rachel\u2019s goal becomes clear: prove she didn\u2019t murder her husband and uncover who really killed the patient.\",\n    \"scene\": 34\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"When Rachel sees the ghostly little girl and realizes the supernatural forces are real, she fully commits to confronting the evil in the asylum rather than accepting her supposed insanity.\",\n    \"scene\": 78\n  },\n  \"major_setback\": {\n    \"reason\": \"Rachel is drugged and placed on the operating table for a lobotomy/electro\u2011shock, seemingly losing any chance to escape or prove her innocence.\",\n    \"scene\": 112\n  },\n  \"climax\": {\n    \"reason\": \"Rachel confronts Dr. Pete (the possessed head of the asylum), forces the spirit to reveal the truth, and is vindicated as the real murderer is exposed.\",\n    \"scene\": 152\n  }\n}",
+  "scenes": [
+    8,
+    34,
+    78,
+    112,
+    152
+  ],
+  "reasons": [
+    "Rachel is called to the crime\u2011scene of a patient who has apparently drowned in a bathtub, thrusting her into the mystery that drives the story.",
+    "After being arrested and committed to the psychiatric facility, Rachel\u2019s goal becomes clear: prove she didn\u2019t murder her husband and uncover who really killed the patient.",
+    "When Rachel sees the ghostly little girl and realizes the supernatural forces are real, she fully commits to confronting the evil in the asylum rather than accepting her supposed insanity.",
+    "Rachel is drugged and placed on the operating table for a lobotomy/electro\u2011shock, seemingly losing any chance to escape or prove her innocence.",
+    "Rachel confronts Dr. Pete (the possessed head of the asylum), forces the spirit to reveal the truth, and is vindicated as the real murderer is exposed."
+  ],
+  "knows_film": true
+}

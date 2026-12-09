@@ -1,0 +1,23 @@
+{
+  "movie": "Arbitrage (film)",
+  "title_given": "Arbitrage (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 110,
+  "wall_seconds": 68.5,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Robert Miller accidentally hits a deaf woman with his car, creating a crisis that threatens his reputation and the pending sale of his company.\", \"scene\": 22}, \"change_of_plans\": {\"reason\": \"Robert discovers he is being blackmailed by a former employee who knows about his financial fraud, forcing him to juggle two separate cover-ups to save the sale.\", \"scene\": 38}, \"point_of_no_return\": {\"reason\": \"Robert commits to paying the blackmailer a massive sum of money, fully committing himself to a path of deception and financial risk to protect his empire.\", \"scene\": 58}, \"major_setback\": {\"reason\": \"The blackmailer's demands escalate and the risk of the accident being exposed peaks, nearly jeopardizing the finalization of the company sale.\", \"scene\": 88}, \"climax\": {\"reason\": \"Robert successfully outmaneuvers the blackmailer and secures the sale of his company, effectively 'arbitraging' his way out of the crisis at a high moral cost.\", \"scene\": 106}}",
+  "scenes": [
+    22,
+    38,
+    58,
+    88,
+    106
+  ],
+  "reasons": [
+    "Robert Miller accidentally hits a deaf woman with his car, creating a crisis that threatens his reputation and the pending sale of his company.",
+    "Robert discovers he is being blackmailed by a former employee who knows about his financial fraud, forcing him to juggle two separate cover-ups to save the sale.",
+    "Robert commits to paying the blackmailer a massive sum of money, fully committing himself to a path of deception and financial risk to protect his empire.",
+    "The blackmailer's demands escalate and the risk of the accident being exposed peaks, nearly jeopardizing the finalization of the company sale.",
+    "Robert successfully outmaneuvers the blackmailer and secures the sale of his company, effectively 'arbitraging' his way out of the crisis at a high moral cost."
+  ],
+  "knows_film": true
+}

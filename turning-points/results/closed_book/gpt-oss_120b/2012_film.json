@@ -1,0 +1,23 @@
+{
+  "movie": "2012 (film)",
+  "title_given": "2012 (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 254,
+  "wall_seconds": 50.7,
+  "raw_content": "{\"knows_film\": true,\n \"opportunity\": {\n   \"reason\": \"A massive solar\u2011flare\u2011induced earthquake in China reveals the imminent planetary cataclysm and the secret \u201cArk\u201d project, thrusting the world into crisis.\",\n   \"scene\": 12\n },\n \"change_of_plans\": {\n   \"reason\": \"Jackson Curtis learns about the government\u2011built arks and decides that his only chance of saving his son and ex\u2011wife is to get them onto one.\",\n   \"scene\": 68\n },\n \"point_of_no_return\": {\n   \"reason\": \"As the oceans begin to surge, Jackson, his family and the other refugees board the Ark in Los\u202fAngeles, committing fully to the desperate escape.\",\n   \"scene\": 115\n },\n \"major_setback\": {\n   \"reason\": \"The Ark\u2019s launch is sabotaged/its hull is breached by a massive wave, forcing the survivors to abandon the vessel and face the flood with dwindling options.\",\n   \"scene\": 182\n },\n \"climax\": {\n   \"reason\": \"The surviving Ark finally reaches the newly formed continent, and the characters step onto safe land, marking humanity\u2019s rebirth.\",\n   \"scene\": 247\n }}",
+  "scenes": [
+    12,
+    68,
+    115,
+    182,
+    247
+  ],
+  "reasons": [
+    "A massive solar\u2011flare\u2011induced earthquake in China reveals the imminent planetary cataclysm and the secret \u201cArk\u201d project, thrusting the world into crisis.",
+    "Jackson Curtis learns about the government\u2011built arks and decides that his only chance of saving his son and ex\u2011wife is to get them onto one.",
+    "As the oceans begin to surge, Jackson, his family and the other refugees board the Ark in Los\u202fAngeles, committing fully to the desperate escape.",
+    "The Ark\u2019s launch is sabotaged/its hull is breached by a massive wave, forcing the survivors to abandon the vessel and face the flood with dwindling options.",
+    "The surviving Ark finally reaches the newly formed continent, and the characters step onto safe land, marking humanity\u2019s rebirth."
+  ],
+  "knows_film": true
+}

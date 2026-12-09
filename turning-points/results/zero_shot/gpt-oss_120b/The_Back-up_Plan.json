@@ -1,0 +1,24 @@
+{
+  "movie": "The Back-up Plan",
+  "model": "gpt-oss:120b",
+  "n_scenes": 132,
+  "num_ctx": 131072,
+  "prompt_tokens": 21865,
+  "output_tokens": 1091,
+  "wall_seconds": 61.0,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Dr. Harris tells Zoe that the empty syringe (crm101404) will make beautiful babies together, offering her the chance to become a mother.\",\n    \"scene\": 0\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Zoe openly declares she wants a baby of her own, turning her vague longing into a concrete goal.\",\n    \"scene\": 3\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The timer in the exam room hits zero, Zoe smiles through tears and watches her legs raised \u2013 she has just undergone the insemination and can\u2019t turn back.\",\n    \"scene\": 4\n  },\n  \"major_setback\": {\n    \"reason\": \"Zoe learns she is pregnant with twins, a shocking and overwhelming revelation that throws her plans into chaos and fear.\",\n    \"scene\": 67\n  },\n  \"climax\": {\n    \"reason\": \"During a C\u2011section, Dr. Harris delivers the twins and hands them to Zoe and Stan, the final, decisive moment that resolves the story.\",\n    \"scene\": 128\n  }\n}",
+  "scenes": [
+    0,
+    3,
+    4,
+    67,
+    128
+  ],
+  "reasons": [
+    "Dr. Harris tells Zoe that the empty syringe (crm101404) will make beautiful babies together, offering her the chance to become a mother.",
+    "Zoe openly declares she wants a baby of her own, turning her vague longing into a concrete goal.",
+    "The timer in the exam room hits zero, Zoe smiles through tears and watches her legs raised \u2013 she has just undergone the insemination and can\u2019t turn back.",
+    "Zoe learns she is pregnant with twins, a shocking and overwhelming revelation that throws her plans into chaos and fear.",
+    "During a C\u2011section, Dr. Harris delivers the twins and hands them to Zoe and Stan, the final, decisive moment that resolves the story."
+  ]
+}

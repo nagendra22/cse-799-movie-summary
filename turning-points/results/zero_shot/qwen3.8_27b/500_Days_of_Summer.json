@@ -1,0 +1,24 @@
+{
+  "movie": "500 Days of Summer",
+  "model": "qwen3.8:27b",
+  "n_scenes": 143,
+  "num_ctx": 131072,
+  "prompt_tokens": 18838,
+  "output_tokens": 2133,
+  "wall_seconds": 142.4,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"After Tom's and Summer's backgrounds have been fully established, Summer walks into the boardroom and Tom sees her for the first time, instantly recognizing her as the soulmate he has always believed in, setting the story's central chance in motion.\",\n    \"scene\": 22\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Alone with Summer in the elevator, Tom decides this is his chance to finally speak to her, shifting from passive observation to actively pursuing a connection and defining his goal of being with her.\",\n    \"scene\": 32\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Outside the karaoke bar, Summer spontaneously wraps her arms around Tom and kisses him, fully committing both of them to a romantic relationship and making it impossible to go back to being strangers.\",\n    \"scene\": 41\n  },\n  \"major_setback\": {\n    \"reason\": \"After Tom punches a man who was harassing Summer at a bar, she tells him she is tired and that what they have is not what she wants, and they walk away from each other in silence, ending the relationship.\",\n    \"scene\": 77\n  },\n  \"climax\": {\n    \"reason\": \"Tom and Summer meet one final time on the same park bench from the opening, she reveals she is married and happy, he admits his belief in soulmates was nonsense, and they part ways with her walking away, resolving the story's central question about true love.\",\n    \"scene\": 142\n  }\n}",
+  "scenes": [
+    22,
+    32,
+    41,
+    77,
+    142
+  ],
+  "reasons": [
+    "After Tom's and Summer's backgrounds have been fully established, Summer walks into the boardroom and Tom sees her for the first time, instantly recognizing her as the soulmate he has always believed in, setting the story's central chance in motion.",
+    "Alone with Summer in the elevator, Tom decides this is his chance to finally speak to her, shifting from passive observation to actively pursuing a connection and defining his goal of being with her.",
+    "Outside the karaoke bar, Summer spontaneously wraps her arms around Tom and kisses him, fully committing both of them to a romantic relationship and making it impossible to go back to being strangers.",
+    "After Tom punches a man who was harassing Summer at a bar, she tells him she is tired and that what they have is not what she wants, and they walk away from each other in silence, ending the relationship.",
+    "Tom and Summer meet one final time on the same park bench from the opening, she reveals she is married and happy, he admits his belief in soulmates was nonsense, and they part ways with her walking away, resolving the story's central question about true love."
+  ]
+}

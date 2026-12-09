@@ -1,0 +1,23 @@
+{
+  "movie": "Total Recall (1990 film)",
+  "title_given": "Total Recall (1990 film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 163,
+  "wall_seconds": 30.4,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Quaid decides to visit Rekall for a fantasy memory implant after seeing the Rekall advertisement, setting the story in motion.\", \"scene\": 12}, \"change_of_plans\": {\"reason\": \"The Rekall procedure goes wrong \u2013 Quaid awakens with an alien implant and a flash of a covert\u2011operative past, defining his new goal to uncover the truth about his identity.\", \"scene\": 38}, \"point_of_no_return\": {\"reason\": \"Quaid boards the transport to Mars (the \u201cMars\u2011bound\u201d shuttle) and fully commits to confronting Cohaagen and the conspiracy.\", \"scene\": 68}, \"major_setback\": {\"reason\": \"He is captured by Cohaagen\u2019s forces, his \u201cwife\u201d Melina is killed, and he is forced to undergo a memory\u2011wipe, seemingly erasing his progress.\", \"scene\": 112}, \"climax\": {\"reason\": \"Quaid triggers the alien reactor, defeats Cohaagen, and the alien reveals his true self, delivering the final resolution of the story.\", \"scene\": 152}}",
+  "scenes": [
+    12,
+    38,
+    68,
+    112,
+    152
+  ],
+  "reasons": [
+    "Quaid decides to visit Rekall for a fantasy memory implant after seeing the Rekall advertisement, setting the story in motion.",
+    "The Rekall procedure goes wrong \u2013 Quaid awakens with an alien implant and a flash of a covert\u2011operative past, defining his new goal to uncover the truth about his identity.",
+    "Quaid boards the transport to Mars (the \u201cMars\u2011bound\u201d shuttle) and fully commits to confronting Cohaagen and the conspiracy.",
+    "He is captured by Cohaagen\u2019s forces, his \u201cwife\u201d Melina is killed, and he is forced to undergo a memory\u2011wipe, seemingly erasing his progress.",
+    "Quaid triggers the alien reactor, defeats Cohaagen, and the alien reveals his true self, delivering the final resolution of the story."
+  ],
+  "knows_film": true
+}

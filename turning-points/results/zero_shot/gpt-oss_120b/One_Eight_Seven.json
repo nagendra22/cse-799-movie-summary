@@ -1,0 +1,24 @@
+{
+  "movie": "One Eight Seven",
+  "model": "gpt-oss:120b",
+  "n_scenes": 149,
+  "num_ctx": 131072,
+  "prompt_tokens": 29330,
+  "output_tokens": 2365,
+  "wall_seconds": 118.4,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Trevor decides to use his bike and briefcase to demonstrate centripetal force in the classroom, launching the central conflict of his teaching assignment.\",\n    \"scene\": 8\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Walter tells Trevor that the 187\u2011coded textbook belongs to a known gangster, giving Trevor a concrete goal to confront the dangerous student Dennis Broadway.\",\n    \"scene\": 10\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Dennis Broadway attacks Trevor with a nail\u2011embedded block of wood, leaving him gravely wounded and forcing him to fully commit to surviving the gang\u2011filled world.\",\n    \"scene\": 12\n  },\n  \"major_setback\": {\n    \"reason\": \"Principal Garcia informs Trevor that, because of the accusations surrounding him, he will be let go at the end of the week, shattering his professional standing.\",\n    \"scene\": 126\n  },\n  \"climax\": {\n    \"reason\": \"In a tense gun showdown, Cesar points a loaded 357 at Trevor, the two exchange fire and Trevor pulls the trigger, delivering the story\u2019s final, fatal resolution.\",\n    \"scene\": 142\n  }\n}",
+  "scenes": [
+    8,
+    10,
+    12,
+    126,
+    142
+  ],
+  "reasons": [
+    "Trevor decides to use his bike and briefcase to demonstrate centripetal force in the classroom, launching the central conflict of his teaching assignment.",
+    "Walter tells Trevor that the 187\u2011coded textbook belongs to a known gangster, giving Trevor a concrete goal to confront the dangerous student Dennis Broadway.",
+    "Dennis Broadway attacks Trevor with a nail\u2011embedded block of wood, leaving him gravely wounded and forcing him to fully commit to surviving the gang\u2011filled world.",
+    "Principal Garcia informs Trevor that, because of the accusations surrounding him, he will be let go at the end of the week, shattering his professional standing.",
+    "In a tense gun showdown, Cesar points a loaded 357 at Trevor, the two exchange fire and Trevor pulls the trigger, delivering the story\u2019s final, fatal resolution."
+  ]
+}

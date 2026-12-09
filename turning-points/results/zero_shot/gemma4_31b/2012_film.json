@@ -1,0 +1,24 @@
+{
+  "movie": "2012 (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 254,
+  "num_ctx": 131072,
+  "prompt_tokens": 28539,
+  "output_tokens": 2035,
+  "wall_seconds": 175.6,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Jackson meets Charlie Frost, who reveals the impending apocalypse and the existence of secret ships built for the elite.\", \"scene\": 32}, \"change_of_plans\": {\"reason\": \"After seeing a crack form on the airport tarmac, Jackson realizes the danger is immediate and decides he must evacuate his family from Los Angeles.\", \"scene\": 45}, \"point_of_no_return\": {\"reason\": \"The family's plane takes off just as Los Angeles is completely destroyed, leaving them with no home to return to and committing them to the journey to China.\", \"scene\": 53}, \"major_setback\": {\"reason\": \"The massive tidal wave finally hits the ships in China, engulfing the vessels and ripping the American ship from its anchorage.\", \"scene\": 206}, \"climax\": {\"reason\": \"Jackson and Noah work together underwater to dislodge the jammed power tool, allowing the stern gate to finally seal and the ship to survive.\", \"scene\": 237}}",
+  "scenes": [
+    32,
+    45,
+    53,
+    206,
+    237
+  ],
+  "reasons": [
+    "Jackson meets Charlie Frost, who reveals the impending apocalypse and the existence of secret ships built for the elite.",
+    "After seeing a crack form on the airport tarmac, Jackson realizes the danger is immediate and decides he must evacuate his family from Los Angeles.",
+    "The family's plane takes off just as Los Angeles is completely destroyed, leaving them with no home to return to and committing them to the journey to China.",
+    "The massive tidal wave finally hits the ships in China, engulfing the vessels and ripping the American ship from its anchorage.",
+    "Jackson and Noah work together underwater to dislodge the jammed power tool, allowing the stern gate to finally seal and the ship to survive."
+  ]
+}

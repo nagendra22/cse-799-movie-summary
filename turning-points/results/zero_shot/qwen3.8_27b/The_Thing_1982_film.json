@@ -1,0 +1,24 @@
+{
+  "movie": "The Thing (1982 film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 177,
+  "num_ctx": 131072,
+  "prompt_tokens": 25726,
+  "output_tokens": 4902,
+  "wall_seconds": 253.2,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The men arrive at the destroyed Norwegian camp and discover the funeral pyre, the charred remains, and the evidence of a violent massacre, presenting the central mystery that drives the entire story.\",\n    \"scene\": 23\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Blair reveals the true nature of the creature\\u2014a life form that can imitate and absorb other organisms cell for cell\\u2014shifting the group's goal from investigation to survival and identification of the infected among them.\",\n    \"scene\": 81\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Bennings is violently consumed by the creature during the snowmobile pursuit, killing a member of the group and making it impossible to retreat or pretend the threat is contained.\",\n    \"scene\": 99\n  },\n  \"major_setback\": {\n    \"reason\": \"The blood plasma storage is discovered to have been sabotaged and drained, destroying the group's only reliable method for identifying the infected and plunging them into total paranoia and mutual suspicion.\",\n    \"scene\": 103\n  },\n  \"climax\": {\n    \"reason\": \"Macready lures the creature into the rec room and detonates the hydrogen tanks, destroying it in a massive explosion that reduces the compound to ruins and ends the threat.\",\n    \"scene\": 173\n  }\n}",
+  "scenes": [
+    23,
+    81,
+    99,
+    103,
+    173
+  ],
+  "reasons": [
+    "The men arrive at the destroyed Norwegian camp and discover the funeral pyre, the charred remains, and the evidence of a violent massacre, presenting the central mystery that drives the entire story.",
+    "Blair reveals the true nature of the creature\u2014a life form that can imitate and absorb other organisms cell for cell\u2014shifting the group's goal from investigation to survival and identification of the infected among them.",
+    "Bennings is violently consumed by the creature during the snowmobile pursuit, killing a member of the group and making it impossible to retreat or pretend the threat is contained.",
+    "The blood plasma storage is discovered to have been sabotaged and drained, destroying the group's only reliable method for identifying the infected and plunging them into total paranoia and mutual suspicion.",
+    "Macready lures the creature into the rec room and detonates the hydrogen tanks, destroying it in a massive explosion that reduces the compound to ruins and ends the threat."
+  ]
+}

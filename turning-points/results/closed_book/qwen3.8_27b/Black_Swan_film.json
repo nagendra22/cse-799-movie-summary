@@ -1,0 +1,23 @@
+{
+  "movie": "Black Swan (film)",
+  "title_given": "Black Swan (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 112,
+  "wall_seconds": 66.8,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Thomas, the ballet director, announces the upcoming Swan Lake production and invites the company to audition, giving Nina the chance to compete for the lead role.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Nina is cast as the lead and Thomas explicitly tells her she must embody both the White Swan and the seductive Black Swan, defining her central goal and raising the stakes.\",\n    \"scene\": 22\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Nina fully embraces the Black Swan persona\u2014cutting her thigh, losing control of her body and mind\u2014and can no longer separate herself from the character, committing irrevocably to the transformation.\",\n    \"scene\": 67\n  },\n  \"major_setback\": {\n    \"reason\": \"Nina suffers a severe injury and a psychotic breakdown during rehearsal, her mother confronts her, and she is on the verge of being replaced, causing everything to collapse.\",\n    \"scene\": 86\n  },\n  \"climax\": {\n    \"reason\": \"During the final performance of the Black Swan, Nina dances with supernatural ferocity, then stabs herself in the abdomen, achieving the perfect, fatal embodiment of the role.\",\n    \"scene\": 109\n  }\n}",
+  "scenes": [
+    12,
+    22,
+    67,
+    86,
+    109
+  ],
+  "reasons": [
+    "Thomas, the ballet director, announces the upcoming Swan Lake production and invites the company to audition, giving Nina the chance to compete for the lead role.",
+    "Nina is cast as the lead and Thomas explicitly tells her she must embody both the White Swan and the seductive Black Swan, defining her central goal and raising the stakes.",
+    "Nina fully embraces the Black Swan persona\u2014cutting her thigh, losing control of her body and mind\u2014and can no longer separate herself from the character, committing irrevocably to the transformation.",
+    "Nina suffers a severe injury and a psychotic breakdown during rehearsal, her mother confronts her, and she is on the verge of being replaced, causing everything to collapse.",
+    "During the final performance of the Black Swan, Nina dances with supernatural ferocity, then stabs herself in the abdomen, achieving the perfect, fatal embodiment of the role."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "One Eight Seven",
+  "title_given": "One Eight Seven",
+  "model": "gemma4:31b",
+  "n_scenes": 149,
+  "wall_seconds": 55.3,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Sean Tillman begins writing a personal diary to vent his frustrations and maintain his sanity while teaching difficult students.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Trevor steals the diary and begins blackmailing Tillman, shifting the objective from surviving the school year to recovering the journal.\",\n    \"scene\": 38\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Tillman decides to engage in a dangerous psychological game of cat-and-mouse with Trevor to reclaim his diary rather than seeking official help.\",\n    \"scene\": 65\n  },\n  \"major_setback\": {\n    \"reason\": \"Trevor's manipulation and the threat of the diary's contents being exposed push Tillman toward a complete mental and professional breakdown.\",\n    \"scene\": 112\n  },\n  \"climax\": {\n    \"reason\": \"Tillman and Trevor have their final, violent confrontation where the power struggle is resolved and the fate of the diary is decided.\",\n    \"scene\": 142\n  }\n}",
+  "scenes": [
+    12,
+    38,
+    65,
+    112,
+    142
+  ],
+  "reasons": [
+    "Sean Tillman begins writing a personal diary to vent his frustrations and maintain his sanity while teaching difficult students.",
+    "Trevor steals the diary and begins blackmailing Tillman, shifting the objective from surviving the school year to recovering the journal.",
+    "Tillman decides to engage in a dangerous psychological game of cat-and-mouse with Trevor to reclaim his diary rather than seeking official help.",
+    "Trevor's manipulation and the threat of the diary's contents being exposed push Tillman toward a complete mental and professional breakdown.",
+    "Tillman and Trevor have their final, violent confrontation where the power struggle is resolved and the fate of the diary is decided."
+  ],
+  "knows_film": true
+}

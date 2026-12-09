@@ -1,0 +1,24 @@
+{
+  "movie": "Unforgiven",
+  "model": "gpt-oss:120b",
+  "n_scenes": 106,
+  "num_ctx": 131072,
+  "prompt_tokens": 29756,
+  "output_tokens": 1908,
+  "wall_seconds": 102.7,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"The story is ignited when Delilah (the \u201ccut\u2011whore\u201d) is brutally assaulted by Mike and his gang, creating the inciting conflict.\",\n    \"scene\": 1\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Delilah offers Munny a sum of money to avenge her, turning the personal outrage into a concrete bounty\u2011driven mission.\",\n    \"scene\": 5\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"A young boy (Will) presents Munny with a bounty for the cowboys, and Munny decides to take up his guns and go after them, fully committing to the revenge.\",\n    \"scene\": 6\n  },\n  \"major_setback\": {\n    \"reason\": \"Munny is ambushed, beaten and captured in a violent showdown, his plan collapses and the townsfolk turn hostile, putting him at his lowest point.\",\n    \"scene\": 45\n  },\n  \"climax\": {\n    \"reason\": \"The final gunfight erupts in the saloon, where Munny confronts Little Bill and the remaining adversaries, delivering the story\u2019s decisive resolution.\",\n    \"scene\": 99\n  }\n}",
+  "scenes": [
+    1,
+    5,
+    6,
+    45,
+    99
+  ],
+  "reasons": [
+    "The story is ignited when Delilah (the \u201ccut\u2011whore\u201d) is brutally assaulted by Mike and his gang, creating the inciting conflict.",
+    "Delilah offers Munny a sum of money to avenge her, turning the personal outrage into a concrete bounty\u2011driven mission.",
+    "A young boy (Will) presents Munny with a bounty for the cowboys, and Munny decides to take up his guns and go after them, fully committing to the revenge.",
+    "Munny is ambushed, beaten and captured in a violent showdown, his plan collapses and the townsfolk turn hostile, putting him at his lowest point.",
+    "The final gunfight erupts in the saloon, where Munny confronts Little Bill and the remaining adversaries, delivering the story\u2019s decisive resolution."
+  ]
+}

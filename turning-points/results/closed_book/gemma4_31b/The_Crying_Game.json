@@ -1,0 +1,23 @@
+{
+  "movie": "The Crying Game",
+  "title_given": "The Crying Game",
+  "model": "gemma4:31b",
+  "n_scenes": 103,
+  "wall_seconds": 51.4,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Fergus meets Dil for the first time, introducing a romantic interest that distracts him from his IRA mission.\",\n    \"scene\": 18\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Fergus decides to actively pursue a relationship with Dil, shifting his primary focus from his duties to his personal desire.\",\n    \"scene\": 32\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Fergus fully commits to Dil and chooses to keep her in his life despite the growing suspicions and pressure from his IRA handlers.\",\n    \"scene\": 54\n  },\n  \"major_setback\": {\n    \"reason\": \"The shocking revelation of Dil's biological sex occurs, coinciding with the IRA's discovery of her identity and their intent to kill her.\",\n    \"scene\": 86\n  },\n  \"climax\": {\n    \"reason\": \"Fergus chooses Dil over his loyalty to the IRA, protecting her during the final confrontation and escaping with her.\",\n    \"scene\": 100\n  }\n}",
+  "scenes": [
+    18,
+    32,
+    54,
+    86,
+    100
+  ],
+  "reasons": [
+    "Fergus meets Dil for the first time, introducing a romantic interest that distracts him from his IRA mission.",
+    "Fergus decides to actively pursue a relationship with Dil, shifting his primary focus from his duties to his personal desire.",
+    "Fergus fully commits to Dil and chooses to keep her in his life despite the growing suspicions and pressure from his IRA handlers.",
+    "The shocking revelation of Dil's biological sex occurs, coinciding with the IRA's discovery of her identity and their intent to kill her.",
+    "Fergus chooses Dil over his loyalty to the IRA, protecting her during the final confrontation and escaping with her."
+  ],
+  "knows_film": true
+}

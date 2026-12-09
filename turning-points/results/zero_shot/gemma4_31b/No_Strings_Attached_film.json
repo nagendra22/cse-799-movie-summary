@@ -1,0 +1,24 @@
+{
+  "movie": "No Strings Attached (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 118,
+  "num_ctx": 131072,
+  "prompt_tokens": 21852,
+  "output_tokens": 2629,
+  "wall_seconds": 229.9,
+  "raw_content": "{\"opportunity\": {\"reason\": \"Adam and Emma reunite in Los Angeles after years of separation, sparking the start of their adult relationship.\", \"scene\": 19}, \"change_of_plans\": {\"reason\": \"Emma establishes a strict set of rules for their sexual relationship to ensure neither of them develops emotional attachments.\", \"scene\": 24}, \"point_of_no_return\": {\"reason\": \"Adam and Emma abandon their current partners and the 'no-strings' facade to be together after a chaotic encounter at a bar.\", \"scene\": 100}, \"major_setback\": {\"reason\": \"Emma decides she cannot handle the vulnerability of a real relationship and breaks things off with Adam.\", \"scene\": 80}, \"climax\": {\"reason\": \"Adam and Emma finally drop all their defenses and reconcile through a raw, shared emotional breakdown.\", \"scene\": 114}}",
+  "scenes": [
+    19,
+    24,
+    100,
+    80,
+    114
+  ],
+  "reasons": [
+    "Adam and Emma reunite in Los Angeles after years of separation, sparking the start of their adult relationship.",
+    "Emma establishes a strict set of rules for their sexual relationship to ensure neither of them develops emotional attachments.",
+    "Adam and Emma abandon their current partners and the 'no-strings' facade to be together after a chaotic encounter at a bar.",
+    "Emma decides she cannot handle the vulnerability of a real relationship and breaks things off with Adam.",
+    "Adam and Emma finally drop all their defenses and reconcile through a raw, shared emotional breakdown."
+  ]
+}

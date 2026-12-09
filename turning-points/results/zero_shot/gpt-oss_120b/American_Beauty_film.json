@@ -1,0 +1,24 @@
+{
+  "movie": "American Beauty (film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 162,
+  "num_ctx": 131072,
+  "prompt_tokens": 22411,
+  "output_tokens": 1622,
+  "wall_seconds": 80.7,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Jane\u2019s opening monologue declares she needs a father\u2011figure, exposing the family\u2019s deep dysfunction and planting the seed of the story\u2019s central conflict.\",\n    \"scene\": 0\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Lester publicly quits his job and blackmails his boss, announcing his intention to break free from his dead\u2011end life and setting a concrete new goal.\",\n    \"scene\": 90\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Lester discovers the old dumbbells in the garage, strips off his clothes and begins an intense workout, symbolising his irreversible commitment to a new, self\u2011reinvented identity.\",\n    \"scene\": 62\n  },\n  \"major_setback\": {\n    \"reason\": \"Carolyn pulls a gun on Lester and fires, shattering the fragile progress he\u2019s made and plunging the family into violent chaos.\",\n    \"scene\": 97\n  },\n  \"climax\": {\n    \"reason\": \"Lester lies dead on the kitchen table while Ricky looks at his lifeless body, delivering the story\u2019s final, shocking resolution.\",\n    \"scene\": 147\n  }\n}",
+  "scenes": [
+    0,
+    90,
+    62,
+    97,
+    147
+  ],
+  "reasons": [
+    "Jane\u2019s opening monologue declares she needs a father\u2011figure, exposing the family\u2019s deep dysfunction and planting the seed of the story\u2019s central conflict.",
+    "Lester publicly quits his job and blackmails his boss, announcing his intention to break free from his dead\u2011end life and setting a concrete new goal.",
+    "Lester discovers the old dumbbells in the garage, strips off his clothes and begins an intense workout, symbolising his irreversible commitment to a new, self\u2011reinvented identity.",
+    "Carolyn pulls a gun on Lester and fires, shattering the fragile progress he\u2019s made and plunging the family into violent chaos.",
+    "Lester lies dead on the kitchen table while Ricky looks at his lifeless body, delivering the story\u2019s final, shocking resolution."
+  ]
+}

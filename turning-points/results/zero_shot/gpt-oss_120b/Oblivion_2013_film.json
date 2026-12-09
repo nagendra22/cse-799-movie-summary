@@ -1,0 +1,24 @@
+{
+  "movie": "Oblivion (2013 film)",
+  "model": "gpt-oss:120b",
+  "n_scenes": 166,
+  "num_ctx": 131072,
+  "prompt_tokens": 25316,
+  "output_tokens": 1731,
+  "wall_seconds": 88.5,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Jack\u2019s routine is interrupted by the alarm and the flight\u2011attendant briefing that assigns him a support run on the resource\u2011gatherers, pulling him out of his ordinary life and into the story\u2019s adventure.\",\n    \"scene\": 5\n  },\n  \"change_of_plans\": {\n    \"reason\": \"When Jack reaches the downed drone and discovers its fuel cell missing, his mission pivots from a routine supply run to a personal quest to investigate and recover the mysterious technology.\",\n    \"scene\": 9\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Jack loads the bomb, aligns the bubbleship toward the looming Tet and launches, irrevocably committing himself to the dangerous plan to destroy the alien construct.\",\n    \"scene\": 145\n  },\n  \"major_setback\": {\n    \"reason\": \"The bubbleship is crippled by drone\u202f166\u2019s attack and a radiation warning, leaving Jack, Julia and the ship badly damaged and the mission on the brink of failure.\",\n    \"scene\": 115\n  },\n  \"climax\": {\n    \"reason\": \"The Tet erupts in a massive deuterium\u2011fission explosion, delivering the story\u2019s final, decisive resolution.\",\n    \"scene\": 161\n  }\n}",
+  "scenes": [
+    5,
+    9,
+    145,
+    115,
+    161
+  ],
+  "reasons": [
+    "Jack\u2019s routine is interrupted by the alarm and the flight\u2011attendant briefing that assigns him a support run on the resource\u2011gatherers, pulling him out of his ordinary life and into the story\u2019s adventure.",
+    "When Jack reaches the downed drone and discovers its fuel cell missing, his mission pivots from a routine supply run to a personal quest to investigate and recover the mysterious technology.",
+    "Jack loads the bomb, aligns the bubbleship toward the looming Tet and launches, irrevocably committing himself to the dangerous plan to destroy the alien construct.",
+    "The bubbleship is crippled by drone\u202f166\u2019s attack and a radiation warning, leaving Jack, Julia and the ship badly damaged and the mission on the brink of failure.",
+    "The Tet erupts in a massive deuterium\u2011fission explosion, delivering the story\u2019s final, decisive resolution."
+  ]
+}

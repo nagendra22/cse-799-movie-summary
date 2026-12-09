@@ -1,0 +1,24 @@
+{
+  "movie": "American Beauty (film)",
+  "model": "qwen3.8:27b",
+  "n_scenes": 162,
+  "num_ctx": 131072,
+  "prompt_tokens": 22886,
+  "output_tokens": 2732,
+  "wall_seconds": 174.2,
+  "raw_content": "{\n  \"opportunity\": {\n    \"reason\": \"Lester watches Angela dance at the basketball game and becomes transfixed, introducing the possibility of a new, vibrant life beyond his suburban prison.\",\n    \"scene\": 28\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Lester masturbates in front of Carolyn and declares 'I refuse to live like this,' defining his new goal of living freely and reclaiming his sexuality.\",\n    \"scene\": 68\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Lester confronts Brad, blackmails him for his severance package, and quits his job, fully committing to his new path with no way back to his old life.\",\n    \"scene\": 75\n  },\n  \"major_setback\": {\n    \"reason\": \"The Colonel discovers Ricky is a drug dealer, calls him a 'cocksucker,' and kicks him out of the house, shattering the family unit and triggering a cascade of consequences.\",\n    \"scene\": 121\n  },\n  \"climax\": {\n    \"reason\": \"Carolyn shoots Lester in the head while he gazes at a happy family photograph, the final act of violence that resolves the story and reveals the true cost of suburban emptiness.\",\n    \"scene\": 145\n  }\n}",
+  "scenes": [
+    28,
+    68,
+    75,
+    121,
+    145
+  ],
+  "reasons": [
+    "Lester watches Angela dance at the basketball game and becomes transfixed, introducing the possibility of a new, vibrant life beyond his suburban prison.",
+    "Lester masturbates in front of Carolyn and declares 'I refuse to live like this,' defining his new goal of living freely and reclaiming his sexuality.",
+    "Lester confronts Brad, blackmails him for his severance package, and quits his job, fully committing to his new path with no way back to his old life.",
+    "The Colonel discovers Ricky is a drug dealer, calls him a 'cocksucker,' and kicks him out of the house, shattering the family unit and triggering a cascade of consequences.",
+    "Carolyn shoots Lester in the head while he gazes at a happy family photograph, the final act of violence that resolves the story and reveals the true cost of suburban emptiness."
+  ]
+}

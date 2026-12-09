@@ -1,0 +1,23 @@
+{
+  "movie": "The Wedding Date",
+  "title_given": "The Wedding Date",
+  "model": "qwen3.8:27b",
+  "n_scenes": 134,
+  "wall_seconds": 61.3,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Alex, desperate to be married before turning 31, meets a charming stranger named Greg at a New York bar and they strike a deal to pretend to be a couple for her sister's wedding in Italy.\",\n    \"scene\": 20\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Alex and Greg solidify their arrangement and actually travel to Italy, committing to the pretense of an engagement, which sets the main romantic plot in full motion.\",\n    \"scene\": 38\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"During the wedding weekend in Italy, Alex and Greg share an intimate night and publicly present themselves as a real couple, making it impossible to simply walk away from the connection they've formed.\",\n    \"scene\": 65\n  },\n  \"major_setback\": {\n    \"reason\": \"The truth about their fake relationship is exposed (by Alex's sister or another guest), shattering the pretense and causing Alex and Greg to separate and retreat into their separate lives.\",\n    \"scene\": 95\n  },\n  \"climax\": {\n    \"reason\": \"Alex confronts her fear of commitment and reaches out to Greg, and the two finally acknowledge their genuine love for each other, resolving the central question of whether she can be truly happy in a real relationship.\",\n    \"scene\": 125\n  }\n}",
+  "scenes": [
+    20,
+    38,
+    65,
+    95,
+    125
+  ],
+  "reasons": [
+    "Alex, desperate to be married before turning 31, meets a charming stranger named Greg at a New York bar and they strike a deal to pretend to be a couple for her sister's wedding in Italy.",
+    "Alex and Greg solidify their arrangement and actually travel to Italy, committing to the pretense of an engagement, which sets the main romantic plot in full motion.",
+    "During the wedding weekend in Italy, Alex and Greg share an intimate night and publicly present themselves as a real couple, making it impossible to simply walk away from the connection they've formed.",
+    "The truth about their fake relationship is exposed (by Alex's sister or another guest), shattering the pretense and causing Alex and Greg to separate and retreat into their separate lives.",
+    "Alex confronts her fear of commitment and reaches out to Greg, and the two finally acknowledge their genuine love for each other, resolving the central question of whether she can be truly happy in a real relationship."
+  ],
+  "knows_film": true
+}

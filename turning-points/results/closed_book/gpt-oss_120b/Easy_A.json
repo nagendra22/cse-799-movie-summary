@@ -1,0 +1,23 @@
+{
+  "movie": "Easy A",
+  "title_given": "Easy A",
+  "model": "gpt-oss:120b",
+  "n_scenes": 106,
+  "wall_seconds": 37.5,
+  "raw_content": "{\"knows_film\": true, \"opportunity\": {\"reason\": \"Olive is asked by her friend Rhiannon to lie about losing her virginity to protect Rhiannon\u2019s boyfriend\u2019s reputation, sparking the rumor that launches the whole plot.\", \"scene\": 7}, \"change_of_plans\": {\"reason\": \"Seeing the rumor spread, Olive decides to lean into it, creates the \u201cScarlet Letter\u201d blog and starts using the scandal to boost her social standing.\", \"scene\": 18}, \"point_of_no_return\": {\"reason\": \"Olive publicly embraces the \u201cwhore\u201d label by posting the first blog entry and accepting the scarlet\u2011letter \u201cA\u201d on her locker, committing fully to the deception.\", \"scene\": 30}, \"major_setback\": {\"reason\": \"The lie unravels when Marion\u2019s mother confronts Olive, leading to a humiliating school\u2011assembly showdown, a suspension, and her mother discovering the truth.\", \"scene\": 55}, \"climax\": {\"reason\": \"At the final school assembly Olive delivers a heartfelt speech, clears her name, gets the \u201cA\u201d back (both the letter and her grade), and secures her college acceptance.\", \"scene\": 95}}",
+  "scenes": [
+    7,
+    18,
+    30,
+    55,
+    95
+  ],
+  "reasons": [
+    "Olive is asked by her friend Rhiannon to lie about losing her virginity to protect Rhiannon\u2019s boyfriend\u2019s reputation, sparking the rumor that launches the whole plot.",
+    "Seeing the rumor spread, Olive decides to lean into it, creates the \u201cScarlet Letter\u201d blog and starts using the scandal to boost her social standing.",
+    "Olive publicly embraces the \u201cwhore\u201d label by posting the first blog entry and accepting the scarlet\u2011letter \u201cA\u201d on her locker, committing fully to the deception.",
+    "The lie unravels when Marion\u2019s mother confronts Olive, leading to a humiliating school\u2011assembly showdown, a suspension, and her mother discovering the truth.",
+    "At the final school assembly Olive delivers a heartfelt speech, clears her name, gets the \u201cA\u201d back (both the letter and her grade), and secures her college acceptance."
+  ],
+  "knows_film": true
+}

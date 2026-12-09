@@ -1,0 +1,23 @@
+{
+  "movie": "The Back-up Plan",
+  "title_given": "The Back-up Plan",
+  "model": "qwen3.8:27b",
+  "n_scenes": 132,
+  "wall_seconds": 51.2,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Lucy's IVF attempt fails, prompting her to consider alternative ways to have a baby and setting the story in motion.\",\n    \"scene\": 20\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Lucy decides to use a sperm donor to conceive, defining the central goal of the story and shifting the narrative into active pursuit of motherhood.\",\n    \"scene\": 33\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Lucy goes through with the sperm donation and becomes pregnant, fully committing to the path of having a child on her own terms.\",\n    \"scene\": 60\n  },\n  \"major_setback\": {\n    \"reason\": \"Alex discovers the baby is not his and the relationship shatters, forcing Lucy to confront the consequences of her secret and risking both the pregnancy and her future with Alex.\",\n    \"scene\": 95\n  },\n  \"climax\": {\n    \"reason\": \"Lucy gives birth to her baby and reconciles with Alex, resolving the central conflict between her desire for motherhood and her desire for a partner.\",\n    \"scene\": 127\n  }\n}",
+  "scenes": [
+    20,
+    33,
+    60,
+    95,
+    127
+  ],
+  "reasons": [
+    "Lucy's IVF attempt fails, prompting her to consider alternative ways to have a baby and setting the story in motion.",
+    "Lucy decides to use a sperm donor to conceive, defining the central goal of the story and shifting the narrative into active pursuit of motherhood.",
+    "Lucy goes through with the sperm donation and becomes pregnant, fully committing to the path of having a child on her own terms.",
+    "Alex discovers the baby is not his and the relationship shatters, forcing Lucy to confront the consequences of her secret and risking both the pregnancy and her future with Alex.",
+    "Lucy gives birth to her baby and reconciles with Alex, resolving the central conflict between her desire for motherhood and her desire for a partner."
+  ],
+  "knows_film": true
+}

@@ -1,0 +1,23 @@
+{
+  "movie": "The Shining (film)",
+  "title_given": "The Shining (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 230,
+  "wall_seconds": 51.4,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"Jack Torrance is offered the job as the winter caretaker of the Overlook Hotel.\",\n    \"scene\": 12\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The family arrives at the hotel, and the goal shifts to surviving the winter isolation while Jack attempts to finish his novel.\",\n    \"scene\": 48\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The first heavy snowfall completely cuts off the hotel from the outside world, trapping the family inside.\",\n    \"scene\": 72\n  },\n  \"major_setback\": {\n    \"reason\": \"Jack's descent into madness is complete, and he begins a violent, murderous hunt for Wendy and Danny.\",\n    \"scene\": 185\n  },\n  \"climax\": {\n    \"reason\": \"Danny lures Jack into the hedge maze, where Jack becomes lost and eventually freezes to death.\",\n    \"scene\": 222\n  }\n}",
+  "scenes": [
+    12,
+    48,
+    72,
+    185,
+    222
+  ],
+  "reasons": [
+    "Jack Torrance is offered the job as the winter caretaker of the Overlook Hotel.",
+    "The family arrives at the hotel, and the goal shifts to surviving the winter isolation while Jack attempts to finish his novel.",
+    "The first heavy snowfall completely cuts off the hotel from the outside world, trapping the family inside.",
+    "Jack's descent into madness is complete, and he begins a violent, murderous hunt for Wendy and Danny.",
+    "Danny lures Jack into the hedge maze, where Jack becomes lost and eventually freezes to death."
+  ],
+  "knows_film": true
+}

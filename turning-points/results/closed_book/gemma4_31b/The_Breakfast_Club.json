@@ -1,0 +1,23 @@
+{
+  "movie": "The Breakfast Club",
+  "title_given": "The Breakfast Club",
+  "model": "gemma4:31b",
+  "n_scenes": 42,
+  "wall_seconds": 55.7,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"The five students from different social cliques arrive and are settled into the library for their Saturday detention.\",\n    \"scene\": 3\n  },\n  \"change_of_plans\": {\n    \"reason\": \"Principal Vernon assigns them the task of writing an essay on who they think they are, establishing the central conflict and goal of the day.\",\n    \"scene\": 8\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"The group moves past their initial hostilities and begins a deep, honest conversation about their personal struggles and parental pressures.\",\n    \"scene\": 22\n  },\n  \"major_setback\": {\n    \"reason\": \"The fragile bond is tested by internal conflicts and the realization of the social barriers they must return to once detention ends.\",\n    \"scene\": 32\n  },\n  \"climax\": {\n    \"reason\": \"Brian writes a single, collective essay on behalf of the group, acknowledging their shared humanity and defying the stereotypes imposed upon them.\",\n    \"scene\": 39\n  }\n}",
+  "scenes": [
+    3,
+    8,
+    22,
+    32,
+    39
+  ],
+  "reasons": [
+    "The five students from different social cliques arrive and are settled into the library for their Saturday detention.",
+    "Principal Vernon assigns them the task of writing an essay on who they think they are, establishing the central conflict and goal of the day.",
+    "The group moves past their initial hostilities and begins a deep, honest conversation about their personal struggles and parental pressures.",
+    "The fragile bond is tested by internal conflicts and the realization of the social barriers they must return to once detention ends.",
+    "Brian writes a single, collective essay on behalf of the group, acknowledging their shared humanity and defying the stereotypes imposed upon them."
+  ],
+  "knows_film": true
+}

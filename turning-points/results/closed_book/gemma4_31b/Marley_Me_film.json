@@ -1,0 +1,23 @@
+{
+  "movie": "Marley & Me (film)",
+  "title_given": "Marley & Me (film)",
+  "model": "gemma4:31b",
+  "n_scenes": 218,
+  "wall_seconds": 48.2,
+  "raw_content": "{\n  \"knows_film\": true,\n  \"opportunity\": {\n    \"reason\": \"John and Jenny decide to adopt a Labrador puppy to test their readiness for parenthood.\",\n    \"scene\": 15\n  },\n  \"change_of_plans\": {\n    \"reason\": \"The couple realizes Marley is exceptionally destructive and difficult, shifting their goal from a simple test to a struggle to train and keep him.\",\n    \"scene\": 35\n  },\n  \"point_of_no_return\": {\n    \"reason\": \"Despite the chaos and the move to Florida, the couple fully commits to Marley as a permanent member of their growing family.\",\n    \"scene\": 100\n  },\n  \"major_setback\": {\n    \"reason\": \"Marley's health declines significantly in his old age, and the family is faced with the reality that he is terminally ill.\",\n    \"scene\": 190\n  },\n  \"climax\": {\n    \"reason\": \"John makes the heartbreaking decision to put Marley to sleep, providing a final resolution to their bond.\",\n    \"scene\": 210\n  }\n}",
+  "scenes": [
+    15,
+    35,
+    100,
+    190,
+    210
+  ],
+  "reasons": [
+    "John and Jenny decide to adopt a Labrador puppy to test their readiness for parenthood.",
+    "The couple realizes Marley is exceptionally destructive and difficult, shifting their goal from a simple test to a struggle to train and keep him.",
+    "Despite the chaos and the move to Florida, the couple fully commits to Marley as a permanent member of their growing family.",
+    "Marley's health declines significantly in his old age, and the family is faced with the reality that he is terminally ill.",
+    "John makes the heartbreaking decision to put Marley to sleep, providing a final resolution to their bond."
+  ],
+  "knows_film": true
+}
