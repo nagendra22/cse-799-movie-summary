@@ -14,7 +14,8 @@ Hours of Affective Reports to Explore Emotions in Naturalistic Contexts*](https:
 Scientific Data 12, 797, 2025; data on Figshare, [doi:10.6084/m9.figshare.28255745](https://doi.org/10.6084/m9.figshare.28255745))
 holds second-by-second ratings of 20
 emotions by 10 viewers per movie, for 60 feature films, with precomputed picture, sound and word
-features. It is distributed on Figshare as one archive per movie. It does not include the films.
+features. It is distributed on Figshare as one archive per movie, under a Creative Commons
+licence. It does not include the films.
 This project uses 59 of the 60 movies: 353,865 seconds, or 11,432 windows of 30 seconds.
 [DATA_NOTES.md](DATA_NOTES.md) describes the files in detail.
 
