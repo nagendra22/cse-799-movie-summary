@@ -30,7 +30,7 @@ models/trained_dialogue/
     Emotion: REELMO's 1060 Hours of Affective Reports to Explore Emotions in
     Naturalistic Contexts", Scientific Data 12, 797 (2025),
     doi:10.1038/s41597-025-05159-6. Dataset: doi:10.6084/m9.figshare.28255745,
-    released under a Creative Commons licence.
+    released under a Creative Commons Attribution (CC BY) licence.
 
 outputs/valkaama-2010/
     tp_story_emotion_16min/           summary cut of the film, its
