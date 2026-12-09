@@ -2,7 +2,7 @@
 """Emotion curves of a film from its subtitle file, with a saved words-only model. Nothing is trained.
 
 Usage:
-    HF_HOME=/home/nagendra/hf HF_HUB_OFFLINE=1 python -I scripts/predict_saved_model.py \
+    HF_HUB_OFFLINE=1 python -I scripts/predict_saved_model.py \
         --saved ../data/models/trained_dialogue/model.npz --name valkaama-2010 \
         --srt data/new_movies/valkaama-2010/Valkaama_Subtitles_en.srt --duration 5586 --out-dir <folder>
 
