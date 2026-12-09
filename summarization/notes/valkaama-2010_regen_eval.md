@@ -2,8 +2,8 @@
 
 Each test takes a 2-second piece of the original film, gives a video model the piece's real
 first frame, real last frame and a text description, and compares the generated piece with the
-original. Command: `.venv-wan/bin/python scripts/bridge.py valkaama-2010 --regen-at <seconds> --seconds 2 --model <name>`.
-Outputs (not in git): `data/renders/valkaama-2010/regen/<start>_2.0s/`.
+original. Command: `.venv-wan/bin/python scripts/regen_test.py valkaama-2010 --at <seconds> --seconds 2 --model <name>`.
+Outputs (not in git): `data/work/valkaama-2010/regen_test/<start>_2.0s/`.
 
 SSIM and PSNR compare generated and original frames pixel by pixel (SSIM 1.0 = identical). The
 "what it shows" column is from still frames only; the videos have not been reviewed in motion.
@@ -33,12 +33,6 @@ LTX-2.5 (gated on Hugging Face, needs a logged-in account that accepted its lice
 | Crosses a cut between two shots | 2305.28 | 0.85 | 19.3 dB | cross-fades between the shots (double exposure) instead of cutting |
 
 Each of these took 3.5 to 4 minutes for 2 seconds of film.
-
-## Bridge between two different scenes (earlier trial)
-
-Scene 8 last frame to scene 23 first frame, wan21-flf2v-14b, 20 steps, 2 s: starts and ends on the
-real frames; in between a fast camera move and an invented person crossing the foreground (the
-prompt mentioned a man with a backpack walking up).
 
 ## Hybrid reconstruction of a whole scene (scripts/hybrid.py)
 

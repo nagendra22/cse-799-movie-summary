@@ -1,17 +1,18 @@
-# movie-turning-points
+# Turning points: the five narrative turning points of a film
 
-Predicting the five narrative turning points of a movie (Opportunity, Change of Plans,
-Point of No Return, Major Setback, Climax) at the scene level.
+This component predicts the five narrative turning points of a movie (Opportunity, Change of
+Plans, Point of No Return, Major Setback, Climax) at the scene level.
 
 The starting point is the task defined by TRIPOD (Papalampidi et al., EMNLP 2019) and
-GraphTP (Papalampidi et al., AAAI 2021). This repo tries current approaches on the same
-data, beginning with zero-shot LLM prompting over full screenplays, and then applies them
-to the films in the REELMO emotion dataset.
+GraphTP (Papalampidi et al., AAAI 2021). This component tries a current approach on the same
+data, zero-shot LLM prompting over full screenplays, and applies it to films outside the
+dataset. The summarization component keeps the scenes it picks.
 
 ## Status
 
-Data loading, scoring, position baselines and a zero-shot LLM baseline (three local models)
-are in place. Trained models and the REELMO application are still to come.
+A checkpoint. In place: data loading, scoring, position baselines, a zero-shot LLM baseline with
+three local models, checks for memorisation, and prediction for a film outside TRIPOD. The next
+step is to replace the zero-shot model with a fine-tuned omni model that works from the video.
 
 ## Data
 
@@ -29,50 +30,60 @@ A scene is a screenplay scene: the text between one `INT.`/`EXT.` heading and th
 ## Setup
 
 ```bash
-bash scripts/download_data.sh
+python3 -m venv .venv && .venv/bin/python -m pip install -e .   # then `python -m tp....` works from any folder
+bash scripts/download_data.sh                                   # only for the analyses; prints how to get the feature archive
 ```
 
-Then follow the printed instructions for the feature archive.
+Also needed: [Ollama](https://ollama.com) serving the model locally with a context window of at
+least 131072 tokens (for any run that calls a model), and `pdftotext` to read a screenplay PDF.
 
-## Usage
-
-Run from the repo root. Requires Python 3 with NumPy, and Matplotlib for the figures. The
-zero-shot run also needs [Ollama](https://ollama.com) serving the model locally, with a
-context window of at least 131072 tokens.
+## Predicting a new film
 
 ```bash
-PYTHONPATH=src python3 -m unittest discover tests   # scorer tests
-PYTHONPATH=src python3 -m tp.baselines              # position baselines
-PYTHONPATH=src python3 -m tp.zero_shot --model gemma4:31b                # all 38 test movies
-PYTHONPATH=src python3 -m tp.zero_shot --model gemma4:31b --score-only   # rescore saved results
-PYTHONPATH=src python3 -m tp.report                 # results tables and gold position figure
-PYTHONPATH=src python3 -m tp.analysis               # breakdowns of the zero-shot results
-PYTHONPATH=src python3 -m tp.closed_book --model gemma4:31b   # title-only control
-PYTHONPATH=src python3 -m tp.popularity             # Wikipedia page views (needs internet)
-PYTHONPATH=src python3 -m tp.memorisation           # memorisation tables
+python -m tp.predict <screenplay.pdf or .txt> --name <film> --model gemma4:31b [--out <file>]
 ```
 
-To predict for a film outside TRIPOD, convert its screenplay to scenes and run the same
-command with the name you gave it (needs `pdftotext` for a PDF):
+The screenplay is turned into numbered scenes, the model reads all of them and picks one scene
+per turning point, and the result is saved (without `--out`, to
+`results/zero_shot/<model>/<film>.json`). The result names each pick by its scene number and
+heading in the screenplay, with the model's reason. A film outside TRIPOD has no gold labels,
+so nothing is scored. For Valkaama this takes about three minutes.
+
+From the repository root, `./run_film.sh <film> turning-points` runs this and writes
+`data/work/<film>/turning_points/<model>.json`, which the summarization component reads. That
+component maps the picks to times in the film through its screenplay alignment.
+`tp.screenplay` and `tp.zero_shot --movie` are the two steps `tp.predict` combines.
+
+## Reproducing the analyses
+
+To rebuild every table and figure from the saved model answers, without running a model:
 
 ```bash
-PYTHONPATH=src python3 -m tp.screenplay data/screenplays/<film>/<file>.pdf --name <film>
-PYTHONPATH=src python3 -m tp.zero_shot --model gemma4:31b --movie <film>
+bash scripts/rebuild_tables.sh
 ```
 
-The result file names each pick by its scene number and heading in the screenplay. There
-are no gold labels for such films, so nothing is scored.
+To run the models again (each is resumable and skips movies that have a saved answer):
+
+```bash
+python -m tp.zero_shot --model gemma4:31b      # all 38 test movies; also qwen3.8:27b and gpt-oss:120b
+python -m tp.closed_book --model gemma4:31b    # title-only control
+python -m tp.popularity                        # Wikipedia page views (needs internet)
+```
+
+The single steps behind the rebuild script are `tp.baselines`, `tp.zero_shot --score-only`,
+`tp.closed_book --score-only`, `tp.report`, `tp.analysis` and `tp.memorisation`. The scorer's
+tests run with `python -m unittest discover tests`.
 
 ## Layout
 
 ```
-src/tp/      loader (data.py), scorer (metrics.py), baselines, zero-shot runner,
-             report builder, analysis
+src/tp/      loader (data.py), scorer (metrics.py), baselines, zero-shot runner, new-film
+             prediction (screenplay.py, predict.py), report builder, analysis, memorisation checks
 tests/       scorer tests
-results/     scores, tables and figures
-scripts/     data download
+results/     saved model answers, scores, tables and figures
+scripts/     data download, table rebuild
 external/    third-party repos (git-ignored)
-data/        downloaded features and screenplays (git-ignored)
+data/        downloaded features and screenplay scenes (git-ignored)
 ```
 
 ## Evaluation

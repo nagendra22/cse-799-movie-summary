@@ -4,7 +4,7 @@
 
 - Licence: CC BY-SA 3.0
 - Attribution: Valkaama Open Source Movie Project (www.valkaama.com), directed by Tim Baumann
-- Any cut or render of this film carries the same licence. Renders stay under `data/renders/`.
+- Any cut or render of this film carries the same licence and must carry its attribution.
 
 ## Video file
 

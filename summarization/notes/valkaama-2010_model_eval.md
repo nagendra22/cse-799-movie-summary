@@ -2,8 +2,8 @@
 
 Five models described the same 38 clips (`notes/valkaama-2010_eval_clips.txt`),
 each with the same prompt and the clip's subtitle text. Outputs are in
-`data/outputs/valkaama-2010/windows/` (Qwen2.5-Omni) and
-`data/outputs/valkaama-2010/variants/<variant>/windows/` (the others).
+`data/work/valkaama-2010/analysis/windows/` (Qwen2.5-Omni) and
+`data/work/valkaama-2010/analysis/variants/<variant>/windows/` (the others).
 
 The scores below are one reader's judgement (Claude's) of each description
 against the screenplay. They have not been checked by a person against the
