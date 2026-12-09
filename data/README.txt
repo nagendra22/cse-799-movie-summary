@@ -1,8 +1,13 @@
-CSE 799 movie summarization: inputs, model and reference outputs
-================================================================
+A Hybrid Extractive-Generative Framework for Affective Movie Summarization
+Inputs, model and reference outputs (CSE 799 project)
+==========================================================================
 
-These files accompany the project's code repository. The repository's download
-command fetches them and checks each one against SHA256SUMS.txt.
+These files accompany the project's code repository:
+https://github.com/nagendra22/cse-799-movie-summary
+
+Download this folder into the repository's data/ folder, so that data/inputs/,
+data/models/ and data/outputs/ exist, then run  python3 scripts/check_data.py
+to check each file against SHA256SUMS.txt.
 
 inputs/valkaama-2010/
     Valkaama_1080p.mkv          the film
