@@ -9,7 +9,10 @@ This component predicts 20 viewer emotions for every 30 seconds of a film. It ha
 
 ## Data
 
-[REELMO](https://doi.org/10.1038/s41597-025-05159-6) holds second-by-second ratings of 20
+REELMO (Sampaolo, Handjaras, Lettieri and Cecchetti, [*Lights, Camera, Emotion: REELMO's 1060
+Hours of Affective Reports to Explore Emotions in Naturalistic Contexts*](https://doi.org/10.1038/s41597-025-05159-6),
+Scientific Data 12, 797, 2025; data on Figshare, [doi:10.6084/m9.figshare.28255745](https://doi.org/10.6084/m9.figshare.28255745))
+holds second-by-second ratings of 20
 emotions by 10 viewers per movie, for 60 feature films, with precomputed picture, sound and word
 features. It is distributed on Figshare as one archive per movie. It does not include the films.
 This project uses 59 of the 60 movies: 353,865 seconds, or 11,432 windows of 30 seconds.
