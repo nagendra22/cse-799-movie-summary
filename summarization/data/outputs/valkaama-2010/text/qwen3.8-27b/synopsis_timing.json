@@ -1,0 +1,14 @@
+{
+ "step": "synopsis",
+ "model": "qwen3.8:27b",
+ "sentences": 19,
+ "words": 590,
+ "scenes_cited": 18,
+ "scenes_total": 43,
+ "seconds": 191.3,
+ "input_tokens": 9918,
+ "output_tokens": 6423,
+ "attempts": 1,
+ "citation_problems": [],
+ "wall_seconds": 706.8
+}

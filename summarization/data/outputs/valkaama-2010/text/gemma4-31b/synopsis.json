@@ -1,0 +1,90 @@
+{
+ "sentences": [
+  {
+   "paragraph": 1,
+   "text": "Lasse and Runa share a reflective conversation in a park, eventually deciding to leave together.",
+   "scenes": [
+    "s001"
+   ]
+  },
+  {
+   "paragraph": 1,
+   "text": "Simultaneously, a woman discovers that a person named Lasse Ljandi does not exist, though she later learns from an office that he had traveled to Gothenburg.",
+   "scenes": [
+    "s009",
+    "s014"
+   ]
+  },
+  {
+   "paragraph": 2,
+   "text": "A man in a black leather jacket provides a man in a wheelchair with keys to a legacy in a flat.",
+   "scenes": [
+    "s009"
+   ]
+  },
+  {
+   "paragraph": 2,
+   "text": "This man in the leather jacket and a curly-haired man decide to travel together toward Inarijärvi.",
+   "scenes": [
+    "s023"
+   ]
+  },
+  {
+   "paragraph": 2,
+   "text": "During their journey, the curly-haired man reflects on his past travels and decides to settle down in Valkaama.",
+   "scenes": [
+    "s025"
+   ]
+  },
+  {
+   "paragraph": 2,
+   "text": "Their travels are marked by moments of reflection and a hostile confrontation with a woman named Marie.",
+   "scenes": [
+    "s029",
+    "s030"
+   ]
+  },
+  {
+   "paragraph": 3,
+   "text": "In another sequence, Lasse and Ari Kjelva discuss letters Lasse wrote and decide to move into a new community together.",
+   "scenes": [
+    "s038"
+   ]
+  },
+  {
+   "paragraph": 3,
+   "text": "However, the situation turns tragic when Ari dies.",
+   "scenes": [
+    "s036"
+   ]
+  },
+  {
+   "paragraph": 3,
+   "text": "Lasse and a woman emotionally reunite to discuss Ari's death and the community envisioned by Lasse's father.",
+   "scenes": [
+    "s036"
+   ]
+  },
+  {
+   "paragraph": 4,
+   "text": "The curly-haired man later confronts Lasse, accusing him of deserting Ari to be with Runa, which led to Ari's suicide.",
+   "scenes": [
+    "s041"
+   ]
+  },
+  {
+   "paragraph": 4,
+   "text": "This hostile interaction eventually shifts into a group alliance as others join them.",
+   "scenes": [
+    "s041"
+   ]
+  },
+  {
+   "paragraph": 4,
+   "text": "Finally, a group of people on a hillside decides to remain in their current location rather than return home.",
+   "scenes": [
+    "s042"
+   ]
+  }
+ ]
+}

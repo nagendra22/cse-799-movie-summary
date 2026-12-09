@@ -1,0 +1,82 @@
+{
+ "scorer": "turning_points",
+ "trained": false,
+ "source": "screenplay",
+ "model": "gemma4:31b",
+ "film": "valkaama-2010",
+ "source_file": "/home/nagendra/ub/graphtp-tripod/results/zero_shot/gemma4_31b/valkaama-2010.json",
+ "source_repo_commit": "f59dbb3",
+ "source_file_committed": true,
+ "unmapped": [
+  "major_setback"
+ ],
+ "ambiguous": [],
+ "picks": [
+  {
+   "turning_point": "opportunity",
+   "script_scene": 6,
+   "heading": "INT. HALMSTAD - RUNA’S HOME – MORNING",
+   "scene": "s004",
+   "candidate_scenes": [
+    "s004"
+   ],
+   "reason": "Runa discovers a mysterious letter mentioning a homecoming, which triggers her curiosity and disrupts the status quo."
+  },
+  {
+   "turning_point": "change_of_plans",
+   "script_scene": 31,
+   "heading": "EXT. GOTHENBURG - RIVERBANK – DAY",
+   "scene": "s023",
+   "candidate_scenes": [
+    "s023"
+   ],
+   "reason": "Magnus and Lasse meet and decide to travel together toward the poetic community of Valkaama, establishing the main journey of the story."
+  },
+  {
+   "turning_point": "point_of_no_return",
+   "script_scene": 45,
+   "heading": "INT. HALMSTAD - RUNA’S HOME – NIGHT",
+   "scene": "s035",
+   "candidate_scenes": [
+    "s035"
+   ],
+   "reason": "Runa books an expensive and immediate flight to Finland, fully committing herself to finding Lasse regardless of the cost."
+  },
+  {
+   "turning_point": "major_setback",
+   "script_scene": 43,
+   "heading": "EXT. GÄLLIVARE - CAMP – NIGHT",
+   "scene": null,
+   "candidate_scenes": [],
+   "reason": "Lasse discovers the truth about Magnus's identity and disappears, shattering their partnership and leaving the quest in jeopardy."
+  },
+  {
+   "turning_point": "climax",
+   "script_scene": 55,
+   "heading": "EXT. INARI - WILDERNESS – DAY",
+   "scene": "s041",
+   "candidate_scenes": [
+    "s041"
+   ],
+   "reason": "The violent confrontation between Lasse, Magnus, and the delusional Teemu reveals that Valkaama is a myth and ends in Teemu's death."
+  }
+ ],
+ "scores": {
+  "s004": {
+   "score": 10,
+   "reason": "turning point (opportunity): Runa discovers a mysterious letter mentioning a homecoming, which triggers her curiosity and disrupts the status quo."
+  },
+  "s023": {
+   "score": 10,
+   "reason": "turning point (change of plans): Magnus and Lasse meet and decide to travel together toward the poetic community of Valkaama, establishing the main journey of the story."
+  },
+  "s035": {
+   "score": 10,
+   "reason": "turning point (point of no return): Runa books an expensive and immediate flight to Finland, fully committing herself to finding Lasse regardless of the cost."
+  },
+  "s041": {
+   "score": 10,
+   "reason": "turning point (climax): The violent confrontation between Lasse, Magnus, and the delusional Teemu reveals that Valkaama is a myth and ends in Teemu's death."
+  }
+ }
+}

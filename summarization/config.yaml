@@ -1,0 +1,267 @@
+# All tunable values for the pipeline live here. Nothing is hard-coded in src/.
+# Thresholds are starting values (see CLAUDE.md); change them only on purpose.
+
+# Root of the data/ tree. Override with the MOVIESUM_DATA environment variable.
+data_root: data
+
+films:
+  valkaama-2010:
+    title: Valkaama (2010)
+    licence: CC BY-SA 3.0
+    attribution: "Valkaama Open Source Movie Project (www.valkaama.com), directed by Tim Baumann"
+    segmentation: script_alignment
+    # Index among the AUDIO streams (0 = first). Track 0 is "music by Michael Georgi".
+    audio_track: 0
+
+shot_detection:
+  detector: content          # content | adaptive
+  threshold: 27.0            # PySceneDetect ContentDetector default
+  min_shot_len_frames: 15
+
+script_parsing:
+  # Scene heading: a numbered line such as "12) INT. HOTEL - ROOM - NIGHT".
+  heading_regex: '^\s*(\d+)\)\s*(.+)$'
+  credits_regex: 'CREDITS'
+  # Left edge (PDF points) of each kind of line, with a tolerance.
+  indent_tolerance: 6
+  indent_action: 108
+  indent_dialogue: 180
+  indent_parenthetical: 216
+  indent_character: 252
+
+alignment:
+  min_score: 85              # rapidfuzz partial_ratio needed to count a subtitle/script match
+  min_chars: 8               # ignore matches where the shorter text is under this many characters
+  min_scene_match_chars: 20  # matched characters a scene needs before it counts as found
+  moved_scene_min_chars: 40  # out-of-order evidence needed to report a scene as "possibly moved"
+  moved_scene_window_s: 180  # ... and it must fall within one stretch of the film this long
+
+boundaries:
+  snap_slack_s: 0.5          # a shot change this far outside the dialogue gap is still acceptable
+  min_interpolated_scene_s: 5.0   # a dialogue-free scene given less room than this is dropped as cut
+
+# Step 3
+normalise:
+  min_scene_s: 10
+  max_scene_s: 75
+  max_window_s: 60
+  window_overlap_s: 5
+  window_snap_s: 8           # a window's end moves to a shot change this close to its ideal end
+
+# Which ffmpeg to use for cutting and rendering. "auto" = the static build from the
+# imageio-ffmpeg package (the Thor's system ffmpeg cannot encode or scale). Or give a path.
+# The MOVIESUM_FFMPEG environment variable overrides this.
+ffmpeg:
+  binary: auto
+
+# Step 4
+clips:
+  fps: 1
+  short_side_px: 448
+  audio_rate_hz: 16000
+  audio_channels: 1
+  video_crf: 20              # x264 quality of the analysis clips (lower = better)
+  audio_bitrate: 48k
+  workers: 4                 # clips cut in parallel
+
+# Step 5. `default_variant` names the model the describe, merge-windows and synopsis scripts use
+# when --variant is not given: a key under describe_variants below, or `base` for the settings in
+# this block (Qwen2.5-Omni-7B). Chosen from notes/valkaama-2010_model_eval.md; provisional until
+# checked on a second film. Each model runs in its own environment:
+#   base, qwen3-omni-*  .venv-qwen  (requirements-thor.txt)
+#   wemm-*              .venv-wemm  (requirements-wemm-thor.txt)
+# Outputs: base under outputs/<film>/, every variant under outputs/<film>/variants/<name>/.
+describe:
+  default_variant: wemm-video-9b
+  model: Qwen/Qwen2.5-Omni-7B
+  dtype: bfloat16
+  max_new_tokens: 512
+  repetition_penalty: 1.1    # stops the model looping on short clips with little content
+  retries: 2                 # if the reply is not valid JSON, try again with sampling
+  retry_temperature: 0.7
+  token_budget: 20000        # clips with more input tokens than this are listed in the QA note
+
+# Steps 6-7: text models (local Ollama server). Each model's output is kept separately under
+# data/outputs/<film>/text/<model>/ so they can be compared. `default` is the one later steps
+# use; it is not chosen yet.
+text_models:
+  host: http://localhost:11434
+  models: [gpt-oss:120b, qwen3.8:27b, gemma4:31b]
+  default: null
+  temperature: 0.2
+  num_ctx: 32768
+  max_output_tokens: 8192    # includes the model's hidden reasoning, if it reasons
+  timeout_s: 1800
+
+synopsis:
+  words: 400
+
+# Summary framework (scripts/summarise.py): scene scores -> plan -> summary cut.
+# `scorer` names where the scene weights come from. text_model is an UNTRAINED placeholder: a text
+# model rates each scene 0-10 from its description. Trained scorers (turning points, viewer
+# emotion) are to replace it; they only need to write the same scores file.
+summary:
+  target_share: 0.33         # summary length as a share of the film
+  must_keep: turning_points  # scenes taken before the scorer fills the rest; null = none
+  max_scene_s: 180           # longer scenes are trimmed to their key stretch of windows by the text
+                             # model (untrained placeholder); null = keep scenes whole
+  scorer: text_model
+  text_model: gpt-oss:120b   # used by the placeholder scorer and for the summary synopsis
+  synopsis_words: 250
+
+# Turning points come from a separate project (github: movie-turning-points). It predicts the five
+# turning points zero-shot FROM THE SCREENPLAY and writes <results_dir>/<model>/<film>.json; this
+# pipeline only reads that file and maps the picks to its own scenes through the script alignment.
+# Works only for films with a screenplay. Not derived from the video.
+turning_points:
+  results_dir: ~/ub/graphtp-tripod/results/zero_shot
+  model: gemma4:31b
+
+# Predicted viewer-emotion curves come from a separate project (~/ub/reelmo-emotion). It writes
+# <curves_dir>/<method>/<film>.json (20 emotions per 30 s window); this pipeline only reads them.
+emotion:
+  curves_dir: ~/ub/reelmo-emotion/data/processed/thor/exports/emotion
+
+# Step 8: cutting from the original film
+render:
+  height: 1080
+  crf: 18
+  preset: medium
+  audio_bitrate: 192k
+
+# Step 5, memory variant (scripts/describe.py --memory): a text model keeps the viewer's notes.
+memory:
+  notes_model: qwen3.8:27b   # small enough to stay loaded next to Qwen-Omni
+  notes_think: false         # hidden reasoning off: the notes update is a simple rewrite
+  max_cast: 12
+  story_words: 250
+
+# Other models for step 5, for comparison: scripts/describe.py <film> --variant <name>
+describe_variants:
+  wemm-video-9b:
+    backend: wemm
+    model: tencent/WeMM-Video-9B
+    revision: ec3dd8cf0f2108072f7a3ab998d87a7ff0ace764   # pins the weights and the model's own code
+    dtype: bfloat16
+    enable_thinking: false     # instruct mode; true = reasoning mode (slower)
+    video_reader: pyav         # pyav | torchcodec (the model's default reader)
+    max_frames: 128
+    max_new_tokens: 512
+    repetition_penalty: 1.1
+    retries: 2
+    retry_temperature: 0.7
+    token_budget: 20000
+  wemm-video-9b-thinking:    # same weights as wemm-video-9b, reasoning mode
+    backend: wemm
+    model: tencent/WeMM-Video-9B
+    revision: ec3dd8cf0f2108072f7a3ab998d87a7ff0ace764
+    dtype: bfloat16
+    enable_thinking: true
+    video_reader: pyav
+    max_frames: 128
+    max_new_tokens: 3072       # reasoning plus the answer
+    repetition_penalty: 1.0    # a penalty over a long reasoning text distorts the answer
+    retries: 2
+    retry_temperature: 0.6
+    token_budget: 20000
+  wemm-video-35b-a3b:
+    backend: wemm
+    model: tencent/WeMM-Video-35BA3B
+    revision: 71cb9de2800e57dda5fdf438655b3b5c865fd74b
+    dtype: bfloat16
+    enable_thinking: false
+    video_reader: pyav
+    max_frames: 128
+    max_new_tokens: 512
+    repetition_penalty: 1.1
+    retries: 2
+    retry_temperature: 0.7
+    token_budget: 20000
+  qwen3-omni-30b-thinking:   # runs in .venv-qwen
+    backend: qwen3_omni
+    model: Qwen/Qwen3-Omni-30B-A3B-Thinking
+    revision: 2f443cfc4c54b14a815c0e2bb9a9d6cbcd9a748b
+    system_prompt: null
+    dtype: bfloat16
+    max_new_tokens: 3072       # reasoning plus the answer (the model reasons even when asked not to)
+    repetition_penalty: 1.0
+    retries: 2
+    retry_temperature: 0.6
+    token_budget: 20000
+
+# Hybrid summary trial (scripts/bridge.py): a generated bridge from the last real frame of one
+# scene to the first real frame of the next. Runs in .venv-wan (requirements-wan-thor.txt).
+bridge:
+  default_model: wan21-flf2v-14b
+  source_fps: 25             # frame rate of the film, for picking the anchor frames
+  negative_prompt: "blurry, low quality, distorted faces, extra limbs, deformed hands, subtitles, text, watermark, static image, overexposed"
+  label_fonts: [/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf, /System/Library/Fonts/Helvetica.ttc]
+
+# First/last-frame video models compared in the regeneration test (scripts/bridge.py --model NAME).
+# num_frames must be 4k+1.
+bridge_models:
+  wan21-flf2v-14b:           # quality reference
+    pipeline: wan_flf
+    model: Wan-AI/Wan2.1-FLF2V-14B-720P-diffusers
+    revision: 17c30769b1e0b5dcaa1799b117bf20a9c31f59d7
+    dtype: bfloat16
+    width: 1280
+    height: 720
+    num_frames: 81           # 5 s at 16 fps
+    fps: 16
+    steps: 50
+    guidance_scale: 5.5
+  wan21-flf2v-14b-4step:     # same weights with the lightx2v step-distilled LoRA (made for Wan 2.1 I2V)
+    pipeline: wan_flf
+    model: Wan-AI/Wan2.1-FLF2V-14B-720P-diffusers
+    revision: 17c30769b1e0b5dcaa1799b117bf20a9c31f59d7
+    dtype: bfloat16
+    width: 1280
+    height: 720
+    num_frames: 81
+    fps: 16
+    steps: 4
+    guidance_scale: 1.0      # no guidance pass: half the work per step
+    flow_shift: 5.0
+    lora:
+      repo: lightx2v/Wan2.1-Distill-Loras
+      file: wan2.1_i2v_lora_rank64_lightx2v_4step.safetensors
+      revision: 27ae38da91014b947dd39cc3fa78b97cd7b386dd
+      scale: 1.0
+  wan21-flf2v-14b-4step-480p:   # as above at 832x480 (the weights are published for 720p)
+    pipeline: wan_flf
+    model: Wan-AI/Wan2.1-FLF2V-14B-720P-diffusers
+    revision: 17c30769b1e0b5dcaa1799b117bf20a9c31f59d7
+    dtype: bfloat16
+    width: 832
+    height: 480
+    num_frames: 81
+    fps: 16
+    steps: 4
+    guidance_scale: 1.0
+    flow_shift: 5.0
+    lora:
+      repo: lightx2v/Wan2.1-Distill-Loras
+      file: wan2.1_i2v_lora_rank64_lightx2v_4step.safetensors
+      revision: 27ae38da91014b947dd39cc3fa78b97cd7b386dd
+      scale: 1.0
+  skyreels-v2-df-1.3b:       # small model, 540p. (The I2V-1.3B variant does not accept a last frame.)
+    pipeline: skyreels_df
+    model: Skywork/SkyReels-V2-DF-1.3B-540P-Diffusers
+    revision: 958acd63685c7e632e4b194549f2a703e34bd98b
+    dtype: bfloat16
+    width: 960
+    height: 544
+    num_frames: 97           # 4 s at 24 fps
+    fps: 24
+    steps: 30
+    guidance_scale: 5.0
+    flow_shift: 5.0
+    extra_args: {ar_step: 0, base_num_frames: 97, fps: 24}
+
+# Hybrid reconstruction (scripts/hybrid.py): inside every shot one real frame is kept every
+# piece_frames - 1 generated-grid frames, and a bridge model generates the frames between.
+hybrid:
+  model: wan21-flf2v-14b-4step-480p
+  piece_frames: 33           # 4k+1; at 16 fps a real frame every 2 s
+  min_piece_frames: 5        # shorter remainders of a shot stay real

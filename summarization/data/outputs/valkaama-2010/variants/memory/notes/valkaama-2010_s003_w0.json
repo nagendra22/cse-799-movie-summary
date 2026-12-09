@@ -1,0 +1,96 @@
+{
+ "before": {
+  "cast": [
+   {
+    "id": "P1",
+    "name": "",
+    "appearance": "Child riding a tricycle in a park.",
+    "about": "A child who falls off a tricycle but gets back up."
+   },
+   {
+    "id": "P2",
+    "name": "",
+    "appearance": "Woman watching the child; older man in grey coat.",
+    "about": "A woman who watches the child; an older man who approaches after the fall."
+   },
+   {
+    "id": "P3",
+    "name": "Lasse",
+    "appearance": "Not visually described.",
+    "about": "A poet who writes for himself, not for fame or money. He views writing and traveling as integral parts of his identity."
+   },
+   {
+    "id": "P4",
+    "name": "Runa",
+    "appearance": "Not visually described.",
+    "about": "A person who encourages Lasse to publish his poems, suggesting he has written hundreds since they met."
+   },
+   {
+    "id": "P5",
+    "name": "Max",
+    "appearance": "Not visually described.",
+    "about": "A man who feels misunderstood and lives in a different world. He prefers to stop arguing and enjoy the day."
+   },
+   {
+    "id": "P6",
+    "name": "",
+    "appearance": "Man standing by a window.",
+    "about": "A confrontational man who offers sexual favors for silence. He claims to be a savior who protects others from their fate."
+   },
+   {
+    "id": "P7",
+    "name": "",
+    "appearance": "Woman sitting on a bed.",
+    "about": "A woman who rejects the man's sexual offer and refuses to listen to his self-aggrandizing speech."
+   }
+  ],
+  "story": "In a calm park, a child rides a tricycle, falls, and gets back up while a woman watches and an older man approaches. On a balcony, Runa asks Lasse why he won't show her his poems. Lasse explains he writes for himself, not for fame or money, and refuses Runa's offer to connect him with a publisher. He states that writing and poetry are simply part of him, along with traveling. Runa questions if he is writing to scrape through life as a poor poet, but Lasse clarifies his purpose is different. In the same setting, Max and Runa discuss their feelings. Max admits he thinks Runa is strange and feels she lives in a different world. He apologizes for making her feel personally attacked and suggests they stop arguing because the day is too beautiful. They decide to leave together, aiming for a more understanding and cooperative dynamic. Indoors, possibly in a bedroom, a man stands by a window while a woman sits on a bed. They engage in a tense conversation. The man warns the woman not to do anything stupid. The woman responds that she won't tell her life story. The man then offers to give her a blow job in exchange for her silence. The woman seems hesitant and warns him again not to tell her her life story. The man admits he is usually a loser, but claims the woman makes his life make sense and that he is someone special. He describes himself as someone who helps others in their misery, delivers them from their fate, and protects and liberates them. The woman mocks him, asking if he is Batman. She dismisses his speech as rubbish and states it is not her job to listen to it, asserting that her job is to do something else. The tension between the characters increases as the man proposes an inappropriate act in exchange for silence and the woman rejects his self-importance."
+ },
+ "after": {
+  "cast": [
+   {
+    "id": "P1",
+    "name": "",
+    "appearance": "Child riding a tricycle in a park.",
+    "about": "A child who falls off a tricycle but gets back up."
+   },
+   {
+    "id": "P2",
+    "name": "",
+    "appearance": "Woman watching the child; older man in grey coat.",
+    "about": "A woman who watches the child; an older man who approaches after the fall."
+   },
+   {
+    "id": "P3",
+    "name": "Lasse",
+    "appearance": "Not visually described.",
+    "about": "A poet who writes for himself, not for fame or money. He views writing and traveling as integral parts of his identity."
+   },
+   {
+    "id": "P4",
+    "name": "Runa",
+    "appearance": "Not visually described.",
+    "about": "A person who encourages Lasse to publish his poems, suggesting he has written hundreds since they met."
+   },
+   {
+    "id": "P5",
+    "name": "Max",
+    "appearance": "Not visually described.",
+    "about": "A man who feels misunderstood and lives in a different world. He prefers to stop arguing and enjoy the day."
+   },
+   {
+    "id": "P6",
+    "name": "",
+    "appearance": "Man standing by a window.",
+    "about": "A confrontational man who offers sexual favors for silence. He claims to be a savior who protects others from their fate."
+   },
+   {
+    "id": "P7",
+    "name": "",
+    "appearance": "Woman sitting on a bed.",
+    "about": "A woman who rejects the man's sexual offer and refuses to listen to his self-aggrandizing speech."
+   }
+  ],
+  "story": "In a calm park, a child rides a tricycle, falls, and gets back up while a woman watches and an older man approaches. On a balcony, Runa asks Lasse why he won't show her his poems. Lasse explains he writes for himself, not for fame or money, and refuses Runa's offer to connect him with a publisher. He states that writing and poetry are simply part of him, along with traveling. Runa questions if he is writing to scrape through life as a poor poet, but Lasse clarifies his purpose is different. In the same setting, Max and Runa discuss their feelings. Max admits he thinks Runa is strange and feels she lives in a different world. He apologizes for making her feel personally attacked and suggests they stop arguing because the day is too beautiful. They decide to leave together, aiming for a more understanding and cooperative dynamic. Indoors, possibly in a bedroom, a man stands by a window while a woman sits on a bed. They engage in a tense conversation. The man warns the woman not to do anything stupid. The woman responds that she won't tell her life story. The man then offers to give her a blow job in exchange for her silence. The woman seems hesitant and warns him again not to tell her her life story. The man admits he is usually a loser, but claims the woman makes his life make sense and that he is someone special. He describes himself as someone who helps others in their misery, delivers them from their fate, and protects and liberates them. The woman mocks him, asking if he is Batman. She dismisses his speech as rubbish and states it is not her job to listen to it, asserting that her job is to do something else. The tension between the characters increases as the man proposes an inappropriate act in exchange for silence and the woman rejects his self-importance. The man continues to talk, asking if she is listening, and claims he is not only showing the helpless their path. The woman remains dismissive, and the relationship becomes more hostile due to the man's inappropriate propositions and the woman's rejection."
+ }
+}

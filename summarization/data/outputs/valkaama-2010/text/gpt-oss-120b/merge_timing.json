@@ -1,0 +1,12 @@
+{
+ "step": "merge_windows",
+ "model": "gpt-oss:120b",
+ "scenes": 43,
+ "single": 16,
+ "merged": 27,
+ "missing": 0,
+ "seconds": 732.8,
+ "input_tokens": 23634,
+ "output_tokens": 20991,
+ "calls_retried": 0
+}

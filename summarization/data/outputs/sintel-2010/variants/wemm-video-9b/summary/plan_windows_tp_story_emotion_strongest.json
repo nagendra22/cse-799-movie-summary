@@ -1,0 +1,147 @@
+{
+ "film": "sintel-2010",
+ "target_seconds": 210.0,
+ "planned_seconds": 201.56,
+ "story_weight": 0.67,
+ "emotion_number": "strongest single rating",
+ "turning_point_seconds": 79.81,
+ "windows_kept": 15,
+ "windows_total": 52,
+ "kept": [
+  {
+   "window": "s003_w2",
+   "start": 126.333,
+   "end": 138.125,
+   "turning_point": null,
+   "story": 7,
+   "strongest_emotion": "admiration 4.4",
+   "mixed": 0.7259
+  },
+  {
+   "window": "s003_w3",
+   "start": 138.125,
+   "end": 150.5,
+   "turning_point": null,
+   "story": 8,
+   "strongest_emotion": "admiration 5.4",
+   "mixed": 0.8761
+  },
+  {
+   "window": "s005_w0",
+   "start": 206.0,
+   "end": 219.458,
+   "turning_point": null,
+   "story": 7,
+   "strongest_emotion": "compassion 7.1",
+   "mixed": 0.8229
+  },
+  {
+   "window": "s005_w2",
+   "start": 233.812,
+   "end": 248.167,
+   "turning_point": null,
+   "story": 7,
+   "strongest_emotion": "compassion 6.7",
+   "mixed": 0.81
+  },
+  {
+   "window": "s007_w2",
+   "start": 311.125,
+   "end": 322.875,
+   "turning_point": "opportunity",
+   "story": 8,
+   "strongest_emotion": "amazement 5.6",
+   "mixed": 0.889
+  },
+  {
+   "window": "s007_w4",
+   "start": 335.292,
+   "end": 349.75,
+   "turning_point": "change of plans",
+   "story": 7,
+   "strongest_emotion": "amazement 4.6",
+   "mixed": 0.7518
+  },
+  {
+   "window": "s008_w2",
+   "start": 378.152,
+   "end": 392.792,
+   "turning_point": "point of no return",
+   "story": 9,
+   "strongest_emotion": "tenderness 2.9",
+   "mixed": 0.7475
+  },
+  {
+   "window": "s009_w0",
+   "start": 434.958,
+   "end": 447.5,
+   "turning_point": "major setback",
+   "story": 7,
+   "strongest_emotion": "sadness 5.5",
+   "mixed": 0.7906
+  },
+  {
+   "window": "s009_w2",
+   "start": 460.417,
+   "end": 475.0,
+   "turning_point": null,
+   "story": 7,
+   "strongest_emotion": "amazement 5.0",
+   "mixed": 0.7647
+  },
+  {
+   "window": "s010_w4",
+   "start": 529.75,
+   "end": 543.125,
+   "turning_point": null,
+   "story": 8,
+   "strongest_emotion": "amazement 3.6",
+   "mixed": 0.7531
+  },
+  {
+   "window": "s011_w1",
+   "start": 557.167,
+   "end": 569.792,
+   "turning_point": null,
+   "story": 8,
+   "strongest_emotion": "amazement 4.6",
+   "mixed": 0.8373
+  },
+  {
+   "window": "s011_w4",
+   "start": 595.333,
+   "end": 609.208,
+   "turning_point": "climax",
+   "story": 7,
+   "strongest_emotion": "fear 3.9",
+   "mixed": 0.6935
+  },
+  {
+   "window": "s012_w0",
+   "start": 609.208,
+   "end": 621.75,
+   "turning_point": "climax",
+   "story": 5,
+   "strongest_emotion": "amazement 3.9",
+   "mixed": 0.4572
+  },
+  {
+   "window": "s013_w3",
+   "start": 714.889,
+   "end": 729.486,
+   "turning_point": null,
+   "story": 8,
+   "strongest_emotion": "amazement 3.8",
+   "mixed": 0.7661
+  },
+  {
+   "window": "s013_w4",
+   "start": 729.486,
+   "end": 744.083,
+   "turning_point": null,
+   "story": 9,
+   "strongest_emotion": "tenderness 3.6",
+   "mixed": 0.8122
+  }
+ ]
+}

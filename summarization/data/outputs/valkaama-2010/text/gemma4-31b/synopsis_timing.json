@@ -1,0 +1,14 @@
+{
+ "step": "synopsis",
+ "model": "gemma4:31b",
+ "sentences": 12,
+ "words": 224,
+ "scenes_cited": 11,
+ "scenes_total": 43,
+ "seconds": 208.7,
+ "input_tokens": 8374,
+ "output_tokens": 3793,
+ "attempts": 1,
+ "citation_problems": [],
+ "wall_seconds": 208.7
+}

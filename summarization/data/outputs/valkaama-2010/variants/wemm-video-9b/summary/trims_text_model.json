@@ -1,0 +1,243 @@
+{
+ "trimmer": "text_model",
+ "trained": false,
+ "model": "gpt-oss:120b",
+ "film": "valkaama-2010",
+ "limit_s": 180.0,
+ "trims": {
+  "s001": {
+   "start": 41.72,
+   "end": 202.84,
+   "kept_parts": [
+    2,
+    4
+   ],
+   "model_choice": [
+    2,
+    4
+   ],
+   "key_part": 3,
+   "parts": 4,
+   "reason": "The stretch includes the pivotal revelation of Lasse's personal motivation, the central turning point of the scene.",
+   "scene_seconds": 202.84,
+   "seconds": 27.4,
+   "attempts": 1
+  },
+  "s005": {
+   "start": 595.92,
+   "end": 764.24,
+   "kept_parts": [
+    2,
+    4
+   ],
+   "model_choice": [
+    2,
+    4
+   ],
+   "key_part": 3,
+   "parts": 4,
+   "reason": "These consecutive parts contain the revelation and decisive announcement of the man's departure, the pivotal irreversible act for the characters.",
+   "scene_seconds": 214.64,
+   "seconds": 11.7,
+   "attempts": 1
+  },
+  "s008": {
+   "start": 1000.16,
+   "end": 1140.16,
+   "kept_parts": [
+    2,
+    4
+   ],
+   "model_choice": [
+    2,
+    4
+   ],
+   "key_part": 2,
+   "parts": 4,
+   "reason": "p2 contains the decisive moment when the man chooses to leave, marking the irreversible break in their relationship.",
+   "scene_seconds": 180.56000000000006,
+   "seconds": 10.8,
+   "attempts": 1
+  },
+  "s009": {
+   "start": 1593.903,
+   "end": 1751.92,
+   "kept_parts": [
+    10,
+    12
+   ],
+   "model_choice": [
+    10,
+    12
+   ],
+   "key_part": 11,
+   "parts": 12,
+   "reason": "The scene reaches its climax when the wheelchair-bound man drinks the mysterious liquid, an irreversible act that defines the characters' fate.",
+   "scene_seconds": 611.76,
+   "seconds": 12.3,
+   "attempts": 1
+  },
+  "s011": {
+   "start": 1948.84,
+   "end": 2043.2,
+   "kept_parts": [
+    4,
+    5
+   ],
+   "model_choice": [
+    4,
+    5
+   ],
+   "key_part": 5,
+   "parts": 5,
+   "reason": "The handshake seals the agreement and reveals the decision to communicate by letters, an irreversible change for the characters.",
+   "scene_seconds": 234.6400000000001,
+   "seconds": 8.8,
+   "attempts": 1
+  },
+  "s018": {
+   "start": 2435.16,
+   "end": 2587.2,
+   "kept_parts": [
+    1,
+    3
+   ],
+   "model_choice": [
+    1,
+    3
+   ],
+   "key_part": 2,
+   "parts": 5,
+   "reason": "The discovery of the 'Lazarus' note reveals a personal connection and drives the characters' urgent decisions.",
+   "scene_seconds": 231.92000000000007,
+   "seconds": 9.8,
+   "attempts": 1
+  },
+  "s023": {
+   "start": 2942.76,
+   "end": 3094.82,
+   "kept_parts": [
+    1,
+    3
+   ],
+   "model_choice": [
+    1,
+    3
+   ],
+   "key_part": 3,
+   "parts": 4,
+   "reason": "The characters decide to travel together, marking the decisive, irreversible action of the scene.",
+   "scene_seconds": 200.0,
+   "seconds": 9.5,
+   "attempts": 1
+  },
+  "s025": {
+   "start": 3268.36,
+   "end": 3418.28,
+   "kept_parts": [
+    2,
+    4
+   ],
+   "model_choice": [
+    2,
+    4
+   ],
+   "key_part": 4,
+   "parts": 5,
+   "reason": "Reveals the decisive destination and purpose of the journey to Valkaama",
+   "scene_seconds": 253.91999999999962,
+   "seconds": 15.6,
+   "attempts": 1
+  },
+  "s029": {
+   "start": 3623.12,
+   "end": 3786.44,
+   "kept_parts": [
+    2,
+    4
+   ],
+   "model_choice": [
+    2,
+    4
+   ],
+   "key_part": 2,
+   "parts": 4,
+   "reason": "p2 contains the pivotal revelation that they have been chosen by Ari, a decisive moment shaping their journey",
+   "scene_seconds": 211.15999999999985,
+   "seconds": 15.7,
+   "attempts": 1
+  },
+  "s030": {
+   "start": 3892.96,
+   "end": 4006.72,
+   "kept_parts": [
+    3,
+    4
+   ],
+   "model_choice": [
+    3,
+    4
+   ],
+   "key_part": 4,
+   "parts": 4,
+   "reason": "The pivotal confrontation leads to the irreversible departure of the leather‑jacket man.",
+   "scene_seconds": 220.27999999999975,
+   "seconds": 9.4,
+   "attempts": 1
+  },
+  "s036": {
+   "start": 4577.107,
+   "end": 4673.44,
+   "kept_parts": [
+    4,
+    5
+   ],
+   "model_choice": [
+    4,
+    5
+   ],
+   "key_part": 5,
+   "parts": 5,
+   "reason": "The man decides not to go to a hotel and returns to his father, a decisive change in his plans.",
+   "scene_seconds": 225.83999999999924,
+   "seconds": 15.0,
+   "attempts": 1
+  },
+  "s040": {
+   "start": 5058.48,
+   "end": 5107.48,
+   "kept_parts": [
+    4,
+    4
+   ],
+   "model_choice": [
+    4,
+    4
+   ],
+   "key_part": 4,
+   "parts": 4,
+   "reason": "Man decides to leave to find his son, an irreversible action that shifts the narrative",
+   "scene_seconds": 183.3199999999997,
+   "seconds": 14.1,
+   "attempts": 1
+  },
+  "s042": {
+   "start": 5265.32,
+   "end": 5369.544,
+   "kept_parts": [
+    1,
+    2
+   ],
+   "model_choice": [
+    1,
+    2
+   ],
+   "key_part": 2,
+   "parts": 6,
+   "reason": "the woman and the curly‑haired man decide to leave together, marking the decisive change for the characters",
+   "scene_seconds": 298.72000000000025,
+   "seconds": 10.0,
+   "attempts": 1
+  }
+ }
+}

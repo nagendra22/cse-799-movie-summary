@@ -1,0 +1,13 @@
+# valkaama-2010: summary plan, target 17% of the film
+# EMOTION ONLY (omni_all_inputs_asked): scenes ranked by mean predicted emotion level; no turning points, no story scores; long scenes cut to their most emotional 180 s
+s011 1828.32-2007.84        # 180 s; TRIMMED from 235 s to its most emotional stretch | emotion level +1.37 sd; most above the film's average: compassion, tenderness, amusement
+s012                        # 12 s; emotion level +0.14 sd; most above the film's average: disgust, fear, embarrassment
+s025 3238.32-3420.00        # 182 s; TRIMMED from 254 s to its most emotional stretch | emotion level +1.39 sd; most above the film's average: admiration, contentment, compassion
+s026                        # 13 s; emotion level +0.31 sd; most above the film's average: contentment, contempt, excitation
+s027                        # 42 s; emotion level +1.12 sd; most above the film's average: contentment, admiration, excitation
+s028                        # 49 s; emotion level +0.84 sd; most above the film's average: contentment, admiration, excitation
+s029 3575.28-3757.48        # 182 s; TRIMMED from 211 s to its most emotional stretch | emotion level +2.16 sd; most above the film's average: contentment, tenderness, amazement
+s031                        # 50 s; emotion level +0.44 sd; most above the film's average: amusement, embarrassment, contempt
+s037                        # 29 s; emotion level +0.29 sd; most above the film's average: admiration, excitation, fear
+s038                        # 112 s; emotion level +0.82 sd; most above the film's average: tenderness, compassion, contentment
+s039                        # 109 s; emotion level +0.36 sd; most above the film's average: admiration, amazement, confusion

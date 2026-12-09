@@ -1,0 +1,147 @@
+{
+ "film": "tears-of-steel-2012",
+ "target_seconds": 210.0,
+ "planned_seconds": 202.25,
+ "story_weight": 0.67,
+ "emotion_number": "strongest single rating",
+ "turning_point_seconds": 116.5,
+ "windows_kept": 15,
+ "windows_total": 47,
+ "kept": [
+  {
+   "window": "s003_w0",
+   "start": 45.625,
+   "end": 64.458,
+   "turning_point": null,
+   "story": 8,
+   "strongest_emotion": "amazement 6.0",
+   "mixed": 0.8771
+  },
+  {
+   "window": "s005_w1",
+   "start": 166.005,
+   "end": 179.135,
+   "turning_point": "opportunity",
+   "story": 6,
+   "strongest_emotion": "amazement 2.5",
+   "mixed": 0.5016
+  },
+  {
+   "window": "s005_w2",
+   "start": 179.135,
+   "end": 193.083,
+   "turning_point": "opportunity",
+   "story": 5,
+   "strongest_emotion": "amazement 7.4",
+   "mixed": 0.6146
+  },
+  {
+   "window": "s005_w3",
+   "start": 193.083,
+   "end": 206.667,
+   "turning_point": null,
+   "story": 7,
+   "strongest_emotion": "excitation 8.4",
+   "mixed": 0.8689
+  },
+  {
+   "window": "s005_w6",
+   "start": 229.667,
+   "end": 243.792,
+   "turning_point": "change of plans",
+   "story": 4,
+   "strongest_emotion": "tenderness 5.9",
+   "mixed": 0.4912
+  },
+  {
+   "window": "s005_w7",
+   "start": 243.792,
+   "end": 257.917,
+   "turning_point": "change of plans",
+   "story": 4,
+   "strongest_emotion": "tenderness 6.5",
+   "mixed": 0.5055
+  },
+  {
+   "window": "s006_w2",
+   "start": 284.25,
+   "end": 297.5,
+   "turning_point": null,
+   "story": 8,
+   "strongest_emotion": "amazement 5.2",
+   "mixed": 0.8484
+  },
+  {
+   "window": "s008_w0",
+   "start": 346.458,
+   "end": 356.333,
+   "turning_point": "point of no return",
+   "story": 5,
+   "strongest_emotion": "admiration 4.2",
+   "mixed": 0.4998
+  },
+  {
+   "window": "s008_w1",
+   "start": 356.333,
+   "end": 369.583,
+   "turning_point": "point of no return",
+   "story": 6,
+   "strongest_emotion": "admiration 2.1",
+   "mixed": 0.4801
+  },
+  {
+   "window": "s008_w2",
+   "start": 369.583,
+   "end": 383.125,
+   "turning_point": null,
+   "story": 9,
+   "strongest_emotion": "excitation 4.4",
+   "mixed": 0.849
+  },
+  {
+   "window": "s010_w0",
+   "start": 418.792,
+   "end": 431.458,
+   "turning_point": "major setback",
+   "story": 6,
+   "strongest_emotion": "excitation 3.6",
+   "mixed": 0.5518
+  },
+  {
+   "window": "s010_w1",
+   "start": 431.458,
+   "end": 444.875,
+   "turning_point": "major setback",
+   "story": 8,
+   "strongest_emotion": "amazement 4.5",
+   "mixed": 0.8268
+  },
+  {
+   "window": "s010_w5",
+   "start": 483.417,
+   "end": 497.75,
+   "turning_point": null,
+   "story": 7,
+   "strongest_emotion": "amazement 8.3",
+   "mixed": 0.8546
+  },
+  {
+   "window": "s010_w6",
+   "start": 497.75,
+   "end": 509.958,
+   "turning_point": null,
+   "story": 9,
+   "strongest_emotion": "surprise 6.7",
+   "mixed": 0.9351
+  },
+  {
+   "window": "s011_w2",
+   "start": 531.208,
+   "end": 543.167,
+   "turning_point": "climax",
+   "story": 10,
+   "strongest_emotion": "amazement 4.1",
+   "mixed": 0.8278
+  }
+ ]
+}

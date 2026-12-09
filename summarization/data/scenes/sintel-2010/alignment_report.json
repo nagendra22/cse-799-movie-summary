@@ -1,0 +1,98 @@
+{
+  "film": "sintel-2010",
+  "method": "manual",
+  "scene_list": "scenes.csv",
+  "video": "Sintel.2010.1080p.mkv",
+  "duration": 888.032,
+  "fps": 24.0,
+  "subtitle_cues": 26,
+  "shot_changes": 216,
+  "scenes_placed": 14,
+  "tiling_problems": [],
+  "scenes": [
+    {
+      "scene_id": "sintel-2010_s001",
+      "cues": 0,
+      "shots": 2,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s002",
+      "cues": 0,
+      "shots": 23,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s003",
+      "cues": 11,
+      "shots": 12,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s004",
+      "cues": 1,
+      "shots": 16,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s005",
+      "cues": 3,
+      "shots": 5,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s006",
+      "cues": 2,
+      "shots": 13,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s007",
+      "cues": 2,
+      "shots": 26,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s008",
+      "cues": 0,
+      "shots": 11,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s009",
+      "cues": 4,
+      "shots": 11,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s010",
+      "cues": 0,
+      "shots": 20,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s011",
+      "cues": 1,
+      "shots": 40,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s012",
+      "cues": 2,
+      "shots": 23,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s013",
+      "cues": 0,
+      "shots": 7,
+      "start_on_shot_change": true
+    },
+    {
+      "scene_id": "sintel-2010_s014",
+      "cues": 0,
+      "shots": 8,
+      "start_on_shot_change": true
+    }
+  ]
+}

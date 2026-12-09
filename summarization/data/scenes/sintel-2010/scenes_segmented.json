@@ -1,0 +1,296 @@
+[
+  {
+    "scene_id": "sintel-2010_s001",
+    "start": 0.0,
+    "end": 42.417,
+    "source": "manual",
+    "script_heading": "Opening titles over the snowy mountains",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s001_w0",
+        "start": 0.0,
+        "end": 42.417
+      }
+    ],
+    "script_scene_number": null,
+    "script_scene_numbers": [],
+    "tag": "credits",
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s002",
+    "start": 42.417,
+    "end": 101.208,
+    "source": "manual",
+    "script_heading": "Fight in the snow: Sintel is attacked and wins; she staggers on and collapses",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s002_w0",
+        "start": 42.417,
+        "end": 101.208
+      }
+    ],
+    "script_scene_number": 1,
+    "script_scene_numbers": [
+      1
+    ],
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s003",
+    "start": 101.208,
+    "end": 150.5,
+    "source": "manual",
+    "script_heading": "Shaman's hut: \"This blade has a dark past\"; Sintel says she is searching for a dragon",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s003_w0",
+        "start": 101.208,
+        "end": 150.5
+      }
+    ],
+    "script_scene_number": 2,
+    "script_scene_numbers": [
+      2
+    ],
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s004",
+    "start": 150.5,
+    "end": 206.0,
+    "source": "manual",
+    "script_heading": "Flashback in the city: Sintel finds a wounded baby dragon on a rooftop",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s004_w0",
+        "start": 150.5,
+        "end": 206.0
+      }
+    ],
+    "script_scene_number": 3,
+    "script_scene_numbers": [
+      3
+    ],
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s005",
+    "start": 206.0,
+    "end": 248.167,
+    "source": "manual",
+    "script_heading": "Her shelter: she bandages its wing; \"Good night, Scales\"; nights pass and it grows",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s005_w0",
+        "start": 206.0,
+        "end": 248.167
+      }
+    ],
+    "script_scene_number": null,
+    "script_scene_numbers": [
+      4,
+      5
+    ],
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s006",
+    "start": 248.167,
+    "end": 283.458,
+    "source": "manual",
+    "script_heading": "Chase through the market: \"Get him, Scales!\"; she loses sight of him, then finds him on a beam",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s006_w0",
+        "start": 248.167,
+        "end": 283.458
+      }
+    ],
+    "script_scene_number": 6,
+    "script_scene_numbers": [
+      6
+    ],
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s007",
+    "start": 283.458,
+    "end": 349.75,
+    "source": "manual",
+    "script_heading": "Rooftops at sunset: Scales flies; a large dragon snatches him and carries him off",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s007_w0",
+        "start": 283.458,
+        "end": 349.75
+      }
+    ],
+    "script_scene_number": null,
+    "script_scene_numbers": [
+      7,
+      8
+    ],
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s008",
+    "start": 349.75,
+    "end": 434.958,
+    "source": "manual",
+    "script_heading": "The quest: desert, bamboo forest, rocks, mountains and snow",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s008_w0",
+        "start": 349.75,
+        "end": 434.958
+      }
+    ],
+    "script_scene_number": 9,
+    "script_scene_numbers": [
+      9
+    ],
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s009",
+    "start": 434.958,
+    "end": 475.0,
+    "source": "manual",
+    "script_heading": "Shaman's hut again: \"I have failed\"; \"These are dragon lands\"; the emblem on the staff",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s009_w0",
+        "start": 434.958,
+        "end": 475.0
+      }
+    ],
+    "script_scene_number": 10,
+    "script_scene_numbers": [
+      10
+    ],
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s010",
+    "start": 475.0,
+    "end": 543.125,
+    "source": "manual",
+    "script_heading": "The dragon-blood tree and the cave: she creeps past the sleeping dragon towards the young one",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s010_w0",
+        "start": 475.0,
+        "end": 543.125
+      }
+    ],
+    "script_scene_number": null,
+    "script_scene_numbers": [
+      11,
+      12,
+      13
+    ],
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s011",
+    "start": 543.125,
+    "end": 609.208,
+    "source": "manual",
+    "script_heading": "The fight with the adult dragon; she strikes the fatal blow",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s011_w0",
+        "start": 543.125,
+        "end": 609.208
+      }
+    ],
+    "script_scene_number": 13,
+    "script_scene_numbers": [
+      13
+    ],
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s012",
+    "start": 609.208,
+    "end": 677.0,
+    "source": "manual",
+    "script_heading": "She sees the scar: \"Scales?\"; the dragon dies; she sees her own aged face; she flees the collapsing cave",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s012_w0",
+        "start": 609.208,
+        "end": 677.0
+      }
+    ],
+    "script_scene_number": 13,
+    "script_scene_numbers": [
+      13
+    ],
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s013",
+    "start": 677.0,
+    "end": 744.083,
+    "source": "manual",
+    "script_heading": "Outside: Sintel walks away; a baby dragon follows her",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s013_w0",
+        "start": 677.0,
+        "end": 744.083
+      }
+    ],
+    "script_scene_number": 14,
+    "script_scene_numbers": [
+      14
+    ],
+    "tag": null,
+    "interpolated": false
+  },
+  {
+    "scene_id": "sintel-2010_s014",
+    "start": 744.083,
+    "end": 888.032,
+    "source": "manual",
+    "script_heading": "End credits",
+    "match_confidence": null,
+    "windows": [
+      {
+        "window_id": "sintel-2010_s014_w0",
+        "start": 744.083,
+        "end": 888.032
+      }
+    ],
+    "script_scene_number": null,
+    "script_scene_numbers": [],
+    "tag": "credits",
+    "interpolated": false
+  }
+]
