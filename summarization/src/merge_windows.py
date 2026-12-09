@@ -1,4 +1,4 @@
-"""Step 6: one description and one embedding per scene, from its windows."""
+"""Step 6: one description per scene, from its windows."""
 from __future__ import annotations
 
 import json
@@ -6,7 +6,6 @@ import time
 from pathlib import Path
 from typing import Callable
 
-import numpy as np
 
 from . import scenes as scenes_io, textmodel
 from .config import FilmPaths
@@ -57,21 +56,6 @@ def merge_scene(scene: dict, win: dict[str, dict], title: str, ask: Callable[[st
         return {"scene_id": scene["scene_id"], **{k: usable[0][k] for k in FIELDS}}, "single"
     obj = ask(merge_prompt(title, usable))
     return {"scene_id": scene["scene_id"], **{k: obj[k] for k in FIELDS}}, "merged"
-
-
-def average_embeddings(paths: FilmPaths, scenes: list[dict], force: bool = False) -> int:
-    """Per scene: the plain mean of its windows' embeddings, for each pooling. Window files are kept."""
-    src, dst = paths.outputs_dir / "embeddings" / "windows", paths.outputs_dir / "embeddings" / "scenes"
-    dst.mkdir(parents=True, exist_ok=True)
-    written = 0
-    for s in scenes:
-        out = dst / f"{s['scene_id']}.npz"
-        if out.exists() and not force:
-            continue
-        loaded = [np.load(src / f"{w['window_id']}.npz") for w in s["windows"]]
-        np.savez(out, **{k: np.mean([z[k] for z in loaded], axis=0).astype(np.float32) for k in loaded[0].files})
-        written += 1
-    return written
 
 
 def model_dir(paths: FilmPaths, model: str) -> Path:

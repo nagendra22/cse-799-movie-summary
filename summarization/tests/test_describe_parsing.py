@@ -1,6 +1,5 @@
 import json
 
-import numpy as np
 import pytest
 
 from src import describe
@@ -21,15 +20,6 @@ def test_reply_with_escaped_quotes_is_parsed():
 @pytest.mark.parametrize("reply", ["no json here", '{"characters": ["a"]}', '{"characters": ["a", "b"'])
 def test_incomplete_replies_are_rejected(reply):
     assert describe.parse_description(reply) is None
-
-
-def test_pooling_uses_only_the_right_positions():
-    hidden = np.array([[1.0, 0.0], [3.0, 0.0], [0.0, 4.0], [0.0, 8.0]], dtype=np.float32)
-    ids = np.array([7, 5, 6, 9])  # 5 = video token, 6 = audio token
-    p = describe.pool(hidden, ids, video_id=5, audio_id=6)
-    assert p["video_mean"].tolist() == [3.0, 0.0] and p["audio_mean"].tolist() == [0.0, 4.0]
-    assert p["media_mean"].tolist() == [1.5, 2.0] and p["all_mean"].tolist() == [1.0, 3.0]
-    assert p["last_token"].tolist() == [0.0, 8.0]
 
 
 def test_prompt_includes_subtitles_with_clip_times():

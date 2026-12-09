@@ -1,4 +1,4 @@
-"""Step 5: describe each clip with Qwen2.5-Omni and save pooled embeddings.
+"""Step 5: describe each clip with a video-language model.
 
 Self-contained: reads only data/clips/<film>/ (clips.json and the clips) and writes to
 data/outputs/<film>/. Needs torch, transformers, av, numpy and pyyaml (requirements-thor.txt).
@@ -94,19 +94,6 @@ def parse_description(text: str) -> dict | None:
     return out
 
 
-def pool(hidden: "np.ndarray", ids: "np.ndarray", video_id: int, audio_id: int) -> dict[str, np.ndarray]:
-    """Poolings of the last hidden layer over the input positions (hidden: (T, D), ids: (T,))."""
-    video, audio = ids == video_id, ids == audio_id
-    media = video | audio
-    zero = np.zeros(hidden.shape[1], dtype=np.float32)
-
-    def mean(mask):
-        return hidden[mask].mean(axis=0).astype(np.float32) if mask.any() else zero
-
-    return {"media_mean": mean(media), "video_mean": mean(video), "audio_mean": mean(audio),
-            "all_mean": hidden.mean(axis=0).astype(np.float32), "last_token": hidden[-1].astype(np.float32)}
-
-
 class Describer:
     def __init__(self, dc: dict, device: str):
         import torch
@@ -161,16 +148,12 @@ class Describer:
         gen = dict(max_new_tokens=self.dc["max_new_tokens"], repetition_penalty=self.dc["repetition_penalty"],
                    eos_token_id=sorted(stops))
         with torch.inference_mode():
-            out = self.thinker.generate(**inputs, **gen, do_sample=False,
-                                        return_dict_in_generate=True, output_hidden_states=True)
-        # hidden_states[0] is the pass over the prompt; its last entry is the final layer.
-        hidden = out.hidden_states[0][-1][0].float().cpu().numpy()
-        new_tokens = out.sequences[0, n_in:]
+            seq = self.thinker.generate(**inputs, **gen, do_sample=False)
+        new_tokens = seq[0, n_in:]
         reply = self._reply(new_tokens)
-        del out
         retries = 0
         while parse_description(reply) is None and retries < self.dc["retries"]:
-            # Greedy decoding sometimes loops; sample instead. The embedding is from the first pass.
+            # Greedy decoding sometimes loops; sample instead.
             retries += 1
             torch.manual_seed(retries)
             with torch.inference_mode():
@@ -182,7 +165,6 @@ class Describer:
         return {
             "raw": reply,
             "description": parse_description(reply),
-            "embeddings": pool(hidden, ids_np, self.video_id, self.audio_id),
             "input_tokens": n_in,
             "video_tokens": int((ids_np == self.video_id).sum()),
             "audio_tokens": int((ids_np == self.audio_id).sum()),
@@ -217,14 +199,12 @@ def run(film: str, clips_dir: Path, out_dir: Path, cfg: dict, device: str = "aut
     manifest = json.loads((clips_dir / "clips.json").read_text(encoding="utf-8"))
     title = cfg["films"][film]["title"]
     jsonl = out_dir / "windows" / "descriptions.jsonl"
-    emb_dir = out_dir / "embeddings" / "windows"
-    emb_dir.mkdir(parents=True, exist_ok=True)
     jsonl.parent.mkdir(parents=True, exist_ok=True)
 
     done = {} if force else load_done(jsonl)
     todo = [c for i, c in enumerate(manifest["clips"])
             if (only is None or c["window_id"] in only)
-            and not (c["window_id"] in done and (emb_dir / f"{c['window_id']}.npz").exists())
+            and c["window_id"] not in done
             and (first is None or i < first)]
     if limit:
         todo = todo[:limit]
@@ -244,7 +224,6 @@ def run(film: str, clips_dir: Path, out_dir: Path, cfg: dict, device: str = "aut
                                manifest["settings"]["fps"], manifest["settings"]["audio_rate_hz"])
         if r["description"] is None:
             print(f"  {c['window_id']}: reply was not valid JSON after {r['retries']} retries", flush=True)
-        np.savez(emb_dir / f"{c['window_id']}.npz", **r.pop("embeddings"))
         rec = {"window_id": c["window_id"], "scene_id": c["scene_id"], "start": c["start"], "end": c["end"],
                **(r.pop("description") or {k: None for k in FIELDS}), **r,
                "over_token_budget": r["input_tokens"] > dc["token_budget"], "model": dc["model"]}

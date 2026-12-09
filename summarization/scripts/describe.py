@@ -1,7 +1,7 @@
 #!/usr/bin/env python
-"""Step 5: Qwen2.5-Omni description and embeddings for each clip of a film.
+"""Step 5: a description of each clip of a film, from a video-language model.
 
-Run with the Qwen environment, e.g.  .venv-qwen/bin/python scripts/describe.py valkaama-2010
+Run in the model's own environment, e.g.  .venv-wemm/bin/python scripts/describe.py valkaama-2010
 """
 import argparse
 import os

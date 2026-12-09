@@ -54,14 +54,12 @@ class WemmDescriber:
             # The processor module imported decode_video by name; swap it there.
             sys.modules[type(self.processor).__module__].decode_video = _decode_video_pyav
 
-    def _generate(self, inputs, sample: bool, hidden: bool):
+    def _generate(self, inputs, sample: bool):
         kw = dict(max_new_tokens=self.dc["max_new_tokens"], repetition_penalty=self.dc["repetition_penalty"])
         if sample:
             kw.update(do_sample=True, temperature=self.dc["retry_temperature"])
         else:
             kw.update(do_sample=False)
-        if hidden:
-            kw.update(return_dict_in_generate=True, output_hidden_states=True)
         with self.torch.inference_mode():
             return self.model.generate(**inputs, **kw)
 
@@ -81,21 +79,17 @@ class WemmDescriber:
         ids = inputs["input_ids"][0]
         n_in = int(ids.shape[0])
         t1 = time.time()
-        out = self._generate(inputs, sample=False, hidden=True)
-        hidden = out.hidden_states[0][-1][0].float().cpu().numpy()
-        new_tokens = out.sequences[0, n_in:]
-        del out
+        new_tokens = self._generate(inputs, sample=False)[0, n_in:]
         reply = self._reply(new_tokens)
         retries = 0
         while describe.parse_description(reply) is None and retries < self.dc["retries"]:
             retries += 1
             torch.manual_seed(retries)
-            new_tokens = self._generate(inputs, sample=True, hidden=False)[0, n_in:]
+            new_tokens = self._generate(inputs, sample=True)[0, n_in:]
             reply = self._reply(new_tokens)
         ids_np = ids.cpu().numpy()
         t2 = time.time()
         return {"raw": reply, "description": describe.parse_description(reply),
-                "embeddings": describe.pool(hidden, ids_np, self.video_id, self.audio_id),
                 "input_tokens": n_in, "video_tokens": int((ids_np == self.video_id).sum()),
                 "audio_tokens": int((ids_np == self.audio_id).sum()), "output_tokens": int(new_tokens.shape[0]),
                 "retries": retries, "frames": int(inputs["video_grid_thw"][0][0]) * 2,

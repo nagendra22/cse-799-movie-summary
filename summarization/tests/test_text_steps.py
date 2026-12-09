@@ -1,9 +1,7 @@
 import json
 
-import numpy as np
 
 from src import merge_windows as mw, synopsis as syn
-from src.config import FilmPaths
 
 
 def window(wid, start, end, events="e"):
@@ -51,18 +49,6 @@ def test_windows_without_a_valid_description_are_left_out():
     desc, how = mw.merge_scene(s, win, "Film", lambda p: 1 / 0)
     assert how == "single" and desc["events"] == "good part"
     assert mw.merge_scene(s, {}, "Film", lambda p: 1 / 0)[1] == "missing"
-
-
-def test_scene_embedding_is_the_mean_of_its_windows(tmp_path):
-    paths = FilmPaths(film="film", data_root=tmp_path, notes=tmp_path)
-    wdir = paths.outputs_dir / "embeddings" / "windows"
-    wdir.mkdir(parents=True)
-    np.savez(wdir / "film_s001_w0.npz", media_mean=np.array([1.0, 3.0], dtype=np.float32))
-    np.savez(wdir / "film_s001_w1.npz", media_mean=np.array([3.0, 5.0], dtype=np.float32))
-    assert mw.average_embeddings(paths, [scene("film_s001", [(0, 60), (55, 110)])]) == 1
-    got = np.load(paths.outputs_dir / "embeddings" / "scenes" / "film_s001.npz")["media_mean"]
-    assert got.tolist() == [2.0, 4.0]
-    assert (wdir / "film_s001_w0.npz").exists()
 
 
 def test_citation_check_finds_missing_and_unknown_scene_ids():

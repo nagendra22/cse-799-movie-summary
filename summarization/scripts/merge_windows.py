@@ -1,12 +1,12 @@
 #!/usr/bin/env python
-"""Step 6: merge window descriptions into one per scene (per text model) and average embeddings."""
+"""Step 6: merge window descriptions into one per scene (per text model)."""
 import argparse
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from src import merge_windows as mw, scenes as scenes_io, textmodel  # noqa: E402
+from src import merge_windows as mw, textmodel  # noqa: E402
 from src.config import film_paths, load_config, resolve_variant  # noqa: E402
 
 
@@ -22,8 +22,6 @@ def main() -> None:
     variant = resolve_variant(cfg, args.variant)
     paths = film_paths(cfg, args.film, variant)
     print(f"describe model: {variant or 'base (Qwen2.5-Omni-7B)'}")
-    n = mw.average_embeddings(paths, scenes_io.read_scenes(paths.scenes_json), force=args.force)
-    print(f"scene embeddings written: {n}")
     for model in args.model or cfg["text_models"]["models"]:
         s = mw.merge_film(args.film, paths, cfg, model, force=args.force)
         if s is None:
