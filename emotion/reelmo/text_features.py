@@ -63,8 +63,11 @@ def embed_cues(model, tokenizer, texts, layer, context, step, device="cuda"):
     return (total / count[:, None]).astype(np.float32)
 
 
-def load_language_model(name, device="cuda"):
+def load_language_model(name, device="cuda", revision=None):
     """(model, tokenizer) from the local Hugging Face cache; nothing is downloaded.
+
+    revision: a commit of the model on Hugging Face. When given, exactly that revision is loaded
+    and loading fails if it is not in the cache, so features match the ones a model was fitted on.
 
     For Qwen2.5-Omni only the part that reads text, sound and picture (the "thinker") is
     loaded, not the part that speaks.
@@ -72,9 +75,9 @@ def load_language_model(name, device="cuda"):
     import torch
     import transformers
 
-    tokenizer = transformers.AutoTokenizer.from_pretrained(name, local_files_only=True)
-    config = transformers.AutoConfig.from_pretrained(name, local_files_only=True)
+    tokenizer = transformers.AutoTokenizer.from_pretrained(name, local_files_only=True, revision=revision)
+    config = transformers.AutoConfig.from_pretrained(name, local_files_only=True, revision=revision)
     cls = (transformers.Qwen2_5OmniThinkerForConditionalGeneration if config.model_type == "qwen2_5_omni"
            else transformers.AutoModelForCausalLM)
-    model = cls.from_pretrained(name, local_files_only=True, dtype=torch.bfloat16).to(device).eval()
+    model = cls.from_pretrained(name, local_files_only=True, revision=revision, dtype=torch.bfloat16).to(device).eval()
     return model, tokenizer

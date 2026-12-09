@@ -5,7 +5,7 @@ Usage:
     OMP_NUM_THREADS=8 python -I scripts/save_words_model.py \
         --text-windows data/processed/thor/text/qwen25omni7b_L20_c1536/windows_w30.npz \
         --train-movies splits/dev_movies.txt --model Qwen/Qwen2.5-Omni-7B --revision <commit> \
-        --layer 20 --context 1536 --step 1536 --out models/omni_words_trained/model.npz \
+        --layer 20 --context 1536 --step 1536 --out ../data/models/trained_dialogue/model.npz \
         [--check-ridge final_test/text_ridge.npz --check-gru final_test/text_gru.npz]
 
 --model, --revision, --layer, --context and --step describe how the text windows were built;

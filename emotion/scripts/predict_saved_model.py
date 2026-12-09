@@ -3,11 +3,12 @@
 
 Usage:
     HF_HOME=/home/nagendra/hf HF_HUB_OFFLINE=1 python -I scripts/predict_saved_model.py \
-        --saved models/omni_words_trained/model.npz --name valkaama-2010 \
+        --saved ../data/models/trained_dialogue/model.npz --name valkaama-2010 \
         --srt data/new_movies/valkaama-2010/Valkaama_Subtitles_en.srt --duration 5586 --out-dir <folder>
 
-The language model, its layer and its context are read from the saved file; the language
-model itself comes from the local Hugging Face cache (it must be the revision named in the file).
+The language model, its revision, its layer and its context are read from the saved file; the
+language model itself comes from the local Hugging Face cache, and loading fails if the revision
+named in the file is not there.
 Writes  <out-dir>/predictions.csv (the average, one row per 30 s window) and predictions.npz
 (start, speech_fraction, labels, labels_en, pred, pred_ridge, pred_gru).
 """
@@ -46,7 +47,7 @@ def main():
     late = [c for c in cues if c[0] >= n_seconds]
     if not cues or late:
         sys.exit(f"{args.srt}: no cues" if not cues else f"{len(late)} cue(s) start after the end of the film")
-    lm, tokenizer = load_language_model(meta["language_model"])
+    lm, tokenizer = load_language_model(meta["language_model"], revision=meta["language_model_revision"])
     t1 = time.time()
     vectors = embed_cues(lm, tokenizer, [c[2] for c in cues], meta["layer"], meta["context"], meta["step"])
     del lm
