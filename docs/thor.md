@@ -436,3 +436,31 @@ summariser is built or changed from here.
   `{"start", "end", "values"}`; seconds from the start of the film, back to back from 0,
   `values` in the order of `emotions`). The last seconds of a film that do not fill a
   window have no values (Valkaama: 5,580 to 5,585.96).
+
+## 14. Final test on the 15 test movies (2026-12-08)
+
+The user asked for the final test. **The 15 test movies have now been scored once; they are
+no longer untouched.** Any further choice made after looking at these numbers cannot be
+tested on them again.
+
+- `scripts/run_final_test.py` (`reelmo/final_test.py`): each test movie is predicted by the
+  same fold code as a held-out movie in the cross-validation, with the other 14 test movies
+  removed, so every model is trained on the 44 working movies only. Settings chosen on the
+  44: ridge penalty 31,623 (both input sets), GRU 50 epochs (text). No setting was changed.
+- Predictions in `data/processed/thor/final_test_15_movies/`, reports in
+  `reports/thor/final_test_15_movies/` (`trained_models.md`, `asked_dialogue_only/`, `log.txt`).
+
+| model | mean r on the 15 | on the 44 |
+|---|---|---|
+| all REELMO inputs, ridge + GRU average | +0.267 | +0.225 |
+| words only (Qwen long context), ridge + GRU average | +0.262 | +0.234 |
+| the four models averaged | +0.309 | +0.272 |
+| Qwen2.5-Omni-7B asked directly, dialogue only (nothing trained) | +0.082 | +0.089 (5 movies) |
+
+- Words only against all inputs: no clear difference (higher in 7 of 15, -0.005, interval
+  -0.033 to +0.025). Four models against all inputs: better (14 of 15, +0.042).
+- Asking with dialogue only is far below the trained words-only model in every one of the
+  15 movies; averaging the two (each scaled within the movie) gives +0.221, below the trained
+  model alone. Asking took 4,800 s (1.65 s per window).
+- Still not checked: asking with picture and sound (the user's working result for new films,
+  section 12). REELMO has no video, so it needs a film with both video and ratings.
