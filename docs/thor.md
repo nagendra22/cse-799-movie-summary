@@ -464,3 +464,25 @@ tested on them again.
   model alone. Asking took 4,800 s (1.65 s per window).
 - Still not checked: asking with picture and sound (the user's working result for new films,
   section 12). REELMO has no video, so it needs a film with both video and ratings.
+
+## 15. The words-only model saved to a file (2026-12-08)
+
+The user asked for a trained model to run inference with. Until now `predict_new_movie.py`
+refitted ridge and the GRU on every call.
+
+- `models/omni_words_trained/model.npz` (1.0 MB; **not in git**, the user's decision, so it exists only
+  on this machine and is rebuilt with `save_words_model.py`): the words-only ridge + GRU average
+  fitted on the 44 working movies. This is exactly the model scored in section 14 (+0.262 on
+  the 15 test movies). The file names the language model, its Hugging Face revision, layer,
+  context, window length, labels, training movies, chosen settings and the code commit.
+- `scripts/save_words_model.py` fits and writes it (`reelmo/saved_model.py`); 56 s.
+- `scripts/predict_saved_model.py --saved ... --srt ... --duration ...` predicts a film from
+  its subtitle file; nothing is trained. Valkaama: 26 s in all (20 s loading the language
+  model, 4 s reading 705 cues, 0.3 s predicting).
+- Checked: read back from the file, it reproduces the final-test predictions of the 15 movies
+  (ridge within 9e-6, GRU exactly, mean r +0.2623 both ways) and the earlier Valkaama curves
+  (within 6e-6). The ridge weights are solved in 64-bit, hence the tiny ridge difference.
+- Needs: this repository, `requirements-thor.txt`, Qwen2.5-Omni-7B at revision `ae9e1690` in
+  the local Hugging Face cache, and a GPU for the language model (18 GB).
+- Decided by the user: the 44-movie model is the one to use; no model fitted on all 59.
+  The file is not published anywhere.
