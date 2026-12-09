@@ -8,8 +8,6 @@
 Could not refresh your Hugging Face access token: Cannot reach https://huggingface.co/oauth/token: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.. Will retry later.
 Loading weights:   0%|          | 0/1346 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 775/1346 [00:00<00:00, 7733.51it/s]Loading weights: 100%|██████████| 1346/1346 [00:00<00:00, 6912.15it/s]
 valkaama-2010: 186 windows to ask, twice each (watching, dialogue only)
-/home/nagendra/ub/reelmo-emotion/.venv/lib/python3.12/site-packages/transformers/utils/generic.py:1081: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2_5OmniThinkerForConditionalGeneration.forward`. Use `cache` instead.
-  output = func(self, *args, **kwargs)
 [transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
 window 1/186  film time 0:00:00  took 8.3 s  elapsed 0.1 min  about 25.6 min left
 window 2/186  film time 0:00:30  took 7.6 s  elapsed 0.3 min  about 24.4 min left

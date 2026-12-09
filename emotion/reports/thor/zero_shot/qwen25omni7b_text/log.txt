@@ -8,8 +8,6 @@
 [transformers] Model config: audio_end_token_id must be `None` or an integer within the vocabulary (between 0 and 8447), got 151648. This may result in unexpected behavior.
 Could not refresh your Hugging Face access token: Cannot reach https://huggingface.co/oauth/token: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.. Will retry later.
 Loading weights:   0%|          | 0/1346 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 783/1346 [00:00<00:00, 7829.24it/s]Loading weights: 100%|██████████| 1346/1346 [00:00<00:00, 7112.61it/s]
-/home/nagendra/ub/reelmo-emotion/.venv/lib/python3.12/site-packages/transformers/utils/generic.py:1081: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2_5OmniThinkerForConditionalGeneration.forward`. Use `cache` instead.
-  output = func(self, *args, **kwargs)
 [transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
 asked in 1705 s (1.65 s per window)
 # Asking Qwen/Qwen2.5-Omni-7B directly for emotion ratings: a sanity check on REELMO
