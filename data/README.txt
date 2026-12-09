@@ -27,7 +27,7 @@ models/trained_dialogue/
                                 and settings needed to use it.
 
 outputs/valkaama-2010/
-    tp_story_emotion_16min/           summary cut of the film (16 minutes), its
+    tp_story_emotion_16min/           summary cut of the film, its
                                       synopsis, the plan it was cut from, and the
                                       render report
     tp_story_emotion_16min_hybrid/    the same summary rebuilt from sparse real

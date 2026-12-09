@@ -4,7 +4,7 @@
   .venv-wan/bin/python scripts/hybrid.py valkaama-2010 --scene s016
   .venv-wan/bin/python scripts/hybrid.py valkaama-2010 --start 2296.28 --end 2317.76 --name test
 
-  .venv-wan/bin/python scripts/hybrid.py valkaama-2010 --plan <plan file> --name tp_story_emotion_16min
+  .venv-wan/bin/python scripts/hybrid.py valkaama-2010 --plan <plan file> --name tp_story_emotion_33pct
 
 Output: for a plan, data/outputs/<film>/<name>_hybrid/ (hybrid_summary.mp4, hybrid_summary_vs_original.mp4,
 report.json); for one scene or time range, data/work/<film>/hybrid/<name>_<model>/.

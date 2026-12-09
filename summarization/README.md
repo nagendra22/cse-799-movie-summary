@@ -62,7 +62,7 @@ longer than three minutes is cut to its most emotional three minutes. The plan i
 one kept range per line, which can be edited by hand and rendered as it is.
 
 ```bash
-.venv/bin/python scripts/summarise.py valkaama-2010 --emotion trained_dialogue --story-weight 0.67 --minutes 16 --name tp_story_emotion_16min
+.venv/bin/python scripts/summarise.py valkaama-2010 --emotion trained_dialogue --story-weight 0.67 --name tp_story_emotion_33pct
 ```
 
 Other combinations exist through the same script: story, with or without the turning points

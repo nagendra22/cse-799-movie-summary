@@ -33,7 +33,7 @@ shared as one folder. The link to it is given in the project report.
 
 | File under `outputs/` | What it is |
 |---|---|
-| `valkaama-2010/tp_story_emotion_16min_hybrid/hybrid_summary.mp4` | the 16-minute hybrid summary: 95% of its frames are generated |
+| `valkaama-2010/tp_story_emotion_16min_hybrid/hybrid_summary.mp4` | the hybrid summary: 95% of its frames are generated |
 | `valkaama-2010/tp_story_emotion_16min_hybrid/hybrid_summary_vs_original.mp4` | the same, next to the original footage |
 | `valkaama-2010/tp_story_emotion_16min/summary_cut.mp4` | the preview: the same scenes cut from the original film |
 | `sintel-2010/demo/`, `tears-of-steel-2012/demo/` | two short films with the predicted emotions and turning points drawn on them, in full and as a hybrid summary. These are demonstrations made with an earlier variant of the pipeline. |
@@ -66,7 +66,7 @@ From the title alone, no model reaches the position baseline, so the scores come
 the screenplay and not from remembering the film.
 
 **Summarization** ([summarization/](summarization/README.md)), on Valkaama: 43 scenes described
-in 116 clips, a synopsis, a 16-minute plan (turning points first, then story and emotion), a
+in 116 clips, a synopsis, a plan (turning points first, then story and emotion), a
 preview cut and the hybrid summary. The hybrid summary's frames match the original at a mean
 SSIM of 0.86. There is no measure yet of how good a summary is.
 
@@ -133,7 +133,7 @@ an outside service.
 ./run_film.sh valkaama-2010                 # every stage up to the preview cut
 ./run_film.sh valkaama-2010 --generate      # ... and the hybrid summary
 ./run_film.sh valkaama-2010 plan preview    # only the stages named
-./run_film.sh valkaama-2010 --minutes 16    # summary length (default: 0.33 of the film)
+./run_film.sh valkaama-2010 --share 0.25    # summary length as a share of the film (default: 0.33)
 ```
 
 | Stage | What it does | Time on Valkaama |
@@ -146,11 +146,11 @@ an outside service.
 | `synopsis` | the story of the film, each sentence citing its scenes | 2 min |
 | `plan` | the scenes to keep: turning points first, then a mix of story and emotion | seconds |
 | `preview` | the plan cut from the original film, for checking it | 7 min |
-| `generate` | the hybrid summary | 8.5 h for 16 minutes |
+| `generate` | the hybrid summary | about 32 s per second of summary |
 
 Times are from the runs that produced the reference results. Every stage skips work that is
-already done, so a stopped run can be restarted; `--force` redoes it. The published summary is
-16 minutes long because generation is slow; the default length is a third of the film.
+already done, so a stopped run can be restarted; `--force` redoes it. The default length of a
+summary is a third of the film; `--share` or `--minutes` sets another.
 
 A new film needs its video, `.srt` subtitles and screenplay PDF in `data/inputs/<film>/` and an
 entry under `films:` in `summarization/config.yaml`.
