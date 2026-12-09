@@ -12,7 +12,7 @@ Give the file of each method you want exported.
 
 Usage:
     python -I scripts/export_emotion_curves.py --name valkaama-2010 --duration 5585.96 \
-        --model Qwen/Qwen2.5-Omni-7B --trained-dialogue <folder>/predictions.npz \
+        --trained-dialogue <folder>/predictions.npz [--model <language model>] \
         [--zero-shot <folder>/asked_ratings.npz] --out-dir ../data/work/valkaama-2010/emotion
 """
 import argparse
@@ -32,7 +32,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--name", required=True)
     ap.add_argument("--duration", required=True, type=float, help="length of the film in seconds")
-    ap.add_argument("--model", required=True, help="the language model the methods used")
+    ap.add_argument("--model", help="the language model the methods used (default: the one named in the predictions file)")
     ap.add_argument("--trained-dialogue", type=Path, help="predictions.npz of the trained words-only model")
     ap.add_argument("--zero-shot", type=Path, help="asked_ratings.npz of the omni model asked directly")
     ap.add_argument("--out-dir", required=True, type=Path)
@@ -45,7 +45,10 @@ def main():
         if file is None:
             continue
         with np.load(file, allow_pickle=False) as z:
-            doc = curves_document(args.name, args.duration, method, args.model, scale,
+            model = args.model or (str(z["language_model"]) if "language_model" in z.files else None)
+            if model is None:
+                ap.error(f"{file} does not name its language model; give --model")
+            doc = curves_document(args.name, args.duration, method, model, scale,
                                   [str(e) for e in z["labels_en"]], z["start"], WINDOW, z[key], trained=trained)
         out = args.out_dir / f"{method}.json"
         write_curves(out, doc)

@@ -10,7 +10,7 @@ The language model, its revision, its layer and its context are read from the sa
 language model itself comes from the local Hugging Face cache, and loading fails if the revision
 named in the file is not there.
 Writes  <out-dir>/predictions.csv (the average, one row per 30 s window) and predictions.npz
-(start, speech_fraction, labels, labels_en, pred, pred_ridge, pred_gru).
+(start, speech_fraction, labels, labels_en, language_model, pred, pred_ridge, pred_gru).
 """
 import argparse
 import csv
@@ -62,6 +62,7 @@ def main():
     args.out_dir.mkdir(parents=True, exist_ok=True)
     np.savez_compressed(args.out_dir / "predictions.npz", start=starts, speech_fraction=speech,
                         labels=np.array(meta["labels"]), labels_en=np.array(meta["labels_en"]),
+                        language_model=np.array(meta["language_model"]),
                         pred=pred["average"], pred_ridge=pred["ridge"], pred_gru=pred["gru"])
     with open(args.out_dir / "predictions.csv", "w", newline="") as f:
         w = csv.writer(f)

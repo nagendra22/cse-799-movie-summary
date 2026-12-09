@@ -23,6 +23,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("film")
     ap.add_argument("--share", type=float, help="summary length as a share of the film (default: config)")
+    ap.add_argument("--minutes", type=float, help="summary length in minutes, instead of --share")
     ap.add_argument("--plan", help="use this plan file instead of scoring")
     ap.add_argument("--name", help="name of the output folder (default: scorer and share)")
     ap.add_argument("--render", action="store_true", help="render the plan and write its synopsis")
@@ -45,7 +46,9 @@ def main() -> None:
     if args.plan:
         plan_path, name = Path(args.plan), args.name or Path(args.plan).stem
     else:
-        share = args.share or sc["target_share"]
+        if args.minutes and args.share:
+            ap.error("give --minutes or --share, not both")
+        share = args.minutes * 60 / film_s if args.minutes else args.share or sc["target_share"]
         name = args.name or f"{sc['scorer']}_{round(share * 100)}pct"
         must, trims, notes = [], {}, {}
         if args.emotion:
